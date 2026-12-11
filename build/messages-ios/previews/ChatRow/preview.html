@@ -1,0 +1,110 @@
+<!-- @dsCard group="Chats" height=1702 subtitle="Variants, states and anatomy, light and dark" -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: var(--background-primary); }
+  .themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
+  .pane { background: var(--background-primary); color: var(--text-primary); font-family: var(--font-sans); letter-spacing: -0.026em; -webkit-font-smoothing: antialiased; padding: var(--space-comfortable); box-sizing: border-box; min-width: 0; }
+  .tag { margin: 0; font: 600 11px/13px var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); }
+  .sec { margin: var(--space-large) 0 var(--space-small); font: 600 13px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .tag + .sec { margin-top: var(--space-compact); }
+  .sec small { font: 400 12px/16px var(--font-sans); color: var(--text-secondary); margin-left: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: var(--space-small); }
+  .grid.one { grid-template-columns: 1fr; } .grid.two { grid-template-columns: 1fr 1fr; } .grid.three { grid-template-columns: 1fr 1fr 1fr; }
+  .cell { margin: 0; border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+  .stage { flex: 1; min-height: 64px; padding: var(--space-medium) var(--space-compact); display: flex; align-items: center; justify-content: center; gap: var(--space-small); box-sizing: border-box; min-width: 0; }
+  .stage.on-surface { background: var(--background-surface); } .stage.on-sheet { background: var(--background-sheet); }
+  .stage.block { display: block; } .stage.flush { padding: 0; } .stage.start { justify-content: flex-start; }
+  .cell figcaption { padding: 6px var(--space-small) 7px; border-top: 1px solid var(--stroke-medium); display: flex; flex-direction: column; gap: 1px; font: 600 11px/14px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .cell figcaption span { font: 400 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .anat { border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; }
+  .anat > .stage { padding: 34px 30px; min-height: 0; }
+  .pinwrap { position: relative; display: inline-block; max-width: 100%; } .pinwrap.block { display: block; width: 100%; }
+  .part { position: relative; outline: 1px dashed var(--stroke-strong); outline-offset: 2px; overflow: visible !important; }
+  .part::before, .legend .n { width: 16px; height: 16px; border-radius: 50%; background: var(--text-primary); color: var(--background-primary); font: 700 10px/16px var(--font-sans); letter-spacing: 0; text-align: center; text-indent: 0; text-transform: none; flex: none; }
+  .part::before { content: attr(data-n); position: absolute; top: -13px; left: -13px; box-shadow: 0 0 0 2px var(--background-primary); z-index: 3; }
+  .part.pr::before { left: auto; right: -13px; } .part.pb::before { top: auto; bottom: -13px; }
+  .legend { list-style: none; margin: 0; padding: 0 var(--space-small); border-top: 1px solid var(--stroke-medium); }
+  .legend li { display: grid; grid-template-columns: 16px minmax(64px, .7fr) 1.8fr; gap: var(--space-small); align-items: start; padding: 7px 0; font: 600 12px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .legend li + li { border-top: 1px solid var(--stroke-subtle); }
+  .legend .toks { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .legend code { display: flex; align-items: center; gap: 6px; font: 400 10.5px/16px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .legend code em { font-style: normal; color: var(--text-primary); }
+  .swt { width: 12px; height: 12px; border-radius: 3px; box-shadow: inset 0 0 0 1px var(--stroke-strong); flex: none; display: inline-block; }
+  .gapmark { position: relative; background: repeating-linear-gradient(135deg, var(--stroke-strong) 0 1px, transparent 1px 4px); }
+  .gapmark span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 0 6px; background: var(--background-primary); font: 600 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0; color: var(--text-primary); white-space: nowrap; border-radius: 3px; box-shadow: 0 0 0 1px var(--stroke-medium); z-index: 2; }
+
+  .av { border-radius: 50%; display: inline-grid; place-items: center; font: 700 12px/1 var(--font-sans); letter-spacing: 0; flex: none; position: relative; background: var(--component-avatar-tone-green-ground); color: var(--component-avatar-tone-green-ink); }
+  .av.blue { background: var(--component-avatar-tone-blue-ground); color: var(--component-avatar-tone-blue-ink); } .av.purple { background: var(--component-avatar-tone-purple-ground); color: var(--component-avatar-tone-purple-ink); }
+  .av.orange { background: var(--component-avatar-tone-orange-ground); color: var(--component-avatar-tone-orange-ink); } .av.teal { background: var(--component-avatar-tone-teal-ground); color: var(--component-avatar-tone-teal-ink); }
+  .av.pink { background: var(--component-avatar-tone-pink-ground); color: var(--component-avatar-tone-pink-ink); } .av.red { background: var(--component-avatar-tone-red-ground); color: var(--component-avatar-tone-red-ink); }
+  .av.equal { background: var(--button-primary); }
+  .seal { position: absolute; right: -2px; bottom: -2px; border-radius: 50%; background: var(--text-action); color: var(--background-surface); display: grid; place-items: center; box-shadow: 0 0 0 var(--stroke-width-thin) var(--background-surface); }
+
+  .pill { display: inline-flex; align-items: center; gap: var(--space-optical6); height: 36px; padding: 0 var(--space-optical14); border-radius: var(--radius-role-pill); background: var(--component-suggestion-pill-fill); color: var(--component-suggestion-pill-label); font: 500 15px/20px var(--font-sans); letter-spacing: -0.026em; white-space: nowrap; flex: none; }
+  .pill .detail { font-weight: 400; opacity: var(--opacity-pressed); }
+
+  .badge { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; box-sizing: border-box; border-radius: var(--radius-full); font: 400 11px/13px var(--font-sans); letter-spacing: 0; font-variant-numeric: tabular-nums; }
+  .badge.action { background: var(--button-primary); color: var(--text-on-action); }
+  .pane[data-theme="dark"] .badge.action { background: var(--fill-brand-medium); color: var(--text-action); }
+  .badge.dangerb { background: var(--button-danger); color: var(--text-on-danger); }
+  .badge.quiet { background: var(--background-fill); color: var(--text-primary); }
+  .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--button-primary); display: inline-block; }
+  .lbl { display: inline-flex; align-items: center; height: 20px; padding: 0 var(--space-small); border-radius: var(--radius-full); font: 400 11px/13px var(--font-sans); color: var(--text-secondary); box-shadow: inset 0 0 0 var(--stroke-width-hairline) var(--stroke-medium); }
+
+  .tk { color: var(--text-secondary); flex: none; }
+  .tk.read { color: var(--component-chat-bubble-tick-read); }
+  .own .tk.read, .tk.read.own { color: var(--text-action); }
+
+  .list { margin: 0 calc(-1 * var(--space-small)); }
+  .cr { display: flex; gap: 14px; padding: 10px var(--space-compact) 10px var(--space-small); position: relative; }
+  .cr + .cr::before { content: ""; position: absolute; top: 0; left: 82px; right: 0; height: 1px; background: var(--stroke-medium); }
+  .main { flex: 1; min-width: 0; }
+  .top { display: flex; align-items: baseline; gap: var(--space-small); }
+  .name { flex: 1; font: 600 16px/21px var(--font-sans); letter-spacing: -0.026em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .time { font: 400 12px/16px var(--font-sans); color: var(--text-secondary); }
+  .pv { display: flex; align-items: center; gap: var(--space-xs); margin-top: var(--space-xxs); font: 500 15px/20px var(--font-sans); color: var(--text-secondary); }
+  .pv span.t { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pills { display: flex; gap: var(--space-small); margin-top: var(--space-small); overflow: hidden; }
+
+  .stage.row { display: block; padding: 0; }
+  .cr.open { background: var(--background-fill); }
+  .rule { height: 1px; background: var(--stroke-medium); margin-left: 82px; }
+</style>
+</head>
+<body>
+<div class="themes">
+<section class="pane" data-theme="light"><p class="tag">Light</p>
+<h4 class="sec">Variants</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage row"><div class="cr "><span class="av purple" style="width:60px;height:60px;font-size:22px;">RS</span><div class="main"><div class="top"><span class="name">Rohit Singh</span><span class="time">Yesterday</span></div><div class="pv"><span class="t">See you at 8</span></div></div></div></div><figcaption>read<span>nothing new</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr "><span class="av pink" style="width:60px;height:60px;font-size:22px;">M</span><div class="main"><div class="top"><span class="name">Maa</span><span class="time">4:42 PM</span></div><div class="pv"><span class="t">Bring a jacket</span><span class="badge action">2</span></div></div></div></div><figcaption>unread<span>Badge, tone action</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr "><span class="av purple" style="width:60px;height:60px;font-size:22px;">RS</span><div class="main"><div class="top"><span class="name">Rohit Singh</span><span class="time">8:07 PM</span></div><div class="pv"><svg class="tk read" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M1 6.5l3 3 6-8M8 9.5l1 1 6-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="t">I'll book the table</span></div></div></div></div><figcaption>your last message<span>StatusTicks lead the preview</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr "><span class="av teal" style="width:60px;height:60px;font-size:22px;">SP</span><div class="main"><div class="top"><span class="name">Sharma Parivar</span><span class="time">9:49 AM</span></div><div class="pv"><span class="t">Maa: Thank you beta</span><span class="badge action">3</span></div></div></div></div><figcaption>group<span>the sender's name leads the preview</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr "><span class="av blue" style="width:60px;height:60px;font-size:22px;">AM</span><div class="main"><div class="top"><span class="name">Arjun Money Expert</span><span class="time">2m</span></div><div class="pv"><span class="t">Working on it…</span></div></div></div></div><figcaption>expert<span>a plain face, no badge</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr "><span class="av pink" style="width:60px;height:60px;font-size:22px;">M</span><div class="main"><div class="top"><span class="name">Maa</span><span class="time">4:42 PM</span></div><div class="pv"><span class="t">Coming on the 13th</span></div><div class="pills"><span class="pill">Find dates</span><span class="pill">Remind me to call</span></div></div></div></div><figcaption>with pills<span>SuggestionPills under the preview</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr open"><span class="av purple" style="width:60px;height:60px;font-size:22px;">RS</span><div class="main"><div class="top"><span class="name">Rohit Singh</span><span class="time">Yesterday</span></div><div class="pv"><span class="t">See you at 8</span></div></div></div></div><figcaption>open or selected<span>background-fill</span></figcaption></figure>
+</div>
+<h4 class="sec">Anatomy</h4>
+<div class="anat"><div class="stage "><div class="pinwrap block"><div class="cr part pb" data-n="1"><span class="av pink part " data-n="2" style="width:60px;height:60px;font-size:22px;">M</span><div class="main"><div class="top"><span class="name part " data-n="3">Maa</span><span class="time part pr" data-n="4">4:42 PM</span></div><div class="pv"><span class="part " data-n="5" style="display:inline-flex"><svg class="tk " width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M1 6.5l3 3 6-8M8 9.5l1 1 6-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="t"><span class="part pb" data-n="6">Coming on the 13th</span></span><span class="badge action part pr pb" data-n="7">2</span></div><div class="pills"><span class="pill part pb" data-n="8">Find get-together dates</span></div></div></div><div class="rule part pr" data-n="9"></div></div></div><ol class="legend"><li><span class="n">1</span><span>Row</span><span class="toks"><code><span>10 above and below, 8 left, 12 right</span></code><code><i class="swt" style="background:var(--background-primary)"></i>background-primary</code></span></li><li><span class="n">2</span><span>Face</span><span class="toks"><code><span>avatar-chat-list <em>60</em></span></code><code><span>space-optical14 <em>14 from the text</em></span></code></span></li><li><span class="n">3</span><span>Name</span><span class="toks"><code><i class="swt" style="background:var(--text-primary)"></i>text-primary</code><code><span>listTitle <em>16/21 semibold, one line</em></span></code></span></li><li><span class="n">4</span><span>Time</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>caption <em>12/16</em></span></code></span></li><li><span class="n">5</span><span>Status</span><span class="toks"><code><span>StatusTicks in a 20 box</span></code><code><span>only on your own last message</span></code></span></li><li><span class="n">6</span><span>Preview</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>chip <em>15/20, medium, one line</em></span></code></span></li><li><span class="n">7</span><span>Unread</span><span class="toks"><code><span>Badge, tone action</span></code></span></li><li><span class="n">8</span><span>Pills</span><span class="toks"><code><span>SuggestionPill, space-small <em>8 above</em></span></code></span></li><li><span class="n">9</span><span>Divider</span><span class="toks"><code><i class="swt" style="background:var(--stroke-medium)"></i>stroke-medium</code><code><span>from the text column to the edge; none after the last row</span></code></span></li></ol></div>
+</section>
+<section class="pane" data-theme="dark"><p class="tag">Dark</p>
+<h4 class="sec">Variants</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage row"><div class="cr "><span class="av purple" style="width:60px;height:60px;font-size:22px;">RS</span><div class="main"><div class="top"><span class="name">Rohit Singh</span><span class="time">Yesterday</span></div><div class="pv"><span class="t">See you at 8</span></div></div></div></div><figcaption>read<span>nothing new</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr "><span class="av pink" style="width:60px;height:60px;font-size:22px;">M</span><div class="main"><div class="top"><span class="name">Maa</span><span class="time">4:42 PM</span></div><div class="pv"><span class="t">Bring a jacket</span><span class="badge action">2</span></div></div></div></div><figcaption>unread<span>Badge, tone action</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr "><span class="av purple" style="width:60px;height:60px;font-size:22px;">RS</span><div class="main"><div class="top"><span class="name">Rohit Singh</span><span class="time">8:07 PM</span></div><div class="pv"><svg class="tk read" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M1 6.5l3 3 6-8M8 9.5l1 1 6-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="t">I'll book the table</span></div></div></div></div><figcaption>your last message<span>StatusTicks lead the preview</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr "><span class="av teal" style="width:60px;height:60px;font-size:22px;">SP</span><div class="main"><div class="top"><span class="name">Sharma Parivar</span><span class="time">9:49 AM</span></div><div class="pv"><span class="t">Maa: Thank you beta</span><span class="badge action">3</span></div></div></div></div><figcaption>group<span>the sender's name leads the preview</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr "><span class="av blue" style="width:60px;height:60px;font-size:22px;">AM</span><div class="main"><div class="top"><span class="name">Arjun Money Expert</span><span class="time">2m</span></div><div class="pv"><span class="t">Working on it…</span></div></div></div></div><figcaption>expert<span>a plain face, no badge</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr "><span class="av pink" style="width:60px;height:60px;font-size:22px;">M</span><div class="main"><div class="top"><span class="name">Maa</span><span class="time">4:42 PM</span></div><div class="pv"><span class="t">Coming on the 13th</span></div><div class="pills"><span class="pill">Find dates</span><span class="pill">Remind me to call</span></div></div></div></div><figcaption>with pills<span>SuggestionPills under the preview</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr open"><span class="av purple" style="width:60px;height:60px;font-size:22px;">RS</span><div class="main"><div class="top"><span class="name">Rohit Singh</span><span class="time">Yesterday</span></div><div class="pv"><span class="t">See you at 8</span></div></div></div></div><figcaption>open or selected<span>background-fill</span></figcaption></figure>
+</div>
+<h4 class="sec">Anatomy</h4>
+<div class="anat"><div class="stage "><div class="pinwrap block"><div class="cr part pb" data-n="1"><span class="av pink part " data-n="2" style="width:60px;height:60px;font-size:22px;">M</span><div class="main"><div class="top"><span class="name part " data-n="3">Maa</span><span class="time part pr" data-n="4">4:42 PM</span></div><div class="pv"><span class="part " data-n="5" style="display:inline-flex"><svg class="tk " width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M1 6.5l3 3 6-8M8 9.5l1 1 6-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="t"><span class="part pb" data-n="6">Coming on the 13th</span></span><span class="badge action part pr pb" data-n="7">2</span></div><div class="pills"><span class="pill part pb" data-n="8">Find get-together dates</span></div></div></div><div class="rule part pr" data-n="9"></div></div></div><ol class="legend"><li><span class="n">1</span><span>Row</span><span class="toks"><code><span>10 above and below, 8 left, 12 right</span></code><code><i class="swt" style="background:var(--background-primary)"></i>background-primary</code></span></li><li><span class="n">2</span><span>Face</span><span class="toks"><code><span>avatar-chat-list <em>60</em></span></code><code><span>space-optical14 <em>14 from the text</em></span></code></span></li><li><span class="n">3</span><span>Name</span><span class="toks"><code><i class="swt" style="background:var(--text-primary)"></i>text-primary</code><code><span>listTitle <em>16/21 semibold, one line</em></span></code></span></li><li><span class="n">4</span><span>Time</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>caption <em>12/16</em></span></code></span></li><li><span class="n">5</span><span>Status</span><span class="toks"><code><span>StatusTicks in a 20 box</span></code><code><span>only on your own last message</span></code></span></li><li><span class="n">6</span><span>Preview</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>chip <em>15/20, medium, one line</em></span></code></span></li><li><span class="n">7</span><span>Unread</span><span class="toks"><code><span>Badge, tone action</span></code></span></li><li><span class="n">8</span><span>Pills</span><span class="toks"><code><span>SuggestionPill, space-small <em>8 above</em></span></code></span></li><li><span class="n">9</span><span>Divider</span><span class="toks"><code><i class="swt" style="background:var(--stroke-medium)"></i>stroke-medium</code><code><span>from the text column to the edge; none after the last row</span></code></span></li></ol></div>
+</section>
+</div>
+</body>
+</html>

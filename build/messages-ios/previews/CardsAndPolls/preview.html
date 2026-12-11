@@ -1,0 +1,130 @@
+<!-- @dsCard group="Messages" height=2337 subtitle="Variants, states and anatomy, light and dark" -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: var(--background-primary); }
+  .themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
+  .pane { background: var(--background-primary); color: var(--text-primary); font-family: var(--font-sans); letter-spacing: -0.026em; -webkit-font-smoothing: antialiased; padding: var(--space-comfortable); box-sizing: border-box; min-width: 0; }
+  .tag { margin: 0; font: 600 11px/13px var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); }
+  .sec { margin: var(--space-large) 0 var(--space-small); font: 600 13px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .tag + .sec { margin-top: var(--space-compact); }
+  .sec small { font: 400 12px/16px var(--font-sans); color: var(--text-secondary); margin-left: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: var(--space-small); }
+  .grid.one { grid-template-columns: 1fr; } .grid.two { grid-template-columns: 1fr 1fr; } .grid.three { grid-template-columns: 1fr 1fr 1fr; }
+  .cell { margin: 0; border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+  .stage { flex: 1; min-height: 64px; padding: var(--space-medium) var(--space-compact); display: flex; align-items: center; justify-content: center; gap: var(--space-small); box-sizing: border-box; min-width: 0; }
+  .stage.on-surface { background: var(--background-surface); } .stage.on-sheet { background: var(--background-sheet); }
+  .stage.block { display: block; } .stage.flush { padding: 0; } .stage.start { justify-content: flex-start; }
+  .cell figcaption { padding: 6px var(--space-small) 7px; border-top: 1px solid var(--stroke-medium); display: flex; flex-direction: column; gap: 1px; font: 600 11px/14px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .cell figcaption span { font: 400 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .anat { border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; }
+  .anat > .stage { padding: 34px 30px; min-height: 0; }
+  .pinwrap { position: relative; display: inline-block; max-width: 100%; } .pinwrap.block { display: block; width: 100%; }
+  .part { position: relative; outline: 1px dashed var(--stroke-strong); outline-offset: 2px; overflow: visible !important; }
+  .part::before, .legend .n { width: 16px; height: 16px; border-radius: 50%; background: var(--text-primary); color: var(--background-primary); font: 700 10px/16px var(--font-sans); letter-spacing: 0; text-align: center; text-indent: 0; text-transform: none; flex: none; }
+  .part::before { content: attr(data-n); position: absolute; top: -13px; left: -13px; box-shadow: 0 0 0 2px var(--background-primary); z-index: 3; }
+  .part.pr::before { left: auto; right: -13px; } .part.pb::before { top: auto; bottom: -13px; }
+  .legend { list-style: none; margin: 0; padding: 0 var(--space-small); border-top: 1px solid var(--stroke-medium); }
+  .legend li { display: grid; grid-template-columns: 16px minmax(64px, .7fr) 1.8fr; gap: var(--space-small); align-items: start; padding: 7px 0; font: 600 12px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .legend li + li { border-top: 1px solid var(--stroke-subtle); }
+  .legend .toks { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .legend code { display: flex; align-items: center; gap: 6px; font: 400 10.5px/16px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .legend code em { font-style: normal; color: var(--text-primary); }
+  .swt { width: 12px; height: 12px; border-radius: 3px; box-shadow: inset 0 0 0 1px var(--stroke-strong); flex: none; display: inline-block; }
+  .gapmark { position: relative; background: repeating-linear-gradient(135deg, var(--stroke-strong) 0 1px, transparent 1px 4px); }
+  .gapmark span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 0 6px; background: var(--background-primary); font: 600 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0; color: var(--text-primary); white-space: nowrap; border-radius: 3px; box-shadow: 0 0 0 1px var(--stroke-medium); z-index: 2; }
+
+  .tk { color: var(--text-secondary); flex: none; }
+  .tk.read { color: var(--component-chat-bubble-tick-read); }
+  .own .tk.read, .tk.read.own { color: var(--text-action); }
+
+  .kc { width: 280px; border-radius: var(--radius-role-bubble-own); overflow: hidden; font-family: var(--font-sans); box-sizing: border-box; text-align: left; }
+  .kc.in { background: var(--component-chat-bubble-other-background); border: 1px solid var(--stroke-subtle); }
+  .kc.out { background: var(--component-chat-bubble-user-background-own); }
+  .kc .body { padding: 9px 12px 4px; display: grid; gap: 8px; }
+  .kc .hd { font: 600 13px/20px var(--font-sans); color: var(--text-secondary); }
+  .kc .tt { font: 400 16px/24px var(--font-sans); color: var(--text-primary); }
+  .kc .rw { display: flex; justify-content: space-between; font: 400 15px/20px var(--font-sans); color: var(--text-secondary); }
+  .kc .rw b { font-weight: 400; color: var(--text-primary); }
+  .kc .meta { display: flex; justify-content: space-between; align-items: center; padding: 0 12px 9px; font: 400 12px/16px var(--font-sans); color: var(--text-secondary); gap: 8px; }
+  .kc .meta .t { display: inline-flex; align-items: center; gap: var(--space-xs); margin-left: auto; }
+  .kc .act { border-top: 1px solid var(--stroke-medium); min-height: 44px; display: grid; place-items: center; font: 600 15px/20px var(--font-sans); color: var(--text-action); }
+  .kc .act.ink { color: var(--text-primary); font-weight: 500; font-size: 14px; }
+  .pills { display: flex; gap: 8px; }
+  .pl { height: 32px; padding: 0 16px; border-radius: 999px; display: inline-flex; align-items: center; font: 600 13px/18px var(--font-sans); color: var(--text-primary); background: var(--background-fill); }
+  .out .pl, .pl.own { background: var(--component-chat-bubble-user-tile); }
+  .pl.yes { background: var(--component-answer-yes-fill); color: var(--component-answer-yes-text); }
+  .pl.other { background: var(--component-answer-other-fill); color: var(--component-answer-other-text); }
+  .oat { background: var(--component-chat-bubble-user-background-own); padding: 12px; border-radius: 12px; }
+  .po { position: relative; height: 44px; border-radius: var(--radius-s); overflow: hidden; display: flex; align-items: center; gap: 8px; padding: 0 12px; font: 400 15px/20px var(--font-sans); color: var(--text-primary); background: var(--background-fill); width: 236px; box-sizing: border-box; }
+  .po i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--fill-brand-medium); }
+  .po.own { background: var(--component-chat-bubble-user-tile); }
+  .po.own i { background: var(--component-chat-bubble-user-fill); }
+  .po span, .po em { position: relative; }
+  .po .rg { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--text-secondary); box-sizing: border-box; flex: none; }
+  .po .ck { width: 18px; height: 18px; border-radius: 50%; background: var(--text-action); flex: none; }
+  .po em { margin-left: auto; font: 400 12px/16px var(--font-sans); color: var(--text-secondary); font-style: normal; }
+</style>
+</head>
+<body>
+<div class="themes">
+<section class="pane" data-theme="light"><p class="tag">Light</p>
+<h4 class="sec">Card order</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage "><div class="kc in"><div class="body"><div class="hd">Asks for your location</div><div class="tt">So Ravi finds your gate</div></div><div class="meta"><span class="t">11:04 AM </span></div><div class="act ">Allow</div><div class="act ink">Not now</div></div></div><figcaption>incoming, two actions<span>content, time, then actions</span></figcaption></figure>
+<figure class="cell"><div class="stage "><div class="kc in"><div class="body"><div class="hd">Asks for your location</div><div class="tt">So Ravi finds your gate</div></div><div class="meta"><span>Shared</span><span class="t">11:09 AM </span></div><div class="act ">Manage</div></div></div><figcaption>state and a link<span>state left, time right; the link is the last action</span></figcaption></figure>
+<figure class="cell"><div class="stage "><div class="kc out"><div class="body"><div class="hd">Who's coming</div><div class="tt">Dinner at Toit</div><div class="pills"><span class="pl yes">Yes</span><span class="pl ">Maybe</span><span class="pl ">No</span></div><div class="rw">When <b>Sun · 8 PM</b></div></div><div class="meta"><span>2 yes · 0 maybe</span><span class="t">11:01 AM <svg class="tk read own" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M1 6.5l3 3 6-8M8 9.5l1 1 6-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="act ">Add to calendar</div></div></div><figcaption>yours<span>time and ticks end the content</span></figcaption></figure>
+</div>
+<h4 class="sec">Who's coming pills</h4>
+<div class="grid ">
+<figure class="cell"><div class="stage "><span class="pl ">Maybe</span></div><figcaption>not chosen<span>background-fill</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="oat"><span class="pl own">Maybe</span></span></div><figcaption>not chosen, your card<span>chat-bubble-user-tile</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="pl yes">Yes</span></div><figcaption>Yes, chosen<span>answer-yes-fill, answer-yes-text</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="pl other">Maybe</span></div><figcaption>Maybe, chosen<span>answer-other-fill, answer-other-text</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="pl other">No</span></div><figcaption>No, chosen<span>answer-other-fill: never green</span></figcaption></figure>
+</div>
+<h4 class="sec">Poll rows</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage "><div class="po "><i style="width:0%"></i><span class="rg"></span><span>Maggi</span><em></em></div></div><figcaption>incoming, not voted<span>track background-fill</span></figcaption></figure>
+<figure class="cell"><div class="stage "><div class="po "><i style="width:50%"></i><span class="rg"></span><span>Biryani</span><em>2</em></div></div><figcaption>incoming, share<span>share fill-brand-medium</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="oat"><div class="po own"><i style="width:50%"></i><span class="rg"></span><span>Biryani</span><em>2</em></div></span></div><figcaption>yours, share<span>track user-tile, share user-fill</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="oat"><div class="po own"><i style="width:50%"></i><span class="ck"></span><span>Dal-chawal</span><em>2</em></div></span></div><figcaption>yours, your vote<span>check text-action</span></figcaption></figure>
+</div>
+<h4 class="sec">Poll in your bubble</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage "><div class="kc out"><div class="body"><div class="hd">Poll</div><div class="tt" style="font-weight:600;font-size:15px">Dinner tonight?</div><div class="po own"><i style="width:50%"></i><span class="rg"></span><span>Biryani</span><em>2</em></div><div class="po own"><i style="width:50%"></i><span class="ck"></span><span>Dal-chawal at home</span><em>2</em></div><div class="po own"><i style="width:0%"></i><span class="rg"></span><span>Maggi</span><em>0</em></div></div><div class="meta"><span>4 of 4 voted</span><span class="t">11:09 AM <svg class="tk read own" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M1 6.5l3 3 6-8M8 9.5l1 1 6-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="act">View votes</div></div></div><figcaption>voted<span>count and time share a line; View votes is last</span></figcaption></figure>
+</div>
+</section>
+<section class="pane" data-theme="dark"><p class="tag">Dark</p>
+<h4 class="sec">Card order</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage "><div class="kc in"><div class="body"><div class="hd">Asks for your location</div><div class="tt">So Ravi finds your gate</div></div><div class="meta"><span class="t">11:04 AM </span></div><div class="act ">Allow</div><div class="act ink">Not now</div></div></div><figcaption>incoming, two actions<span>content, time, then actions</span></figcaption></figure>
+<figure class="cell"><div class="stage "><div class="kc in"><div class="body"><div class="hd">Asks for your location</div><div class="tt">So Ravi finds your gate</div></div><div class="meta"><span>Shared</span><span class="t">11:09 AM </span></div><div class="act ">Manage</div></div></div><figcaption>state and a link<span>state left, time right; the link is the last action</span></figcaption></figure>
+<figure class="cell"><div class="stage "><div class="kc out"><div class="body"><div class="hd">Who's coming</div><div class="tt">Dinner at Toit</div><div class="pills"><span class="pl yes">Yes</span><span class="pl ">Maybe</span><span class="pl ">No</span></div><div class="rw">When <b>Sun · 8 PM</b></div></div><div class="meta"><span>2 yes · 0 maybe</span><span class="t">11:01 AM <svg class="tk read own" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M1 6.5l3 3 6-8M8 9.5l1 1 6-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="act ">Add to calendar</div></div></div><figcaption>yours<span>time and ticks end the content</span></figcaption></figure>
+</div>
+<h4 class="sec">Who's coming pills</h4>
+<div class="grid ">
+<figure class="cell"><div class="stage "><span class="pl ">Maybe</span></div><figcaption>not chosen<span>background-fill</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="oat"><span class="pl own">Maybe</span></span></div><figcaption>not chosen, your card<span>chat-bubble-user-tile</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="pl yes">Yes</span></div><figcaption>Yes, chosen<span>answer-yes-fill, answer-yes-text</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="pl other">Maybe</span></div><figcaption>Maybe, chosen<span>answer-other-fill, answer-other-text</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="pl other">No</span></div><figcaption>No, chosen<span>answer-other-fill: never green</span></figcaption></figure>
+</div>
+<h4 class="sec">Poll rows</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage "><div class="po "><i style="width:0%"></i><span class="rg"></span><span>Maggi</span><em></em></div></div><figcaption>incoming, not voted<span>track background-fill</span></figcaption></figure>
+<figure class="cell"><div class="stage "><div class="po "><i style="width:50%"></i><span class="rg"></span><span>Biryani</span><em>2</em></div></div><figcaption>incoming, share<span>share fill-brand-medium</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="oat"><div class="po own"><i style="width:50%"></i><span class="rg"></span><span>Biryani</span><em>2</em></div></span></div><figcaption>yours, share<span>track user-tile, share user-fill</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="oat"><div class="po own"><i style="width:50%"></i><span class="ck"></span><span>Dal-chawal</span><em>2</em></div></span></div><figcaption>yours, your vote<span>check text-action</span></figcaption></figure>
+</div>
+<h4 class="sec">Poll in your bubble</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage "><div class="kc out"><div class="body"><div class="hd">Poll</div><div class="tt" style="font-weight:600;font-size:15px">Dinner tonight?</div><div class="po own"><i style="width:50%"></i><span class="rg"></span><span>Biryani</span><em>2</em></div><div class="po own"><i style="width:50%"></i><span class="ck"></span><span>Dal-chawal at home</span><em>2</em></div><div class="po own"><i style="width:0%"></i><span class="rg"></span><span>Maggi</span><em>0</em></div></div><div class="meta"><span>4 of 4 voted</span><span class="t">11:09 AM <svg class="tk read own" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M1 6.5l3 3 6-8M8 9.5l1 1 6-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="act">View votes</div></div></div><figcaption>voted<span>count and time share a line; View votes is last</span></figcaption></figure>
+</div>
+</section>
+</div>
+</body>
+</html>

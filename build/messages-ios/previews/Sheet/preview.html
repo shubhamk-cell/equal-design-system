@@ -1,0 +1,125 @@
+<!-- @dsCard group="Overlays" height=1528 subtitle="Variants, states and anatomy, light and dark" -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: var(--background-primary); }
+  .themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
+  .pane { background: var(--background-primary); color: var(--text-primary); font-family: var(--font-sans); letter-spacing: -0.026em; -webkit-font-smoothing: antialiased; padding: var(--space-comfortable); box-sizing: border-box; min-width: 0; }
+  .tag { margin: 0; font: 600 11px/13px var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); }
+  .sec { margin: var(--space-large) 0 var(--space-small); font: 600 13px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .tag + .sec { margin-top: var(--space-compact); }
+  .sec small { font: 400 12px/16px var(--font-sans); color: var(--text-secondary); margin-left: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: var(--space-small); }
+  .grid.one { grid-template-columns: 1fr; } .grid.two { grid-template-columns: 1fr 1fr; } .grid.three { grid-template-columns: 1fr 1fr 1fr; }
+  .cell { margin: 0; border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+  .stage { flex: 1; min-height: 64px; padding: var(--space-medium) var(--space-compact); display: flex; align-items: center; justify-content: center; gap: var(--space-small); box-sizing: border-box; min-width: 0; }
+  .stage.on-surface { background: var(--background-surface); } .stage.on-sheet { background: var(--background-sheet); }
+  .stage.block { display: block; } .stage.flush { padding: 0; } .stage.start { justify-content: flex-start; }
+  .cell figcaption { padding: 6px var(--space-small) 7px; border-top: 1px solid var(--stroke-medium); display: flex; flex-direction: column; gap: 1px; font: 600 11px/14px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .cell figcaption span { font: 400 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .anat { border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; }
+  .anat > .stage { padding: 34px 30px; min-height: 0; }
+  .pinwrap { position: relative; display: inline-block; max-width: 100%; } .pinwrap.block { display: block; width: 100%; }
+  .part { position: relative; outline: 1px dashed var(--stroke-strong); outline-offset: 2px; overflow: visible !important; }
+  .part::before, .legend .n { width: 16px; height: 16px; border-radius: 50%; background: var(--text-primary); color: var(--background-primary); font: 700 10px/16px var(--font-sans); letter-spacing: 0; text-align: center; text-indent: 0; text-transform: none; flex: none; }
+  .part::before { content: attr(data-n); position: absolute; top: -13px; left: -13px; box-shadow: 0 0 0 2px var(--background-primary); z-index: 3; }
+  .part.pr::before { left: auto; right: -13px; } .part.pb::before { top: auto; bottom: -13px; }
+  .legend { list-style: none; margin: 0; padding: 0 var(--space-small); border-top: 1px solid var(--stroke-medium); }
+  .legend li { display: grid; grid-template-columns: 16px minmax(64px, .7fr) 1.8fr; gap: var(--space-small); align-items: start; padding: 7px 0; font: 600 12px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .legend li + li { border-top: 1px solid var(--stroke-subtle); }
+  .legend .toks { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .legend code { display: flex; align-items: center; gap: 6px; font: 400 10.5px/16px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .legend code em { font-style: normal; color: var(--text-primary); }
+  .swt { width: 12px; height: 12px; border-radius: 3px; box-shadow: inset 0 0 0 1px var(--stroke-strong); flex: none; display: inline-block; }
+  .gapmark { position: relative; background: repeating-linear-gradient(135deg, var(--stroke-strong) 0 1px, transparent 1px 4px); }
+  .gapmark span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 0 6px; background: var(--background-primary); font: 600 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0; color: var(--text-primary); white-space: nowrap; border-radius: 3px; box-shadow: 0 0 0 1px var(--stroke-medium); z-index: 2; }
+
+  .item { display: inline-flex; align-items: center; gap: var(--layout-row-gap); font: 400 15px/20px var(--font-sans); }
+  .radio { width: var(--icon-medium); height: var(--icon-medium); border-radius: 50%; box-sizing: border-box; border: var(--stroke-width-thick) solid var(--text-secondary); display: grid; place-items: center; flex: none; }
+  .radio.on { border-color: var(--text-primary); }
+  .radio.on::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--text-primary); }
+  .cb { width: var(--icon-medium); height: var(--icon-medium); border-radius: var(--radius-xs); box-sizing: border-box; border: var(--stroke-width-medium) solid var(--text-secondary); display: grid; place-items: center; flex: none; }
+  .cb.on { border: 0; background: var(--text-primary); color: var(--background-sheet); }
+  .promise { display: flex; align-items: flex-start; gap: var(--layout-row-gap); padding: var(--layout-row-padding) var(--layout-card-padding); border-radius: var(--radius-m); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-medium); font: 400 13px/18px var(--font-sans); letter-spacing: -0.026em; }
+
+  .eq-btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-small); border: 0; border-radius: var(--radius-full); height: var(--control-height-regular); padding: 0 var(--space-comfortable); font: 600 15px/20px var(--font-sans); letter-spacing: -0.026em; white-space: nowrap; }
+  .eq-btn.small { height: var(--control-height-medium); padding: 0 var(--space-medium); }
+  .eq-btn.large { height: var(--control-height-large); padding: 0 var(--space-large); font-size: 17px; line-height: 22px; }
+  .eq-btn.full { display: flex; width: 100%; }
+  .primary { background: var(--button-primary); color: var(--text-on-action); }
+  .neutral { background: var(--text-primary); color: var(--background-surface); }
+  .tonal { background: var(--background-fill); color: var(--text-primary); }
+  .outline { background: var(--background-surface); color: var(--text-primary); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-medium); }
+  .textb { background: transparent; color: var(--text-primary); }
+  .danger { background: var(--button-danger); color: var(--text-on-danger); }
+  .disabled { background: var(--button-disabled); color: var(--text-on-action-disabled); }
+
+  .item { display: inline-flex; align-items: center; gap: var(--layout-row-gap); font: 400 15px/20px var(--font-sans); }
+  .radio { width: var(--icon-medium); height: var(--icon-medium); border-radius: 50%; box-sizing: border-box; border: var(--stroke-width-thick) solid var(--text-secondary); display: grid; place-items: center; flex: none; }
+  .radio.on { border-color: var(--text-primary); }
+  .radio.on::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--text-primary); }
+  .cb { width: var(--icon-medium); height: var(--icon-medium); border-radius: var(--radius-xs); box-sizing: border-box; border: var(--stroke-width-medium) solid var(--text-secondary); display: grid; place-items: center; flex: none; }
+  .cb.on { border: 0; background: var(--text-primary); color: var(--background-sheet); }
+  .promise { display: flex; align-items: flex-start; gap: var(--layout-row-gap); padding: var(--layout-row-padding) var(--layout-card-padding); border-radius: var(--radius-m); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-medium); font: 400 13px/18px var(--font-sans); letter-spacing: -0.026em; }
+
+  .eq-btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-small); border: 0; border-radius: var(--radius-full); height: var(--control-height-regular); padding: 0 var(--space-comfortable); font: 600 15px/20px var(--font-sans); letter-spacing: -0.026em; white-space: nowrap; }
+  .eq-btn.small { height: var(--control-height-medium); padding: 0 var(--space-medium); }
+  .eq-btn.large { height: var(--control-height-large); padding: 0 var(--space-large); font-size: 17px; line-height: 22px; }
+  .eq-btn.full { display: flex; width: 100%; }
+  .primary { background: var(--button-primary); color: var(--text-on-action); }
+  .neutral { background: var(--text-primary); color: var(--background-surface); }
+  .tonal { background: var(--background-fill); color: var(--text-primary); }
+  .outline { background: var(--background-surface); color: var(--text-primary); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-medium); }
+  .textb { background: transparent; color: var(--text-primary); }
+  .danger { background: var(--button-danger); color: var(--text-on-danger); }
+  .disabled { background: var(--button-disabled); color: var(--text-on-action-disabled); }
+
+  .sheet { margin-top: auto; background: var(--background-sheet); border-radius: var(--radius-role-sheet) var(--radius-role-sheet) 0 0; padding: var(--space-small) var(--layout-sheet-margin) var(--space-large); box-shadow: var(--elevation-level3); }
+  .grab { width: 36px; height: 5px; border-radius: var(--radius-full); background: var(--stroke-strong); margin: 0 auto var(--space-comfortable); }
+  .topr { display: flex; align-items: center; justify-content: space-between; }
+  .mark { width: 48px; height: 48px; border-radius: 50%; background: var(--background-raised); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-subtle); display: grid; place-items: center; color: var(--feedback-error); }
+  .step { font: 400 12px/16px var(--font-sans); color: var(--text-secondary); }
+  h2 { margin: var(--space-medium) 0 0; font: 700 22px/28px var(--font-sans); letter-spacing: -0.026em; color: var(--text-primary); }
+  .subl { margin: var(--layout-title-gap) 0 0; font: 400 15px/20px var(--font-sans); color: var(--text-secondary); }
+  .chips { display: flex; flex-wrap: wrap; gap: var(--space-compact) var(--space-small); margin-top: var(--space-comfortable); }
+  .chip-f { display: inline-flex; align-items: center; height: var(--control-height-small); padding: 0 var(--space-compact); border-radius: var(--radius-full); font: 600 15px/20px var(--font-sans); color: var(--text-primary); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-medium); }
+  .chip-f.on { background: var(--background-fill); box-shadow: none; }
+  .promise { margin-top: var(--space-comfortable); color: var(--text-primary); }
+  .eq-btn.full { margin-top: var(--space-small); }
+
+  .backdrop { background: linear-gradient(var(--background-overlay), var(--background-overlay)), var(--background-primary); padding: var(--space-large) var(--space-small) 0; width: 100%; box-sizing: border-box; }
+  .backdrop .sheet { margin-top: 0; }
+  .mark.ink { color: var(--text-primary); } .mark.ok { color: var(--feedback-success); }
+  .promise { font: 400 12px/16px var(--font-sans); }
+</style>
+</head>
+<body>
+<div class="themes">
+<section class="pane" data-theme="light"><p class="tag">Light</p>
+<h4 class="sec">Mark<small>48 disc at the top left</small></h4>
+<div class="grid ">
+<figure class="cell"><div class="stage on-sheet"><span class="mark ink"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H6v14h4M14 8l4 4-4 4M9 12h9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><figcaption>a flow<span>text-primary</span></figcaption></figure>
+<figure class="cell"><div class="stage on-sheet"><span class="mark"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><figcaption>destructive<span>feedback-error</span></figcaption></figure>
+<figure class="cell"><div class="stage on-sheet"><span class="mark ok"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><figcaption>done<span>feedback-success</span></figcaption></figure>
+<figure class="cell"><div class="stage on-sheet"><span class="mark"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3zM12 10v5M12 17.5v.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><figcaption>failed<span>feedback-error</span></figcaption></figure>
+</div>
+<h4 class="sec">Anatomy</h4>
+<div class="anat"><div class="stage flush"><div class="pinwrap block"><div class="backdrop"><div class="sheet part " data-n="1"><div class="grab part " data-n="2"></div><div class="topr"><span class="mark part " data-n="3"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="step part pr" data-n="4">Step 2 of 3</span></div><h2><span class="part " data-n="5">Delete Account</span></h2><p class="subl"><span class="part pr" data-n="6">This will permanently remove your account and all its data</span></p><div class="chips part " data-n="7"><span class="chip-f on">Found a better option</span><span class="chip-f">Privacy concerns</span><span class="chip-f">Other</span></div><div class="promise part " data-n="8"><span class="cb on"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>I understand that all my data will be permanently deleted.</span></div><button class="eq-btn danger full part " data-n="9" style="margin-top:var(--space-compact)">Delete Account</button><button class="eq-btn textb full part " data-n="10">No, I want to stay</button></div></div></div></div><ol class="legend"><li><span class="n">1</span><span>Sheet</span><span class="toks"><code><i class="swt" style="background:var(--background-sheet)"></i>background-sheet</code><code><span>radius-role-sheet <em>28 top corners</em></span></code><code><span>layout-sheet-margin <em>24 either side</em></span></code><code><span>ratio-sheet-max-height <em>90% of the screen</em></span></code></span></li><li><span class="n">2</span><span>Handle</span><span class="toks"><code><span>the system's own drag indicator</span></code><code><span>one only</span></code></span></li><li><span class="n">3</span><span>Mark</span><span class="toks"><code><i class="swt" style="background:var(--background-raised)"></i>background-raised</code><code><i class="swt" style="background:var(--stroke-subtle)"></i>stroke-subtle</code><code><span>48 disc, icon-large <em>24</em></span></code></span></li><li><span class="n">4</span><span>Step</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>caption <em>12/16, when more than one step</em></span></code></span></li><li><span class="n">5</span><span>Title</span><span class="toks"><code><i class="swt" style="background:var(--text-primary)"></i>text-primary</code><code><span>sheetTitle <em>22/28 bold, space-medium = 16 under the mark</em></span></code></span></li><li><span class="n">6</span><span>Line</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>rowBody <em>15/20, layout-title-gap = 8 under the title</em></span></code></span></li><li><span class="n">7</span><span>Content</span><span class="toks"><code><span>filter Chips, raised cards or a Field</span></code><code><span>space-comfortable <em>20 above</em></span></code></span></li><li><span class="n">8</span><span>Confirmation</span><span class="toks"><code><span>Selection, directly above the button</span></code></span></li><li><span class="n">9</span><span>Action</span><span class="toks"><code><span>Button: primary, or danger when it deletes</span></code></span></li><li><span class="n">10</span><span>Way out</span><span class="toks"><code><span>Button: text</span></code></span></li></ol></div>
+</section>
+<section class="pane" data-theme="dark"><p class="tag">Dark</p>
+<h4 class="sec">Mark<small>48 disc at the top left</small></h4>
+<div class="grid ">
+<figure class="cell"><div class="stage on-sheet"><span class="mark ink"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H6v14h4M14 8l4 4-4 4M9 12h9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><figcaption>a flow<span>text-primary</span></figcaption></figure>
+<figure class="cell"><div class="stage on-sheet"><span class="mark"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><figcaption>destructive<span>feedback-error</span></figcaption></figure>
+<figure class="cell"><div class="stage on-sheet"><span class="mark ok"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><figcaption>done<span>feedback-success</span></figcaption></figure>
+<figure class="cell"><div class="stage on-sheet"><span class="mark"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3zM12 10v5M12 17.5v.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><figcaption>failed<span>feedback-error</span></figcaption></figure>
+</div>
+<h4 class="sec">Anatomy</h4>
+<div class="anat"><div class="stage flush"><div class="pinwrap block"><div class="backdrop"><div class="sheet part " data-n="1"><div class="grab part " data-n="2"></div><div class="topr"><span class="mark part " data-n="3"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="step part pr" data-n="4">Step 2 of 3</span></div><h2><span class="part " data-n="5">Delete Account</span></h2><p class="subl"><span class="part pr" data-n="6">This will permanently remove your account and all its data</span></p><div class="chips part " data-n="7"><span class="chip-f on">Found a better option</span><span class="chip-f">Privacy concerns</span><span class="chip-f">Other</span></div><div class="promise part " data-n="8"><span class="cb on"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>I understand that all my data will be permanently deleted.</span></div><button class="eq-btn danger full part " data-n="9" style="margin-top:var(--space-compact)">Delete Account</button><button class="eq-btn textb full part " data-n="10">No, I want to stay</button></div></div></div></div><ol class="legend"><li><span class="n">1</span><span>Sheet</span><span class="toks"><code><i class="swt" style="background:var(--background-sheet)"></i>background-sheet</code><code><span>radius-role-sheet <em>28 top corners</em></span></code><code><span>layout-sheet-margin <em>24 either side</em></span></code><code><span>ratio-sheet-max-height <em>90% of the screen</em></span></code></span></li><li><span class="n">2</span><span>Handle</span><span class="toks"><code><span>the system's own drag indicator</span></code><code><span>one only</span></code></span></li><li><span class="n">3</span><span>Mark</span><span class="toks"><code><i class="swt" style="background:var(--background-raised)"></i>background-raised</code><code><i class="swt" style="background:var(--stroke-subtle)"></i>stroke-subtle</code><code><span>48 disc, icon-large <em>24</em></span></code></span></li><li><span class="n">4</span><span>Step</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>caption <em>12/16, when more than one step</em></span></code></span></li><li><span class="n">5</span><span>Title</span><span class="toks"><code><i class="swt" style="background:var(--text-primary)"></i>text-primary</code><code><span>sheetTitle <em>22/28 bold, space-medium = 16 under the mark</em></span></code></span></li><li><span class="n">6</span><span>Line</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>rowBody <em>15/20, layout-title-gap = 8 under the title</em></span></code></span></li><li><span class="n">7</span><span>Content</span><span class="toks"><code><span>filter Chips, raised cards or a Field</span></code><code><span>space-comfortable <em>20 above</em></span></code></span></li><li><span class="n">8</span><span>Confirmation</span><span class="toks"><code><span>Selection, directly above the button</span></code></span></li><li><span class="n">9</span><span>Action</span><span class="toks"><code><span>Button: primary, or danger when it deletes</span></code></span></li><li><span class="n">10</span><span>Way out</span><span class="toks"><code><span>Button: text</span></code></span></li></ol></div>
+</section>
+</div>
+</body>
+</html>

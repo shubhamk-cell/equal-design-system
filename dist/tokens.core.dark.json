@@ -1,0 +1,1890 @@
+{
+ "Product/action/light": {
+  "value": "#00B140",
+  "type": "color"
+ },
+ "Product/action/dark": {
+  "value": "#BAFF29",
+  "type": "color"
+ },
+ "Product/action/light-08": {
+  "value": "#00B14014",
+  "type": "color"
+ },
+ "Product/action/dark-08": {
+  "value": "#BAFF2914",
+  "type": "color"
+ },
+ "Product/action/light-16": {
+  "value": "#00B14029",
+  "type": "color"
+ },
+ "Product/action/dark-16": {
+  "value": "#BAFF2929",
+  "type": "color"
+ },
+ "Product/action/light-36": {
+  "value": "#00B1405C",
+  "type": "color"
+ },
+ "Product/action/dark-36": {
+  "value": "#BAFF295C",
+  "type": "color"
+ },
+ "Product/unread-fill/light": {
+  "value": "#BAFF2914",
+  "type": "color"
+ },
+ "Product/unread-fill/dark": {
+  "value": "#BAFF2914",
+  "type": "color"
+ },
+ "Color/bg/primary": {
+  "value": "#000000",
+  "type": "color"
+ },
+ "Color/bg/surface": {
+  "value": "#1A1A1A",
+  "type": "color"
+ },
+ "Color/bg/sheet": {
+  "value": "#1A1A1A",
+  "type": "color"
+ },
+ "Color/bg/raised": {
+  "value": "#222222",
+  "type": "color"
+ },
+ "Color/bg/elevated": {
+  "value": "#333333",
+  "type": "color"
+ },
+ "Color/bg/fill": {
+  "value": "#333333",
+  "type": "color"
+ },
+ "Color/bg/split": {
+  "value": "#333333",
+  "type": "color"
+ },
+ "Color/bg/nav-bottom": {
+  "value": "#FFFFFF14",
+  "type": "color"
+ },
+ "Color/bg/overlay": {
+  "value": "#54545466",
+  "type": "color"
+ },
+ "Color/bg/scrim": {
+  "value": "#1E1E1ED9",
+  "type": "color"
+ },
+ "Color/bg/glass": {
+  "value": "#1A1A1ACC",
+  "type": "color"
+ },
+ "Color/bg/glass-soft": {
+  "value": "#1A1A1A99",
+  "type": "color"
+ },
+ "Color/text/primary": {
+  "value": "#F7F7F7",
+  "type": "color"
+ },
+ "Color/text/secondary": {
+  "value": "#BBBBBB",
+  "type": "color"
+ },
+ "Color/text/placeholder": {
+  "value": "#777777",
+  "type": "color"
+ },
+ "Color/text/action": {
+  "value": "#BAFF29",
+  "type": "color"
+ },
+ "Color/text/action-disabled": {
+  "value": "#444444",
+  "type": "color"
+ },
+ "Color/text/on-action": {
+  "value": "#000000",
+  "type": "color"
+ },
+ "Color/text/on-action-disabled": {
+  "value": "#888888",
+  "type": "color"
+ },
+ "Color/text/on-action-secondary": {
+  "value": "#00000099",
+  "type": "color"
+ },
+ "Color/text/on-danger": {
+  "value": "#000000",
+  "type": "color"
+ },
+ "Color/text/on-secondary": {
+  "value": "#000000",
+  "type": "color"
+ },
+ "Color/text/on-overlay": {
+  "value": "#FFFFFF",
+  "type": "color"
+ },
+ "Color/text/action-on-dark": {
+  "value": "#1FD661",
+  "type": "color"
+ },
+ "Color/button/primary": {
+  "value": "#BAFF29",
+  "type": "color"
+ },
+ "Color/button/secondary": {
+  "value": "#00B140",
+  "type": "color"
+ },
+ "Color/button/danger": {
+  "value": "#FF6666",
+  "type": "color"
+ },
+ "Color/button/disabled": {
+  "value": "#444444",
+  "type": "color"
+ },
+ "Color/button/primary-on-dark": {
+  "value": "#007A2C",
+  "type": "color"
+ },
+ "Color/stroke/subtle": {
+  "value": "#FFFFFF14",
+  "type": "color"
+ },
+ "Color/stroke/medium": {
+  "value": "#FFFFFF29",
+  "type": "color"
+ },
+ "Color/stroke/strong": {
+  "value": "#FFFFFF52",
+  "type": "color"
+ },
+ "Color/fill/subtle": {
+  "value": "#FFFFFF14",
+  "type": "color"
+ },
+ "Color/fill/medium": {
+  "value": "#FFFFFF29",
+  "type": "color"
+ },
+ "Color/fill/strong": {
+  "value": "#FFFFFF4D",
+  "type": "color"
+ },
+ "Color/fill/brand-subtle": {
+  "value": "#BAFF2914",
+  "type": "color"
+ },
+ "Color/fill/brand-medium": {
+  "value": "#BAFF2929",
+  "type": "color"
+ },
+ "Color/fill/brand-tint": {
+  "value": "#1E3A24",
+  "type": "color"
+ },
+ "Color/fill/control": {
+  "value": "#FFFFFF29",
+  "type": "color"
+ },
+ "Color/fill/danger-subtle": {
+  "value": "#FF666629",
+  "type": "color"
+ },
+ "Color/feedback/error": {
+  "value": "#FF6666",
+  "type": "color"
+ },
+ "Color/feedback/warning": {
+  "value": "#FF9F29",
+  "type": "color"
+ },
+ "Color/feedback/success": {
+  "value": "#BAFF29",
+  "type": "color"
+ },
+ "Color/action/stroke/unread": {
+  "value": "#BAFF295C",
+  "type": "color"
+ },
+ "Color/action/fill/unread": {
+  "value": "#BAFF2914",
+  "type": "color"
+ },
+ "Color/action/bottom": {
+  "value": "#191919",
+  "type": "color"
+ },
+ "Color/state/chat-pressed": {
+  "value": "#FFFFFF14",
+  "type": "color"
+ },
+ "Color/brand/green": {
+  "value": "#00B140",
+  "type": "color"
+ },
+ "Color/brand/lime": {
+  "value": "#BAFF29",
+  "type": "color"
+ },
+ "Color/brand/green-bright": {
+  "value": "#1FD661",
+  "type": "color"
+ },
+ "Color/brand/white": {
+  "value": "#FFFFFF",
+  "type": "color"
+ },
+ "Color/brand/black": {
+  "value": "#000000",
+  "type": "color"
+ },
+ "Color/component/glass-button/default": {
+  "value": "#FFFFFF05",
+  "type": "color"
+ },
+ "Color/component/glass-button/destructive": {
+  "value": "#B600000A",
+  "type": "color"
+ },
+ "Color/component/chat-bubble/user-bg": {
+  "value": "#1E2C22",
+  "type": "color"
+ },
+ "Color/component/chat-bubble/user-title": {
+  "value": "#BBFF9C",
+  "type": "color"
+ },
+ "Color/component/chat-bubble/user-bg-own": {
+  "value": "#3A3020",
+  "type": "color"
+ },
+ "Color/component/chat-bubble/other-bg": {
+  "value": "#222222",
+  "type": "color"
+ },
+ "Color/component/chat-bubble/user-tile": {
+  "value": "#FFFFFF14",
+  "type": "color"
+ },
+ "Color/component/action-card/highlight": {
+  "value": "#233428",
+  "type": "color"
+ },
+ "Color/component/toast/background": {
+  "value": "#3C3C3C",
+  "type": "color"
+ },
+ "Color/component/toast/content": {
+  "value": "#FFFFFF",
+  "type": "color"
+ },
+ "Color/component/toggle/track": {
+  "value": "#444444",
+  "type": "color"
+ },
+ "Color/component/toggle/thumb-off": {
+  "value": "#6E6E6E",
+  "type": "color"
+ },
+ "Color/component/toggle/glyph-on": {
+  "value": "#1C1B1F",
+  "type": "color"
+ },
+ "Color/component/toggle/glyph-off": {
+  "value": "#1C1B1F",
+  "type": "color"
+ },
+ "Color/component/selection/edge": {
+  "value": "#5E5E5E",
+  "type": "color"
+ },
+ "Color/component/field/edge": {
+  "value": "#424242",
+  "type": "color"
+ },
+ "Color/component/skeleton/fill": {
+  "value": "#323232",
+  "type": "color"
+ },
+ "Color/component/suggestion-pill/fill": {
+  "value": "#16261C",
+  "type": "color"
+ },
+ "Color/component/suggestion-pill/label": {
+  "value": "#86D4A4",
+  "type": "color"
+ },
+ "Color/component/media/content": {
+  "value": "#FFFFFF",
+  "type": "color"
+ },
+ "Color/component/media/ground": {
+  "value": "#000000",
+  "type": "color"
+ },
+ "Color/component/call/ground-top": {
+  "value": "#2B3A4A",
+  "type": "color"
+ },
+ "Color/component/call/ground-bottom": {
+  "value": "#0E1318",
+  "type": "color"
+ },
+ "Color/component/call/tile": {
+  "value": "#3D4F5F",
+  "type": "color"
+ },
+ "Color/component/call/equal-ground-top": {
+  "value": "#0E2A1C",
+  "type": "color"
+ },
+ "Color/component/call/equal-ground-bottom": {
+  "value": "#050B09",
+  "type": "color"
+ },
+ "Color/component/attach/blue": {
+  "value": "#4F8BF0",
+  "type": "color"
+ },
+ "Color/component/attach/green": {
+  "value": "#3DBE8B",
+  "type": "color"
+ },
+ "Color/component/attach/yellow": {
+  "value": "#F2B33D",
+  "type": "color"
+ },
+ "Color/component/attach/red": {
+  "value": "#E5484D",
+  "type": "color"
+ },
+ "Color/component/attach/teal": {
+  "value": "#3DB7A6",
+  "type": "color"
+ },
+ "Color/component/ai-gradient/violet": {
+  "value": "#A996FF",
+  "type": "color"
+ },
+ "Color/component/ai-gradient/blue": {
+  "value": "#7FB2FF",
+  "type": "color"
+ },
+ "Color/component/ai-gradient/teal": {
+  "value": "#4FD1C5",
+  "type": "color"
+ },
+ "Color/component/plan-card/tint": {
+  "value": "#2E2610",
+  "type": "color"
+ },
+ "Color/component/plan-card/gold": {
+  "value": "#FFD040",
+  "type": "color"
+ },
+ "Color/component/plan-card/gold-text": {
+  "value": "#FFD040",
+  "type": "color"
+ },
+ "Color/component/plan-card/edge": {
+  "value": "#FFD04033",
+  "type": "color"
+ },
+ "Color/component/plan-card/gold-deep": {
+  "value": "#C9972B",
+  "type": "color"
+ },
+ "Color/component/plan-card/gold-pale": {
+  "value": "#FFF1C2",
+  "type": "color"
+ },
+ "Color/component/plan-card/sheen": {
+  "value": "#FFFFFF14",
+  "type": "color"
+ },
+ "Color/component/ambient/wash": {
+  "value": "#1FD66105",
+  "type": "color"
+ },
+ "Color/component/ambient/glow": {
+  "value": "#1FD66114",
+  "type": "color"
+ },
+ "Color/component/ambient/glow-cool": {
+  "value": "#4FD1C50A",
+  "type": "color"
+ },
+ "Color/component/weather/sky-day": {
+  "value": "#2F6FB529",
+  "type": "color"
+ },
+ "Color/component/weather/sky-golden": {
+  "value": "#B8742A29",
+  "type": "color"
+ },
+ "Color/component/weather/sky-overcast": {
+  "value": "#4A556433",
+  "type": "color"
+ },
+ "Color/component/weather/sky-rain": {
+  "value": "#35414F4D",
+  "type": "color"
+ },
+ "Color/component/weather/sky-night": {
+  "value": "#2A2F6B4D",
+  "type": "color"
+ },
+ "Color/component/weather/sun": {
+  "value": "#FFD98A",
+  "type": "color"
+ },
+ "Color/component/weather/sun-golden": {
+  "value": "#FFB866",
+  "type": "color"
+ },
+ "Color/component/weather/moon": {
+  "value": "#F2EFD8",
+  "type": "color"
+ },
+ "Color/component/weather/cloud": {
+  "value": "#FFFFFF14",
+  "type": "color"
+ },
+ "Color/component/weather/cloud-rain": {
+  "value": "#8090A329",
+  "type": "color"
+ },
+ "Color/component/weather/rain": {
+  "value": "#B5C4D433",
+  "type": "color"
+ },
+ "Color/component/weather/star": {
+  "value": "#FFFFFF99",
+  "type": "color"
+ },
+ "Color/component/noticed-card/bloom-cyan": {
+  "value": "#96EFFF",
+  "type": "color"
+ },
+ "Color/component/noticed-card/bloom-indigo": {
+  "value": "#2900B1",
+  "type": "color"
+ },
+ "Color/component/noticed-card/bloom-sky": {
+  "value": "#0076B1",
+  "type": "color"
+ },
+ "Color/component/noticed-card/bloom-pink": {
+  "value": "#FF5E9C",
+  "type": "color"
+ },
+ "Color/component/noticed-card/bloom-red": {
+  "value": "#B10000",
+  "type": "color"
+ },
+ "Color/component/noticed-card/bloom-purple": {
+  "value": "#9600B1",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/green/ground": {
+  "value": "#1F5A36",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/green/ink": {
+  "value": "#BDEDCD",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/blue/ground": {
+  "value": "#234B78",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/blue/ink": {
+  "value": "#C3DAF6",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/purple/ground": {
+  "value": "#46387C",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/purple/ink": {
+  "value": "#DAD0F6",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/orange/ground": {
+  "value": "#70451F",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/orange/ink": {
+  "value": "#F8D6B6",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/teal/ground": {
+  "value": "#1C5856",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/teal/ink": {
+  "value": "#B7EAE7",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/pink/ground": {
+  "value": "#6C2C40",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/pink/ink": {
+  "value": "#F6C7D3",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/red/ground": {
+  "value": "#6E2420",
+  "type": "color"
+ },
+ "Color/component/avatar-tone/red/ink": {
+  "value": "#F7C1BC",
+  "type": "color"
+ },
+ "Spacing/scale/xxs": {
+  "value": 2,
+  "type": "number"
+ },
+ "Spacing/scale/xs": {
+  "value": 4,
+  "type": "number"
+ },
+ "Spacing/scale/small": {
+  "value": 8,
+  "type": "number"
+ },
+ "Spacing/scale/compact": {
+  "value": 12,
+  "type": "number"
+ },
+ "Spacing/scale/medium": {
+  "value": 16,
+  "type": "number"
+ },
+ "Spacing/scale/comfortable": {
+  "value": 20,
+  "type": "number"
+ },
+ "Spacing/scale/large": {
+  "value": 24,
+  "type": "number"
+ },
+ "Spacing/scale/xl": {
+  "value": 32,
+  "type": "number"
+ },
+ "Spacing/scale/section": {
+  "value": 40,
+  "type": "number"
+ },
+ "Spacing/scale/xxl": {
+  "value": 48,
+  "type": "number"
+ },
+ "Spacing/scale/xxxl": {
+  "value": 64,
+  "type": "number"
+ },
+ "Spacing/scale/hero": {
+  "value": 96,
+  "type": "number"
+ },
+ "Spacing/optical/6": {
+  "value": 6,
+  "type": "number"
+ },
+ "Spacing/optical/10": {
+  "value": 10,
+  "type": "number"
+ },
+ "Spacing/optical/14": {
+  "value": 14,
+  "type": "number"
+ },
+ "Spacing/optical/28": {
+  "value": 28,
+  "type": "number"
+ },
+ "Spacing/layout/screen-margin": {
+  "value": 16,
+  "type": "number"
+ },
+ "Spacing/layout/section-spacing": {
+  "value": 32,
+  "type": "number"
+ },
+ "Spacing/layout/section-header-gap": {
+  "value": 12,
+  "type": "number"
+ },
+ "Spacing/layout/card-spacing": {
+  "value": 12,
+  "type": "number"
+ },
+ "Spacing/layout/card-padding": {
+  "value": 16,
+  "type": "number"
+ },
+ "Spacing/layout/row-padding": {
+  "value": 12,
+  "type": "number"
+ },
+ "Spacing/layout/row-gap": {
+  "value": 12,
+  "type": "number"
+ },
+ "Spacing/layout/row-text-gap": {
+  "value": 4,
+  "type": "number"
+ },
+ "Spacing/layout/title-gap": {
+  "value": 8,
+  "type": "number"
+ },
+ "Spacing/layout/sheet-margin": {
+  "value": 24,
+  "type": "number"
+ },
+ "Spacing/layout/sheet-bottom-inset": {
+  "value": 8,
+  "type": "number"
+ },
+ "Spacing/layout/button-padding": {
+  "value": 16,
+  "type": "number"
+ },
+ "Spacing/layout/pill-padding": {
+  "value": 16,
+  "type": "number"
+ },
+ "Spacing/layout/bubble-padding-v": {
+  "value": 8,
+  "type": "number"
+ },
+ "Spacing/layout/bubble-padding-h": {
+  "value": 12,
+  "type": "number"
+ },
+ "Spacing/layout/bubble-run-gap": {
+  "value": 2,
+  "type": "number"
+ },
+ "Spacing/layout/bubble-turn-gap": {
+  "value": 16,
+  "type": "number"
+ },
+ "Radius/scale/none": {
+  "value": 0,
+  "type": "number"
+ },
+ "Radius/scale/xs": {
+  "value": 4,
+  "type": "number"
+ },
+ "Radius/scale/s": {
+  "value": 8,
+  "type": "number"
+ },
+ "Radius/scale/m": {
+  "value": 16,
+  "type": "number"
+ },
+ "Radius/scale/l": {
+  "value": 20,
+  "type": "number"
+ },
+ "Radius/scale/xl": {
+  "value": 28,
+  "type": "number"
+ },
+ "Radius/scale/full": {
+  "value": 9999,
+  "type": "number"
+ },
+ "Radius/layout/card": {
+  "value": 16,
+  "type": "number"
+ },
+ "Radius/layout/tile": {
+  "value": 20,
+  "type": "number"
+ },
+ "Radius/layout/sheet": {
+  "value": 28,
+  "type": "number"
+ },
+ "Radius/layout/inner": {
+  "value": 8,
+  "type": "number"
+ },
+ "Radius/layout/tag": {
+  "value": 8,
+  "type": "number"
+ },
+ "Radius/layout/bubble-own": {
+  "value": 20,
+  "type": "number"
+ },
+ "Radius/layout/bubble-tail": {
+  "value": 0,
+  "type": "number"
+ },
+ "Size/icon/xs": {
+  "value": 12,
+  "type": "number"
+ },
+ "Size/icon/small": {
+  "value": 16,
+  "type": "number"
+ },
+ "Size/icon/medium": {
+  "value": 20,
+  "type": "number"
+ },
+ "Size/icon/large": {
+  "value": 24,
+  "type": "number"
+ },
+ "Size/icon/xl": {
+  "value": 32,
+  "type": "number"
+ },
+ "Size/icon/xxl": {
+  "value": 48,
+  "type": "number"
+ },
+ "Size/control/height-small": {
+  "value": 32,
+  "type": "number"
+ },
+ "Size/control/height-medium": {
+  "value": 44,
+  "type": "number"
+ },
+ "Size/control/height-regular": {
+  "value": 48,
+  "type": "number"
+ },
+ "Size/control/height-large": {
+  "value": 56,
+  "type": "number"
+ },
+ "Size/control/min-tap-target": {
+  "value": 44,
+  "type": "number"
+ },
+ "Size/avatar/xxs": {
+  "value": 20,
+  "type": "number"
+ },
+ "Size/avatar/xs": {
+  "value": 24,
+  "type": "number"
+ },
+ "Size/avatar/small": {
+  "value": 32,
+  "type": "number"
+ },
+ "Size/avatar/medium": {
+  "value": 40,
+  "type": "number"
+ },
+ "Size/avatar/list": {
+  "value": 52,
+  "type": "number"
+ },
+ "Size/avatar/chat-list-compact": {
+  "value": 50,
+  "type": "number"
+ },
+ "Size/avatar/chat-list": {
+  "value": 60,
+  "type": "number"
+ },
+ "Size/avatar/large": {
+  "value": 64,
+  "type": "number"
+ },
+ "Size/avatar/profile": {
+  "value": 80,
+  "type": "number"
+ },
+ "Size/avatar/xl": {
+  "value": 96,
+  "type": "number"
+ },
+ "Size/layout/row-icon": {
+  "value": 24,
+  "type": "number"
+ },
+ "Size/layout/row-avatar": {
+  "value": 40,
+  "type": "number"
+ },
+ "Size/layout/pill-height": {
+  "value": 36,
+  "type": "number"
+ },
+ "Size/illustration/small": {
+  "value": 64,
+  "type": "number"
+ },
+ "Size/illustration/medium": {
+  "value": 96,
+  "type": "number"
+ },
+ "Size/illustration/large": {
+  "value": 120,
+  "type": "number"
+ },
+ "Size/illustration/xl": {
+  "value": 160,
+  "type": "number"
+ },
+ "Size/illustration/xxl": {
+  "value": 200,
+  "type": "number"
+ },
+ "Size/illustration/hero": {
+  "value": 280,
+  "type": "number"
+ },
+ "Stroke & Opacity/stroke/hairline": {
+  "value": 0.5,
+  "type": "number"
+ },
+ "Stroke & Opacity/stroke/thin": {
+  "value": 1,
+  "type": "number"
+ },
+ "Stroke & Opacity/stroke/medium": {
+  "value": 1.5,
+  "type": "number"
+ },
+ "Stroke & Opacity/stroke/thick": {
+  "value": 2,
+  "type": "number"
+ },
+ "Stroke & Opacity/stroke/heavy": {
+  "value": 3,
+  "type": "number"
+ },
+ "Stroke & Opacity/stroke/divider": {
+  "value": 0.5,
+  "type": "number"
+ },
+ "Stroke & Opacity/stroke/border": {
+  "value": 1,
+  "type": "number"
+ },
+ "Stroke & Opacity/stroke/selection": {
+  "value": 1.5,
+  "type": "number"
+ },
+ "Stroke & Opacity/stroke/focus": {
+  "value": 2,
+  "type": "number"
+ },
+ "Stroke & Opacity/stroke/quote-rule": {
+  "value": 3,
+  "type": "number"
+ },
+ "Stroke & Opacity/opacity/hidden": {
+  "value": 0,
+  "type": "number"
+ },
+ "Stroke & Opacity/opacity/hit-target": {
+  "value": 1,
+  "type": "number"
+ },
+ "Stroke & Opacity/opacity/faint": {
+  "value": 5,
+  "type": "number"
+ },
+ "Stroke & Opacity/opacity/subtle": {
+  "value": 8,
+  "type": "number"
+ },
+ "Stroke & Opacity/opacity/soft": {
+  "value": 16,
+  "type": "number"
+ },
+ "Stroke & Opacity/opacity/light": {
+  "value": 20,
+  "type": "number"
+ },
+ "Stroke & Opacity/opacity/medium": {
+  "value": 30,
+  "type": "number"
+ },
+ "Stroke & Opacity/opacity/disabled": {
+  "value": 40,
+  "type": "number"
+ },
+ "Stroke & Opacity/opacity/muted": {
+  "value": 60,
+  "type": "number"
+ },
+ "Stroke & Opacity/opacity/pressed": {
+  "value": 80,
+  "type": "number"
+ },
+ "Stroke & Opacity/opacity/full": {
+  "value": 100,
+  "type": "number"
+ },
+ "Motion/duration/instant": {
+  "value": 100,
+  "type": "number"
+ },
+ "Motion/duration/fast": {
+  "value": 150,
+  "type": "number"
+ },
+ "Motion/duration/quick": {
+  "value": 200,
+  "type": "number"
+ },
+ "Motion/duration/standard": {
+  "value": 250,
+  "type": "number"
+ },
+ "Motion/duration/moderate": {
+  "value": 300,
+  "type": "number"
+ },
+ "Motion/duration/slow": {
+  "value": 400,
+  "type": "number"
+ },
+ "Motion/duration/deliberate": {
+  "value": 600,
+  "type": "number"
+ },
+ "Motion/duration/long": {
+  "value": 800,
+  "type": "number"
+ },
+ "Motion/duration/loop": {
+  "value": 1200,
+  "type": "number"
+ },
+ "Motion/duration/loop-slow": {
+  "value": 2000,
+  "type": "number"
+ },
+ "Motion/spring/default-response": {
+  "value": 0.4000000059604645,
+  "type": "number"
+ },
+ "Motion/spring/snappy-response": {
+  "value": 0.30000001192092896,
+  "type": "number"
+ },
+ "Motion/spring/bouncy-response": {
+  "value": 0.5,
+  "type": "number"
+ },
+ "Motion/spring/lively-response": {
+  "value": 0.3499999940395355,
+  "type": "number"
+ },
+ "Motion/spring/gentle-response": {
+  "value": 0.550000011920929,
+  "type": "number"
+ },
+ "Motion/messages/think": {
+  "value": 2400,
+  "type": "number"
+ },
+ "Motion/messages/swirl": {
+  "value": 6000,
+  "type": "number"
+ },
+ "Motion/messages/dissolve": {
+  "value": 700,
+  "type": "number"
+ },
+ "Motion/messages/burst": {
+  "value": 450,
+  "type": "number"
+ },
+ "Motion/messages/glow": {
+  "value": 900,
+  "type": "number"
+ },
+ "Motion/messages/confetti": {
+  "value": 900,
+  "type": "number"
+ },
+ "Motion/messages/pop-delay": {
+  "value": 170,
+  "type": "number"
+ },
+ "Typography/family/base": {
+  "value": "DM Sans",
+  "type": "string"
+ },
+ "Typography/ios/size/large-title": {
+  "value": 34,
+  "type": "number"
+ },
+ "Typography/ios/size/title1": {
+  "value": 28,
+  "type": "number"
+ },
+ "Typography/ios/size/title2": {
+  "value": 22,
+  "type": "number"
+ },
+ "Typography/ios/size/title3": {
+  "value": 20,
+  "type": "number"
+ },
+ "Typography/ios/size/headline": {
+  "value": 18,
+  "type": "number"
+ },
+ "Typography/ios/size/body": {
+  "value": 17,
+  "type": "number"
+ },
+ "Typography/ios/size/callout": {
+  "value": 16,
+  "type": "number"
+ },
+ "Typography/ios/size/subhead": {
+  "value": 15,
+  "type": "number"
+ },
+ "Typography/ios/size/footnote": {
+  "value": 13,
+  "type": "number"
+ },
+ "Typography/ios/size/caption1": {
+  "value": 12,
+  "type": "number"
+ },
+ "Typography/ios/size/caption2": {
+  "value": 11,
+  "type": "number"
+ },
+ "Typography/ios/line-height/large-title": {
+  "value": 41,
+  "type": "number"
+ },
+ "Typography/ios/line-height/title1": {
+  "value": 34,
+  "type": "number"
+ },
+ "Typography/ios/line-height/title2": {
+  "value": 28,
+  "type": "number"
+ },
+ "Typography/ios/line-height/title3": {
+  "value": 25,
+  "type": "number"
+ },
+ "Typography/ios/line-height/headline": {
+  "value": 22,
+  "type": "number"
+ },
+ "Typography/ios/line-height/body": {
+  "value": 22,
+  "type": "number"
+ },
+ "Typography/ios/line-height/callout": {
+  "value": 21,
+  "type": "number"
+ },
+ "Typography/ios/line-height/subhead": {
+  "value": 20,
+  "type": "number"
+ },
+ "Typography/ios/line-height/footnote": {
+  "value": 18,
+  "type": "number"
+ },
+ "Typography/ios/line-height/caption1": {
+  "value": 16,
+  "type": "number"
+ },
+ "Typography/ios/line-height/caption2": {
+  "value": 13,
+  "type": "number"
+ },
+ "Typography/tracking/latin-percent": {
+  "value": -2.5999999046325684,
+  "type": "number"
+ },
+ "Platform/min-tap-target": {
+  "value": 44,
+  "type": "number",
+  "android": 48
+ },
+ "Platform/status-bar/height": {
+  "value": 54,
+  "type": "number",
+  "android": 24
+ },
+ "Platform/top-bar/height": {
+  "value": 44,
+  "type": "number"
+ },
+ "Platform/tab-bar/height": {
+  "value": 49,
+  "type": "number"
+ },
+ "Platform/home-indicator/height": {
+  "value": 34,
+  "type": "number",
+  "android": 24
+ },
+ "Platform/grabber/width": {
+  "value": 36,
+  "type": "number"
+ },
+ "Platform/grabber/height": {
+  "value": 5,
+  "type": "number"
+ },
+ "Platform/switch/width": {
+  "value": 51,
+  "type": "number"
+ },
+ "Platform/switch/height": {
+  "value": 31,
+  "type": "number"
+ },
+ "Platform/screen/width": {
+  "value": 393,
+  "type": "number",
+  "android": 412
+ },
+ "Platform/screen/height": {
+  "value": 852,
+  "type": "number",
+  "android": 915
+ },
+ "Color/component/badge/action-fill": {
+  "value": "#BAFF2929",
+  "type": "color"
+ },
+ "Color/component/badge/action-label": {
+  "value": "#BAFF29",
+  "type": "color"
+ },
+ "Product/component/button/pressed-opacity": {
+  "value": 80,
+  "type": "number"
+ },
+ "Product/component/button/pressed-overlay": {
+  "value": 0,
+  "type": "number"
+ },
+ "Product/component/button/loading-shows-label": {
+  "value": true,
+  "type": "boolean"
+ },
+ "Typography/android/size/display-large": {
+  "value": 57,
+  "type": "number"
+ },
+ "Typography/android/line-height/display-large": {
+  "value": 64,
+  "type": "number"
+ },
+ "Typography/android/size/display-medium": {
+  "value": 45,
+  "type": "number"
+ },
+ "Typography/android/line-height/display-medium": {
+  "value": 52,
+  "type": "number"
+ },
+ "Typography/android/size/display-small": {
+  "value": 36,
+  "type": "number"
+ },
+ "Typography/android/line-height/display-small": {
+  "value": 44,
+  "type": "number"
+ },
+ "Typography/android/size/headline-large": {
+  "value": 32,
+  "type": "number"
+ },
+ "Typography/android/line-height/headline-large": {
+  "value": 40,
+  "type": "number"
+ },
+ "Typography/android/size/headline-medium": {
+  "value": 28,
+  "type": "number"
+ },
+ "Typography/android/line-height/headline-medium": {
+  "value": 36,
+  "type": "number"
+ },
+ "Typography/android/size/headline-small": {
+  "value": 24,
+  "type": "number"
+ },
+ "Typography/android/line-height/headline-small": {
+  "value": 32,
+  "type": "number"
+ },
+ "Typography/android/size/title-large": {
+  "value": 22,
+  "type": "number"
+ },
+ "Typography/android/line-height/title-large": {
+  "value": 28,
+  "type": "number"
+ },
+ "Typography/android/size/title-medium": {
+  "value": 16,
+  "type": "number"
+ },
+ "Typography/android/line-height/title-medium": {
+  "value": 24,
+  "type": "number"
+ },
+ "Typography/android/size/title-small": {
+  "value": 14,
+  "type": "number"
+ },
+ "Typography/android/line-height/title-small": {
+  "value": 20,
+  "type": "number"
+ },
+ "Typography/android/size/body-large": {
+  "value": 16,
+  "type": "number"
+ },
+ "Typography/android/line-height/body-large": {
+  "value": 24,
+  "type": "number"
+ },
+ "Typography/android/size/body-medium": {
+  "value": 14,
+  "type": "number"
+ },
+ "Typography/android/line-height/body-medium": {
+  "value": 20,
+  "type": "number"
+ },
+ "Typography/android/size/body-small": {
+  "value": 12,
+  "type": "number"
+ },
+ "Typography/android/line-height/body-small": {
+  "value": 16,
+  "type": "number"
+ },
+ "Typography/android/size/label-large": {
+  "value": 14,
+  "type": "number"
+ },
+ "Typography/android/line-height/label-large": {
+  "value": 20,
+  "type": "number"
+ },
+ "Typography/android/size/label-medium": {
+  "value": 12,
+  "type": "number"
+ },
+ "Typography/android/line-height/label-medium": {
+  "value": 16,
+  "type": "number"
+ },
+ "Typography/android/size/label-small": {
+  "value": 11,
+  "type": "number"
+ },
+ "Typography/android/line-height/label-small": {
+  "value": 16,
+  "type": "number"
+ },
+ "Platform/type/hero/size": {
+  "value": 34,
+  "type": "number",
+  "android": 32
+ },
+ "Platform/type/hero/line-height": {
+  "value": 41,
+  "type": "number",
+  "android": 40
+ },
+ "Platform/type/hero/weight": {
+  "value": "Bold",
+  "type": "string"
+ },
+ "Platform/type/screenTitle/size": {
+  "value": 28,
+  "type": "number"
+ },
+ "Platform/type/screenTitle/line-height": {
+  "value": 34,
+  "type": "number",
+  "android": 36
+ },
+ "Platform/type/screenTitle/weight": {
+  "value": "Bold",
+  "type": "string"
+ },
+ "Platform/type/appBarTitle/size": {
+  "value": 17,
+  "type": "number",
+  "android": 22
+ },
+ "Platform/type/appBarTitle/line-height": {
+  "value": 22,
+  "type": "number",
+  "android": 28
+ },
+ "Platform/type/appBarTitle/weight": {
+  "value": "SemiBold",
+  "type": "string"
+ },
+ "Platform/type/sheetTitle/size": {
+  "value": 22,
+  "type": "number",
+  "android": 24
+ },
+ "Platform/type/sheetTitle/line-height": {
+  "value": 28,
+  "type": "number",
+  "android": 32
+ },
+ "Platform/type/sheetTitle/weight": {
+  "value": "Bold",
+  "type": "string"
+ },
+ "Platform/type/cardTitle/size": {
+  "value": 20,
+  "type": "number",
+  "android": 22
+ },
+ "Platform/type/cardTitle/line-height": {
+  "value": 25,
+  "type": "number",
+  "android": 28
+ },
+ "Platform/type/cardTitle/weight": {
+  "value": "SemiBold",
+  "type": "string"
+ },
+ "Platform/type/listTitle/size": {
+  "value": 16,
+  "type": "number"
+ },
+ "Platform/type/listTitle/line-height": {
+  "value": 21,
+  "type": "number",
+  "android": 24
+ },
+ "Platform/type/listTitle/weight": {
+  "value": "SemiBold",
+  "type": "string"
+ },
+ "Platform/type/rowTitle/size": {
+  "value": 15,
+  "type": "number",
+  "android": 16
+ },
+ "Platform/type/rowTitle/line-height": {
+  "value": 20,
+  "type": "number",
+  "android": 24
+ },
+ "Platform/type/rowTitle/weight": {
+  "value": "SemiBold",
+  "type": "string"
+ },
+ "Platform/type/rowBody/size": {
+  "value": 15,
+  "type": "number",
+  "android": 14
+ },
+ "Platform/type/rowBody/line-height": {
+  "value": 20,
+  "type": "number"
+ },
+ "Platform/type/rowBody/weight": {
+  "value": "Regular",
+  "type": "string"
+ },
+ "Platform/type/rowDetail/size": {
+  "value": 12,
+  "type": "number",
+  "android": 14
+ },
+ "Platform/type/rowDetail/line-height": {
+  "value": 16,
+  "type": "number",
+  "android": 20
+ },
+ "Platform/type/rowDetail/weight": {
+  "value": "Regular",
+  "type": "string"
+ },
+ "Platform/type/body/size": {
+  "value": 17,
+  "type": "number",
+  "android": 16
+ },
+ "Platform/type/body/line-height": {
+  "value": 22,
+  "type": "number",
+  "android": 24
+ },
+ "Platform/type/body/weight": {
+  "value": "Regular",
+  "type": "string"
+ },
+ "Platform/type/input/size": {
+  "value": 17,
+  "type": "number",
+  "android": 16
+ },
+ "Platform/type/input/line-height": {
+  "value": 22,
+  "type": "number",
+  "android": 24
+ },
+ "Platform/type/input/weight": {
+  "value": "Regular",
+  "type": "string"
+ },
+ "Platform/type/description/size": {
+  "value": 16,
+  "type": "number",
+  "android": 14
+ },
+ "Platform/type/description/line-height": {
+  "value": 21,
+  "type": "number",
+  "android": 20
+ },
+ "Platform/type/description/weight": {
+  "value": "Regular",
+  "type": "string"
+ },
+ "Platform/type/button/size": {
+  "value": 16,
+  "type": "number",
+  "android": 14
+ },
+ "Platform/type/button/line-height": {
+  "value": 21,
+  "type": "number",
+  "android": 20
+ },
+ "Platform/type/button/weight": {
+  "value": "SemiBold",
+  "type": "string"
+ },
+ "Platform/type/sectionHeader/size": {
+  "value": 15,
+  "type": "number",
+  "android": 14
+ },
+ "Platform/type/sectionHeader/line-height": {
+  "value": 20,
+  "type": "number"
+ },
+ "Platform/type/sectionHeader/weight": {
+  "value": "SemiBold",
+  "type": "string"
+ },
+ "Platform/type/chip/size": {
+  "value": 15,
+  "type": "number",
+  "android": 14
+ },
+ "Platform/type/chip/line-height": {
+  "value": 20,
+  "type": "number"
+ },
+ "Platform/type/chip/weight": {
+  "value": "Regular",
+  "type": "string"
+ },
+ "Platform/type/helper/size": {
+  "value": 13,
+  "type": "number",
+  "android": 12
+ },
+ "Platform/type/helper/line-height": {
+  "value": 18,
+  "type": "number",
+  "android": 16
+ },
+ "Platform/type/helper/weight": {
+  "value": "Regular",
+  "type": "string"
+ },
+ "Platform/type/status/size": {
+  "value": 13,
+  "type": "number",
+  "android": 12
+ },
+ "Platform/type/status/line-height": {
+  "value": 18,
+  "type": "number",
+  "android": 16
+ },
+ "Platform/type/status/weight": {
+  "value": "SemiBold",
+  "type": "string"
+ },
+ "Platform/type/caption/size": {
+  "value": 12,
+  "type": "number"
+ },
+ "Platform/type/caption/line-height": {
+  "value": 16,
+  "type": "number"
+ },
+ "Platform/type/caption/weight": {
+  "value": "Regular",
+  "type": "string"
+ },
+ "Platform/type/label/size": {
+  "value": 12,
+  "type": "number"
+ },
+ "Platform/type/label/line-height": {
+  "value": 16,
+  "type": "number"
+ },
+ "Platform/type/label/weight": {
+  "value": "SemiBold",
+  "type": "string"
+ },
+ "Platform/type/micro/size": {
+  "value": 11,
+  "type": "number"
+ },
+ "Platform/type/micro/line-height": {
+  "value": 13,
+  "type": "number",
+  "android": 16
+ },
+ "Platform/type/micro/weight": {
+  "value": "Regular",
+  "type": "string",
+  "android": "SemiBold"
+ },
+ "Product/component/button/label-style-regular": {
+  "value": "Bold",
+  "type": "string"
+ },
+ "Product/component/button/label-style-large": {
+  "value": "Bold",
+  "type": "string"
+ },
+ "Product/component/button/label-size-regular": {
+  "value": 16,
+  "type": "number"
+ },
+ "Product/component/button/padding-h-mini": {
+  "value": 20,
+  "type": "number"
+ },
+ "Product/component/button/padding-h-small": {
+  "value": 24,
+  "type": "number"
+ },
+ "Product/component/button/padding-h-regular": {
+  "value": 28,
+  "type": "number"
+ },
+ "Product/component/button/padding-h-large": {
+  "value": 32,
+  "type": "number"
+ },
+ "Color/text/muted": {
+  "value": "#D1D3D9",
+  "type": "color"
+ },
+ "Product/action/light-15": {
+  "value": "#00B14026",
+  "type": "color"
+ },
+ "Product/action/dark-15": {
+  "value": "#BAFF2926",
+  "type": "color"
+ },
+ "Color/button/primary-tint": {
+  "value": "#BAFF2926",
+  "type": "color"
+ },
+ "Color/component/media/scrim": {
+  "value": "#00000073",
+  "type": "color"
+ },
+ "Color/component/message-card/tile": {
+  "value": "#F7F7F70A",
+  "type": "color"
+ },
+ "Color/stroke/error-muted": {
+  "value": "#FF666699",
+  "type": "color"
+ },
+ "Color/component/toast/error": {
+  "value": "#FF0000",
+  "type": "color"
+ },
+ "Color/component/sheet/opaque": {
+  "value": "#1A1A1A",
+  "type": "color"
+ },
+ "Color/component/sheet/plain": {
+  "value": "#1A1A1A",
+  "type": "color"
+ },
+ "Color/component/sheet-action/secondary": {
+  "value": "#000000",
+  "type": "color"
+ },
+ "Color/component/sheet-action/destructive": {
+  "value": "#C50000",
+  "type": "color"
+ },
+ "Color/component/sheet-action/on-destructive": {
+  "value": "#FFFFFF",
+  "type": "color"
+ },
+ "Product/action/light-12": {
+  "value": "#00B1401F",
+  "type": "color"
+ },
+ "Product/action/dark-12": {
+  "value": "#BAFF291F",
+  "type": "color"
+ },
+ "Color/component/sheet-action/outlined-tint": {
+  "value": "#BAFF291F",
+  "type": "color"
+ },
+ "Color/component/sheet-action/danger": {
+  "value": "#FF0000",
+  "type": "color"
+ },
+ "Color/component/sheet-action/danger-tint": {
+  "value": "#FF00001F",
+  "type": "color"
+ },
+ "Color/component/timeline/surface": {
+  "value": "#141414",
+  "type": "color"
+ },
+ "Color/component/timeline/bubble-own": {
+  "value": "#3F4946",
+  "type": "color"
+ },
+ "Color/component/timeline/bubble-other": {
+  "value": "#1E1E1E",
+  "type": "color"
+ },
+ "Color/component/timeline/sender-assistant": {
+  "value": "#BAFF29",
+  "type": "color"
+ },
+ "Color/component/timeline/sender-user": {
+  "value": "#BBFF9C",
+  "type": "color"
+ },
+ "Color/component/timeline/sender-caller": {
+  "value": "#E9A23B",
+  "type": "color"
+ },
+ "Color/component/timeline/message": {
+  "value": "#FFFFFF",
+  "type": "color"
+ },
+ "Color/component/timeline/timestamp": {
+  "value": "#9E9E9E",
+  "type": "color"
+ },
+ "Color/component/timeline/detail": {
+  "value": "#F2F2F2",
+  "type": "color"
+ },
+ "Color/component/timeline/detail-secondary": {
+  "value": "#B0B0B0",
+  "type": "color"
+ },
+ "Color/component/timeline/date-pill": {
+  "value": "#2A2929EB",
+  "type": "color"
+ },
+ "Color/component/timeline/pill": {
+  "value": "#2A2929",
+  "type": "color"
+ },
+ "Color/component/timeline/pill-text": {
+  "value": "#E6E6E6",
+  "type": "color"
+ },
+ "Color/component/timeline/tag-border": {
+  "value": "#4A4A4A",
+  "type": "color"
+ },
+ "Color/component/timeline/notice": {
+  "value": "#243A24",
+  "type": "color"
+ },
+ "Color/component/timeline/notice-text": {
+  "value": "#C7D6CB",
+  "type": "color"
+ },
+ "Color/component/timeline/card": {
+  "value": "#2A2929",
+  "type": "color"
+ },
+ "Color/component/timeline/icon-well": {
+  "value": "#1E1E1E",
+  "type": "color"
+ },
+ "Color/component/timeline/divider": {
+  "value": "#3A3A3A",
+  "type": "color"
+ },
+ "Color/component/timeline/action": {
+  "value": "#BAFF29",
+  "type": "color"
+ },
+ "Color/component/timeline/action-disabled": {
+  "value": "#6E6E6E",
+  "type": "color"
+ },
+ "Color/component/timeline/waveform-track": {
+  "value": "#6E7A72",
+  "type": "color"
+ },
+ "Color/component/timeline/audio-surface": {
+  "value": "#3C3C3C",
+  "type": "color"
+ },
+ "Color/component/timeline/icon-missed": {
+  "value": "#EB1C23",
+  "type": "color"
+ },
+ "Color/component/timeline/icon-muted": {
+  "value": "#FFB74D",
+  "type": "color"
+ },
+ "Color/component/timeline/well-muted": {
+  "value": "#1E1E1E",
+  "type": "color"
+ },
+ "Color/component/timeline/well-patched": {
+  "value": "#1E1E1E",
+  "type": "color"
+ },
+ "Color/component/timeline/star-off": {
+  "value": "#3C3C3C",
+  "type": "color"
+ },
+ "Color/component/timeline/thumb": {
+  "value": "#222222",
+  "type": "color"
+ },
+ "Color/component/timeline/thumb-ring": {
+  "value": "#FFFFFF14",
+  "type": "color"
+ },
+ "Color/component/timeline/thumb-ink": {
+  "value": "#BBBBBB",
+  "type": "color"
+ },
+ "Color/component/timeline/thumb-ink-selected": {
+  "value": "#F7F7F7",
+  "type": "color"
+ },
+ "Color/component/timeline/action-card": {
+  "value": "#222222",
+  "type": "color"
+ },
+ "Color/component/timeline/action-card-box": {
+  "value": "#000000",
+  "type": "color"
+ },
+ "Color/component/timeline/action-card-title": {
+  "value": "#F7F7F7",
+  "type": "color"
+ },
+ "Color/component/timeline/action-card-detail": {
+  "value": "#BBBBBB",
+  "type": "color"
+ },
+ "Color/component/timeline/disclaimer": {
+  "value": "#1A2F1A",
+  "type": "color"
+ },
+ "Color/component/timeline/disclaimer-text": {
+  "value": "#A0A0A0",
+  "type": "color"
+ },
+ "Color/component/timeline/disclaimer-rule": {
+  "value": "#333333",
+  "type": "color"
+ },
+ "Color/component/timeline/avatar-ground": {
+  "value": "#8E8E9326",
+  "type": "color"
+ },
+ "Color/component/timeline/mark-dot": {
+  "value": "#222222",
+  "type": "color"
+ },
+ "Color/component/chat-bubble/user-fill": {
+  "value": "#FFFFFF33",
+  "type": "color"
+ },
+ "Color/component/answer/yes-fill": {
+  "value": "#BAFF29",
+  "type": "color"
+ },
+ "Color/component/answer/yes-text": {
+  "value": "#000000",
+  "type": "color"
+ },
+ "Color/component/answer/other-fill": {
+  "value": "#F7F7F7",
+  "type": "color"
+ },
+ "Color/component/answer/other-text": {
+  "value": "#1A1A1A",
+  "type": "color"
+ },
+ "Radius/layout/pill": {
+  "value": 12,
+  "type": "number"
+ },
+ "Size/layout/recap-width": {
+  "value": 280,
+  "type": "number"
+ },
+ "Size/layout/recap-height": {
+  "value": 200,
+  "type": "number"
+ },
+ "Size/layout/food-tile-height": {
+  "value": 120,
+  "type": "number"
+ }
+}

@@ -1,0 +1,54 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; height: 100%; background: var(--background-primary); }
+  .cover { position: relative; width: 960px; height: 288px; overflow: hidden; font-family: var(--font-sans); }
+  .cover svg { position: absolute; inset: 0; }
+  .words { position: absolute; left: 32px; bottom: 32px; width: 440px; }
+  .name { margin: 0; font-size: 84px; line-height: .95; font-weight: 700; letter-spacing: -0.026em; color: var(--text-primary); }
+  .tag { margin: 16px 0 0; font-size: 13px; line-height: 18px; color: var(--text-secondary); }
+  .ink { fill: var(--text-primary); }
+  .action { fill: var(--button-primary); }
+  .brand { fill: var(--brand-green); }
+  .tint { fill: var(--fill-brand-tint); }
+  .gold { fill: var(--component-plan-card-gold); }
+  .ground { fill: var(--background-primary); }
+  .bubble { rx: var(--radius-m); }
+</style>
+</head>
+<body>
+<div class="cover">
+  <!--
+    blocks: text-primary 240x64, button-primary 272x80, fill-brand-tint 208x48, brand-green pill 144x48, plan-card-gold disc 40
+    arrangement: a staggered stack, left then right then left, the way a conversation sits in a chat
+    pattern: pills and discs from the radius scale, cut out of the blocks in the ground colour, because this system's shapes
+             are bubbles (radius-m), full capsules and typing dots; soft and rounded, not a grid
+    steps and radii: space-xl 32 margins, space-medium 16 between blocks, space-small 8 line height, radius-m 16, pills at half their height
+  -->
+  <svg viewBox="0 0 960 288" width="960" height="288" aria-hidden="true">
+    <rect class="ink bubble" rx="16" x="512" y="40" width="240" height="64"/>
+    <circle class="ground" cx="548" cy="72" r="6"/>
+    <circle class="ground" cx="568" cy="72" r="6"/>
+    <circle class="ground" cx="588" cy="72" r="6"/>
+    <circle class="gold" cx="908" cy="72" r="20"/>
+
+    <rect class="action bubble" rx="16" x="656" y="120" width="272" height="80"/>
+    <rect class="ground" x="680" y="144" width="176" height="8" rx="4"/>
+    <rect class="ground" x="680" y="168" width="112" height="8" rx="4"/>
+
+    <rect class="tint bubble" rx="16" x="512" y="216" width="208" height="48"/>
+    <rect class="action" x="536" y="236" width="120" height="8" rx="4"/>
+    <rect class="brand" x="784" y="216" width="144" height="48" rx="24"/>
+  </svg>
+  <div class="words">
+    <h1 class="name">Equal Messages</h1>
+    <p class="tag">The Equal design system, as the Messages app uses it.</p>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!-- @dsCard group="Actions" height=714 subtitle="Variants, states and anatomy, light and dark" -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: var(--background-primary); }
+  .themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
+  .pane { background: var(--background-primary); color: var(--text-primary); font-family: var(--font-sans); letter-spacing: -0.026em; -webkit-font-smoothing: antialiased; padding: var(--space-comfortable); box-sizing: border-box; min-width: 0; }
+  .tag { margin: 0; font: 600 11px/13px var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); }
+  .sec { margin: var(--space-large) 0 var(--space-small); font: 600 13px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .tag + .sec { margin-top: var(--space-compact); }
+  .sec small { font: 400 12px/16px var(--font-sans); color: var(--text-secondary); margin-left: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: var(--space-small); }
+  .grid.one { grid-template-columns: 1fr; } .grid.two { grid-template-columns: 1fr 1fr; } .grid.three { grid-template-columns: 1fr 1fr 1fr; }
+  .cell { margin: 0; border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+  .stage { flex: 1; min-height: 64px; padding: var(--space-medium) var(--space-compact); display: flex; align-items: center; justify-content: center; gap: var(--space-small); box-sizing: border-box; min-width: 0; }
+  .stage.on-surface { background: var(--background-surface); } .stage.on-sheet { background: var(--background-sheet); }
+  .stage.block { display: block; } .stage.flush { padding: 0; } .stage.start { justify-content: flex-start; }
+  .cell figcaption { padding: 6px var(--space-small) 7px; border-top: 1px solid var(--stroke-medium); display: flex; flex-direction: column; gap: 1px; font: 600 11px/14px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .cell figcaption span { font: 400 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .anat { border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; }
+  .anat > .stage { padding: 34px 30px; min-height: 0; }
+  .pinwrap { position: relative; display: inline-block; max-width: 100%; } .pinwrap.block { display: block; width: 100%; }
+  .part { position: relative; outline: 1px dashed var(--stroke-strong); outline-offset: 2px; overflow: visible !important; }
+  .part::before, .legend .n { width: 16px; height: 16px; border-radius: 50%; background: var(--text-primary); color: var(--background-primary); font: 700 10px/16px var(--font-sans); letter-spacing: 0; text-align: center; text-indent: 0; text-transform: none; flex: none; }
+  .part::before { content: attr(data-n); position: absolute; top: -13px; left: -13px; box-shadow: 0 0 0 2px var(--background-primary); z-index: 3; }
+  .part.pr::before { left: auto; right: -13px; } .part.pb::before { top: auto; bottom: -13px; }
+  .legend { list-style: none; margin: 0; padding: 0 var(--space-small); border-top: 1px solid var(--stroke-medium); }
+  .legend li { display: grid; grid-template-columns: 16px minmax(64px, .7fr) 1.8fr; gap: var(--space-small); align-items: start; padding: 7px 0; font: 600 12px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .legend li + li { border-top: 1px solid var(--stroke-subtle); }
+  .legend .toks { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .legend code { display: flex; align-items: center; gap: 6px; font: 400 10.5px/16px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .legend code em { font-style: normal; color: var(--text-primary); }
+  .swt { width: 12px; height: 12px; border-radius: 3px; box-shadow: inset 0 0 0 1px var(--stroke-strong); flex: none; display: inline-block; }
+  .gapmark { position: relative; background: repeating-linear-gradient(135deg, var(--stroke-strong) 0 1px, transparent 1px 4px); }
+  .gapmark span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 0 6px; background: var(--background-primary); font: 600 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0; color: var(--text-primary); white-space: nowrap; border-radius: 3px; box-shadow: 0 0 0 1px var(--stroke-medium); z-index: 2; }
+
+  .pill { display: inline-flex; align-items: center; gap: var(--space-optical6); height: 36px; padding: 0 var(--space-optical14); border-radius: var(--radius-role-pill); background: var(--component-suggestion-pill-fill); color: var(--component-suggestion-pill-label); font: 500 15px/20px var(--font-sans); letter-spacing: -0.026em; white-space: nowrap; flex: none; }
+  .pill .detail { font-weight: 400; opacity: var(--opacity-pressed); }
+</style>
+</head>
+<body>
+<div class="themes">
+<section class="pane" data-theme="light"><p class="tag">Light</p>
+<h4 class="sec">Variants</h4>
+<div class="grid two">
+<figure class="cell"><div class="stage "><span class="pill">Send dates</span></div><figcaption>label</figcaption></figure>
+<figure class="cell"><div class="stage "><span class="pill">Pay <span class="detail">· ₹920</span></span></div><figcaption>label and detail<span>detail at 80%</span></figcaption></figure>
+</div>
+<h4 class="sec">In a row</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage start"><div style="display:flex;gap:var(--space-small);overflow:hidden"><span class="pill">Recharge Maa ₹349</span><span class="pill">Pay Airtel ₹999</span><span class="pill">Remind me to call</span></div></div><figcaption>under a chat row, scrolling sideways<span>space-small = 8 between</span></figcaption></figure>
+</div>
+<h4 class="sec">Anatomy</h4>
+<div class="anat"><div class="stage "><div class="pinwrap"><span class="pill part " data-n="1"><span class="part pb" data-n="2">Pay</span> <span class="detail part pr" data-n="3">· ₹920</span></span></div></div><ol class="legend"><li><span class="n">1</span><span>Container</span><span class="toks"><code><i class="swt" style="background:var(--component-suggestion-pill-fill)"></i>component-suggestion-pill-fill</code><code><span>radius-role-pill <em>12, squircle</em></span></code><code><span>pill-height <em>36</em></span></code><code><span>space-optical14 <em>14 either side</em></span></code></span></li><li><span class="n">2</span><span>Label</span><span class="toks"><code><i class="swt" style="background:var(--component-suggestion-pill-label)"></i>component-suggestion-pill-label</code><code><span>15/20 medium</span></code></span></li><li><span class="n">3</span><span>Detail</span><span class="toks"><code><i class="swt" style="background:var(--component-suggestion-pill-label)"></i>component-suggestion-pill-label</code><code><span>15/20 regular at opacity-pressed <em>80%</em></span></code></span></li></ol></div>
+</section>
+<section class="pane" data-theme="dark"><p class="tag">Dark</p>
+<h4 class="sec">Variants</h4>
+<div class="grid two">
+<figure class="cell"><div class="stage "><span class="pill">Send dates</span></div><figcaption>label</figcaption></figure>
+<figure class="cell"><div class="stage "><span class="pill">Pay <span class="detail">· ₹920</span></span></div><figcaption>label and detail<span>detail at 80%</span></figcaption></figure>
+</div>
+<h4 class="sec">In a row</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage start"><div style="display:flex;gap:var(--space-small);overflow:hidden"><span class="pill">Recharge Maa ₹349</span><span class="pill">Pay Airtel ₹999</span><span class="pill">Remind me to call</span></div></div><figcaption>under a chat row, scrolling sideways<span>space-small = 8 between</span></figcaption></figure>
+</div>
+<h4 class="sec">Anatomy</h4>
+<div class="anat"><div class="stage "><div class="pinwrap"><span class="pill part " data-n="1"><span class="part pb" data-n="2">Pay</span> <span class="detail part pr" data-n="3">· ₹920</span></span></div></div><ol class="legend"><li><span class="n">1</span><span>Container</span><span class="toks"><code><i class="swt" style="background:var(--component-suggestion-pill-fill)"></i>component-suggestion-pill-fill</code><code><span>radius-role-pill <em>12, squircle</em></span></code><code><span>pill-height <em>36</em></span></code><code><span>space-optical14 <em>14 either side</em></span></code></span></li><li><span class="n">2</span><span>Label</span><span class="toks"><code><i class="swt" style="background:var(--component-suggestion-pill-label)"></i>component-suggestion-pill-label</code><code><span>15/20 medium</span></code></span></li><li><span class="n">3</span><span>Detail</span><span class="toks"><code><i class="swt" style="background:var(--component-suggestion-pill-label)"></i>component-suggestion-pill-label</code><code><span>15/20 regular at opacity-pressed <em>80%</em></span></code></span></li></ol></div>
+</section>
+</div>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!-- @dsCard group="Actions" height=1045 subtitle="Variants, states and anatomy, light and dark" -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: var(--background-primary); }
+  .themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
+  .pane { background: var(--background-primary); color: var(--text-primary); font-family: var(--font-sans); letter-spacing: -0.026em; -webkit-font-smoothing: antialiased; padding: var(--space-comfortable); box-sizing: border-box; min-width: 0; }
+  .tag { margin: 0; font: 600 11px/13px var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); }
+  .sec { margin: var(--space-large) 0 var(--space-small); font: 600 13px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .tag + .sec { margin-top: var(--space-compact); }
+  .sec small { font: 400 12px/16px var(--font-sans); color: var(--text-secondary); margin-left: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: var(--space-small); }
+  .grid.one { grid-template-columns: 1fr; } .grid.two { grid-template-columns: 1fr 1fr; } .grid.three { grid-template-columns: 1fr 1fr 1fr; }
+  .cell { margin: 0; border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+  .stage { flex: 1; min-height: 64px; padding: var(--space-medium) var(--space-compact); display: flex; align-items: center; justify-content: center; gap: var(--space-small); box-sizing: border-box; min-width: 0; }
+  .stage.on-surface { background: var(--background-surface); } .stage.on-sheet { background: var(--background-sheet); }
+  .stage.block { display: block; } .stage.flush { padding: 0; } .stage.start { justify-content: flex-start; }
+  .cell figcaption { padding: 6px var(--space-small) 7px; border-top: 1px solid var(--stroke-medium); display: flex; flex-direction: column; gap: 1px; font: 600 11px/14px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .cell figcaption span { font: 400 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .anat { border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; }
+  .anat > .stage { padding: 34px 30px; min-height: 0; }
+  .pinwrap { position: relative; display: inline-block; max-width: 100%; } .pinwrap.block { display: block; width: 100%; }
+  .part { position: relative; outline: 1px dashed var(--stroke-strong); outline-offset: 2px; overflow: visible !important; }
+  .part::before, .legend .n { width: 16px; height: 16px; border-radius: 50%; background: var(--text-primary); color: var(--background-primary); font: 700 10px/16px var(--font-sans); letter-spacing: 0; text-align: center; text-indent: 0; text-transform: none; flex: none; }
+  .part::before { content: attr(data-n); position: absolute; top: -13px; left: -13px; box-shadow: 0 0 0 2px var(--background-primary); z-index: 3; }
+  .part.pr::before { left: auto; right: -13px; } .part.pb::before { top: auto; bottom: -13px; }
+  .legend { list-style: none; margin: 0; padding: 0 var(--space-small); border-top: 1px solid var(--stroke-medium); }
+  .legend li { display: grid; grid-template-columns: 16px minmax(64px, .7fr) 1.8fr; gap: var(--space-small); align-items: start; padding: 7px 0; font: 600 12px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .legend li + li { border-top: 1px solid var(--stroke-subtle); }
+  .legend .toks { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .legend code { display: flex; align-items: center; gap: 6px; font: 400 10.5px/16px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .legend code em { font-style: normal; color: var(--text-primary); }
+  .swt { width: 12px; height: 12px; border-radius: 3px; box-shadow: inset 0 0 0 1px var(--stroke-strong); flex: none; display: inline-block; }
+  .gapmark { position: relative; background: repeating-linear-gradient(135deg, var(--stroke-strong) 0 1px, transparent 1px 4px); }
+  .gapmark span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 0 6px; background: var(--background-primary); font: 600 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0; color: var(--text-primary); white-space: nowrap; border-radius: 3px; box-shadow: 0 0 0 1px var(--stroke-medium); z-index: 2; }
+
+  .eq-chip { display: inline-flex; align-items: center; gap: var(--space-optical6); border-radius: var(--radius-full); height: var(--control-height-small); padding: 0 var(--space-compact); font: 600 15px/20px var(--font-sans); letter-spacing: -0.026em; color: var(--text-primary); white-space: nowrap; }
+  .filter { box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-medium); }
+  .filter.on { background: var(--background-fill); box-shadow: none; }
+  .sugg { height: var(--control-height-medium); padding: 0 var(--space-medium); font-weight: 400; background: var(--background-surface); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-medium); }
+  .sugg.suggested { background: var(--fill-brand-tint); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--fill-brand-medium); color: var(--text-action); }
+  .sugg.commit { background: var(--button-primary); box-shadow: none; color: var(--text-on-action); }
+  .sugg.highlight { box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--text-action); color: var(--text-action); }
+</style>
+</head>
+<body>
+<div class="themes">
+<section class="pane" data-theme="light"><p class="tag">Light</p>
+<h4 class="sec">Filter<small>kind: filter</small></h4>
+<div class="grid ">
+<figure class="cell"><div class="stage "><span class="eq-chip filter">Family</span></div><figcaption>unselected<span>stroke-medium edge</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="eq-chip filter on">Family</span></div><figcaption>selected<span>background-fill, no edge, no tick</span></figcaption></figure>
+</div>
+<h4 class="sec">Suggestion<small>kind: suggestion, by emphasis</small></h4>
+<div class="grid ">
+<figure class="cell"><div class="stage "><span class="eq-chip sugg">Send dates</span></div><figcaption>neutral<span>background-surface</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="eq-chip sugg suggested">Book table</span></div><figcaption>suggested<span>fill-brand-tint</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="eq-chip sugg highlight">Remind me</span></div><figcaption>highlight<span>text-action edge</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="eq-chip sugg commit">Pay ₹920</span></div><figcaption>commit<span>button-primary</span></figcaption></figure>
+</div>
+<h4 class="sec">Wrapping</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage start"><div style="display:flex;flex-wrap:wrap;gap:var(--space-compact) var(--space-small)"><span class="eq-chip filter on">Found a better option</span><span class="eq-chip filter">Privacy concerns</span><span class="eq-chip filter on">No longer need this service</span><span class="eq-chip filter">Other</span></div></div><figcaption>a row of filter chips wraps onto the next line<span>space-small across, space-compact down</span></figcaption></figure>
+</div>
+<h4 class="sec">Anatomy</h4>
+<div class="anat"><div class="stage "><div class="pinwrap"><span class="eq-chip filter part " data-n="1" style="height:var(--control-height-small)"><span class="part pr" data-n="2">Privacy concerns</span></span></div></div><ol class="legend"><li><span class="n">1</span><span>Container</span><span class="toks"><code><i class="swt" style="background:var(--stroke-medium)"></i>stroke-medium</code><code><i class="swt" style="background:var(--background-fill)"></i>background-fill</code><code><span>radius-full <em>capsule</em></span></code><code><span>control-height-small <em>32</em></span></code><code><span>space-compact <em>12 either side</em></span></code></span></li><li><span class="n">2</span><span>Label</span><span class="toks"><code><i class="swt" style="background:var(--text-primary)"></i>text-primary</code><code><span>15/20 semibold (filter); regular (suggestion)</span></code></span></li></ol></div>
+</section>
+<section class="pane" data-theme="dark"><p class="tag">Dark</p>
+<h4 class="sec">Filter<small>kind: filter</small></h4>
+<div class="grid ">
+<figure class="cell"><div class="stage "><span class="eq-chip filter">Family</span></div><figcaption>unselected<span>stroke-medium edge</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="eq-chip filter on">Family</span></div><figcaption>selected<span>background-fill, no edge, no tick</span></figcaption></figure>
+</div>
+<h4 class="sec">Suggestion<small>kind: suggestion, by emphasis</small></h4>
+<div class="grid ">
+<figure class="cell"><div class="stage "><span class="eq-chip sugg">Send dates</span></div><figcaption>neutral<span>background-surface</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="eq-chip sugg suggested">Book table</span></div><figcaption>suggested<span>fill-brand-tint</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="eq-chip sugg highlight">Remind me</span></div><figcaption>highlight<span>text-action edge</span></figcaption></figure>
+<figure class="cell"><div class="stage "><span class="eq-chip sugg commit">Pay ₹920</span></div><figcaption>commit<span>button-primary</span></figcaption></figure>
+</div>
+<h4 class="sec">Wrapping</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage start"><div style="display:flex;flex-wrap:wrap;gap:var(--space-compact) var(--space-small)"><span class="eq-chip filter on">Found a better option</span><span class="eq-chip filter">Privacy concerns</span><span class="eq-chip filter on">No longer need this service</span><span class="eq-chip filter">Other</span></div></div><figcaption>a row of filter chips wraps onto the next line<span>space-small across, space-compact down</span></figcaption></figure>
+</div>
+<h4 class="sec">Anatomy</h4>
+<div class="anat"><div class="stage "><div class="pinwrap"><span class="eq-chip filter part " data-n="1" style="height:var(--control-height-small)"><span class="part pr" data-n="2">Privacy concerns</span></span></div></div><ol class="legend"><li><span class="n">1</span><span>Container</span><span class="toks"><code><i class="swt" style="background:var(--stroke-medium)"></i>stroke-medium</code><code><i class="swt" style="background:var(--background-fill)"></i>background-fill</code><code><span>radius-full <em>capsule</em></span></code><code><span>control-height-small <em>32</em></span></code><code><span>space-compact <em>12 either side</em></span></code></span></li><li><span class="n">2</span><span>Label</span><span class="toks"><code><i class="swt" style="background:var(--text-primary)"></i>text-primary</code><code><span>15/20 semibold (filter); regular (suggestion)</span></code></span></li></ol></div>
+</section>
+</div>
+</body>
+</html>

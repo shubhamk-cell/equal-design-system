@@ -1,0 +1,129 @@
+<!-- @dsCard group="Profile" height=1383 subtitle="Variants, states and anatomy, light and dark" -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: var(--background-primary); }
+  .themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
+  .pane { background: var(--background-primary); color: var(--text-primary); font-family: var(--font-sans); letter-spacing: -0.026em; -webkit-font-smoothing: antialiased; padding: var(--space-comfortable); box-sizing: border-box; min-width: 0; }
+  .tag { margin: 0; font: 600 11px/13px var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); }
+  .sec { margin: var(--space-large) 0 var(--space-small); font: 600 13px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .tag + .sec { margin-top: var(--space-compact); }
+  .sec small { font: 400 12px/16px var(--font-sans); color: var(--text-secondary); margin-left: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: var(--space-small); }
+  .grid.one { grid-template-columns: 1fr; } .grid.two { grid-template-columns: 1fr 1fr; } .grid.three { grid-template-columns: 1fr 1fr 1fr; }
+  .cell { margin: 0; border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+  .stage { flex: 1; min-height: 64px; padding: var(--space-medium) var(--space-compact); display: flex; align-items: center; justify-content: center; gap: var(--space-small); box-sizing: border-box; min-width: 0; }
+  .stage.on-surface { background: var(--background-surface); } .stage.on-sheet { background: var(--background-sheet); }
+  .stage.block { display: block; } .stage.flush { padding: 0; } .stage.start { justify-content: flex-start; }
+  .cell figcaption { padding: 6px var(--space-small) 7px; border-top: 1px solid var(--stroke-medium); display: flex; flex-direction: column; gap: 1px; font: 600 11px/14px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .cell figcaption span { font: 400 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .anat { border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; }
+  .anat > .stage { padding: 34px 30px; min-height: 0; }
+  .pinwrap { position: relative; display: inline-block; max-width: 100%; } .pinwrap.block { display: block; width: 100%; }
+  .part { position: relative; outline: 1px dashed var(--stroke-strong); outline-offset: 2px; overflow: visible !important; }
+  .part::before, .legend .n { width: 16px; height: 16px; border-radius: 50%; background: var(--text-primary); color: var(--background-primary); font: 700 10px/16px var(--font-sans); letter-spacing: 0; text-align: center; text-indent: 0; text-transform: none; flex: none; }
+  .part::before { content: attr(data-n); position: absolute; top: -13px; left: -13px; box-shadow: 0 0 0 2px var(--background-primary); z-index: 3; }
+  .part.pr::before { left: auto; right: -13px; } .part.pb::before { top: auto; bottom: -13px; }
+  .legend { list-style: none; margin: 0; padding: 0 var(--space-small); border-top: 1px solid var(--stroke-medium); }
+  .legend li { display: grid; grid-template-columns: 16px minmax(64px, .7fr) 1.8fr; gap: var(--space-small); align-items: start; padding: 7px 0; font: 600 12px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .legend li + li { border-top: 1px solid var(--stroke-subtle); }
+  .legend .toks { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .legend code { display: flex; align-items: center; gap: 6px; font: 400 10.5px/16px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .legend code em { font-style: normal; color: var(--text-primary); }
+  .swt { width: 12px; height: 12px; border-radius: 3px; box-shadow: inset 0 0 0 1px var(--stroke-strong); flex: none; display: inline-block; }
+  .gapmark { position: relative; background: repeating-linear-gradient(135deg, var(--stroke-strong) 0 1px, transparent 1px 4px); }
+  .gapmark span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 0 6px; background: var(--background-primary); font: 600 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0; color: var(--text-primary); white-space: nowrap; border-radius: 3px; box-shadow: 0 0 0 1px var(--stroke-medium); z-index: 2; }
+
+  .av { border-radius: 50%; display: inline-grid; place-items: center; font: 700 12px/1 var(--font-sans); letter-spacing: 0; flex: none; position: relative; background: var(--component-avatar-tone-green-ground); color: var(--component-avatar-tone-green-ink); }
+  .av.blue { background: var(--component-avatar-tone-blue-ground); color: var(--component-avatar-tone-blue-ink); } .av.purple { background: var(--component-avatar-tone-purple-ground); color: var(--component-avatar-tone-purple-ink); }
+  .av.orange { background: var(--component-avatar-tone-orange-ground); color: var(--component-avatar-tone-orange-ink); } .av.teal { background: var(--component-avatar-tone-teal-ground); color: var(--component-avatar-tone-teal-ink); }
+  .av.pink { background: var(--component-avatar-tone-pink-ground); color: var(--component-avatar-tone-pink-ink); } .av.red { background: var(--component-avatar-tone-red-ground); color: var(--component-avatar-tone-red-ink); }
+  .av.equal { background: var(--button-primary); }
+  .seal { position: absolute; right: -2px; bottom: -2px; border-radius: 50%; background: var(--text-action); color: var(--background-surface); display: grid; place-items: center; box-shadow: 0 0 0 var(--stroke-width-thin) var(--background-surface); }
+
+  .eq-btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-small); border: 0; border-radius: var(--radius-full); height: var(--control-height-regular); padding: 0 var(--space-comfortable); font: 600 15px/20px var(--font-sans); letter-spacing: -0.026em; white-space: nowrap; }
+  .eq-btn.small { height: var(--control-height-medium); padding: 0 var(--space-medium); }
+  .eq-btn.large { height: var(--control-height-large); padding: 0 var(--space-large); font-size: 17px; line-height: 22px; }
+  .eq-btn.full { display: flex; width: 100%; }
+  .primary { background: var(--button-primary); color: var(--text-on-action); }
+  .neutral { background: var(--text-primary); color: var(--background-surface); }
+  .tonal { background: var(--background-fill); color: var(--text-primary); }
+  .outline { background: var(--background-surface); color: var(--text-primary); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-medium); }
+  .textb { background: transparent; color: var(--text-primary); }
+  .danger { background: var(--button-danger); color: var(--text-on-danger); }
+  .disabled { background: var(--button-disabled); color: var(--text-on-action-disabled); }
+
+  .av { border-radius: 50%; display: inline-grid; place-items: center; font: 700 12px/1 var(--font-sans); letter-spacing: 0; flex: none; position: relative; background: var(--component-avatar-tone-green-ground); color: var(--component-avatar-tone-green-ink); }
+  .av.blue { background: var(--component-avatar-tone-blue-ground); color: var(--component-avatar-tone-blue-ink); } .av.purple { background: var(--component-avatar-tone-purple-ground); color: var(--component-avatar-tone-purple-ink); }
+  .av.orange { background: var(--component-avatar-tone-orange-ground); color: var(--component-avatar-tone-orange-ink); } .av.teal { background: var(--component-avatar-tone-teal-ground); color: var(--component-avatar-tone-teal-ink); }
+  .av.pink { background: var(--component-avatar-tone-pink-ground); color: var(--component-avatar-tone-pink-ink); } .av.red { background: var(--component-avatar-tone-red-ground); color: var(--component-avatar-tone-red-ink); }
+  .av.equal { background: var(--button-primary); }
+  .seal { position: absolute; right: -2px; bottom: -2px; border-radius: 50%; background: var(--text-action); color: var(--background-surface); display: grid; place-items: center; box-shadow: 0 0 0 var(--stroke-width-thin) var(--background-surface); }
+
+  .eq-btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-small); border: 0; border-radius: var(--radius-full); height: var(--control-height-regular); padding: 0 var(--space-comfortable); font: 600 15px/20px var(--font-sans); letter-spacing: -0.026em; white-space: nowrap; }
+  .eq-btn.small { height: var(--control-height-medium); padding: 0 var(--space-medium); }
+  .eq-btn.large { height: var(--control-height-large); padding: 0 var(--space-large); font-size: 17px; line-height: 22px; }
+  .eq-btn.full { display: flex; width: 100%; }
+  .primary { background: var(--button-primary); color: var(--text-on-action); }
+  .neutral { background: var(--text-primary); color: var(--background-surface); }
+  .tonal { background: var(--background-fill); color: var(--text-primary); }
+  .outline { background: var(--background-surface); color: var(--text-primary); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-medium); }
+  .textb { background: transparent; color: var(--text-primary); }
+  .danger { background: var(--button-danger); color: var(--text-on-danger); }
+  .disabled { background: var(--button-disabled); color: var(--text-on-action-disabled); }
+
+  .tile { background: var(--background-surface); border-radius: var(--radius-role-card); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-subtle); padding: var(--layout-card-padding); }
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: var(--layout-card-spacing); margin-bottom: var(--layout-card-spacing); }
+  .tile .tp { display: flex; justify-content: space-between; align-items: flex-start; }
+  .rate { font: 400 12px/16px var(--font-sans); color: var(--text-secondary); }
+  .tile h3 { margin: var(--space-compact) 0 0; font: 600 16px/21px var(--font-sans); letter-spacing: -0.026em; }
+  .tile .nm { font: 400 13px/18px var(--font-sans); color: var(--text-secondary); }
+  .tile p { margin: var(--space-xs) 0 var(--space-compact); font: 400 12px/16px var(--font-sans); color: var(--text-secondary); min-height: 32px; }
+  .cr { display: flex; align-items: center; gap: var(--layout-row-gap); padding: var(--layout-row-padding) var(--layout-card-padding); position: relative; }
+  .cr + .cr::before { content: ""; position: absolute; top: 0; left: var(--layout-card-padding); right: var(--layout-card-padding); height: 1px; background: var(--stroke-medium); }
+  .app { width: 40px; height: 40px; border-radius: var(--radius-s); background: var(--background-elevated); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-subtle); flex: none; }
+  .ct { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--layout-row-text-gap); }
+  .ct b { font: 600 15px/20px var(--font-sans); }
+  .ct span { font: 400 12px/16px var(--font-sans); color: var(--text-secondary); }
+  .ok { color: var(--text-action); font: 600 13px/18px var(--font-sans); }
+
+  .stage.row { display: block; padding: 0; background: var(--background-surface); }
+  .cr { box-sizing: border-box; }
+</style>
+</head>
+<body>
+<div class="themes">
+<section class="pane" data-theme="light"><p class="tag">Light</p>
+<h4 class="sec">Expert tile</h4>
+<div class="grid two">
+<figure class="cell"><div class="stage "><div class="tile" style="width:100%"><div class="tp"><span class="av blue" style="width:48px;height:48px;font-size:17px;">S</span><span class="rate">★ 4.8</span></div><h3>Food</h3><div class="nm">Sameer</div><p>Your usual, a table for four, or lunch for the team.</p><button class="eq-btn outline small full">Chat</button></div></div><figcaption>an expert<span>at least 200 tall, all one height</span></figcaption></figure>
+<figure class="cell"><div class="stage "><div class="tile" style="width:100%"><div class="tp"><span class="av orange" style="width:48px;height:48px;font-size:17px;">M</span><span class="rate">★ 4.8</span></div><h3>Money</h3><div class="nm">Meera</div><p>Bills, recharges and renewals, on time.</p><button class="eq-btn outline small full">Chat</button></div></div><figcaption>another<span>two columns</span></figcaption></figure>
+</div>
+<h4 class="sec">Connector row</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage row"><div class="cr" style="width:100%"><span class="app"></span><div class="ct"><b>Swiggy</b><span>Order food · Used by Food</span></div><span class="ok">✓ Connected</span></div></div><figcaption>connected<span>a tick; a menu to disconnect</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr" style="width:100%"><span class="app"></span><div class="ct"><b>Google Calendar</b><span>See your day · Used by Plans</span></div><button class="eq-btn outline small">Connect</button></div></div><figcaption>not connected<span>an outline Connect pill</span></figcaption></figure>
+</div>
+<h4 class="sec">Anatomy: expert tile</h4>
+<div class="anat"><div class="stage "><div class="pinwrap"><div class="tile part " data-n="1" style="max-width:220px"><div class="tp"><span class="av blue part " data-n="2" style="width:48px;height:48px;font-size:17px;">S</span><span class="rate part pr" data-n="3">★ 4.8</span></div><h3><span class="part " data-n="4">Food</span></h3><div class="nm"><span class="part pr" data-n="5">Sameer</span></div><p><span class="part pb" data-n="6">Your usual, a table for four, or lunch for the team.</span></p><button class="eq-btn outline small full part pb" data-n="7">Chat</button></div></div></div><ol class="legend"><li><span class="n">1</span><span>Tile</span><span class="toks"><code><i class="swt" style="background:var(--background-surface)"></i>background-surface</code><code><i class="swt" style="background:var(--stroke-subtle)"></i>stroke-subtle</code><code><span>radius-role-card <em>16</em></span></code><code><span>layout-card-padding <em>16, at least 200 tall</em></span></code></span></li><li><span class="n">2</span><span>Face</span><span class="toks"><code><span>48, the expert's portrait</span></code></span></li><li><span class="n">3</span><span>Rating</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>caption <em>12/16, star at icon-xs = 12</em></span></code></span></li><li><span class="n">4</span><span>What for</span><span class="toks"><code><i class="swt" style="background:var(--text-primary)"></i>text-primary</code><code><span>listTitle <em>16/21 semibold</em></span></code></span></li><li><span class="n">5</span><span>Name</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>helper <em>13/18</em></span></code></span></li><li><span class="n">6</span><span>Line</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>rowDetail <em>12/16, two lines</em></span></code></span></li><li><span class="n">7</span><span>Chat</span><span class="toks"><code><span>Button: outline, small, full width</span></code></span></li></ol></div>
+</section>
+<section class="pane" data-theme="dark"><p class="tag">Dark</p>
+<h4 class="sec">Expert tile</h4>
+<div class="grid two">
+<figure class="cell"><div class="stage "><div class="tile" style="width:100%"><div class="tp"><span class="av blue" style="width:48px;height:48px;font-size:17px;">S</span><span class="rate">★ 4.8</span></div><h3>Food</h3><div class="nm">Sameer</div><p>Your usual, a table for four, or lunch for the team.</p><button class="eq-btn outline small full">Chat</button></div></div><figcaption>an expert<span>at least 200 tall, all one height</span></figcaption></figure>
+<figure class="cell"><div class="stage "><div class="tile" style="width:100%"><div class="tp"><span class="av orange" style="width:48px;height:48px;font-size:17px;">M</span><span class="rate">★ 4.8</span></div><h3>Money</h3><div class="nm">Meera</div><p>Bills, recharges and renewals, on time.</p><button class="eq-btn outline small full">Chat</button></div></div><figcaption>another<span>two columns</span></figcaption></figure>
+</div>
+<h4 class="sec">Connector row</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage row"><div class="cr" style="width:100%"><span class="app"></span><div class="ct"><b>Swiggy</b><span>Order food · Used by Food</span></div><span class="ok">✓ Connected</span></div></div><figcaption>connected<span>a tick; a menu to disconnect</span></figcaption></figure>
+<figure class="cell"><div class="stage row"><div class="cr" style="width:100%"><span class="app"></span><div class="ct"><b>Google Calendar</b><span>See your day · Used by Plans</span></div><button class="eq-btn outline small">Connect</button></div></div><figcaption>not connected<span>an outline Connect pill</span></figcaption></figure>
+</div>
+<h4 class="sec">Anatomy: expert tile</h4>
+<div class="anat"><div class="stage "><div class="pinwrap"><div class="tile part " data-n="1" style="max-width:220px"><div class="tp"><span class="av blue part " data-n="2" style="width:48px;height:48px;font-size:17px;">S</span><span class="rate part pr" data-n="3">★ 4.8</span></div><h3><span class="part " data-n="4">Food</span></h3><div class="nm"><span class="part pr" data-n="5">Sameer</span></div><p><span class="part pb" data-n="6">Your usual, a table for four, or lunch for the team.</span></p><button class="eq-btn outline small full part pb" data-n="7">Chat</button></div></div></div><ol class="legend"><li><span class="n">1</span><span>Tile</span><span class="toks"><code><i class="swt" style="background:var(--background-surface)"></i>background-surface</code><code><i class="swt" style="background:var(--stroke-subtle)"></i>stroke-subtle</code><code><span>radius-role-card <em>16</em></span></code><code><span>layout-card-padding <em>16, at least 200 tall</em></span></code></span></li><li><span class="n">2</span><span>Face</span><span class="toks"><code><span>48, the expert's portrait</span></code></span></li><li><span class="n">3</span><span>Rating</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>caption <em>12/16, star at icon-xs = 12</em></span></code></span></li><li><span class="n">4</span><span>What for</span><span class="toks"><code><i class="swt" style="background:var(--text-primary)"></i>text-primary</code><code><span>listTitle <em>16/21 semibold</em></span></code></span></li><li><span class="n">5</span><span>Name</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>helper <em>13/18</em></span></code></span></li><li><span class="n">6</span><span>Line</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>rowDetail <em>12/16, two lines</em></span></code></span></li><li><span class="n">7</span><span>Chat</span><span class="toks"><code><span>Button: outline, small, full width</span></code></span></li></ol></div>
+</section>
+</div>
+</body>
+</html>

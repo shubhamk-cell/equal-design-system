@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equal design system</title>
+<meta name="claude:search" content="The Equal design system as a browsable reference site, generated from the unified Figma file. It lists every colour, type, spacing, radius, size, stroke, opacity and motion token with its light and dark values and its iOS and Android names, every component with its variants and the tokens it uses, the icon and illustration libraries, guides, and a page showing whether Figma, the repository and the app build agree. A sidebar of sections, a search box, and switches for product and platform.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <button class="icon-btn" id="menu" type="button" aria-label="Show or hide the menu" aria-controls="nav">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 5.500h14M3 10h14M3 14.500h14" stroke="currentColor" stroke-width="1.600" stroke-linecap="round"/></svg>
+  </button>
+  <a class="brand" href="#overview" aria-label="Equal design system, overview">
+    <svg class="mark" width="26" height="18" viewBox="0 0 26 18" aria-hidden="true"><g fill="currentColor"><circle cx="4" cy="4" r="4"/><circle cx="13" cy="4" r="4"/><circle cx="22" cy="4" r="4"/><circle cx="4" cy="14" r="4"/><circle cx="13" cy="14" r="4"/><circle cx="22" cy="14" r="4"/></g></svg>
+    <span>Design system</span>
+  </a>
+  <div class="search" role="search">
+    <label class="sr" for="q">Search tokens, components and icons</label>
+    <input id="q" type="search" placeholder="Search tokens, components, icons" autocomplete="off" spellcheck="false">
+    <div id="results" class="results" hidden></div>
+  </div>
+  <div class="switches">
+    <div class="seg" id="seg-product" role="group" aria-label="Product">
+      <button type="button" data-v="core">Equal AI</button><button type="button" data-v="messages">Messages</button>
+    </div>
+    <div class="seg" id="seg-platform" role="group" aria-label="Platform names">
+      <button type="button" data-v="ios">iOS</button><button type="button" data-v="android">Android</button>
+    </div>
+    <button class="icon-btn" id="theme" type="button" aria-label="Switch between light and dark">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.600"/><path d="M10 3a7 7 0 0 1 0 14Z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</header>
+<nav id="nav" aria-label="Sections"></nav>
+<main id="main" tabindex="-1"></main>
+<div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Full-size image">
+  <button class="icon-btn" id="lightbox-close" type="button" aria-label="Close">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.600" stroke-linecap="round"/></svg>
+  </button>
+  <div class="lightbox-scroll"><img id="lightbox-img" alt=""></div>
+</div>
+<script src="data/meta.js"></script>
+<script src="data/tokens.js"></script>
+<script src="data/components.js"></script>
+<script src="data/icons.js"></script>
+<script src="data/illustrations.js"></script>
+<script src="data/guides.js"></script>
+<script src="data/previews.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

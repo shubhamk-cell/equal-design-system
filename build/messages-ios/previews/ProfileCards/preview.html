@@ -1,0 +1,118 @@
+<!-- @dsCard group="Profile" height=1768 subtitle="Variants, states and anatomy, light and dark" -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: var(--background-primary); }
+  .themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
+  .pane { background: var(--background-primary); color: var(--text-primary); font-family: var(--font-sans); letter-spacing: -0.026em; -webkit-font-smoothing: antialiased; padding: var(--space-comfortable); box-sizing: border-box; min-width: 0; }
+  .tag { margin: 0; font: 600 11px/13px var(--font-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); }
+  .sec { margin: var(--space-large) 0 var(--space-small); font: 600 13px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .tag + .sec { margin-top: var(--space-compact); }
+  .sec small { font: 400 12px/16px var(--font-sans); color: var(--text-secondary); margin-left: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: var(--space-small); }
+  .grid.one { grid-template-columns: 1fr; } .grid.two { grid-template-columns: 1fr 1fr; } .grid.three { grid-template-columns: 1fr 1fr 1fr; }
+  .cell { margin: 0; border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+  .stage { flex: 1; min-height: 64px; padding: var(--space-medium) var(--space-compact); display: flex; align-items: center; justify-content: center; gap: var(--space-small); box-sizing: border-box; min-width: 0; }
+  .stage.on-surface { background: var(--background-surface); } .stage.on-sheet { background: var(--background-sheet); }
+  .stage.block { display: block; } .stage.flush { padding: 0; } .stage.start { justify-content: flex-start; }
+  .cell figcaption { padding: 6px var(--space-small) 7px; border-top: 1px solid var(--stroke-medium); display: flex; flex-direction: column; gap: 1px; font: 600 11px/14px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .cell figcaption span { font: 400 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .anat { border-radius: var(--radius-s); border: 1px solid var(--stroke-medium); overflow: hidden; }
+  .anat > .stage { padding: 34px 30px; min-height: 0; }
+  .pinwrap { position: relative; display: inline-block; max-width: 100%; } .pinwrap.block { display: block; width: 100%; }
+  .part { position: relative; outline: 1px dashed var(--stroke-strong); outline-offset: 2px; overflow: visible !important; }
+  .part::before, .legend .n { width: 16px; height: 16px; border-radius: 50%; background: var(--text-primary); color: var(--background-primary); font: 700 10px/16px var(--font-sans); letter-spacing: 0; text-align: center; text-indent: 0; text-transform: none; flex: none; }
+  .part::before { content: attr(data-n); position: absolute; top: -13px; left: -13px; box-shadow: 0 0 0 2px var(--background-primary); z-index: 3; }
+  .part.pr::before { left: auto; right: -13px; } .part.pb::before { top: auto; bottom: -13px; }
+  .legend { list-style: none; margin: 0; padding: 0 var(--space-small); border-top: 1px solid var(--stroke-medium); }
+  .legend li { display: grid; grid-template-columns: 16px minmax(64px, .7fr) 1.8fr; gap: var(--space-small); align-items: start; padding: 7px 0; font: 600 12px/18px var(--font-sans); letter-spacing: 0; color: var(--text-primary); }
+  .legend li + li { border-top: 1px solid var(--stroke-subtle); }
+  .legend .toks { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .legend code { display: flex; align-items: center; gap: 6px; font: 400 10.5px/16px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-secondary); overflow-wrap: anywhere; }
+  .legend code em { font-style: normal; color: var(--text-primary); }
+  .swt { width: 12px; height: 12px; border-radius: 3px; box-shadow: inset 0 0 0 1px var(--stroke-strong); flex: none; display: inline-block; }
+  .gapmark { position: relative; background: repeating-linear-gradient(135deg, var(--stroke-strong) 0 1px, transparent 1px 4px); }
+  .gapmark span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 0 6px; background: var(--background-primary); font: 600 10.5px/14px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0; color: var(--text-primary); white-space: nowrap; border-radius: 3px; box-shadow: 0 0 0 1px var(--stroke-medium); z-index: 2; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--layout-card-spacing); }
+  .pc { border-radius: var(--radius-role-card); padding: var(--layout-card-padding); min-height: 150px; box-sizing: border-box; border: var(--stroke-width-medium) solid transparent; position: relative; overflow: hidden; }
+  .calls { background: radial-gradient(120px 120px at 100% 0%, var(--fill-brand-medium), transparent 70%) padding-box, linear-gradient(var(--background-surface), var(--background-surface)) padding-box, linear-gradient(135deg, var(--button-primary), var(--fill-brand-medium), var(--brand-green), var(--button-primary)) border-box; }
+  .plan { background: linear-gradient(135deg, var(--component-plan-card-tint), var(--background-surface), var(--component-plan-card-tint)) padding-box, linear-gradient(135deg, var(--component-plan-card-gold-deep), var(--component-plan-card-gold-pale), var(--component-plan-card-gold), var(--component-plan-card-gold-deep)) border-box; }
+  .disc { width: 36px; height: 36px; border-radius: 50%; background: var(--button-primary); display: inline-block; }
+  .plan .disc { background: linear-gradient(135deg, var(--component-plan-card-gold-pale), var(--component-plan-card-gold)); }
+  .tp { display: flex; justify-content: space-between; align-items: flex-start; }
+  .on { display: inline-flex; align-items: center; gap: var(--space-xs); height: 24px; padding: 0 var(--space-small); border-radius: var(--radius-full); background: var(--fill-brand-subtle); color: var(--text-action); font: 600 13px/18px var(--font-sans); }
+  .on i { width: 8px; height: 8px; border-radius: 50%; background: var(--text-action); }
+  .pro { display: inline-flex; align-items: center; height: 24px; padding: 0 var(--space-small); border-radius: var(--radius-full); background: linear-gradient(135deg, var(--component-plan-card-gold-pale), var(--component-plan-card-gold)); color: #111111; font: 600 12px/16px var(--font-sans); letter-spacing: 0; }
+  .pc h3 { margin: var(--space-compact) 0 var(--space-xxs); font: 600 16px/21px var(--font-sans); letter-spacing: -0.026em; }
+  .plan h3 { font: 600 20px/25px var(--font-sans); }
+  .pc p { margin: 0; font: 400 13px/18px var(--font-sans); color: var(--text-secondary); }
+  .plan .renew { margin-top: var(--space-compact); font: 600 13px/18px var(--font-sans); color: var(--component-plan-card-gold-text); }
+  .voice { margin-top: var(--space-compact); font: 600 13px/18px var(--font-sans); color: var(--text-primary); }
+  .noticed { margin-top: var(--layout-card-spacing); border-radius: var(--radius-role-card); padding: var(--layout-card-padding); background: radial-gradient(160px 120px at 50% 60%, var(--fill-brand-subtle), transparent 70%), var(--background-surface); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-subtle); }
+  .nh { display: flex; align-items: center; gap: var(--space-small); font: 600 15px/20px var(--font-sans); color: var(--text-secondary); }
+  .nh .disc { width: 24px; height: 24px; }
+  .nh .kind { margin-left: auto; width: 32px; height: 32px; border-radius: 50%; background: var(--background-elevated); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-subtle); }
+  .noticed .bd { margin: var(--space-compact) 0 var(--space-xs); font: 400 17px/22px var(--font-sans); letter-spacing: -0.026em; color: var(--text-primary); }
+  .noticed .src { font: 400 12px/16px var(--font-sans); color: var(--text-secondary); }
+  .acts { display: flex; gap: var(--space-small); margin-top: var(--space-medium); }
+  .rem { display: inline-flex; align-items: center; height: var(--control-height-small); padding: 0 var(--space-compact); border-radius: var(--radius-full); background: var(--background-elevated); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-subtle); font: 600 15px/20px var(--font-sans); }
+  .x { width: var(--control-height-small); height: var(--control-height-small); border-radius: 50%; background: var(--background-elevated); box-shadow: inset 0 0 0 var(--stroke-width-thin) var(--stroke-subtle); display: grid; place-items: center; color: var(--text-secondary); font: 400 14px/1 var(--font-sans); }
+
+  .stage .pc, .stage .noticed { width: 100%; box-sizing: border-box; }
+  .pc.paused { background: var(--background-surface); border-color: var(--stroke-subtle); border-width: var(--stroke-width-thin); }
+  .on { background: var(--component-suggestion-pill-fill); } .on i { background: var(--feedback-success); }
+  .on.off { background: var(--background-fill); color: var(--text-secondary); } .on.off i { background: var(--text-secondary); }
+  .plan h3 { font: 700 22px/28px var(--font-sans); }
+  .pc.free { background: var(--background-surface); border: var(--stroke-width-thin) solid var(--stroke-subtle); } .free h3 { font: 700 22px/28px var(--font-sans); }
+  .fdisc { background: var(--background-elevated) !important; box-shadow: inset 0 0 0 1px var(--stroke-subtle); }
+  .see { margin-top: var(--space-large); font: 600 13px/18px var(--font-sans); color: var(--text-action); }
+  .nh { color: var(--text-primary); }
+  .nh .kind, .rem, .x { background: var(--background-surface); }
+  .nh .kind, .x { width: 36px; height: 36px; } .rem { height: 36px; }
+</style>
+</head>
+<body>
+<div class="themes">
+<section class="pane" data-theme="light"><p class="tag">Light</p>
+<h4 class="sec">Equal on calls</h4>
+<div class="grid two">
+<figure class="cell"><div class="stage "><div class="pc calls"><div class="tp"><span class="disc"></span><span class="on"><i></i>On</span></div><h3>Equal on calls</h3><p>On · answers unknown calls</p><div class="see">Manage ›</div></div></div><figcaption>on<span>green edge and corner glow</span></figcaption></figure>
+<figure class="cell"><div class="stage "><div class="pc calls paused"><div class="tp"><span class="disc"></span><span class="on off"><i></i>Paused</span></div><h3>Equal on calls</h3><p>Paused · calls ring as usual</p><div class="see">Manage ›</div></div></div><figcaption>paused<span>plain edge, no glow</span></figcaption></figure>
+</div>
+<h4 class="sec">Your plan</h4>
+<div class="grid two">
+<figure class="cell"><div class="stage "><div class="pc plan"><div class="tp"><span class="disc"></span><span class="pro">PRO</span></div><p style="margin-top:var(--space-compact)">Your plan</p><h3 style="margin-top:0">Equal Pro</h3><p style="margin:2px 0 0">Renews 12 Dec</p><div class="see" style="color:var(--component-plan-card-gold-text)">Change plan ›</div></div></div><figcaption>Pro<span>champagne ground, gold foil edge</span></figcaption></figure>
+<figure class="cell"><div class="stage "><div class="pc free"><div class="tp"><span class="disc fdisc"></span></div><p style="margin-top:var(--space-compact)">Your plan</p><h3 style="margin-top:0">Free plan</h3><div class="see">See plans ›</div></div></div><figcaption>Free plan, not subscribed<span>background-surface, stroke-subtle, See plans in text-action</span></figcaption></figure>
+</div>
+<h4 class="sec">Equal noticed</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage "><div class="noticed" style="margin:0"><div class="nh"><span class="disc"></span>Equal noticed<span class="kind"></span></div><p class="bd">Your usual orders: Meghana's biryani (4 times), Filter coffee (every morning).</p><span class="src">From your orders</span><div class="acts"><span class="rem">✓ Remember</span><span class="x">✕</span></div></div></div><figcaption>a memory to confirm<span>320 wide in a sideways carousel</span></figcaption></figure>
+</div>
+<h4 class="sec">Anatomy: Equal noticed</h4>
+<div class="anat"><div class="stage "><div class="pinwrap block"><div class="noticed part " data-n="1" style="margin:0"><div class="nh"><span class="disc part " data-n="2"></span>Equal noticed<span class="kind part pr" data-n="3"></span></div><p class="bd part " data-n="4">Your usual orders: Meghana's biryani (4 times), Filter coffee (every morning).</p><span class="src part pb" data-n="5">From your orders</span><div class="acts"><span class="rem part pb" data-n="6">✓ Remember</span><span class="x part pr pb" data-n="7">✕</span></div></div></div></div><ol class="legend"><li><span class="n">1</span><span>Card</span><span class="toks"><code><i class="swt" style="background:var(--background-surface)"></i>background-surface</code><code><i class="swt" style="background:var(--stroke-subtle)"></i>stroke-subtle</code><code><span>radius-role-card <em>16, no shadow</em></span></code><code><span>three soft blooms behind the words</span></code></span></li><li><span class="n">2</span><span>Header</span><span class="toks"><code><i class="swt" style="background:var(--text-primary)"></i>text-primary</code><code><span>Equal's mark at 24, rowTitle</span></code></span></li><li><span class="n">3</span><span>Kind</span><span class="toks"><code><i class="swt" style="background:var(--background-surface)"></i>background-surface</code><code><i class="swt" style="background:var(--stroke-subtle)"></i>stroke-subtle</code><code><span>36 chip with the kind's icon</span></code></span></li><li><span class="n">4</span><span>Words</span><span class="toks"><code><i class="swt" style="background:var(--text-primary)"></i>text-primary</code><code><span>body <em>17/22, one paragraph</em></span></code></span></li><li><span class="n">5</span><span>Source</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>caption <em>12/16</em></span></code></span></li><li><span class="n">6</span><span>Remember</span><span class="toks"><code><i class="swt" style="background:var(--background-surface)"></i>background-surface</code><code><i class="swt" style="background:var(--stroke-subtle)"></i>stroke-subtle</code><code><span>36 tall</span></code></span></li><li><span class="n">7</span><span>Dismiss</span><span class="toks"><code><i class="swt" style="background:var(--background-surface)"></i>background-surface</code><code><i class="swt" style="background:var(--stroke-subtle)"></i>stroke-subtle</code><code><span>36 round</span></code></span></li></ol></div>
+</section>
+<section class="pane" data-theme="dark"><p class="tag">Dark</p>
+<h4 class="sec">Equal on calls</h4>
+<div class="grid two">
+<figure class="cell"><div class="stage "><div class="pc calls"><div class="tp"><span class="disc"></span><span class="on"><i></i>On</span></div><h3>Equal on calls</h3><p>On · answers unknown calls</p><div class="see">Manage ›</div></div></div><figcaption>on<span>green edge and corner glow</span></figcaption></figure>
+<figure class="cell"><div class="stage "><div class="pc calls paused"><div class="tp"><span class="disc"></span><span class="on off"><i></i>Paused</span></div><h3>Equal on calls</h3><p>Paused · calls ring as usual</p><div class="see">Manage ›</div></div></div><figcaption>paused<span>plain edge, no glow</span></figcaption></figure>
+</div>
+<h4 class="sec">Your plan</h4>
+<div class="grid two">
+<figure class="cell"><div class="stage "><div class="pc plan"><div class="tp"><span class="disc"></span><span class="pro">PRO</span></div><p style="margin-top:var(--space-compact)">Your plan</p><h3 style="margin-top:0">Equal Pro</h3><p style="margin:2px 0 0">Renews 12 Dec</p><div class="see" style="color:var(--component-plan-card-gold-text)">Change plan ›</div></div></div><figcaption>Pro<span>champagne ground, gold foil edge</span></figcaption></figure>
+<figure class="cell"><div class="stage "><div class="pc free"><div class="tp"><span class="disc fdisc"></span></div><p style="margin-top:var(--space-compact)">Your plan</p><h3 style="margin-top:0">Free plan</h3><div class="see">See plans ›</div></div></div><figcaption>Free plan, not subscribed<span>background-surface, stroke-subtle, See plans in text-action</span></figcaption></figure>
+</div>
+<h4 class="sec">Equal noticed</h4>
+<div class="grid one">
+<figure class="cell"><div class="stage "><div class="noticed" style="margin:0"><div class="nh"><span class="disc"></span>Equal noticed<span class="kind"></span></div><p class="bd">Your usual orders: Meghana's biryani (4 times), Filter coffee (every morning).</p><span class="src">From your orders</span><div class="acts"><span class="rem">✓ Remember</span><span class="x">✕</span></div></div></div><figcaption>a memory to confirm<span>320 wide in a sideways carousel</span></figcaption></figure>
+</div>
+<h4 class="sec">Anatomy: Equal noticed</h4>
+<div class="anat"><div class="stage "><div class="pinwrap block"><div class="noticed part " data-n="1" style="margin:0"><div class="nh"><span class="disc part " data-n="2"></span>Equal noticed<span class="kind part pr" data-n="3"></span></div><p class="bd part " data-n="4">Your usual orders: Meghana's biryani (4 times), Filter coffee (every morning).</p><span class="src part pb" data-n="5">From your orders</span><div class="acts"><span class="rem part pb" data-n="6">✓ Remember</span><span class="x part pr pb" data-n="7">✕</span></div></div></div></div><ol class="legend"><li><span class="n">1</span><span>Card</span><span class="toks"><code><i class="swt" style="background:var(--background-surface)"></i>background-surface</code><code><i class="swt" style="background:var(--stroke-subtle)"></i>stroke-subtle</code><code><span>radius-role-card <em>16, no shadow</em></span></code><code><span>three soft blooms behind the words</span></code></span></li><li><span class="n">2</span><span>Header</span><span class="toks"><code><i class="swt" style="background:var(--text-primary)"></i>text-primary</code><code><span>Equal's mark at 24, rowTitle</span></code></span></li><li><span class="n">3</span><span>Kind</span><span class="toks"><code><i class="swt" style="background:var(--background-surface)"></i>background-surface</code><code><i class="swt" style="background:var(--stroke-subtle)"></i>stroke-subtle</code><code><span>36 chip with the kind's icon</span></code></span></li><li><span class="n">4</span><span>Words</span><span class="toks"><code><i class="swt" style="background:var(--text-primary)"></i>text-primary</code><code><span>body <em>17/22, one paragraph</em></span></code></span></li><li><span class="n">5</span><span>Source</span><span class="toks"><code><i class="swt" style="background:var(--text-secondary)"></i>text-secondary</code><code><span>caption <em>12/16</em></span></code></span></li><li><span class="n">6</span><span>Remember</span><span class="toks"><code><i class="swt" style="background:var(--background-surface)"></i>background-surface</code><code><i class="swt" style="background:var(--stroke-subtle)"></i>stroke-subtle</code><code><span>36 tall</span></code></span></li><li><span class="n">7</span><span>Dismiss</span><span class="toks"><code><i class="swt" style="background:var(--background-surface)"></i>background-surface</code><code><i class="swt" style="background:var(--stroke-subtle)"></i>stroke-subtle</code><code><span>36 round</span></code></span></li></ol></div>
+</section>
+</div>
+</body>
+</html>
