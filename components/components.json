@@ -2,7 +2,7 @@
  "schema": 2,
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-11T12:13:19.759Z"
+  "exportedAt": "2026-12-11T13:31:36.718Z"
  },
  "pages": [
   {
@@ -13983,10 +13983,7 @@
      "usesComponents": [
       "143:226"
      ],
-     "usesRemovedComponents": [
-      "143:214",
-      "143:218"
-     ]
+     "usesRemovedComponents": []
     },
     {
      "id": "153:221",
@@ -14101,7 +14098,7 @@
      "description": "Sheet action · Equal AI (core) · InfoSheetActionButton. Full-width capsule actions inside InfoSheet and its relatives (Callout 16, padding 14, optional 18 leading glyph). Primary — button/primary, Bold label in text/on-action (PrimaryButtonStyle: 80% opacity and 0.95 scale on press). Secondary — pureColor with an 8% edge, SemiBold. Text — underlined Callout SemiBold, no capsule. Outlined (primary) — action 12% fill + action edge (MutedContacts “Unmute”). Outlined (error) — #FF0000 12% + #FF0000 edge (“Revoke consent & log out”). Destructive — #C50000 in both themes with a white Bold label (“Delete” + trash.fill). These are the only outline buttons in Equal AI; there is no generic Outline button. Android follows iOS.",
      "size": {
       "width": 425,
-      "height": 488
+      "height": 416
      },
      "properties": {
       "Label": {
@@ -14126,7 +14123,9 @@
         "Primary",
         "Secondary",
         "Text",
-        "Destructive"
+        "Destructive",
+        "Outlined (primary)",
+        "Outlined (error)"
        ]
       }
      },
@@ -14154,14 +14153,30 @@
        "name": "Kind=Destructive",
        "width": 345,
        "height": 49
+      },
+      {
+       "id": "143:214",
+       "name": "Kind=Outlined (primary)",
+       "width": 345,
+       "height": 51
+      },
+      {
+       "id": "143:218",
+       "name": "Kind=Outlined (error)",
+       "width": 345,
+       "height": 51
       }
      ],
      "tokens": [
       "Color/button/primary",
+      "Color/component/sheet-action/danger",
+      "Color/component/sheet-action/danger-tint",
       "Color/component/sheet-action/destructive",
       "Color/component/sheet-action/on-destructive",
+      "Color/component/sheet-action/outlined-tint",
       "Color/component/sheet-action/secondary",
       "Color/stroke/medium",
+      "Color/text/action",
       "Color/text/on-action",
       "Color/text/primary",
       "Typography/family/base",

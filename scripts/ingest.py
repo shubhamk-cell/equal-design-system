@@ -468,12 +468,18 @@ def build_reports(tokens_doc, comp_doc):
         L.append('| %s | %d | %d | %d | %d |' % (c['collection'], c['tokens'], c['iosNamed'], c['androidNamed'], c['differsByPlatform']))
     L += ['', 'The full lists of unnamed tokens are in `dist/platform-coverage.json`.', '', '## Open questions in the Figma file', '']
     n = 0
+    bykey = {t['key']: t for t in toks}
+    same_value = []   # one constant in code serving several Figma variables that never differ: nothing to tell apart
     for plat, label in PLATFORMS:
         for name, keys in shared(plat).items():
             if role(keys):
                 continue
+            if all(bykey[k]['resolved'] == bykey[keys[0]]['resolved'] for k in keys):
+                same_value.append('- %s name `%s` is carried by %s. They have the same value in every product, theme and platform, so one constant in code serves them all.'
+                                  % (label, name, ' and '.join('`%s`' % k for k in keys)))
+                continue
             n += 1
-            L.append('%d. **Two variables carry the same %s name `%s`:** %s. Code cannot tell them apart by name.' % (n, label, name, ' and '.join('`%s`' % k for k in keys)))
+            L.append('%d. **Variables with different values carry the same %s name `%s`:** %s. Code cannot tell them apart by name.' % (n, label, name, ' and '.join('`%s`' % k for k in keys)))
     for col, items in sorted(untagged.items()):
         n += 1
         L.append('%d. **%d variables in %s have no origin tag** (`[Core]`, `[Messages extension]` …) in their description, so `origin` is `null` for them.' % (n, len(items), col))
@@ -485,12 +491,14 @@ def build_reports(tokens_doc, comp_doc):
                          % (n, s['title'], p['name'], ', '.join('`%s`' % i for i in s['usesRemovedComponents'])))
     dup = {k: v for k, v in sorted(names.items()) if len(v) > 1}
     if dup:
-        n += 1
-        L.append('%d. **Some names exist in two collections:** %s. This repository always writes the collection in front (`Spacing/scale/xs`), so its keys are unique; a bare name is not.'
-                 % (n, '; '.join('`%s` in %s' % (k, ' and '.join(v)) for k, v in dup.items())))
+        same_value.append('- Some names exist in two collections: %s. This repository always writes the collection in front (`Spacing/scale/xs`), so its keys are unique; a bare name is not.'
+                          % '; '.join('`%s` in %s' % (k, ' and '.join(v)) for k, v in dup.items()))
+    if n == 0:
+        L.append('None in this export.')
     role_shared = sum(1 for plat, _ in PLATFORMS for keys in shared(plat).values() if role(keys))
     L += ['', '## By design, not a question', '',
-          '- %d platform names are shared by the size, line height and weight variables of one text role or scale step. A text role is one name in code.' % role_shared, '']
+          '- %d platform names are shared by the size, line height and weight variables of one text role or scale step. A text role is one name in code.' % role_shared]
+    L += same_value + ['']
     return {'dist/platform-coverage.json': coverage, 'AUDIT.md': '\n'.join(L)}
 
 

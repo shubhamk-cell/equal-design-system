@@ -2,8 +2,8 @@
  "schema": 2,
  "files": {
   "AUDIT.md": {
-   "bytes": 2997,
-   "sha256": "ad66c102eb2606cf80a407741f826116929c81a45ac1c78970021ff43cd0aea0"
+   "bytes": 2476,
+   "sha256": "7c592383908dbff55455b35633159f899f5178c026980c020fb5dd2f6cf237ff"
   },
   "assets/figma/avatars/30-142.png": {
    "bytes": 28207,
@@ -2250,44 +2250,44 @@
    "sha256": "e029c9cf192235a6f378178e858821e0fd1075567ecb51d62ae36ba641ba7c9a"
   },
   "components/components.json": {
-   "bytes": 563193,
-   "sha256": "ba768523ad66d6b93cf1a4c414f5ae068ab9f44e482452528f3367affba419e4"
+   "bytes": 563632,
+   "sha256": "c108cbec8057e1050bacc270ffb412f5d388cd1dba784ce2f5d4fa69720e9554"
   },
   "dist/android/tokens.core.dark.json": {
    "bytes": 66278,
-   "sha256": "8e2356212a64d88192806f45a2e012bd924e561b1cf55eb28af2f7f0153f3515"
+   "sha256": "4b33fbd0a3303b89463e522b7efb22b082edd0853d1cbca29b2e2027d82d6b6b"
   },
   "dist/android/tokens.core.light.json": {
    "bytes": 66267,
-   "sha256": "31f24659525ac0efef0bc64b1943c6e021a57e7ec2a95f120a6df3ad80c8c3d8"
+   "sha256": "542123e75aaa48bf9c6bc7ede53e12de2f88d044217cdfe9334580d16af4364e"
   },
   "dist/android/tokens.messages.dark.json": {
    "bytes": 66294,
-   "sha256": "d5c0a980cb8d31125878f83bf557ceb827eeef59b3a90256a64e7079f7bdf886"
+   "sha256": "c942389c9aa7b0adefa6c5acd868a58c650c109ac1c20e9ad5dda41862bc3f29"
   },
   "dist/android/tokens.messages.light.json": {
    "bytes": 66283,
-   "sha256": "bce244036fd70ead1b36eabbf639f7579455aa9dfbb184951a2cf7b2372e25b8"
+   "sha256": "55da8e6885fa5669a8ef7c96267c5865e82c9ba78099de84e0f87fe43949e36e"
   },
   "dist/ios/tokens.core.dark.json": {
    "bytes": 69631,
-   "sha256": "bc21b83fddfc4b6e75c0bfc7e9b82f2517d534675a1b4ed8117c8c62f8172c03"
+   "sha256": "34b833f93afa8964968524830427fef448e41ce31a2e31b6cfc3a1a861859926"
   },
   "dist/ios/tokens.core.light.json": {
    "bytes": 69620,
-   "sha256": "71e62d794c1434b007ab9bf6f00bc225c05e9397f83772b368286313e5f59d25"
+   "sha256": "22a6c848d3ba3c00ae5b327d46fff7e0156159a5f8d96a70df17500633fcbef6"
   },
   "dist/ios/tokens.messages.dark.json": {
    "bytes": 69647,
-   "sha256": "5f070ddea8437858a2ca5039f5fc4d82880573472b3e1348e9de21ae1af5c71c"
+   "sha256": "65a983441780544e3d7b4e6568116bf14075e9901f2c3592fd7fe714f16a70e8"
   },
   "dist/ios/tokens.messages.light.json": {
    "bytes": 69636,
-   "sha256": "d9913ff1f11251ec29e1d5fcee2487dd4a93bdad757cfba66d25a2e3cc508a87"
+   "sha256": "8d76f6ba29a16dd50f19cd71372161a796e1aef534dc22f212fc681cad857738"
   },
   "dist/platform-coverage.json": {
    "bytes": 14150,
-   "sha256": "214f9338470914280e75979cc299b395a712c4012e10c6eded8e985b9d470655"
+   "sha256": "a5d6cd8b35e86b5e0333df1828b1d120ebad145591d83441d821e3177afb9875"
   },
   "dist/platform-names.json": {
    "bytes": 52971,
@@ -2295,7 +2295,7 @@
   },
   "dist/tokens.css": {
    "bytes": 69698,
-   "sha256": "43f2df67ae4557203b2692be1387f6013265cd4ae4461be7b2ebd8d728cf9c2a"
+   "sha256": "02e64f20f68e1c831a373859d2a144e2932a3d10edaf9a147058c9d20b506db6"
   },
   "figma/snapshot/assets.json": {
    "bytes": 121,
@@ -2307,19 +2307,19 @@
   },
   "figma/snapshot/resolved-by-figma.json": {
    "bytes": 98009,
-   "sha256": "b6d6ae8f927e06b91be44b73a6b867c788d717bb06dc205c8e8f8683c3a32771"
+   "sha256": "784df43ad223923e6efd6c71741acf228bab12a4dbbd49823d53b58dc13250ab"
   },
   "figma/snapshot/structure.raw.json": {
-   "bytes": 309904,
-   "sha256": "1033e8e7f32a575ab734edaca7b2d90a18e09d838990ae81f639f0cea6063aa8"
+   "bytes": 310047,
+   "sha256": "d5a44c93c27818d3589961dd2a678ad1d7d9f6fd177cf1db57eb5cdbc807c000"
   },
   "figma/snapshot/variables.raw.json": {
-   "bytes": 172942,
-   "sha256": "3096b865a81031e96715d359a32f0d7082335aab7e78a0d3a2a77e54748ba066"
+   "bytes": 175393,
+   "sha256": "92a3fa757988344154cab9c3871d7d09e42aed9cc9fa58e5287d11baf99eeb13"
   },
   "tokens/tokens.json": {
-   "bytes": 1006980,
-   "sha256": "4a7ea7f626bb4db62cae648588e2d16a07946d4358f5eb3863547fc62b172805"
+   "bytes": 1013886,
+   "sha256": "6469731d651d6155ff8a01a521134be24b9a3c37f61e6aaac288da669511d9f3"
   }
  }
 }
