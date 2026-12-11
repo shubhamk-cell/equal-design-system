@@ -3,666 +3,592 @@
   "id": "85:7",
   "name": "3D/AddressesEmptyIllustration",
   "variant": "Theme=Dark",
-  "w": 300,
-  "h": 306,
-  "file": "assets/illustrations/3d-addressesemptyillustration-dark.svg",
-  "bytes": 497322
+  "width": 300,
+  "height": 306,
+  "file": "assets/illustrations/3d-addressesemptyillustration-dark.svg"
  },
  {
   "id": "85:8",
   "name": "3D/AddressesEmptyIllustration",
   "variant": "Theme=Light",
-  "w": 300,
-  "h": 306,
-  "file": "assets/illustrations/3d-addressesemptyillustration-light.svg",
-  "bytes": 496626
+  "width": 300,
+  "height": 306,
+  "file": "assets/illustrations/3d-addressesemptyillustration-light.svg"
  },
  {
   "id": "85:9",
   "name": "3D/AiConsentRobot",
-  "variant": "",
-  "w": 41,
-  "h": 40,
-  "file": "assets/illustrations/3d-aiconsentrobot.svg",
-  "bytes": 21524
+  "variant": null,
+  "width": 41,
+  "height": 40,
+  "file": "assets/illustrations/3d-aiconsentrobot.svg"
  },
  {
   "id": "85:10",
   "name": "3D/AiConsentShield",
-  "variant": "",
-  "w": 53,
-  "h": 53,
-  "file": "assets/illustrations/3d-aiconsentshield.svg",
-  "bytes": 39854
+  "variant": null,
+  "width": 53,
+  "height": 53,
+  "file": "assets/illustrations/3d-aiconsentshield.svg"
  },
  {
   "id": "85:11",
   "name": "3D/AiConsentWarning",
-  "variant": "",
-  "w": 40,
-  "h": 40,
-  "file": "assets/illustrations/3d-aiconsentwarning.svg",
-  "bytes": 17761
+  "variant": null,
+  "width": 40,
+  "height": 40,
+  "file": "assets/illustrations/3d-aiconsentwarning.svg"
  },
  {
   "id": "103:15",
   "name": "3D/AssistantOFFLarge",
-  "variant": "",
-  "w": 120,
-  "h": 120,
-  "file": "assets/illustrations/3d-assistantofflarge.svg",
-  "bytes": 99383
+  "variant": null,
+  "width": 120,
+  "height": 120,
+  "file": "assets/illustrations/3d-assistantofflarge.svg"
  },
  {
   "id": "85:12",
   "name": "3D/BackgroundErrorPattern",
-  "variant": "",
-  "w": 393,
-  "h": 552,
-  "file": "assets/illustrations/3d-backgrounderrorpattern.svg",
-  "bytes": 558654
+  "variant": null,
+  "width": 393,
+  "height": 552,
+  "file": "assets/illustrations/3d-backgrounderrorpattern.svg"
  },
  {
   "id": "103:16",
   "name": "3D/CallPreferenceHeader",
-  "variant": "",
-  "w": 282,
-  "h": 259,
-  "file": "assets/illustrations/3d-callpreferenceheader.svg",
-  "bytes": 498252
+  "variant": null,
+  "width": 282,
+  "height": 259,
+  "file": "assets/illustrations/3d-callpreferenceheader.svg"
  },
  {
   "id": "85:13",
   "name": "3D/ChatsEmptyMascot",
-  "variant": "",
-  "w": 194,
-  "h": 194,
-  "file": "assets/illustrations/3d-chatsemptymascot.svg",
-  "bytes": 243831
+  "variant": null,
+  "width": 194,
+  "height": 194,
+  "file": "assets/illustrations/3d-chatsemptymascot.svg"
  },
  {
   "id": "103:17",
   "name": "3D/ContactsBook",
-  "variant": "",
-  "w": 106,
-  "h": 106,
-  "file": "assets/illustrations/3d-contactsbook.svg",
-  "bytes": 175927
+  "variant": null,
+  "width": 106,
+  "height": 106,
+  "file": "assets/illustrations/3d-contactsbook.svg"
  },
  {
   "id": "85:14",
   "name": "3D/EqualRoboBigEyes",
-  "variant": "",
-  "w": 216,
-  "h": 216,
-  "file": "assets/illustrations/3d-equalrobobigeyes.svg",
-  "bytes": 276355
+  "variant": null,
+  "width": 216,
+  "height": 216,
+  "file": "assets/illustrations/3d-equalrobobigeyes.svg"
  },
  {
   "id": "85:15",
   "name": "3D/EqualRoboCalling",
-  "variant": "",
-  "w": 261,
-  "h": 261,
-  "file": "assets/illustrations/3d-equalrobocalling.svg",
-  "bytes": 265335
+  "variant": null,
+  "width": 261,
+  "height": 261,
+  "file": "assets/illustrations/3d-equalrobocalling.svg"
  },
  {
   "id": "85:16",
   "name": "3D/EqualRoboNormal",
-  "variant": "",
-  "w": 223,
-  "h": 218,
-  "file": "assets/illustrations/3d-equalrobonormal.svg",
-  "bytes": 242302
+  "variant": null,
+  "width": 223,
+  "height": 218,
+  "file": "assets/illustrations/3d-equalrobonormal.svg"
  },
  {
   "id": "85:17",
   "name": "3D/EqualRoboUnhappy",
-  "variant": "",
-  "w": 221,
-  "h": 216,
-  "file": "assets/illustrations/3d-equalrobounhappy.svg",
-  "bytes": 238010
+  "variant": null,
+  "width": 221,
+  "height": 216,
+  "file": "assets/illustrations/3d-equalrobounhappy.svg"
  },
  {
   "id": "85:18",
   "name": "3D/ErrorStateGeneric",
   "variant": "Theme=Dark",
-  "w": 194,
-  "h": 192,
-  "file": "assets/illustrations/3d-errorstategeneric-dark.svg",
-  "bytes": 238853
+  "width": 194,
+  "height": 192,
+  "file": "assets/illustrations/3d-errorstategeneric-dark.svg"
  },
  {
   "id": "85:19",
   "name": "3D/ErrorStateGeneric",
   "variant": "Theme=Light",
-  "w": 194,
-  "h": 192,
-  "file": "assets/illustrations/3d-errorstategeneric-light.svg",
-  "bytes": 243613
+  "width": 194,
+  "height": 192,
+  "file": "assets/illustrations/3d-errorstategeneric-light.svg"
  },
  {
   "id": "85:20",
   "name": "3D/ErrorStateNoInternet",
   "variant": "Theme=Dark",
-  "w": 194,
-  "h": 192,
-  "file": "assets/illustrations/3d-errorstatenointernet-dark.svg",
-  "bytes": 260097
+  "width": 194,
+  "height": 192,
+  "file": "assets/illustrations/3d-errorstatenointernet-dark.svg"
  },
  {
   "id": "85:21",
   "name": "3D/ErrorStateNoInternet",
   "variant": "Theme=Light",
-  "w": 194,
-  "h": 192,
-  "file": "assets/illustrations/3d-errorstatenointernet-light.svg",
-  "bytes": 264413
+  "width": 194,
+  "height": 192,
+  "file": "assets/illustrations/3d-errorstatenointernet-light.svg"
  },
  {
   "id": "85:22",
   "name": "3D/Gear3D",
-  "variant": "",
-  "w": 108,
-  "h": 106,
-  "file": "assets/illustrations/3d-gear3d.svg",
-  "bytes": 112950
+  "variant": null,
+  "width": 108,
+  "height": 106,
+  "file": "assets/illustrations/3d-gear3d.svg"
  },
  {
   "id": "85:23",
   "name": "3D/Icon3DCallQuestion",
-  "variant": "",
-  "w": 60,
-  "h": 60,
-  "file": "assets/illustrations/3d-icon3dcallquestion.svg",
-  "bytes": 25657
+  "variant": null,
+  "width": 60,
+  "height": 60,
+  "file": "assets/illustrations/3d-icon3dcallquestion.svg"
  },
  {
   "id": "85:24",
   "name": "3D/Icon3DDeliveryScooter",
-  "variant": "",
-  "w": 60,
-  "h": 60,
-  "file": "assets/illustrations/3d-icon3ddeliveryscooter.svg",
-  "bytes": 38333
+  "variant": null,
+  "width": 60,
+  "height": 60,
+  "file": "assets/illustrations/3d-icon3ddeliveryscooter.svg"
  },
  {
   "id": "85:25",
   "name": "3D/Icon3DHeart",
-  "variant": "",
-  "w": 60,
-  "h": 60,
-  "file": "assets/illustrations/3d-icon3dheart.svg",
-  "bytes": 24785
+  "variant": null,
+  "width": 60,
+  "height": 60,
+  "file": "assets/illustrations/3d-icon3dheart.svg"
  },
  {
   "id": "85:26",
   "name": "3D/Icon3DQuestionMark",
-  "variant": "",
-  "w": 120,
-  "h": 120,
-  "file": "assets/illustrations/3d-icon3dquestionmark.svg",
-  "bytes": 79275
+  "variant": null,
+  "width": 120,
+  "height": 120,
+  "file": "assets/illustrations/3d-icon3dquestionmark.svg"
  },
  {
   "id": "85:27",
   "name": "3D/IconAccDeletePHError",
-  "variant": "",
-  "w": 180,
-  "h": 180,
-  "file": "assets/illustrations/3d-iconaccdeletepherror.svg",
-  "bytes": 196115
+  "variant": null,
+  "width": 180,
+  "height": 180,
+  "file": "assets/illustrations/3d-iconaccdeletepherror.svg"
  },
  {
   "id": "85:28",
   "name": "3D/IconAccDeletePHSuccess",
-  "variant": "",
-  "w": 180,
-  "h": 180,
-  "file": "assets/illustrations/3d-iconaccdeletephsuccess.svg",
-  "bytes": 190291
+  "variant": null,
+  "width": 180,
+  "height": 180,
+  "file": "assets/illustrations/3d-iconaccdeletephsuccess.svg"
  },
  {
   "id": "85:29",
   "name": "3D/IconAccDeleteSad",
-  "variant": "",
-  "w": 108,
-  "h": 114,
-  "file": "assets/illustrations/3d-iconaccdeletesad.svg",
-  "bytes": 185017
+  "variant": null,
+  "width": 108,
+  "height": 114,
+  "file": "assets/illustrations/3d-iconaccdeletesad.svg"
  },
  {
   "id": "85:30",
   "name": "3D/IconAccDeleteTrash",
-  "variant": "",
-  "w": 120,
-  "h": 120,
-  "file": "assets/illustrations/3d-iconaccdeletetrash.svg",
-  "bytes": 87831
+  "variant": null,
+  "width": 120,
+  "height": 120,
+  "file": "assets/illustrations/3d-iconaccdeletetrash.svg"
  },
  {
   "id": "85:31",
   "name": "3D/IconCallScreeningEveryone",
-  "variant": "",
-  "w": 120,
-  "h": 120,
-  "file": "assets/illustrations/3d-iconcallscreeningeveryone.svg",
-  "bytes": 195639
+  "variant": null,
+  "width": 120,
+  "height": 120,
+  "file": "assets/illustrations/3d-iconcallscreeningeveryone.svg"
  },
  {
   "id": "85:32",
   "name": "3D/IconCallScreeningFavContacts",
-  "variant": "",
-  "w": 44,
-  "h": 44,
-  "file": "assets/illustrations/3d-iconcallscreeningfavcontacts.svg",
-  "bytes": 13961
+  "variant": null,
+  "width": 44,
+  "height": 44,
+  "file": "assets/illustrations/3d-iconcallscreeningfavcontacts.svg"
  },
  {
   "id": "85:33",
   "name": "3D/IconCallScreeningHero",
-  "variant": "",
-  "w": 254,
-  "h": 189,
-  "file": "assets/illustrations/3d-iconcallscreeninghero.svg",
-  "bytes": 274058
+  "variant": null,
+  "width": 254,
+  "height": 189,
+  "file": "assets/illustrations/3d-iconcallscreeninghero.svg"
  },
  {
   "id": "85:34",
   "name": "3D/IconCallScreeningPermission",
-  "variant": "",
-  "w": 120,
-  "h": 120,
-  "file": "assets/illustrations/3d-iconcallscreeningpermission.svg",
-  "bytes": 82431
+  "variant": null,
+  "width": 120,
+  "height": 120,
+  "file": "assets/illustrations/3d-iconcallscreeningpermission.svg"
  },
  {
   "id": "85:35",
   "name": "3D/IconCallScreeningUnknown",
-  "variant": "",
-  "w": 120,
-  "h": 120,
-  "file": "assets/illustrations/3d-iconcallscreeningunknown.svg",
-  "bytes": 95075
+  "variant": null,
+  "width": 120,
+  "height": 120,
+  "file": "assets/illustrations/3d-iconcallscreeningunknown.svg"
  },
  {
   "id": "85:36",
   "name": "3D/IconErrorExclamation",
-  "variant": "",
-  "w": 175,
-  "h": 185,
-  "file": "assets/illustrations/3d-iconerrorexclamation.svg",
-  "bytes": 286113
+  "variant": null,
+  "width": 175,
+  "height": 185,
+  "file": "assets/illustrations/3d-iconerrorexclamation.svg"
  },
  {
   "id": "85:37",
   "name": "3D/IconSettingMenuCallScreening",
-  "variant": "",
-  "w": 36,
-  "h": 36,
-  "file": "assets/illustrations/3d-iconsettingmenucallscreening.svg",
-  "bytes": 22533
+  "variant": null,
+  "width": 36,
+  "height": 36,
+  "file": "assets/illustrations/3d-iconsettingmenucallscreening.svg"
  },
  {
   "id": "85:38",
   "name": "3D/IconSuccess",
   "variant": "Theme=Dark",
-  "w": 112,
-  "h": 107,
-  "file": "assets/illustrations/3d-iconsuccess-dark.svg",
-  "bytes": 17365
+  "width": 112,
+  "height": 107,
+  "file": "assets/illustrations/3d-iconsuccess-dark.svg"
  },
  {
   "id": "85:39",
   "name": "3D/IconSuccess",
   "variant": "Theme=Light",
-  "w": 112,
-  "h": 107,
-  "file": "assets/illustrations/3d-iconsuccess-light.svg",
-  "bytes": 17161
+  "width": 112,
+  "height": 107,
+  "file": "assets/illustrations/3d-iconsuccess-light.svg"
  },
  {
   "id": "85:40",
   "name": "3D/IconSuccessThumb",
-  "variant": "",
-  "w": 184,
-  "h": 184,
-  "file": "assets/illustrations/3d-iconsuccessthumb.svg",
-  "bytes": 227475
+  "variant": null,
+  "width": 184,
+  "height": 184,
+  "file": "assets/illustrations/3d-iconsuccessthumb.svg"
  },
  {
   "id": "85:41",
   "name": "3D/IllustrationAboutYouColdStart",
-  "variant": "",
-  "w": 228,
-  "h": 228,
-  "file": "assets/illustrations/3d-illustrationaboutyoucoldstart.svg",
-  "bytes": 294263
+  "variant": null,
+  "width": 228,
+  "height": 228,
+  "file": "assets/illustrations/3d-illustrationaboutyoucoldstart.svg"
  },
  {
   "id": "85:42",
   "name": "3D/IllustrationDeleteLearning",
-  "variant": "",
-  "w": 120,
-  "h": 120,
-  "file": "assets/illustrations/3d-illustrationdeletelearning.svg",
-  "bytes": 74135
+  "variant": null,
+  "width": 120,
+  "height": 120,
+  "file": "assets/illustrations/3d-illustrationdeletelearning.svg"
  },
  {
   "id": "85:43",
   "name": "3D/IllustrationInstructionsMascot",
-  "variant": "",
-  "w": 126,
-  "h": 126,
-  "file": "assets/illustrations/3d-illustrationinstructionsmascot.svg",
-  "bytes": 143102
+  "variant": null,
+  "width": 126,
+  "height": 126,
+  "file": "assets/illustrations/3d-illustrationinstructionsmascot.svg"
  },
  {
   "id": "85:44",
   "name": "3D/IllustrationRecommendationsComing",
-  "variant": "",
-  "w": 141,
-  "h": 141,
-  "file": "assets/illustrations/3d-illustrationrecommendationscoming.svg",
-  "bytes": 133367
+  "variant": null,
+  "width": 141,
+  "height": 141,
+  "file": "assets/illustrations/3d-illustrationrecommendationscoming.svg"
  },
  {
   "id": "85:45",
   "name": "3D/IllustrationStopLearning",
-  "variant": "",
-  "w": 120,
-  "h": 120,
-  "file": "assets/illustrations/3d-illustrationstoplearning.svg",
-  "bytes": 93371
+  "variant": null,
+  "width": 120,
+  "height": 120,
+  "file": "assets/illustrations/3d-illustrationstoplearning.svg"
  },
  {
   "id": "85:46",
   "name": "3D/InstructionsEmptyIllustration",
-  "variant": "",
-  "w": 186,
-  "h": 162,
-  "file": "assets/illustrations/3d-instructionsemptyillustration.svg",
-  "bytes": 273946
+  "variant": null,
+  "width": 186,
+  "height": 162,
+  "file": "assets/illustrations/3d-instructionsemptyillustration.svg"
  },
  {
   "id": "103:18",
   "name": "3D/MutedContactsIcon",
-  "variant": "",
-  "w": 118,
-  "h": 114,
-  "file": "assets/illustrations/3d-mutedcontactsicon.svg",
-  "bytes": 98254
+  "variant": null,
+  "width": 118,
+  "height": 114,
+  "file": "assets/illustrations/3d-mutedcontactsicon.svg"
  },
  {
   "id": "85:47",
   "name": "3D/MyaEmojiSmiling",
-  "variant": "",
-  "w": 64,
-  "h": 64,
-  "file": "assets/illustrations/3d-myaemojismiling.svg",
-  "bytes": 48597
+  "variant": null,
+  "width": 64,
+  "height": 64,
+  "file": "assets/illustrations/3d-myaemojismiling.svg"
  },
  {
   "id": "85:48",
   "name": "3D/MyaEmojiSurprise",
-  "variant": "",
-  "w": 80,
-  "h": 80,
-  "file": "assets/illustrations/3d-myaemojisurprise.svg",
-  "bytes": 79260
+  "variant": null,
+  "width": 80,
+  "height": 80,
+  "file": "assets/illustrations/3d-myaemojisurprise.svg"
  },
  {
   "id": "85:49",
   "name": "3D/MyaEmojiThinking",
-  "variant": "",
-  "w": 73,
-  "h": 73,
-  "file": "assets/illustrations/3d-myaemojithinking.svg",
-  "bytes": 64473
+  "variant": null,
+  "width": 73,
+  "height": 73,
+  "file": "assets/illustrations/3d-myaemojithinking.svg"
  },
  {
   "id": "85:50",
   "name": "3D/MyaMultiStar",
-  "variant": "",
-  "w": 64,
-  "h": 63,
-  "file": "assets/illustrations/3d-myamultistar.svg",
-  "bytes": 32904
+  "variant": null,
+  "width": 64,
+  "height": 63,
+  "file": "assets/illustrations/3d-myamultistar.svg"
  },
  {
   "id": "85:51",
   "name": "3D/MyaOpenBook",
-  "variant": "",
-  "w": 104,
-  "h": 96,
-  "file": "assets/illustrations/3d-myaopenbook.svg",
-  "bytes": 102947
+  "variant": null,
+  "width": 104,
+  "height": 96,
+  "file": "assets/illustrations/3d-myaopenbook.svg"
  },
  {
   "id": "85:52",
   "name": "3D/MyaQuestionMark",
-  "variant": "",
-  "w": 96,
-  "h": 99,
-  "file": "assets/illustrations/3d-myaquestionmark.svg",
-  "bytes": 79482
+  "variant": null,
+  "width": 96,
+  "height": 99,
+  "file": "assets/illustrations/3d-myaquestionmark.svg"
  },
  {
   "id": "85:53",
   "name": "3D/MyaSingleQuote",
-  "variant": "",
-  "w": 59,
-  "h": 62,
-  "file": "assets/illustrations/3d-myasinglequote.svg",
-  "bytes": 28235
+  "variant": null,
+  "width": 59,
+  "height": 62,
+  "file": "assets/illustrations/3d-myasinglequote.svg"
  },
  {
   "id": "85:54",
   "name": "3D/MyaStar",
-  "variant": "",
-  "w": 69,
-  "h": 67,
-  "file": "assets/illustrations/3d-myastar.svg",
-  "bytes": 35094
+  "variant": null,
+  "width": 69,
+  "height": 67,
+  "file": "assets/illustrations/3d-myastar.svg"
  },
  {
   "id": "103:19",
   "name": "3D/Notification",
-  "variant": "",
-  "w": 100,
-  "h": 100,
-  "file": "assets/illustrations/3d-notification.svg",
-  "bytes": 115567
+  "variant": null,
+  "width": 100,
+  "height": 100,
+  "file": "assets/illustrations/3d-notification.svg"
  },
  {
   "id": "85:55",
   "name": "3D/RoboCallingMya",
-  "variant": "",
-  "w": 91,
-  "h": 83,
-  "file": "assets/illustrations/3d-robocallingmya.svg",
-  "bytes": 106783
+  "variant": null,
+  "width": 91,
+  "height": 83,
+  "file": "assets/illustrations/3d-robocallingmya.svg"
  },
  {
   "id": "103:20",
   "name": "3D/RoboExpiryIcon",
-  "variant": "",
-  "w": 100,
-  "h": 100,
-  "file": "assets/illustrations/3d-roboexpiryicon.svg",
-  "bytes": 101827
+  "variant": null,
+  "width": 100,
+  "height": 100,
+  "file": "assets/illustrations/3d-roboexpiryicon.svg"
  },
  {
   "id": "85:56",
   "name": "3D/SearchEmptyMascot",
-  "variant": "",
-  "w": 191,
-  "h": 160,
-  "file": "assets/illustrations/3d-searchemptymascot.svg",
-  "bytes": 212573
+  "variant": null,
+  "width": 191,
+  "height": 160,
+  "file": "assets/illustrations/3d-searchemptymascot.svg"
  },
  {
   "id": "85:57",
   "name": "3D/SearchNoResultsMascot",
-  "variant": "",
-  "w": 191,
-  "h": 160,
-  "file": "assets/illustrations/3d-searchnoresultsmascot.svg",
-  "bytes": 203309
+  "variant": null,
+  "width": 191,
+  "height": 160,
+  "file": "assets/illustrations/3d-searchnoresultsmascot.svg"
  },
  {
   "id": "85:58",
   "name": "3D/SnoozeNoInternet",
-  "variant": "",
-  "w": 120,
-  "h": 126,
-  "file": "assets/illustrations/3d-snoozenointernet.svg",
-  "bytes": 111617
+  "variant": null,
+  "width": 120,
+  "height": 126,
+  "file": "assets/illustrations/3d-snoozenointernet.svg"
  },
  {
   "id": "103:21",
   "name": "3D/SoftTrialCrown",
-  "variant": "",
-  "w": 140,
-  "h": 128,
-  "file": "assets/illustrations/3d-softtrialcrown.svg",
-  "bytes": 151858
+  "variant": null,
+  "width": 140,
+  "height": 128,
+  "file": "assets/illustrations/3d-softtrialcrown.svg"
  },
  {
   "id": "103:22",
   "name": "3D/SoftTrialCrownEnded",
-  "variant": "",
-  "w": 140,
-  "h": 140,
-  "file": "assets/illustrations/3d-softtrialcrownended.svg",
-  "bytes": 136583
+  "variant": null,
+  "width": 140,
+  "height": 140,
+  "file": "assets/illustrations/3d-softtrialcrownended.svg"
  },
  {
   "id": "103:23",
   "name": "3D/SoftTrialEndedBadge",
-  "variant": "",
-  "w": 140,
-  "h": 140,
-  "file": "assets/illustrations/3d-softtrialendedbadge.svg",
-  "bytes": 98643
+  "variant": null,
+  "width": 140,
+  "height": 140,
+  "file": "assets/illustrations/3d-softtrialendedbadge.svg"
  },
  {
   "id": "103:24",
   "name": "3D/UnMutedContactsIcon",
-  "variant": "",
-  "w": 120,
-  "h": 120,
-  "file": "assets/illustrations/3d-unmutedcontactsicon.svg",
-  "bytes": 94943
+  "variant": null,
+  "width": 120,
+  "height": 120,
+  "file": "assets/illustrations/3d-unmutedcontactsicon.svg"
  },
  {
   "id": "85:59",
   "name": "3D/WhatsAppUpdatesHero",
-  "variant": "",
-  "w": 74,
-  "h": 69,
-  "file": "assets/illustrations/3d-whatsappupdateshero.svg",
-  "bytes": 58290
+  "variant": null,
+  "width": 74,
+  "height": 69,
+  "file": "assets/illustrations/3d-whatsappupdateshero.svg"
  },
  {
   "id": "123:498",
   "name": "caughtup",
-  "variant": "",
-  "w": 148,
-  "h": 148,
-  "file": "assets/illustrations/caughtup.svg",
-  "bytes": 12177
+  "variant": null,
+  "width": 148,
+  "height": 148,
+  "file": "assets/illustrations/caughtup.svg"
  },
  {
   "id": "123:499",
   "name": "expired",
-  "variant": "",
-  "w": 148,
-  "h": 148,
-  "file": "assets/illustrations/expired.svg",
-  "bytes": 14041
+  "variant": null,
+  "width": 148,
+  "height": 148,
+  "file": "assets/illustrations/expired.svg"
  },
  {
   "id": "123:500",
   "name": "notonequal",
-  "variant": "",
-  "w": 148,
-  "h": 148,
-  "file": "assets/illustrations/notonequal.svg",
-  "bytes": 12343
+  "variant": null,
+  "width": 148,
+  "height": 148,
+  "file": "assets/illustrations/notonequal.svg"
  },
  {
   "id": "123:501",
   "name": "payment",
-  "variant": "",
-  "w": 148,
-  "h": 148,
-  "file": "assets/illustrations/payment.svg",
-  "bytes": 22327
+  "variant": null,
+  "width": 148,
+  "height": 148,
+  "file": "assets/illustrations/payment.svg"
  },
  {
   "id": "123:502",
   "name": "permission",
-  "variant": "",
-  "w": 148,
-  "h": 148,
-  "file": "assets/illustrations/permission.svg",
-  "bytes": 21196
+  "variant": null,
+  "width": 148,
+  "height": 148,
+  "file": "assets/illustrations/permission.svg"
  },
  {
   "id": "123:503",
   "name": "remembered",
-  "variant": "",
-  "w": 148,
-  "h": 148,
-  "file": "assets/illustrations/remembered.svg",
-  "bytes": 11484
+  "variant": null,
+  "width": 148,
+  "height": 148,
+  "file": "assets/illustrations/remembered.svg"
  },
  {
   "id": "123:504",
   "name": "search",
-  "variant": "",
-  "w": 148,
-  "h": 148,
-  "file": "assets/illustrations/search.svg",
-  "bytes": 11289
+  "variant": null,
+  "width": 148,
+  "height": 148,
+  "file": "assets/illustrations/search.svg"
  },
  {
   "id": "123:505",
   "name": "signedout",
-  "variant": "",
-  "w": 148,
-  "h": 148,
-  "file": "assets/illustrations/signedout.svg",
-  "bytes": 26942
+  "variant": null,
+  "width": 148,
+  "height": 148,
+  "file": "assets/illustrations/signedout.svg"
  },
  {
   "id": "123:506",
   "name": "unavailable",
-  "variant": "",
-  "w": 148,
-  "h": 148,
-  "file": "assets/illustrations/unavailable.svg",
-  "bytes": 17175
+  "variant": null,
+  "width": 148,
+  "height": 148,
+  "file": "assets/illustrations/unavailable.svg"
  },
  {
   "id": "123:507",
   "name": "update",
-  "variant": "",
-  "w": 148,
-  "h": 148,
-  "file": "assets/illustrations/update.svg",
-  "bytes": 10513
+  "variant": null,
+  "width": 148,
+  "height": 148,
+  "file": "assets/illustrations/update.svg"
  },
  {
   "id": "123:508",
   "name": "wave",
-  "variant": "",
-  "w": 148,
-  "h": 148,
-  "file": "assets/illustrations/wave.svg",
-  "bytes": 19595
+  "variant": null,
+  "width": 148,
+  "height": 148,
+  "file": "assets/illustrations/wave.svg"
  }
 ]

@@ -217,7 +217,6 @@ pre.cmd { margin: 0; background: var(--surface); border: 1px solid var(--line); 
 .lightbox-scroll { flex: 1; overflow: auto; padding: 60px 16px 24px; }
 .lightbox-scroll img { display: block; margin: 0 auto; max-width: none; border-radius: 12px; background: #F7F7F7; }
 
-@media (max-width: 1080px) { #seg-platform { display: none; } }
 @media (max-width: 860px) {
   #menu { display: grid; }
   #nav { transform: translateX(-100%); transition: transform .2s ease; box-shadow: none; width: min(300px, 86vw); background: var(--surface); }
@@ -225,9 +224,24 @@ pre.cmd { margin: 0; background: var(--surface); border: 1px solid var(--line); 
   main { margin-left: 0; }
   .brand span { display: none; }
   .search { margin-left: 0; }
-  #seg-platform { display: none; }
   .spec { grid-template-columns: 1fr; }
   .spec small { grid-column: 1; }
 }
 @media (max-width: 520px) { .seg button { padding: 5px 9px; font-size: 12px; } .top { gap: 8px; padding: 0 10px; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* both platforms, side by side */
+.plat { display: grid; grid-template-columns: max-content 1fr; gap: 2px 8px; align-items: baseline; font-size: 12px; }
+.plat em { font-style: normal; font-size: 10.500px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-2); }
+.plat code { font-size: 12px; overflow-wrap: anywhere; }
+.plat .none { color: var(--ink-2); font-style: italic; }
+.unit { font-weight: 400; color: var(--ink-2); font-size: 12px; }
+.ctx { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px 14px; }
+.ctx div { display: flex; flex-direction: column; font-size: 12.500px; }
+.ctx em { font-style: normal; font-size: 10.500px; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-2); }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.pair > div { min-width: 0; }
+.pair em { display: block; font-style: normal; font-size: 10.500px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 2px; }
+.meter { height: 8px; border-radius: 4px; background: var(--raised); overflow: hidden; min-width: 80px; }
+.meter i { display: block; height: 100%; background: var(--accent); }
+@media (max-width: 860px) { .pair { grid-template-columns: 1fr; } }

@@ -1,0 +1,2325 @@
+{
+ "schema": 2,
+ "files": {
+  "AUDIT.md": {
+   "bytes": 2997,
+   "sha256": "ad66c102eb2606cf80a407741f826116929c81a45ac1c78970021ff43cd0aea0"
+  },
+  "assets/figma/avatars/30-142.png": {
+   "bytes": 28207,
+   "sha256": "c5b2166eea911a896e0cae7485e6d345ebf4cc567f968d47b1edb2c9fa71e782"
+  },
+  "assets/figma/avatars/30-179.png": {
+   "bytes": 41661,
+   "sha256": "0ffede78c1397d6aaa27de2d5021e3bf89b4788dc0ccc096253c290427296c83"
+  },
+  "assets/figma/avatars/30-22.png": {
+   "bytes": 48369,
+   "sha256": "a8fef1d24a935d1199733b78ac4d86e3c82eae695ddb54d6a5bfda9b5f84aa2b"
+  },
+  "assets/figma/avatars/30-269.png": {
+   "bytes": 52323,
+   "sha256": "8d4c9121d689835d9e47fa5d037265ceadedb37178cb2cbe0df77730d65d4ce1"
+  },
+  "assets/figma/avatars/30-313.png": {
+   "bytes": 63103,
+   "sha256": "7f052c894de64b4f867e6b65d5e63b958bed40098643448fd198f386247a9d45"
+  },
+  "assets/figma/avatars/30-366.png": {
+   "bytes": 35275,
+   "sha256": "e4b1d976774100c362d0780e98ebbb9137e9c8f34e8b6ef6bdbf320371f185ab"
+  },
+  "assets/figma/bottom-sheets/153-144.png": {
+   "bytes": 125181,
+   "sha256": "a1c5b61b9245ceb97a3526a145c0ca1ddc4958e36bdcb4ce89cccff53b621c26"
+  },
+  "assets/figma/bottom-sheets/153-1506.png": {
+   "bytes": 115012,
+   "sha256": "642c27b0f32a87f7363f6135b735e82fd6411566e281b54993d8cdeb28081bf9"
+  },
+  "assets/figma/bottom-sheets/153-221.png": {
+   "bytes": 313182,
+   "sha256": "5288ce2a530f26111aeb9ccf91b54364e638d916b560e97a46b8c337d1eaadd3"
+  },
+  "assets/figma/bottom-sheets/153-369.png": {
+   "bytes": 289656,
+   "sha256": "93b3ca2b714261a300f226aadb532bcacfa183cb06b3d67cce87ff436cd8b374"
+  },
+  "assets/figma/bottom-sheets/153-517.png": {
+   "bytes": 792734,
+   "sha256": "e4feb05e25c088b7afff414e761eed60362ff88475e8c2a2a859fb85aca8ceab"
+  },
+  "assets/figma/buttons/24-1008.png": {
+   "bytes": 55401,
+   "sha256": "5df484d2d8f7dd1d39ac4f49af727d3564c2e1daf705a67551661a90fe3e0ee4"
+  },
+  "assets/figma/buttons/24-181.png": {
+   "bytes": 119168,
+   "sha256": "863d86b44da3260139cc3cbb18145c538fb6459f0aee458bdd84776e89d8a00f"
+  },
+  "assets/figma/buttons/24-511.png": {
+   "bytes": 88321,
+   "sha256": "8c0dda47ce99699e2e368bf72933aa3ef64604e5316e88147d100b0d5867a3cf"
+  },
+  "assets/figma/buttons/24-609.png": {
+   "bytes": 54512,
+   "sha256": "9be1f8433b57a3c9ebcbd33e1736b2b892152b4be4b38d790e60b9b79c6e7582"
+  },
+  "assets/figma/buttons/24-677.png": {
+   "bytes": 44216,
+   "sha256": "fa67d03d0509cc9ba6fa82f354b0b04761a6ad4a5384505b9af745d537cdea0b"
+  },
+  "assets/figma/buttons/24-746.png": {
+   "bytes": 46048,
+   "sha256": "62b23035acf9906659508fadfc7f46254de0be3c21ee5cd7865b1e3f4817b548"
+  },
+  "assets/figma/buttons/24-850.png": {
+   "bytes": 75471,
+   "sha256": "162d9e6e82f24d473192c28f879c2c21bdb6a722f2246b8267ddfead994248ec"
+  },
+  "assets/figma/buttons/24-942.png": {
+   "bytes": 46510,
+   "sha256": "18e33d88f30406a2bb0633ce0d157a7b43360875d459aef62e0ef641a96dbd29"
+  },
+  "assets/figma/cards-and-banners/113-184.png": {
+   "bytes": 317733,
+   "sha256": "6a087aa1fdf5ccb86d537843ba85b7d0c2376176340cfacb538c1217b12e7db8"
+  },
+  "assets/figma/cards-and-banners/113-431.png": {
+   "bytes": 140497,
+   "sha256": "7d797ed84a10f1b24056d014daf842c2dc788c79eb1790b8ec9f80c9550014ea"
+  },
+  "assets/figma/cards-and-banners/113-508.png": {
+   "bytes": 145722,
+   "sha256": "f6655d24b90f49b3e7b4463483248db8bcf5bfbd9b4ac57ef56ef6ca09f47645"
+  },
+  "assets/figma/cards-and-banners/113-720.png": {
+   "bytes": 90606,
+   "sha256": "60865431813691c24e4e35b70f57af65d39276e5235b47b92cdd04b07ef4a661"
+  },
+  "assets/figma/cards-and-banners/113-777.png": {
+   "bytes": 35351,
+   "sha256": "f4b28199f3ec6f7790a5d2ed5039332a862744234130c639bb1c7b84bdbd69c0"
+  },
+  "assets/figma/chat-timeline-equal-ai/175-150.png": {
+   "bytes": 193532,
+   "sha256": "f5584be0a134b06342734c8d37a82d8c3d7d4034c779f84ebae95698d277006d"
+  },
+  "assets/figma/chat-timeline-equal-ai/175-457.png": {
+   "bytes": 128659,
+   "sha256": "479428aef6a64bd201d39dacfcadda4a1b479a001bc9a647f12865290cc552cd"
+  },
+  "assets/figma/chat-timeline-equal-ai/175-534.png": {
+   "bytes": 79684,
+   "sha256": "df75a5175ca22e3077586c7fcfcf434bd72b6d188edcb1bfb39d16415328e688"
+  },
+  "assets/figma/chat-timeline-equal-ai/175-579.png": {
+   "bytes": 75463,
+   "sha256": "e811c5a8ba5c771323ee12375dfaf2d8dfee8f877e9d52d1f150e3246dbcf1fc"
+  },
+  "assets/figma/chips-badges-and-tags/26-124.png": {
+   "bytes": 43339,
+   "sha256": "415609ba02a57ec75accf7c44e340612ef691e1826e503577ca36fd1fd29e538"
+  },
+  "assets/figma/chips-badges-and-tags/26-15.png": {
+   "bytes": 31477,
+   "sha256": "bfd8026f9900fc750a280c5a06a54d40ef83576afeb15d710caedf3f5cc0b288"
+  },
+  "assets/figma/chips-badges-and-tags/26-158.png": {
+   "bytes": 57088,
+   "sha256": "46a360ed5434e5795ff4f58bc84f8592a35c406a0a8a7bdcde50a3bbcc81c1c2"
+  },
+  "assets/figma/chips-badges-and-tags/26-206.png": {
+   "bytes": 31003,
+   "sha256": "c410b2eab1c55f416da82544c18d12d9db434975b5157216492f52d4e4652be2"
+  },
+  "assets/figma/chips-badges-and-tags/26-230.png": {
+   "bytes": 31464,
+   "sha256": "5af0cec96c1708417aa015d582c6d8b66cab9bcad5e179cddfe5c1ab84dbf7e9"
+  },
+  "assets/figma/chips-badges-and-tags/26-272.png": {
+   "bytes": 80076,
+   "sha256": "9ca0c173e98c51d9dced1138852cfbee1ac5545b281a27b6d1590d7f51a15a6b"
+  },
+  "assets/figma/chips-badges-and-tags/26-344.png": {
+   "bytes": 36280,
+   "sha256": "baf7c50e16081f8b3517d852818856a7c8e2bfe2ce92dacb2ef0cead90a0a18b"
+  },
+  "assets/figma/chips-badges-and-tags/26-84.png": {
+   "bytes": 42823,
+   "sha256": "4cdf5e4a0b34cc058525dfffb3ddfb48743d89071982ca047b25bd80061f75cb"
+  },
+  "assets/figma/color/7-1067.png": {
+   "bytes": 44162,
+   "sha256": "6ae78b33fc9535551d255982bf03a9b7aa4d6071b99e982a79a4b0ba37472678"
+  },
+  "assets/figma/color/7-1140.png": {
+   "bytes": 46791,
+   "sha256": "c1e967024775b0440ed04bbf9fe3fc4493e57244fbe6fe8cacc3872290d4f47f"
+  },
+  "assets/figma/color/7-1213.png": {
+   "bytes": 17960,
+   "sha256": "1c2c5f81d1a1ff1d6dfc61f7107e59e54cb935c9281a0f978e8dd70e4091e2b4"
+  },
+  "assets/figma/color/7-1245.png": {
+   "bytes": 59685,
+   "sha256": "a689b0b6dfde0271f644d245dccfa0d778596ea93b7155aa0f92637e14f9402f"
+  },
+  "assets/figma/color/7-214.png": {
+   "bytes": 139800,
+   "sha256": "7917c2b4886c4f9b91f1ed1a7d202878680b895608808639960079e46e4f97fa"
+  },
+  "assets/figma/color/7-46.png": {
+   "bytes": 81871,
+   "sha256": "da67f27f5159582f89838a9083428db1308dd3d1102c4c98e7f7833b6a97d682"
+  },
+  "assets/figma/color/7-461.png": {
+   "bytes": 135035,
+   "sha256": "36481c09d65f1658bb8a7c56364bd2f2d1abf40958c466a989c3c275f96cad61"
+  },
+  "assets/figma/color/7-7.png": {
+   "bytes": 68650,
+   "sha256": "a95d0bbc505c7af46cd76f0d23533f9db564ae5e4125915ef2b32b708a3c23e4"
+  },
+  "assets/figma/color/7-710.png": {
+   "bytes": 66265,
+   "sha256": "d87423359db940606cb95105cdd1dbc57f014d752481d89a9a2359d81a4a5426"
+  },
+  "assets/figma/color/7-821.png": {
+   "bytes": 40247,
+   "sha256": "0222013f88fe1e95741aef6469ed46e361ab11c92be032ec28aa1a0991186e0e"
+  },
+  "assets/figma/color/7-894.png": {
+   "bytes": 92804,
+   "sha256": "2ac0170dc969a4d4fe7d07be4cc5c8e81483e4048d518e7c796218bb09ab7e5f"
+  },
+  "assets/figma/color/8-1129.png": {
+   "bytes": 252246,
+   "sha256": "f4503151ffc267d2968937c3505339864b351a8a9297eaf1d7f029f2310eef1d"
+  },
+  "assets/figma/color/8-127.png": {
+   "bytes": 122119,
+   "sha256": "e707bf921cd6ef576e6a182f7d1fa44e74a1a9810ab99daf94fd2f856cde3543"
+  },
+  "assets/figma/color/8-1520.png": {
+   "bytes": 119226,
+   "sha256": "2377a52e8f6366dbc48c0d4b6b8c3fed959c4bb2b6b8685f7c21751bec6dd76d"
+  },
+  "assets/figma/color/8-1553.png": {
+   "bytes": 147080,
+   "sha256": "2d56b9ac0be5c9e0266fcc23ce648791b2a8697b4481b0bfc89426941ded977c"
+  },
+  "assets/figma/color/8-2.png": {
+   "bytes": 93615,
+   "sha256": "3b18dd12cce10ddebb4d9572bcde4c7cd4942789ce780b8a01be3cf285aad3ee"
+  },
+  "assets/figma/color/8-380.png": {
+   "bytes": 37968,
+   "sha256": "17a01c2994662ceef993337cbab3b037e91ffccb909aa1e3c4d064c18aa81cdd"
+  },
+  "assets/figma/color/8-429.png": {
+   "bytes": 87370,
+   "sha256": "9d5f97f7ee0f6e497a754573860b8f6e8c3d59110e3491f0b7f87c8fe2eaed25"
+  },
+  "assets/figma/color/8-568.png": {
+   "bytes": 99857,
+   "sha256": "6b5b334e03f3b1ddb43bc11c762fcf5aab5ba495d6b789a49fc386d6382417e6"
+  },
+  "assets/figma/color/8-725.png": {
+   "bytes": 196824,
+   "sha256": "0f28a7c07173d81194538fe5a98ecb9ee4d1150bb933d653fbfa7121f62f9457"
+  },
+  "assets/figma/color/8-990.png": {
+   "bytes": 86866,
+   "sha256": "0bd3ab7a45db75da6edbc41e8bc44a9d97c1f31c13ae7c85450118b1e2e8c6c9"
+  },
+  "assets/figma/core-to-messages-changelog/157-88.png": {
+   "bytes": 274777,
+   "sha256": "c05784675954b449b9bf6b05c9a729a7eaef01f65fd032dc74cbdd274a1bf257"
+  },
+  "assets/figma/core-to-messages-changelog/78-118.png": {
+   "bytes": 149593,
+   "sha256": "017cab434603bbc711778c98ecacd3f6eaff1742f0b2ae223ab8c15f744caba4"
+  },
+  "assets/figma/core-to-messages-changelog/78-343.png": {
+   "bytes": 149946,
+   "sha256": "68d74d9d64123fe155e9dfec7ca7b393000eebd9dbc81fe912b0c42cea78c699"
+  },
+  "assets/figma/core-to-messages-changelog/78-41.png": {
+   "bytes": 111829,
+   "sha256": "241cf8e304235bdfbff74ede9ff4c7f612eb4f5b3285a58001527137e804a88a"
+  },
+  "assets/figma/core-to-messages-changelog/78-424.png": {
+   "bytes": 301867,
+   "sha256": "22933bb9890be5e4801848402c4b7d08a3a530e9dd640b83c282e71ec33dc92c"
+  },
+  "assets/figma/core-to-messages-changelog/78-508.png": {
+   "bytes": 114545,
+   "sha256": "72c929e03af44b230294560ab5b0938ebbcdf6882b4116d62d7da8c34a4a2494"
+  },
+  "assets/figma/core-to-messages-changelog/78-559.png": {
+   "bytes": 117086,
+   "sha256": "72dde66989f97f8857b19091c772985f22a97250eb54e0d087af8a71afc4801e"
+  },
+  "assets/figma/core-to-messages-changelog/78-7.png": {
+   "bytes": 36449,
+   "sha256": "0c5e30ac3dcd1552541edaf2a061cf449cb5711f34b4b2718013304a56fe3f4c"
+  },
+  "assets/figma/cover/79-2059.png": {
+   "bytes": 442477,
+   "sha256": "70893319d1a46d8acf31be6c9f733043b035f40f4e51e4636e5fcaf5146e6435"
+  },
+  "assets/figma/elevation-opacity-and-motion/18-172.png": {
+   "bytes": 135915,
+   "sha256": "8cf31feabc85192af5452b9d55d684eac1490221bf1724b8d272647c11ba202a"
+  },
+  "assets/figma/elevation-opacity-and-motion/18-322.png": {
+   "bytes": 78579,
+   "sha256": "6940b9fb2b1647672ec36c0cf4709c86e6a54ee79761d9050b9c0cc5613c2f2f"
+  },
+  "assets/figma/elevation-opacity-and-motion/18-44.png": {
+   "bytes": 104086,
+   "sha256": "9a1944f70909d77325a6ebbb23a93bb0c1e67d1e111590020099afba04c72abd"
+  },
+  "assets/figma/elevation-opacity-and-motion/18-7.png": {
+   "bytes": 66634,
+   "sha256": "a0a7f47df7c668296b777ac0edeb5c721ceac3dd3d3cc4c08b1826f7606c0d36"
+  },
+  "assets/figma/empty-and-error-states/125-110.png": {
+   "bytes": 122561,
+   "sha256": "0e4cd9515345b09b02b86f54f6533038e109e6c3a977430ad29b3baed0877ed3"
+  },
+  "assets/figma/empty-and-error-states/125-141.png": {
+   "bytes": 99906,
+   "sha256": "1226699f6d095bf5cfb1f7b126fa26f4fbd9277f31ee036db393f94476e021cb"
+  },
+  "assets/figma/empty-and-error-states/125-192.png": {
+   "bytes": 123937,
+   "sha256": "59d3846ed0b12edc0585467e16d1f50ba0d9587d973dbfc6ec35ab35fc86fa77"
+  },
+  "assets/figma/empty-and-error-states/125-257.png": {
+   "bytes": 40771,
+   "sha256": "76c9277798a5aed7e0f959c6a2d0360283b4479bd10cb2665052caabee4c5960"
+  },
+  "assets/figma/empty-and-error-states/125-26.png": {
+   "bytes": 373354,
+   "sha256": "46599b18bd2e5415da282bc775718ebe4c12fe60f1edff648a771963f61376c7"
+  },
+  "assets/figma/empty-and-error-states/131-135.png": {
+   "bytes": 488412,
+   "sha256": "7172af39a1190d4036e80eb3ac7dc73543718afce62f8a0d6ed3454187065db4"
+  },
+  "assets/figma/empty-and-error-states/131-204.png": {
+   "bytes": 254238,
+   "sha256": "145ec1ba01e645cf02f7db81407a0807db7c3735611352a5c039de9af1a765ef"
+  },
+  "assets/figma/empty-and-error-states/131-278.png": {
+   "bytes": 47490,
+   "sha256": "e53a24bdf6e46d18a6beb890e732dbeb6816064e71ecc37d9f2d713f9b160703"
+  },
+  "assets/figma/empty-and-error-states/131-309.png": {
+   "bytes": 111730,
+   "sha256": "e95e3be09c56d8891af592418f3005d390c91256500f046b8babacc73c9295af"
+  },
+  "assets/figma/empty-and-error-states/131-372.png": {
+   "bytes": 159260,
+   "sha256": "9d67bea356145d5e46d18d4cabf66d4f1a842af17a913ce0aa5e1f53657768b0"
+  },
+  "assets/figma/empty-and-error-states/131-436.png": {
+   "bytes": 63594,
+   "sha256": "7e42fb00d6616d9d2e705ecf8fdad0342d1dc3cd6cb71e24d5fdcf26150c5ed9"
+  },
+  "assets/figma/feedback-and-loading/69-139.png": {
+   "bytes": 28795,
+   "sha256": "f120b516027aac41fee066b477d9630fa32f390ebcdb408ba7907c2753caf436"
+  },
+  "assets/figma/feedback-and-loading/69-196.png": {
+   "bytes": 342059,
+   "sha256": "3bf930a53f262eb384c141a677f3de359228907dac2335e1032a692f958a384a"
+  },
+  "assets/figma/feedback-and-loading/69-23.png": {
+   "bytes": 82065,
+   "sha256": "c3eb837059c1d283a8347bd0508e590c856c5520a111e432e71f4a685cf48d9c"
+  },
+  "assets/figma/feedback-and-loading/69-320.png": {
+   "bytes": 78355,
+   "sha256": "ab035fa775d234af363f9c5d277377d4a24bbcfc320d44e7263d829131bc14c6"
+  },
+  "assets/figma/feedback-and-loading/69-364.png": {
+   "bytes": 41334,
+   "sha256": "e0152db5bbac893ebfb3c802bd77e14d3366ecef23613f611430597336993fb1"
+  },
+  "assets/figma/getting-started/6-115.png": {
+   "bytes": 93482,
+   "sha256": "05f5f821091a11fe9d9a34cae208919f42cd1c27b34878b91eb8ad095eb1e611"
+  },
+  "assets/figma/getting-started/6-153.png": {
+   "bytes": 59774,
+   "sha256": "51ddc8dc56d9815f8773029ee435717d0eed33ab8297c9134005866e65afdc38"
+  },
+  "assets/figma/getting-started/6-36.png": {
+   "bytes": 83047,
+   "sha256": "9c8247c03afccc0057a83a082a46dd525027fae658a1a866ef581517f8192756"
+  },
+  "assets/figma/getting-started/6-65.png": {
+   "bytes": 57144,
+   "sha256": "cd0b1dc3457aa1a87d173e6bc9618a73ca32726e418957a4fe172bb8ebe6c358"
+  },
+  "assets/figma/getting-started/6-7.png": {
+   "bytes": 67227,
+   "sha256": "b0c2b939c61f4d94dd52e3f7b321d46100a4c899e866fb965ca571ad168130c9"
+  },
+  "assets/figma/getting-started/6-86.png": {
+   "bytes": 65632,
+   "sha256": "bdbe9cdc6b002b906cdf7caea6b1dfd7fe7991177eedf0e70da59c1223e4b71d"
+  },
+  "assets/figma/iconography/13-269.png": {
+   "bytes": 117273,
+   "sha256": "4c4565e4e55c4701709cd6199c13427fc609d64b6a31f6c46e8f66792db131c7"
+  },
+  "assets/figma/iconography/13-31.png": {
+   "bytes": 49233,
+   "sha256": "fac29b8abf76d47726f7f420260d5b45fd0c4b6d46349e57e505c1136ad6de2a"
+  },
+  "assets/figma/iconography/13-73.png": {
+   "bytes": 94333,
+   "sha256": "bf6dd8625409972561184d056656dc270c84e7c17d4d334cb468b026c89cb9ab"
+  },
+  "assets/figma/iconography/51-40.png": {
+   "bytes": 378525,
+   "sha256": "053828b0e5c5ee11a1c7b959249a53e3704ca26853c8982a9c5847e08083f8a4"
+  },
+  "assets/figma/illustrations/103-25.png": {
+   "bytes": 198563,
+   "sha256": "a6df2343752a12ef8e558145b5ac051cd104140f102c3749abcf328325a96f71"
+  },
+  "assets/figma/illustrations/88-10.png": {
+   "bytes": 45634,
+   "sha256": "be9d80d90ed588af156ddc76ed7485bdbfdf0858d25e2a960c3d009845cea0ea"
+  },
+  "assets/figma/illustrations/88-126.png": {
+   "bytes": 171881,
+   "sha256": "1ca13b50c9bff162d76ed5cd3ea682d03d77d4e6b316832b5eb9764bd389bd1d"
+  },
+  "assets/figma/illustrations/88-190.png": {
+   "bytes": 127544,
+   "sha256": "e9e795f9b5b116dcdfa263e43d9c2e875110e0429d9337d0e097217bed211e92"
+  },
+  "assets/figma/illustrations/88-229.png": {
+   "bytes": 118286,
+   "sha256": "66034c50fdcbfb7eeb34dbb8f8a328d2055e1c6dfe7a94b4e8181e783649d361"
+  },
+  "assets/figma/illustrations/88-23.png": {
+   "bytes": 224553,
+   "sha256": "f70fc3662f76ecd31486287c2c85ac6329fc62c49845226e4f8b33e257447cfe"
+  },
+  "assets/figma/illustrations/88-268.png": {
+   "bytes": 100495,
+   "sha256": "87aee116a4b470bdda9be32ddc9a28c375eb348e84db9b78cd9c368b3f2b28ca"
+  },
+  "assets/figma/illustrations/88-317.png": {
+   "bytes": 33497,
+   "sha256": "bed4673b1cd41748e5d7b389f5f90a0d70bd815f6954cd608551bb485ed367f9"
+  },
+  "assets/figma/illustrations/88-72.png": {
+   "bytes": 204789,
+   "sha256": "29d7f85344846b35aa373fa86dddc00dcddb940e89ae066f8973edec8b57d4bf"
+  },
+  "assets/figma/inputs-and-composer/224-521.png": {
+   "bytes": 74747,
+   "sha256": "71b6f97bf2ec5c0e352190cd7efc8a2cdccc39863788ea25312ef9f83fa5e50a"
+  },
+  "assets/figma/inputs-and-composer/32-149.png": {
+   "bytes": 24591,
+   "sha256": "02d72bc69e129ea4b4c1a768b6c63ed8165298a6cf54c33f0e2bee23ede86521"
+  },
+  "assets/figma/inputs-and-composer/32-162.png": {
+   "bytes": 78738,
+   "sha256": "418a82aedbf723755903d1d225920fcde0595cd68d453ab128399e0ab18047b2"
+  },
+  "assets/figma/inputs-and-composer/32-244.png": {
+   "bytes": 276214,
+   "sha256": "1e6d77c786951e5d57a7c00a87dec26ddbedf9f34fe9048ec6b3433f3511ca00"
+  },
+  "assets/figma/inputs-and-composer/32-27.png": {
+   "bytes": 122389,
+   "sha256": "9e7916545b87326f347983ea84135c7ede7b6e9a5eab66a31a1b09f6477896af"
+  },
+  "assets/figma/inputs-and-composer/32-284.png": {
+   "bytes": 63443,
+   "sha256": "0c41bca3657aea3d5033cdda3eface9fc204784df99730a38529d505c794d6f4"
+  },
+  "assets/figma/inputs-and-composer/32-332.png": {
+   "bytes": 37007,
+   "sha256": "7622f60cbc468bacdeacf88119e6375a334f606901f8a80805c240e78cb1aafb"
+  },
+  "assets/figma/lists-rows-and-cards/57-232.png": {
+   "bytes": 71152,
+   "sha256": "30721e59560fba9b3e63a1e5dda786a2a6d7f321324bd95e9605e53b722fab12"
+  },
+  "assets/figma/lists-rows-and-cards/57-366.png": {
+   "bytes": 47133,
+   "sha256": "114ef1cd933890e096fe06c7b97d1b8cf4165a3375978f068833faa727263873"
+  },
+  "assets/figma/lists-rows-and-cards/57-441.png": {
+   "bytes": 64693,
+   "sha256": "b98c560632669c96036447509a5f605501b0567a18dbde30652db29d27403a68"
+  },
+  "assets/figma/lists-rows-and-cards/57-475.png": {
+   "bytes": 43848,
+   "sha256": "8b3f25b803c0629ad97a0f5500eab70bc30da4ebd37e38c692419b70c4f744b4"
+  },
+  "assets/figma/lists-rows-and-cards/57-82.png": {
+   "bytes": 66534,
+   "sha256": "da240fb0cf7f77767a923cf042fe164184d2884a3d550cd1135b567f9ab5de36"
+  },
+  "assets/figma/message-types/102-114.png": {
+   "bytes": 222691,
+   "sha256": "ce796b00fcb0112c590c03e9da93a554d117b7503819ced6dc8a1aa71188ca63"
+  },
+  "assets/figma/message-types/102-257.png": {
+   "bytes": 152171,
+   "sha256": "65ab081c3fa38268d7058fa988a27b01b089531464992ed824ac65ced82fa06d"
+  },
+  "assets/figma/message-types/102-475.png": {
+   "bytes": 81893,
+   "sha256": "d9b89a6834527cfbe92766f8e43d6ae182fdb9c0f3b65ea49a9e78f63f6f24f5"
+  },
+  "assets/figma/message-types/102-568.png": {
+   "bytes": 158284,
+   "sha256": "02b9c7547b860aa1227ab97890f0fb4c03910aaa88d21f494083a790fbfd2dbb"
+  },
+  "assets/figma/message-types/102-655.png": {
+   "bytes": 80269,
+   "sha256": "1886a4f07ae70d9a6cd6b2c6c33d52653822d3f499a8bbc9a701577899c55767"
+  },
+  "assets/figma/messaging/71-17.png": {
+   "bytes": 212953,
+   "sha256": "e3d79ac9f43cd743206f14d1f995b550ddca1c0e618934cd57fca4ea8ca19cc4"
+  },
+  "assets/figma/messaging/71-350.png": {
+   "bytes": 41276,
+   "sha256": "972ee0fffc9bfe8eafe8cefcd5650b718f6d54489e7d34413c14fcdc68bfb838"
+  },
+  "assets/figma/messaging/71-520.png": {
+   "bytes": 55514,
+   "sha256": "7518b9e73f76d0385c018fe85310e874030f4164421b489e77382a5812904e45"
+  },
+  "assets/figma/messaging/71-556.png": {
+   "bytes": 40261,
+   "sha256": "4f56664cca7e2212d9ca36da61b81ab47bea56ae7bbb884e9f52d981fbdd83f2"
+  },
+  "assets/figma/messaging/75-362.png": {
+   "bytes": 243836,
+   "sha256": "6fee5eb7a94eca61bc7f0fec42b46282d4499e51fb71b4b731e691c8ee78c39a"
+  },
+  "assets/figma/messaging/80-2783.png": {
+   "bytes": 83157,
+   "sha256": "4907989c9c1b800ae19ce74ddcd99f0741a3497b56b0ea95e311b8e7929c03c6"
+  },
+  "assets/figma/navigation/64-130.png": {
+   "bytes": 128879,
+   "sha256": "cc24e5e72844018b35e4929bfdb655adea48547dd9e8eacecfe9ff010bda8cf5"
+  },
+  "assets/figma/navigation/64-311.png": {
+   "bytes": 81592,
+   "sha256": "4a72c97720f573bb6c0f2a799ba325633fe2bda00a84594c97d34ef41957b980"
+  },
+  "assets/figma/navigation/64-348.png": {
+   "bytes": 59944,
+   "sha256": "a861a506baf2c54b972d95bc66af51920d09b296bb4eb0f157c3e0dd96d3bbed"
+  },
+  "assets/figma/navigation/64-387.png": {
+   "bytes": 43687,
+   "sha256": "11d99f894d187138bd25fb0b5481fd314d6215d0a36c3c3dab0ba3b9dc8dcea7"
+  },
+  "assets/figma/navigation/64-51.png": {
+   "bytes": 77820,
+   "sha256": "07cfd19d8129b7cd89e0129bf15f5684d6547c92e47ef9b1256132730dea4245"
+  },
+  "assets/figma/platform-ios-and-android/19-125.png": {
+   "bytes": 154705,
+   "sha256": "2e4e1e723ad8b6063431ed19d1e1a5ada53cfba69b8190cda4a81474ffc0bf02"
+  },
+  "assets/figma/platform-ios-and-android/19-182.png": {
+   "bytes": 62713,
+   "sha256": "0c9099b26002b47376f78ac2e50d840c8eadac9874b0cef56620659188c10e51"
+  },
+  "assets/figma/platform-ios-and-android/19-58.png": {
+   "bytes": 95928,
+   "sha256": "8cc5317b1645ac3500200e5a408cd3e2e1c81a4286746c7d844cebbb56251cc8"
+  },
+  "assets/figma/platform-ios-and-android/19-7.png": {
+   "bytes": 70531,
+   "sha256": "e52880befca6cb0de4ee7abcbaf883747d7f3588a093b079eff42403d9cc6796"
+  },
+  "assets/figma/radius-stroke-and-size/17-173.png": {
+   "bytes": 82502,
+   "sha256": "8de3e5ca8eb9a1eeaf7ee2bacdfa75e0b1b6d1feec176d2a77578087628d340b"
+  },
+  "assets/figma/radius-stroke-and-size/17-289.png": {
+   "bytes": 262848,
+   "sha256": "7ac2e99525f79e346fc46df081e87a04700defdfbfc6579c59d8207359f024ef"
+  },
+  "assets/figma/radius-stroke-and-size/17-605.png": {
+   "bytes": 57889,
+   "sha256": "54d1c9a2b63a14797ef1a01609da9eb5356c7b52584c0e7124d4574f6958597b"
+  },
+  "assets/figma/radius-stroke-and-size/17-7.png": {
+   "bytes": 135413,
+   "sha256": "0e37ce2340ceb855a4fcc3030d0c7bc9a9fd48746221e4f0a693db35472bf0e3"
+  },
+  "assets/figma/selection-controls/34-194.png": {
+   "bytes": 33218,
+   "sha256": "8d0d0818f4e959d3aaeb0a8cf40a1f79725e6a0f2cd932bcc0c1655625604374"
+  },
+  "assets/figma/selection-controls/34-249.png": {
+   "bytes": 65966,
+   "sha256": "0253b56a1d8b81b40b60ebbbc091c47f787dc7651bc8af8118e546f6ddcee9ff"
+  },
+  "assets/figma/selection-controls/34-308.png": {
+   "bytes": 29260,
+   "sha256": "5b3ada06aa98c58e7a0c8b3ca0b63c7f4575f1fb6071e92e96469d950a87a70f"
+  },
+  "assets/figma/selection-controls/34-83.png": {
+   "bytes": 60487,
+   "sha256": "056a579bfbb1ed841c974e19dce69f3b69ee09aca79a888cf1d7e6b0d4ca8757"
+  },
+  "assets/figma/sheets-dialogs-and-toasts/140-222.png": {
+   "bytes": 253818,
+   "sha256": "d0a1feecbee9db05b5b24d4cec9c3b2d2e4b0de92856c30547b9797b5e1a1a73"
+  },
+  "assets/figma/sheets-dialogs-and-toasts/140-525.png": {
+   "bytes": 108764,
+   "sha256": "247a11765e528503907a68e1f6c90b75196d10578799d6a10c32c363517a15a8"
+  },
+  "assets/figma/sheets-dialogs-and-toasts/140-590.png": {
+   "bytes": 43246,
+   "sha256": "080e89cc9449897e84f350109a86028c4dc0e07dc372b505c01b5a583203835e"
+  },
+  "assets/figma/sheets-dialogs-and-toasts/140-625.png": {
+   "bytes": 147385,
+   "sha256": "bf4a763553c0dd338c667a779fa5748f115aaf8f88d4d17dd65be2eae29b2526"
+  },
+  "assets/figma/sheets-dialogs-and-toasts/140-738.png": {
+   "bytes": 53340,
+   "sha256": "238d7263fd0236c931e3a7b57cc091a77738f9930203e98d6242a9ed4d845c4e"
+  },
+  "assets/figma/sheets-dialogs-and-toasts/60-130.png": {
+   "bytes": 159241,
+   "sha256": "1ca98aad6a7b7ba22f5bab5e0280dfdb314cd19fdf8609755f7fe3557d27534f"
+  },
+  "assets/figma/sheets-dialogs-and-toasts/60-274.png": {
+   "bytes": 108776,
+   "sha256": "aeb45c06c0aaf25be2ff056a19323a59c2d14ec8dfc678d2a9a178367f0e2f7b"
+  },
+  "assets/figma/sheets-dialogs-and-toasts/60-345.png": {
+   "bytes": 78521,
+   "sha256": "ed91fad4e9f937c3767382a11ebabd59ec315fc309a18170148099cada854ccc"
+  },
+  "assets/figma/sheets-dialogs-and-toasts/60-384.png": {
+   "bytes": 46772,
+   "sha256": "eb82488d5a520956d44a94b40c138b66fc09fcce9a25ae66cf637677b41d4da4"
+  },
+  "assets/figma/spacing-and-layout/16-166.png": {
+   "bytes": 154563,
+   "sha256": "daf93a3540e73b0c4299785640d3482e51d7557064660d47e04b0583a9cca652"
+  },
+  "assets/figma/spacing-and-layout/16-317.png": {
+   "bytes": 59298,
+   "sha256": "8fb3cbe2b4eb624bd4484d6dbf95d54bab74c29e86c029900933c17e72325e06"
+  },
+  "assets/figma/spacing-and-layout/16-352.png": {
+   "bytes": 49839,
+   "sha256": "0f2e9923c85d51f71bedb26fc7687180f65322ab1b8644ab874f5d3634ee590e"
+  },
+  "assets/figma/spacing-and-layout/16-7.png": {
+   "bytes": 109393,
+   "sha256": "868b6c700294536c7b9f981a5764af2c2fe0b39a38303f083df4735eb558f1a2"
+  },
+  "assets/figma/surfaces-and-layering/77-183.png": {
+   "bytes": 95871,
+   "sha256": "99be9073dd60551c906f8e1d6360650c5bbcc0c4def4ff2e5e8e2f8758a3fa04"
+  },
+  "assets/figma/surfaces-and-layering/77-259.png": {
+   "bytes": 72293,
+   "sha256": "b941f547d58d9d80fe6420ec0c2251da0e7c29a3bb728b10033058a7a5a946ae"
+  },
+  "assets/figma/surfaces-and-layering/77-66.png": {
+   "bytes": 63827,
+   "sha256": "a77739bba960ddced317e0651e10fc3ce18a9d20817c9c929ae34e2c7b74ca37"
+  },
+  "assets/figma/surfaces-and-layering/77-7.png": {
+   "bytes": 109532,
+   "sha256": "7d1913a96dfbcb24e79dada8a0e95fedad0e1a3c2ef9ad65e1ad12eb486123e6"
+  },
+  "assets/figma/token-usage-map/79-1051.png": {
+   "bytes": 90100,
+   "sha256": "5668993aad1028979a00b33508c64fa0145e6d9aadb58155a57ba74367ce646a"
+  },
+  "assets/figma/token-usage-map/79-1159.png": {
+   "bytes": 244544,
+   "sha256": "8abf18d3dd41840f6b203b3dc62b249f132eb26a71dfa5d1c2036c2295d74b48"
+  },
+  "assets/figma/token-usage-map/79-1358.png": {
+   "bytes": 38786,
+   "sha256": "3bd7d82600e22b6be92ca2b429929192f56ecf10a8a3cbb9688d7b71898f890b"
+  },
+  "assets/figma/token-usage-map/79-1396.png": {
+   "bytes": 329341,
+   "sha256": "c0413205f55240db8c4c7ee7512e1e3c2a8fa15f111a2bcbc9f5a896828c7bce"
+  },
+  "assets/figma/token-usage-map/79-430.png": {
+   "bytes": 88497,
+   "sha256": "bb107c0c79d3a1aa367aa90b9110f9651b4173cba218337e51be718f89ce1c7f"
+  },
+  "assets/figma/token-usage-map/79-489.png": {
+   "bytes": 12225,
+   "sha256": "7e159bec6c81638ea2d3f57a2a904211e5695ba10fb46fee9e956b4e6c062b17"
+  },
+  "assets/figma/token-usage-map/79-506.png": {
+   "bytes": 56212,
+   "sha256": "df3b7c60b395035e77894487a9ddc2fc96c0c561736f9fa580e6a48c7ee34546"
+  },
+  "assets/figma/token-usage-map/79-544.png": {
+   "bytes": 621544,
+   "sha256": "b67ccffc05670dc3109efebc8d326f4ffe60337221d66e6c97a8069888cc8101"
+  },
+  "assets/figma/token-usage-map/79-736.png": {
+   "bytes": 21055,
+   "sha256": "14faf6668ccc416e7269c68c5c0d8e6322e225eea3b5d7993856898c518b1230"
+  },
+  "assets/figma/token-usage-map/79-760.png": {
+   "bytes": 67443,
+   "sha256": "ac0865be8b3c6f271a56fff29f94426af6e70722c1396dd9c0a31d9f9f762378"
+  },
+  "assets/figma/token-usage-map/79-826.png": {
+   "bytes": 56646,
+   "sha256": "1e6b29cfd8937939517da28a65f459e502d529102cc3d5d94e28e8141dc62ec6"
+  },
+  "assets/figma/token-usage-map/79-857.png": {
+   "bytes": 116528,
+   "sha256": "d930155126fb1855c44dbb5e53dc8a54062bc3e700d3577a018946accf47e087"
+  },
+  "assets/figma/token-usage-map/79-923.png": {
+   "bytes": 22746,
+   "sha256": "b894307a83298a858d841219ea23ad1b980cc45bd18db974133b9eb268a6c40b"
+  },
+  "assets/figma/token-usage-map/79-954.png": {
+   "bytes": 19877,
+   "sha256": "8dab4ed859ec9601c21250c87cc5fda2267511eaa009e92a0949f2e550a88093"
+  },
+  "assets/figma/token-usage-map/79-978.png": {
+   "bytes": 56188,
+   "sha256": "93f2821130eaf2d73c93bc7eb36fcccd50786a04e907a2065d5d808e273192eb"
+  },
+  "assets/figma/typography/42-25.png": {
+   "bytes": 224269,
+   "sha256": "e6d09a4cce28a6e08ad9e8c809cd21b8ffbd1bd8bfdd3bbb2fff9e011613c22e"
+  },
+  "assets/figma/typography/42-355.png": {
+   "bytes": 54942,
+   "sha256": "eec622e7a78a8f37dd7bb839272afae24e03c37668842d698659e84f3f8dc7bb"
+  },
+  "assets/figma/typography/42-407.png": {
+   "bytes": 110048,
+   "sha256": "7ff1261e9f01e233134aed13f9ca13fe951a012a752e0696e3507d2db896d2f7"
+  },
+  "assets/figma/typography/42-500.png": {
+   "bytes": 54450,
+   "sha256": "c43b7526f83471b011fff5ad5060ff6d6cc49e44c02eda1bbdc1c2ddba835db7"
+  },
+  "assets/figma/typography/42-513.png": {
+   "bytes": 18651,
+   "sha256": "07e193c9738859532e16ce3bf6bf64d5f1363f40df42eebcecd6862a2fcdf91f"
+  },
+  "assets/figma/typography/42-7.png": {
+   "bytes": 65723,
+   "sha256": "6986c037147ba48a1ef944f0240e623d1a90c1917643b97b6be479252e0fa580"
+  },
+  "assets/icons/android/accountcircle.svg": {
+   "bytes": 752,
+   "sha256": "37521dd816892b9b0a6e6c431302297b84ace75f7b1ba5a7e67236d4aee9da57"
+  },
+  "assets/icons/android/add.svg": {
+   "bytes": 172,
+   "sha256": "1d59c68ea6339290ce705a602da36645ab6bb5a09188334693319df29812528e"
+  },
+  "assets/icons/android/ailanguage.svg": {
+   "bytes": 454,
+   "sha256": "438327dec8f567dd2b11c0f58f8fabb4d4c778773c86cafde54287b537d4c11a"
+  },
+  "assets/icons/android/arrowright.svg": {
+   "bytes": 197,
+   "sha256": "45cdb2aadd8ef6fca67adda77af487dd3d3c351d3cd81b0e419c99d56cf2dbcd"
+  },
+  "assets/icons/android/arrowup.svg": {
+   "bytes": 195,
+   "sha256": "d9cf5e6fd6ff879f4072bbb6c3fd8ad262137ab50363171787bbe9a5235709b2"
+  },
+  "assets/icons/android/arrowupbackwardcircle.svg": {
+   "bytes": 179,
+   "sha256": "b9b48102bb5ad0b9c82696e193514064a16de8608f82a64a9d1259466208f242"
+  },
+  "assets/icons/android/back.svg": {
+   "bytes": 196,
+   "sha256": "3db719da2b6f1eb098bcd19c6f10bdce245c1c4c54f652b49ef891b43fe71ab3"
+  },
+  "assets/icons/android/backlight.svg": {
+   "bytes": 196,
+   "sha256": "3db719da2b6f1eb098bcd19c6f10bdce245c1c4c54f652b49ef891b43fe71ab3"
+  },
+  "assets/icons/android/battery.svg": {
+   "bytes": 260,
+   "sha256": "7366e5a3b5a81c91967dd2a855355a75eb625d86470be839b67f1f628a8db85f"
+  },
+  "assets/icons/android/bell.svg": {
+   "bytes": 392,
+   "sha256": "91304ac5e86e6c0297f69bf49727cb89884ae9449fb4e284626f1443e025bbbf"
+  },
+  "assets/icons/android/bolt.svg": {
+   "bytes": 310,
+   "sha256": "9c9266aa37302232baef80da100a842312d9407bb2890508637c74c149b0fcb2"
+  },
+  "assets/icons/android/calendar.svg": {
+   "bytes": 274,
+   "sha256": "20bd541990f031dd512d79e8c732e8e2548c4bb9d2649e8e779be743153f287d"
+  },
+  "assets/icons/android/call.svg": {
+   "bytes": 655,
+   "sha256": "99f8e7f3bd3c59345e4874a235ca4c8c9e8c453a18f260bf997c1dc9b7005dcf"
+  },
+  "assets/icons/android/callassistant.svg": {
+   "bytes": 759,
+   "sha256": "9c2a92c4885460d2eaddd240b9e4689ae648db757fab6ff7f7fab85693bf08b2"
+  },
+  "assets/icons/android/cellular.svg": {
+   "bytes": 181,
+   "sha256": "8a6160f605a55f32172799ad240d898591fe445907fc342197c4b482396f7d38"
+  },
+  "assets/icons/android/chat.svg": {
+   "bytes": 231,
+   "sha256": "8e18f1134e7d80b0231514af9f1e9ac77386f8cd704227a2eefe84894bf0db46"
+  },
+  "assets/icons/android/chatfill.svg": {
+   "bytes": 265,
+   "sha256": "c79242f8a7217b175586dba2a8bad039420c4b0e49d0de5bc3a2cdef3ecff6f5"
+  },
+  "assets/icons/android/checkcircle.svg": {
+   "bytes": 375,
+   "sha256": "e874139a87bf219e208199ce867b107cb450c5b4c3a3802468f0aceb7fa8d6d1"
+  },
+  "assets/icons/android/checkmark.svg": {
+   "bytes": 244,
+   "sha256": "c16e9095bc1f1a6267ff38ae4f8cab772a741ea0223188377caaee6fd81819d4"
+  },
+  "assets/icons/android/chevronbackward.svg": {
+   "bytes": 191,
+   "sha256": "d37f6ca701126671456c0a577a267c15c2f7badeb6ef5fdf7f8991f45b321bf9"
+  },
+  "assets/icons/android/chevrondown.svg": {
+   "bytes": 216,
+   "sha256": "29a5eab7c610835a7c51f437f08a1874f4442cf5db4259832f12216a4906fea6"
+  },
+  "assets/icons/android/chevronforward.svg": {
+   "bytes": 212,
+   "sha256": "2b10633a35dca2acd9f1d890fa8a3b812a68d23f7d76372e4b0308fe469c9d6f"
+  },
+  "assets/icons/android/chevronleft.svg": {
+   "bytes": 191,
+   "sha256": "d37f6ca701126671456c0a577a267c15c2f7badeb6ef5fdf7f8991f45b321bf9"
+  },
+  "assets/icons/android/chevronright.svg": {
+   "bytes": 212,
+   "sha256": "2b10633a35dca2acd9f1d890fa8a3b812a68d23f7d76372e4b0308fe469c9d6f"
+  },
+  "assets/icons/android/chevronrightcircle.svg": {
+   "bytes": 256,
+   "sha256": "63cf148e68ea54e9ad65df9d82d02f78fa2655c26029a4363872d73221b83778"
+  },
+  "assets/icons/android/close.svg": {
+   "bytes": 240,
+   "sha256": "f8d6d2e675f00762e4ba4a59740d230de78d6944836d6a1b0a23c97edbf38bfc"
+  },
+  "assets/icons/android/closecircle.svg": {
+   "bytes": 333,
+   "sha256": "63ed15888c443eabaf39cc9f9d025836ca0dac58d95f5a5594f753056d5e852f"
+  },
+  "assets/icons/android/copy.svg": {
+   "bytes": 276,
+   "sha256": "dfb38951e8591c635510f4832fbf5de2a301efe524b146c98ce98ac787f0de28"
+  },
+  "assets/icons/android/crown.svg": {
+   "bytes": 448,
+   "sha256": "1d08119ec707086ac782f8a3cfbd523d5c02159d487ad2df4cd611b8973110a9"
+  },
+  "assets/icons/android/delete.svg": {
+   "bytes": 243,
+   "sha256": "0b1bb9b121d1dffcf4e9dea17353669d87c6186dc545ef13ee6c3f48c5a2a8e2"
+  },
+  "assets/icons/android/doneall.svg": {
+   "bytes": 408,
+   "sha256": "3960b226260c7aea9bdfd5669a340a292265dd03d4146386eebef8f32ce433ad"
+  },
+  "assets/icons/android/dot.svg": {
+   "bytes": 223,
+   "sha256": "e598888e23d8140752d07cfcf84c2559a761b8d8e8a42a3d63f6fd85147f3603"
+  },
+  "assets/icons/android/download.svg": {
+   "bytes": 176,
+   "sha256": "5a9670701a8aeb6707f63deef1fbdd5cfd72bb36ba8213f5904af7dceb380970"
+  },
+  "assets/icons/android/edit.svg": {
+   "bytes": 371,
+   "sha256": "1143d97e7d372fccfeb0e2863de22b81e868db73c926d95f38d7f95f2bbee2b9"
+  },
+  "assets/icons/android/errorcircle.svg": {
+   "bytes": 260,
+   "sha256": "c5bd816e599c0e8f908213e295077dd0a31943cdce659b6a4f09592542752584"
+  },
+  "assets/icons/android/gear.svg": {
+   "bytes": 2494,
+   "sha256": "6a8c125f1af4c1ca276df5041fb8428a2ceea2af0f3fe4781db9e140742972b7"
+  },
+  "assets/icons/android/globe.svg": {
+   "bytes": 1108,
+   "sha256": "0cbeeb9c2a508bd8b1950dc2da60eab6c676659e2179440576d6ed96e54cc607"
+  },
+  "assets/icons/android/hangup.svg": {
+   "bytes": 658,
+   "sha256": "a7d159e1fb32eea9a8434a03f8b7959d55dbe6feb1f8a8d7174958adc8e53b8b"
+  },
+  "assets/icons/android/headphones.svg": {
+   "bytes": 322,
+   "sha256": "2b043a25f95b080b291b350b058e8b930469159878ceb046a3faff0c54949897"
+  },
+  "assets/icons/android/help.svg": {
+   "bytes": 470,
+   "sha256": "b0bc1de06d5823ddd3896be487d97b08147651e853560d8f6f1dd9af9400d0b6"
+  },
+  "assets/icons/android/home.svg": {
+   "bytes": 221,
+   "sha256": "9cc160d9d67bfb57c4d74ef051438598716c537bcf941cf27dc53cb829b5a85d"
+  },
+  "assets/icons/android/info.svg": {
+   "bytes": 351,
+   "sha256": "98926dff62d6492cfdcc324f2a321cab3d14f512ecdb07b9f110ee705146f711"
+  },
+  "assets/icons/android/keyboard.svg": {
+   "bytes": 434,
+   "sha256": "472a881270b834c1e7000c758c41568ae7088e092e12d8c3c17aa9d1d2d63c3f"
+  },
+  "assets/icons/android/lock.svg": {
+   "bytes": 435,
+   "sha256": "02121ef0dcf844e4dad4396ff4d1b39b74f15496bdc6b1047bf5ae30a6069c32"
+  },
+  "assets/icons/android/logout.svg": {
+   "bytes": 257,
+   "sha256": "17639b6c1007003f609d908874785782f3193737a448dc8499b9e1565da2c484"
+  },
+  "assets/icons/android/mail.svg": {
+   "bytes": 270,
+   "sha256": "561582b648e40ffa47ec9a3b6219a7791072cee2a49687d8d6db532d04e81e95"
+  },
+  "assets/icons/android/mailopen.svg": {
+   "bytes": 343,
+   "sha256": "d1e95c746ec9975417c685a7ad6946c40ec3dc980bdda0a1b168c9a6d6012161"
+  },
+  "assets/icons/android/messagecheck.svg": {
+   "bytes": 280,
+   "sha256": "0fe77d807dc277aad8f248111479e056f6855e4b9d07bd63699d53f7efa7bd77"
+  },
+  "assets/icons/android/microphone.svg": {
+   "bytes": 373,
+   "sha256": "d00aad802077f9df04896487867fc6120bec0fe8982fcbe99470eafa8c4fb295"
+  },
+  "assets/icons/android/missedcall.svg": {
+   "bytes": 199,
+   "sha256": "d6868399f12b81865f8d5045bcd8bc43a5f86401376c336eaeecfe3bfe0eac52"
+  },
+  "assets/icons/android/morevertical.svg": {
+   "bytes": 403,
+   "sha256": "c514cc582268b3f09c614ffc228b5845f7e7cfde69b2c3961fb861d5c3d7a1c4"
+  },
+  "assets/icons/android/mute.svg": {
+   "bytes": 531,
+   "sha256": "d35eb0fab9cb7c1634b5115069c3e64130cf93dabd09aa857defbd13d78dd903"
+  },
+  "assets/icons/android/notification.svg": {
+   "bytes": 331,
+   "sha256": "b973f765e372c537d58efad2f4c86d226eb68604bbf800a38e5d46438fd51b1b"
+  },
+  "assets/icons/android/notificationsactive.svg": {
+   "bytes": 634,
+   "sha256": "1eacfce973e1f7646d213ff9ae096fffedb7dcf22b35706a1429e973c9581e55"
+  },
+  "assets/icons/android/notificationsoff.svg": {
+   "bytes": 580,
+   "sha256": "22cdcd610c20467e523e20e2f8397462ab60fae4a13ad322f759f56d04efdced"
+  },
+  "assets/icons/android/notificationsoffoutline.svg": {
+   "bytes": 546,
+   "sha256": "4ba956b55ae3f5383e1ef54f190977941daeb755084441ba41e0a4d8fc3167b7"
+  },
+  "assets/icons/android/offline.svg": {
+   "bytes": 600,
+   "sha256": "6872346dcfe8b2f4c1a3bd3530d21ea87a9784b100f4391b7b4a37481767d9e9"
+  },
+  "assets/icons/android/outgoingcall.svg": {
+   "bytes": 178,
+   "sha256": "e3ddb6744378ebcc01cc926dc268ca88cd6fc057848fd18befaa9c0a2547d811"
+  },
+  "assets/icons/android/pause.svg": {
+   "bytes": 164,
+   "sha256": "09f8de7f08d7847ca0455f972b0e0051c06c47fcc92af94ed0695bf9d23cc30e"
+  },
+  "assets/icons/android/pausecircle.svg": {
+   "bytes": 258,
+   "sha256": "22efa154ad3bd49b005ef120c34c31b454b6042137371209ddbcbc1586770a61"
+  },
+  "assets/icons/android/person.svg": {
+   "bytes": 283,
+   "sha256": "15736029e56cb2de5d8ac05743ae0b6c0f547441f1502974003d2aa2af24a6da"
+  },
+  "assets/icons/android/phoneenabled.svg": {
+   "bytes": 454,
+   "sha256": "9785ea787f4db42d3baec4e7f6e568ed2c602fd739b6505e938321aba650852e"
+  },
+  "assets/icons/android/play.svg": {
+   "bytes": 149,
+   "sha256": "5d53a8783556ce9b4d620ea9739119a0f6590a2f894c49ae0fb910933f4a7d3e"
+  },
+  "assets/icons/android/playcircle.svg": {
+   "bytes": 254,
+   "sha256": "621482b2b0c2aabf3545a6f3768b9075acec4e53eb98b45735e2482fd331802b"
+  },
+  "assets/icons/android/playcircleoutline.svg": {
+   "bytes": 347,
+   "sha256": "143fd55191fe97345429d891f6ac872d54090b46a8843cb1ffcf1023ca5d552a"
+  },
+  "assets/icons/android/radiochecked.svg": {
+   "bytes": 408,
+   "sha256": "f92b00a721f8978f129464f3d4d940418708ed95cdbdca7608679f6e25a57f9a"
+  },
+  "assets/icons/android/refresh.svg": {
+   "bytes": 409,
+   "sha256": "214abc5d34e75672dc62f765fb8049a4b7045143bd8efffe4392cb192ec4d518"
+  },
+  "assets/icons/android/search.svg": {
+   "bytes": 422,
+   "sha256": "0f5c2bacea24ad1a01430a346b6e6ebedf8043a2930036419bb89720b8540a9d"
+  },
+  "assets/icons/android/settings.svg": {
+   "bytes": 2494,
+   "sha256": "6a8c125f1af4c1ca276df5041fb8428a2ceea2af0f3fe4781db9e140742972b7"
+  },
+  "assets/icons/android/settingsfill.svg": {
+   "bytes": 1555,
+   "sha256": "dca3e73c5f200f861e95e1584eb36861c287c51f754e499ea43915a5635dff24"
+  },
+  "assets/icons/android/share.svg": {
+   "bytes": 920,
+   "sha256": "a463674752834cd8829e5cd75e8bb37ceda90be95c84a510807515700144bdf4"
+  },
+  "assets/icons/android/shield.svg": {
+   "bytes": 302,
+   "sha256": "562e1aea09cbd72dae54c8bb88ffad12a133e920db25f8441a3008bac73db276"
+  },
+  "assets/icons/android/sparkle.svg": {
+   "bytes": 346,
+   "sha256": "989f94daf8c147c77d8f53b544f1089424b013b554f4abcdcb539ed9eb36b353"
+  },
+  "assets/icons/android/sparkles.svg": {
+   "bytes": 346,
+   "sha256": "989f94daf8c147c77d8f53b544f1089424b013b554f4abcdcb539ed9eb36b353"
+  },
+  "assets/icons/android/sparklesdouble.svg": {
+   "bytes": 490,
+   "sha256": "2679d59f80b3756830d2a403025388802a38fac2c20ce211b500300b0c621c37"
+  },
+  "assets/icons/android/star.svg": {
+   "bytes": 345,
+   "sha256": "e81c22d5beb4ad51a31684e5983a5c63a4976816ea48cdee7c274e362fd5599b"
+  },
+  "assets/icons/android/stop.svg": {
+   "bytes": 146,
+   "sha256": "40053dcd573fe63a6dac2408f305c455cc06ad8a7d0008d0ecec50e509ddc56f"
+  },
+  "assets/icons/android/unlock.svg": {
+   "bytes": 441,
+   "sha256": "34ea70f675d38607776df9200cc17ba9aedc5a3359ce78f49cac2553496bff60"
+  },
+  "assets/icons/android/verified.svg": {
+   "bytes": 408,
+   "sha256": "b091093efb7ec997e116820194b4c0cd8d54a1144dfca062597a04fa04f919cd"
+  },
+  "assets/icons/android/warning.svg": {
+   "bytes": 219,
+   "sha256": "8e6383f62f8edc149322a27fa9a86a3deb845c880aa7f21ebba4a49f403f7c09"
+  },
+  "assets/icons/android/warningfill.svg": {
+   "bytes": 188,
+   "sha256": "c9aef683359196f63391864f63ec95ca76f6f956d623fe2f8ebc4139f4c6c4e8"
+  },
+  "assets/icons/android/waveform.svg": {
+   "bytes": 217,
+   "sha256": "6b9a97d8f1cb3e78ebb084938a7366bbd0241de1120d62b185a0bd7641a5180b"
+  },
+  "assets/icons/android/wifi.svg": {
+   "bytes": 353,
+   "sha256": "4cf50c5c4a2808512a462f2628456755f96435cb2badd365babafb23d62c75a7"
+  },
+  "assets/icons/index.json": {
+   "bytes": 51835,
+   "sha256": "4cb269ec5c285e5ad3daa730580e19a37477fa9791406b24638ac053361453e5"
+  },
+  "assets/icons/ios/accountcircle.svg": {
+   "bytes": 797,
+   "sha256": "3cfd0a88671f2109f93b6f13798148384dcbdcec8c8adcc609733f2625f570cd"
+  },
+  "assets/icons/ios/add.svg": {
+   "bytes": 508,
+   "sha256": "04e7e266623ebe4ddd21029c86c317a78f402abcbe040f58d72e4b1aac09a608"
+  },
+  "assets/icons/ios/ailanguage.svg": {
+   "bytes": 2969,
+   "sha256": "25ea2930d79e4208609ba0f9365a1d3ee0b327a87e5abc903b8e38cabd2aab07"
+  },
+  "assets/icons/ios/arrowright.svg": {
+   "bytes": 718,
+   "sha256": "3c6ef54bca8ae726e37254fd600d79697d564bdfc2984b005fe40318be5d93a4"
+  },
+  "assets/icons/ios/arrowup.svg": {
+   "bytes": 803,
+   "sha256": "0f77ac58a5755bec8a9533175b5fc6c2035b4eb6c2fc9ebd1e6e9959aacae4fd"
+  },
+  "assets/icons/ios/arrowupbackwardcircle.svg": {
+   "bytes": 958,
+   "sha256": "4941f768f210cc43590ca05bae16a1dce872345521b1fcd12b250123bb6e8bef"
+  },
+  "assets/icons/ios/back.svg": {
+   "bytes": 476,
+   "sha256": "43382a5a280e84c7b3574e9b592f142b3a9b5502ea0936d5df78de8cb4004478"
+  },
+  "assets/icons/ios/backlight.svg": {
+   "bytes": 476,
+   "sha256": "43382a5a280e84c7b3574e9b592f142b3a9b5502ea0936d5df78de8cb4004478"
+  },
+  "assets/icons/ios/battery.svg": {
+   "bytes": 592,
+   "sha256": "bf8d3a9b4c1f01df7e57ec7cfed21feaed62956410680bf0a210d85682b73c6c"
+  },
+  "assets/icons/ios/bell.svg": {
+   "bytes": 1257,
+   "sha256": "100d218a5853e2950913da61b56f7aa09409ae060a4970b4c8e1729fc233967d"
+  },
+  "assets/icons/ios/bolt.svg": {
+   "bytes": 592,
+   "sha256": "32c173d82e99ab57118689285a07a2c22b8ba93c7319454df9199bb68a0c5a89"
+  },
+  "assets/icons/ios/calendar.svg": {
+   "bytes": 2763,
+   "sha256": "faf7c52ffa3af2a84587e197f22e843eff20b950bb96b00b7db84687c7eb9e01"
+  },
+  "assets/icons/ios/call.svg": {
+   "bytes": 1670,
+   "sha256": "45ecbb411ea80576afce98393e2c66e5d5b1429be6afcd98e9af7cbaa6c39493"
+  },
+  "assets/icons/ios/callassistant.svg": {
+   "bytes": 2648,
+   "sha256": "5e4ae8d2d19e56488209db01b222f2163e010431fcc84b046b3bd907198103e9"
+  },
+  "assets/icons/ios/cellular.svg": {
+   "bytes": 1041,
+   "sha256": "f1f59fbad58401d7be79655261b23ac7a10a6005a20f9eff219fad8c906d01ae"
+  },
+  "assets/icons/ios/chat.svg": {
+   "bytes": 975,
+   "sha256": "cccbcb0c71a5541841603329ceefcd91f808e6778783b4aa0088435984bdb0a7"
+  },
+  "assets/icons/ios/chatfill.svg": {
+   "bytes": 464,
+   "sha256": "3289d87e0a926fc99c521ea6a57f31404ce4362bd7148bd08adb63d3ecbd8468"
+  },
+  "assets/icons/ios/checkcircle.svg": {
+   "bytes": 864,
+   "sha256": "d95249b1e271d4f4e84f8635f2c32c05f9c6d78aa924f3d0cd36a132f4ca9a5f"
+  },
+  "assets/icons/ios/checkmark.svg": {
+   "bytes": 562,
+   "sha256": "8d2cada38e8d36e22780236b24acf8b8c038f78d38f0e27d8600dc607add9bb8"
+  },
+  "assets/icons/ios/chevronbackward.svg": {
+   "bytes": 476,
+   "sha256": "43382a5a280e84c7b3574e9b592f142b3a9b5502ea0936d5df78de8cb4004478"
+  },
+  "assets/icons/ios/chevrondown.svg": {
+   "bytes": 557,
+   "sha256": "f15732ad03560e8b23fb6c071b8810f55afe89c074eced76b83ed46467a54508"
+  },
+  "assets/icons/ios/chevronforward.svg": {
+   "bytes": 463,
+   "sha256": "5d37e6dddc6b062ccb7f811e05e99647a64c96f52f728b8f0a4f0636bb5d9dee"
+  },
+  "assets/icons/ios/chevronleft.svg": {
+   "bytes": 476,
+   "sha256": "43382a5a280e84c7b3574e9b592f142b3a9b5502ea0936d5df78de8cb4004478"
+  },
+  "assets/icons/ios/chevronright.svg": {
+   "bytes": 463,
+   "sha256": "5d37e6dddc6b062ccb7f811e05e99647a64c96f52f728b8f0a4f0636bb5d9dee"
+  },
+  "assets/icons/ios/chevronrightcircle.svg": {
+   "bytes": 637,
+   "sha256": "29bb773792dd420bbe46373f9db95c4f56773fe1715bc22429a8076edf03ad94"
+  },
+  "assets/icons/ios/close.svg": {
+   "bytes": 613,
+   "sha256": "4274373955f8164a56c95b5b49922277d8352496e1021dd708a2c578e9e133e4"
+  },
+  "assets/icons/ios/closecircle.svg": {
+   "bytes": 1059,
+   "sha256": "cd8201cbdff4c5723e96f54b23bcc22dc3914c9091dcafdfa307359777444173"
+  },
+  "assets/icons/ios/copy.svg": {
+   "bytes": 1367,
+   "sha256": "d9b0242ae126c58d72b3e680f01b93732d9f19c638b7663f71aa13e15b13741b"
+  },
+  "assets/icons/ios/crown.svg": {
+   "bytes": 1011,
+   "sha256": "dcf3d6008ccba1b9e88741001467f3dda3a6f959438bc287822992a47e3e9f6a"
+  },
+  "assets/icons/ios/delete.svg": {
+   "bytes": 1311,
+   "sha256": "86b36a2866210afd8f4b0cbd401ddb1bf4bcc0140cfd67f0df10661764e43cc0"
+  },
+  "assets/icons/ios/doneall.svg": {
+   "bytes": 802,
+   "sha256": "fd914e8ac1a9dc2f8ad07c2b4098d787f126f4dc78e1c8c878f6dad76ce3473d"
+  },
+  "assets/icons/ios/dot.svg": {
+   "bytes": 293,
+   "sha256": "0ad14e0cccab3fa9122bf00d07d7b58ca979b7655fd4999d841f5e18ea9716fa"
+  },
+  "assets/icons/ios/download.svg": {
+   "bytes": 1012,
+   "sha256": "806c418d5828441d339efb611f49cfc7b04ca0b9738869973ca20ac2bc1288f0"
+  },
+  "assets/icons/ios/edit.svg": {
+   "bytes": 446,
+   "sha256": "f43ae4bd8d1e2c6557e57380c944fba84274324f351f7411424515f6716c201c"
+  },
+  "assets/icons/ios/errorcircle.svg": {
+   "bytes": 745,
+   "sha256": "d3a2a5689dc280a077f86818f5cfc50b5daad3e0d8e3307dde7582b0108c5d1f"
+  },
+  "assets/icons/ios/exclamationmark-circle.svg": {
+   "bytes": 937,
+   "sha256": "7a43c46fd5b830162c0689b2e3efb293679dbe2102ff683babdd40628fadc87a"
+  },
+  "assets/icons/ios/gear.svg": {
+   "bytes": 5558,
+   "sha256": "e46f7f9d052d299341caa3231bab9098bc28d0269a5ad338123d77bfcb5899a2"
+  },
+  "assets/icons/ios/globe.svg": {
+   "bytes": 4963,
+   "sha256": "211f4613f506fceeb443dea81766272500cf40a9e24ea409b0b4ca36245daae7"
+  },
+  "assets/icons/ios/hand-thumbsdown-fill.svg": {
+   "bytes": 1172,
+   "sha256": "24135a8b5c6ace2bb83a74f45b60a0545d4153cc5040508eaa86cf4281ca7897"
+  },
+  "assets/icons/ios/hand-thumbsdown.svg": {
+   "bytes": 2183,
+   "sha256": "adbd7b3f495017dc2b9b0c7b98a089585d8d5c4944a74b483341a44b0f148c77"
+  },
+  "assets/icons/ios/hand-thumbsup-fill.svg": {
+   "bytes": 1196,
+   "sha256": "08aefa7afd153a29ccc577e41a0ba2a9e15a3920f81423c1a9c2f40a3893ecb6"
+  },
+  "assets/icons/ios/hand-thumbsup.svg": {
+   "bytes": 2128,
+   "sha256": "43e0346c15ece66fab702d8d483a3d19ce83511fe1d73335f7fdd48e1068187c"
+  },
+  "assets/icons/ios/hangup.svg": {
+   "bytes": 752,
+   "sha256": "8dc600f343073257a0388f03fee512c0e629a84612089cd24dcc042f4d379266"
+  },
+  "assets/icons/ios/headphones.svg": {
+   "bytes": 999,
+   "sha256": "ac06711d4df7337f46bc3430103731cd868afd85b354e29768122223c17146e3"
+  },
+  "assets/icons/ios/help.svg": {
+   "bytes": 1239,
+   "sha256": "8749d406d1ee2533c0fb041a9853bb7ba35fd76011fb402ab43ff2dca91fe4d9"
+  },
+  "assets/icons/ios/home.svg": {
+   "bytes": 1070,
+   "sha256": "4c5bc304d7e982fcd249777d4f41a0f2312dedfe7070b457d20b813e74d440db"
+  },
+  "assets/icons/ios/info.svg": {
+   "bytes": 981,
+   "sha256": "fd250238d1f569383ffc2ecab61d0f71612ee4cfababeac372f09ab34f5b7b71"
+  },
+  "assets/icons/ios/keyboard.svg": {
+   "bytes": 3528,
+   "sha256": "4b241974f22f9c8cec04b8b6fb38b9e4b1da22141cbc7cddc073bfb8d63dd425"
+  },
+  "assets/icons/ios/lock.svg": {
+   "bytes": 539,
+   "sha256": "d81bc8bf2f9ebebb045423995dba5bf030b7399f55ea2da81497fc7d123769cd"
+  },
+  "assets/icons/ios/logout.svg": {
+   "bytes": 1287,
+   "sha256": "6dc1ab5b4ed633f7e32ec6077c675c5eaae2292b91ff5ef398e08a33a18376f2"
+  },
+  "assets/icons/ios/mail.svg": {
+   "bytes": 978,
+   "sha256": "a521502b1254ce6c9747a2e9b11194c0ebf7abb1c42b7b38b3f4d67725089cc3"
+  },
+  "assets/icons/ios/mailopen.svg": {
+   "bytes": 1123,
+   "sha256": "211847e00b8ba47b68d44cd190f692a72c6838efbacfe3ad854dbd2e02fc39c1"
+  },
+  "assets/icons/ios/messagecheck.svg": {
+   "bytes": 1427,
+   "sha256": "07d7fc8b19b1c8ec111c80d8a4538ebc9a419545d13d1152dfe8ebbaf8bdce3a"
+  },
+  "assets/icons/ios/microphone.svg": {
+   "bytes": 1058,
+   "sha256": "ce3b9f8fb05f41b7f1dc8bdc9432d349ab9889bae8fa8e58c7fa7779537faeb4"
+  },
+  "assets/icons/ios/missedcall.svg": {
+   "bytes": 2098,
+   "sha256": "d297c9e82e73ab580bd5eb64c33faf6ecd5004322fd4be712ec502c3c886dda3"
+  },
+  "assets/icons/ios/morevertical.svg": {
+   "bytes": 712,
+   "sha256": "115a525ab7acc8704f44e5bdaf953890749e1676ae078c0672678d1924bad52e"
+  },
+  "assets/icons/ios/mute.svg": {
+   "bytes": 838,
+   "sha256": "39e50eb6648f6509caedbe31ebe5281d1724c51aca13e021bcff3ec79130a47a"
+  },
+  "assets/icons/ios/notification.svg": {
+   "bytes": 644,
+   "sha256": "9bcc348207d8c501a7258ebe6a23605c55f37eb96ffe9be477d8f2c0d0a93adf"
+  },
+  "assets/icons/ios/notificationsactive.svg": {
+   "bytes": 2563,
+   "sha256": "a3d2559603008803895591f0bdbee9ec6e17deb10bc22f2d39dbba6c42b7c061"
+  },
+  "assets/icons/ios/notificationsoff.svg": {
+   "bytes": 1144,
+   "sha256": "c9a2f9f8ef74c968d1b625d0a6dc072b3deb43da6afff6d11728f83d6af1007d"
+  },
+  "assets/icons/ios/notificationsoffoutline.svg": {
+   "bytes": 1795,
+   "sha256": "d0de5d75372cd7d06e332586af5fb372aa7431f13b23686d332f274c9c4035a9"
+  },
+  "assets/icons/ios/offline.svg": {
+   "bytes": 1756,
+   "sha256": "70055abc156ebee4c386d4ba5fe6140634dd8f939bda6320cc7ec51bba3be7a7"
+  },
+  "assets/icons/ios/outgoingcall.svg": {
+   "bytes": 2103,
+   "sha256": "4e30a0439a57907ca6f7439a0d0d4cc9922cbd9fcc8de0a431d7d41bca551607"
+  },
+  "assets/icons/ios/pause.svg": {
+   "bytes": 573,
+   "sha256": "bcc2f7f03c55a31f6dc476139e71729069809fc866b97a8867cd590fbd1364ec"
+  },
+  "assets/icons/ios/pausecircle.svg": {
+   "bytes": 816,
+   "sha256": "238f3d48aeccb2ecd02f7ae1cefb0e22ba0af019a5568896dcea3a0b3aabbf4c"
+  },
+  "assets/icons/ios/person.svg": {
+   "bytes": 454,
+   "sha256": "766ece47e121ccc5dca3b0811c45fb535545f360c7e8a7004f97f3db7d3ff173"
+  },
+  "assets/icons/ios/phone-down.svg": {
+   "bytes": 1637,
+   "sha256": "14f6ad783261b0182931430e90294e6fbca686080d38ddc6920973912d1b6ec3"
+  },
+  "assets/icons/ios/phoneenabled.svg": {
+   "bytes": 877,
+   "sha256": "3e39176ace7c0c40c6ff18e0f9d5bcebbe840a3b7214144506c365b7785bc2b7"
+  },
+  "assets/icons/ios/play.svg": {
+   "bytes": 426,
+   "sha256": "4132fca061607953d9fad2a6b7560e00c82abfe1ae55ca9caecf6d19ccadfe87"
+  },
+  "assets/icons/ios/playcircle.svg": {
+   "bytes": 543,
+   "sha256": "b91b69f9d5470fd7ac839062f83412fbb4548355d06ceedb7b534373f48d2516"
+  },
+  "assets/icons/ios/playcircleoutline.svg": {
+   "bytes": 643,
+   "sha256": "429699e3ee814e5d39d5b21be7b4c8cf74d0994293e2dc6a35cbd7afcadd020c"
+  },
+  "assets/icons/ios/radiochecked.svg": {
+   "bytes": 638,
+   "sha256": "cdddb5bc72401e4946bd8f7e28d95b532c6460de7def9edb8543d988c7e58337"
+  },
+  "assets/icons/ios/refresh.svg": {
+   "bytes": 1015,
+   "sha256": "146815108cebbf91895bf35845284622cb41c160a8b722e271ed03647ce59583"
+  },
+  "assets/icons/ios/search.svg": {
+   "bytes": 676,
+   "sha256": "50a41881e103f08824554332b3237e35c91880f566498625ff1b88a8a334bbeb"
+  },
+  "assets/icons/ios/settings.svg": {
+   "bytes": 2865,
+   "sha256": "36929872d715c7687f43b69c12c415b62825f49bbc660745d9943f4e82930dec"
+  },
+  "assets/icons/ios/settingsfill.svg": {
+   "bytes": 1700,
+   "sha256": "dc98a45abcf8f2aff54b452d4da51aec009c2c64ffac1d4a2c789be6167d14cb"
+  },
+  "assets/icons/ios/share.svg": {
+   "bytes": 1279,
+   "sha256": "975e9da8471dfdda521ae9d86f510f7dc932688287bda7cfa5de059187944bf4"
+  },
+  "assets/icons/ios/shield.svg": {
+   "bytes": 1036,
+   "sha256": "c8d712154fa30e306bf5b9886c406ec582bc410d4061e460a68c64deceeacdeb"
+  },
+  "assets/icons/ios/sparkle.svg": {
+   "bytes": 653,
+   "sha256": "8bd121778440835476a48b1214653c9a53caee31ddd95c30a2048b3f0a4b6336"
+  },
+  "assets/icons/ios/sparkles.svg": {
+   "bytes": 1751,
+   "sha256": "5e19e39d0e05deacc46d9101c3faa77eebaa6ec2d7d007ecde0f7eef063337ec"
+  },
+  "assets/icons/ios/sparklesdouble.svg": {
+   "bytes": 1137,
+   "sha256": "b7d450b51b3dc144515a958a54af39494089f59fbaf00a3d8bf461ccaed97b2c"
+  },
+  "assets/icons/ios/star-fill.svg": {
+   "bytes": 724,
+   "sha256": "aa1e7b784bb3d451a470c64433574fbe77f31d08f38e52f8d2aab9a90b188b6d"
+  },
+  "assets/icons/ios/star.svg": {
+   "bytes": 1521,
+   "sha256": "dad1c90a00a7c1cf47a50264e09fd784069a0c2858c493eb70f8ace5b8d2bc32"
+  },
+  "assets/icons/ios/stop.svg": {
+   "bytes": 340,
+   "sha256": "d67cafa404082a1e595d9cd92b74b4d3b117c55c797c77bda66468bc50f44183"
+  },
+  "assets/icons/ios/unlock.svg": {
+   "bytes": 659,
+   "sha256": "1678ac6881f6afca252cfba4b677af43bd056f7c20e294e7dbc101ec722cabd8"
+  },
+  "assets/icons/ios/verified.svg": {
+   "bytes": 1585,
+   "sha256": "845913992b45b4326d0b385002cb4fd9db81173e0c3bd8b6a1ee842320d7a341"
+  },
+  "assets/icons/ios/warning.svg": {
+   "bytes": 1157,
+   "sha256": "8f988c34047b9a9bf1e6fbf40bca485c18cb24e3b79b1e3a09c332bd6bc852b4"
+  },
+  "assets/icons/ios/warningfill.svg": {
+   "bytes": 946,
+   "sha256": "55289cd08dad9e7851930c0fcb45935882c8bd33cb58705b1c27292ae94fc517"
+  },
+  "assets/icons/ios/waveform.svg": {
+   "bytes": 1513,
+   "sha256": "e23978f0eba0618a76d239d438887e521b29227651e203da52a7c20d0f6ed4ac"
+  },
+  "assets/icons/ios/wifi.svg": {
+   "bytes": 1292,
+   "sha256": "0c23b7f287f2486ed911de8efc89b4066264ba82f931f0be23842a7601b2b688"
+  },
+  "assets/icons/messages/add-16.svg": {
+   "bytes": 786,
+   "sha256": "0ac97cad90352105e80a3e30fd9fcd9b7332b94f4726535172a0a99e031a8d3b"
+  },
+  "assets/icons/messages/add-20.svg": {
+   "bytes": 793,
+   "sha256": "8dc64bfd698765a1c28b3ee791115f7b4a263d005a2dcc32e36abe02feb3bbc3"
+  },
+  "assets/icons/messages/add-24.svg": {
+   "bytes": 807,
+   "sha256": "f895f3cbf530eaa9fe5b1f784617481ca105dac18f1c9ee8f6cdb98484334e8b"
+  },
+  "assets/icons/messages/alert-16.svg": {
+   "bytes": 914,
+   "sha256": "c0dd3d5978d727d8fc099d343b6833575932c0fa57f297bcc0b645d04197e04e"
+  },
+  "assets/icons/messages/alert-20.svg": {
+   "bytes": 885,
+   "sha256": "5a13b4ae0413bbe27c66d7506c67cce054c34671719a1a5a9775edb6383574ba"
+  },
+  "assets/icons/messages/alert-24.svg": {
+   "bytes": 902,
+   "sha256": "b9883fbafbf4de656dd8f7f3f4aaf7266a74d7b9376d863f1784bb0f694f31f9"
+  },
+  "assets/icons/messages/alert-off-16.svg": {
+   "bytes": 1471,
+   "sha256": "0a0e6e0481ea1f750026922a7fd15b13f1d2433faf1b6a2342c3a2c37af5f337"
+  },
+  "assets/icons/messages/alert-off-20.svg": {
+   "bytes": 1504,
+   "sha256": "25e1ed09d31f19ecd0c2e91c97b62a9d4a62e119ebf147af2eb06fe2f9932e83"
+  },
+  "assets/icons/messages/alert-off-24.svg": {
+   "bytes": 1554,
+   "sha256": "9d6d1c3d14c78c790c12dc36b71cdec7fdb3d1cb4e237725cc40b91cc36303c7"
+  },
+  "assets/icons/messages/archive-16.svg": {
+   "bytes": 921,
+   "sha256": "111a1d2f128cdcda4f79d833de53522016813aff9a40eb0acfea047113e1cb2c"
+  },
+  "assets/icons/messages/archive-20.svg": {
+   "bytes": 740,
+   "sha256": "ac83c9b69b2508d2490f9af13813c3e4c2d2b229d1cd7ae0542894b4431735c2"
+  },
+  "assets/icons/messages/archive-24.svg": {
+   "bytes": 821,
+   "sha256": "f8bf6c97ec574c3cc766c76c080e89dbfdd6e875048f5b1968ab51abdcfceb66"
+  },
+  "assets/icons/messages/arrow-counterclockwise-16.svg": {
+   "bytes": 1525,
+   "sha256": "3da070fd5c0e4128a69fbcf839b1b339e793919f6ea2681752bf62db748555b2"
+  },
+  "assets/icons/messages/arrow-counterclockwise-20.svg": {
+   "bytes": 1504,
+   "sha256": "16b0b9ac7d59ec1c0907d7ea0e0068e4582d61fbfc5f954b6bbfeea250917f27"
+  },
+  "assets/icons/messages/arrow-reply-20.svg": {
+   "bytes": 990,
+   "sha256": "5d3f407419cf9f16a2909b71c387a533a4024f29a20dc1921221f4138a84da68"
+  },
+  "assets/icons/messages/arrow-up-right-16.svg": {
+   "bytes": 644,
+   "sha256": "78d8fadbdbbf5bdf29a565e8b9e3110d91982815d5367c0a9445c9c1cfdd0bb4"
+  },
+  "assets/icons/messages/arrow-up-right-20.svg": {
+   "bytes": 657,
+   "sha256": "7f321c63041fe15d0c48df7c07f6863e7b39ab87c60fc24026b76e6344ab38e4"
+  },
+  "assets/icons/messages/brain-circuit-20.svg": {
+   "bytes": 4057,
+   "sha256": "e47557836831623e908bd99ead6eca60ca71658c24b0fbe07a67acea2e7ea5f6"
+  },
+  "assets/icons/messages/briefcase-16.svg": {
+   "bytes": 1244,
+   "sha256": "71c4c53e42be7fda3862b652d2a443a38b38cb3e22439aed3762815603d35805"
+  },
+  "assets/icons/messages/briefcase-20.svg": {
+   "bytes": 1182,
+   "sha256": "6856e6bfdd718ccb1788f3197dc7fde0c648d8a35cce3ec09c843e4af9a292ef"
+  },
+  "assets/icons/messages/calendar-24.svg": {
+   "bytes": 2003,
+   "sha256": "d8a8f0b9a200f2f70f9d77919c5f53d8949b7ccad0075031865d32c61e2d2698"
+  },
+  "assets/icons/messages/calendar-month-16.svg": {
+   "bytes": 2486,
+   "sha256": "6ecaaedcda37f35d55cef8a711501dfe1e7ea6347ffa4e454548ffb4f4eb235f"
+  },
+  "assets/icons/messages/calendar-month-20.svg": {
+   "bytes": 1961,
+   "sha256": "0128f1f22917c8b18b9d701be1fa301c508610b4ef17ba13fdc1e638d32bdf2f"
+  },
+  "assets/icons/messages/call-16.svg": {
+   "bytes": 783,
+   "sha256": "a5678812fc03aeef91f57f4769b67cf76e8cdf6985ed5b1b523d3051e74e4e3d"
+  },
+  "assets/icons/messages/call-20.svg": {
+   "bytes": 1081,
+   "sha256": "2fec45cfc423262d405be419e9c59f543d3baa953f51b00b79471a7888764e4b"
+  },
+  "assets/icons/messages/call-24.svg": {
+   "bytes": 755,
+   "sha256": "18505bdfb0b677ec2de4febacf1eae6082a8f8dc1ed3ee8a548f2fd6bf032180"
+  },
+  "assets/icons/messages/call-equal-20.svg": {
+   "bytes": 1952,
+   "sha256": "99a16976d4fb151a82ae5c4b6d572ed819eefc91282a5a1a800e81085824e801"
+  },
+  "assets/icons/messages/call-missed-16.svg": {
+   "bytes": 1246,
+   "sha256": "5269e20ba26a16526df56488a1be91f79ed6d5f4247a935dd3b2562d70f2a9e7"
+  },
+  "assets/icons/messages/camera-24.svg": {
+   "bytes": 1301,
+   "sha256": "757cff40747374b6a334070ccb871f1e0b6804564e5b12086cd6124637a06165"
+  },
+  "assets/icons/messages/chat-16.svg": {
+   "bytes": 1637,
+   "sha256": "61899ea7b98e1742451fc3d538a45e57fe9d608daf33023807f34db49a400569"
+  },
+  "assets/icons/messages/chat-20.svg": {
+   "bytes": 1573,
+   "sha256": "4ea85b5f09facf520dd9a1a7d5fb7c64cba183c2aff70ed0df009bc125c33062"
+  },
+  "assets/icons/messages/chat-24.svg": {
+   "bytes": 1587,
+   "sha256": "ab1f1d12782a6f7ce6815c71d3c72f228ccb3e3cbd67ce395431528b5d04935b"
+  },
+  "assets/icons/messages/chat-regular-24.svg": {
+   "bytes": 2485,
+   "sha256": "4b4018881cfb8b3ab62c9f3dbefe8b09b4f3eeafed3f4af661acf622fe1215ee"
+  },
+  "assets/icons/messages/checkmark-16.svg": {
+   "bytes": 928,
+   "sha256": "cc03ab1857951dc9783c2e7afb214c9e38d891f51a6c0e6a04dcaa524b7af5c8"
+  },
+  "assets/icons/messages/checkmark-20.svg": {
+   "bytes": 611,
+   "sha256": "6fdc60240846634b4b72adad0be8d17689fa2471d24382319b9bbb539e274b3e"
+  },
+  "assets/icons/messages/checkmark-24.svg": {
+   "bytes": 672,
+   "sha256": "f69399ca177c97fe3a075b445f7c81171cda6ad3911c5c8f4aa8843797a27eae"
+  },
+  "assets/icons/messages/checkmark-circle-16.svg": {
+   "bytes": 1057,
+   "sha256": "959b9af86e86368581a66952e46a4d6d16ddf0a82efcd1331826764ed6294188"
+  },
+  "assets/icons/messages/checkmark-circle-20.svg": {
+   "bytes": 937,
+   "sha256": "2704b79a9668c4d6333263b764b3e59d24b088b65db50c38320bbbd0c3487996"
+  },
+  "assets/icons/messages/checkmark-circle-24.svg": {
+   "bytes": 1086,
+   "sha256": "6f7331e10d6b8c15545c15fba068af2bc66ac6696bdeef3d3a43a0377a92349b"
+  },
+  "assets/icons/messages/checkmark-starburst-16.svg": {
+   "bytes": 1956,
+   "sha256": "e98e11c18bd650465c2cfa54a93e9ec2995e8b523afb29d5726dad885be7bddf"
+  },
+  "assets/icons/messages/checkmark-starburst-20.svg": {
+   "bytes": 1863,
+   "sha256": "94ca1160b909f20d01254ccfa5b45023eb01603e1ebf21a341dc85fa709273cf"
+  },
+  "assets/icons/messages/chevron-down-24.svg": {
+   "bytes": 942,
+   "sha256": "31ee9d0c84150956fecc69ffbc5c544ff776680a04970e3864552e1c8b5a2c83"
+  },
+  "assets/icons/messages/chevron-left-24.svg": {
+   "bytes": 750,
+   "sha256": "bb1356d8e1d6201f968f35a9e4f8a44e0e151c6413b965f98223e1a81014e414"
+  },
+  "assets/icons/messages/chevron-right-16.svg": {
+   "bytes": 1074,
+   "sha256": "6ebe3c87ee5754627717783cc01b895ce87bbd850e6fa27bd8cbd988f359b02f"
+  },
+  "assets/icons/messages/chevron-right-20.svg": {
+   "bytes": 828,
+   "sha256": "f38729707ca5ff8a13d1f79e40a6c802ea6fa5d5ca5501ebdffcc817f0b5cd40"
+  },
+  "assets/icons/messages/chevron-right-24.svg": {
+   "bytes": 936,
+   "sha256": "2a663fa22c631fbe1637cd6917d18e590ae350e7823fd2b0c70fac25d8e1df0a"
+  },
+  "assets/icons/messages/clock-16.svg": {
+   "bytes": 819,
+   "sha256": "f51d80e422309c3a26a7926f696beebe7e651e81ee74eafab7accb0c5d1b4031"
+  },
+  "assets/icons/messages/clock-20.svg": {
+   "bytes": 884,
+   "sha256": "4117d5dd29d43c5501f887c14b8a74b0b729011ddd91bea4e643a0785941ac1f"
+  },
+  "assets/icons/messages/clock-24.svg": {
+   "bytes": 858,
+   "sha256": "0f56748b6486778f2e8604f039d77e3464c3b9dda3f45cbc4e21c7c852f9f638"
+  },
+  "assets/icons/messages/compass-northwest-24.svg": {
+   "bytes": 1040,
+   "sha256": "2bcc5ee02de75bc981d0e091d71317c39d73fd3dd2e9780e7b2f1561f39e5fd2"
+  },
+  "assets/icons/messages/compass-northwest-regular-24.svg": {
+   "bytes": 1350,
+   "sha256": "f69c6c3675bf2c784e01e9dbbcc25806b935f6c83facd6dd14af3ce5941dba54"
+  },
+  "assets/icons/messages/compose-regular-24.svg": {
+   "bytes": 791,
+   "sha256": "43c141b28c900fcf24128c2273bb198b4a56bf1c0d7982299df7ed64ac4be2e6"
+  },
+  "assets/icons/messages/copy-20.svg": {
+   "bytes": 730,
+   "sha256": "c2155358d66981f9b14474507def720da1c9e072f9130060077a744a563e4702"
+  },
+  "assets/icons/messages/currency-rupee-24.svg": {
+   "bytes": 723,
+   "sha256": "eaa5114e7921350df539b908e62a368ed079e5e52bfe979fedaa93674dc5e5a9"
+  },
+  "assets/icons/messages/delete-24.svg": {
+   "bytes": 1841,
+   "sha256": "43d7e07a72b741a6ce707d2809f91db033c52604c83094a39a2b12ee2936a7bb"
+  },
+  "assets/icons/messages/dismiss-16.svg": {
+   "bytes": 1224,
+   "sha256": "befa712be75215f732c3271965bbc033e7a860dc09454c2e5ba86a5c6626b2cf"
+  },
+  "assets/icons/messages/dismiss-20.svg": {
+   "bytes": 1004,
+   "sha256": "dea71a3f5c617434e0de2711bbc430c24cd18cff64b68981d182bc3dbd6f4a2e"
+  },
+  "assets/icons/messages/dismiss-24.svg": {
+   "bytes": 1219,
+   "sha256": "4ee7dd25371cc59baec506269b784461f71580a71dced8cbb9701069e11a24f5"
+  },
+  "assets/icons/messages/document-text-24.svg": {
+   "bytes": 1542,
+   "sha256": "87afea3d38de6fcd982d8b91a6d527b7902fb568ca94fcee3ac2fd4673caa326"
+  },
+  "assets/icons/messages/edit-24.svg": {
+   "bytes": 935,
+   "sha256": "ea2386153076ab24efaffb4f3e42a665b9993ca8f1784e2afb237c7dca0d5396"
+  },
+  "assets/icons/messages/emoji-20.svg": {
+   "bytes": 915,
+   "sha256": "9a0a7d8e2a68fdc51aac13a8280c38838424a1eddc8fab10b5851f8b7fe63c51"
+  },
+  "assets/icons/messages/equal-glyph-brand.svg": {
+   "bytes": 1225,
+   "sha256": "a8a90aaa9ba58ec84ed3348ca9efaebc62d6aa6276451d8daf51b191bdf1b4d5"
+  },
+  "assets/icons/messages/eye-24.svg": {
+   "bytes": 1384,
+   "sha256": "8488c759d5d906a664ed31ff6a3e009bc71adadb6eb4ad7110b8cc8d9cb533fe"
+  },
+  "assets/icons/messages/image-16.svg": {
+   "bytes": 1109,
+   "sha256": "5cd81d248d9afc815d1ad4444f07a92aff8b11c7a4f39d2cb05d4927806ce218"
+  },
+  "assets/icons/messages/image-24.svg": {
+   "bytes": 1005,
+   "sha256": "09afe3ae8bc95542c0e8376f9bba41971ac11cbda985fb53aaad223da1f6eb3b"
+  },
+  "assets/icons/messages/info-20.svg": {
+   "bytes": 1127,
+   "sha256": "c840dd39b17f10b2a3ff539c6b8dda5c9b404aedf30fb8ab44cd84612af32798"
+  },
+  "assets/icons/messages/info-24.svg": {
+   "bytes": 1080,
+   "sha256": "9200c49ce9ea2ceabd309310187e8c925d2a202b4639a10bc7088ba06bed4ea3"
+  },
+  "assets/icons/messages/keyboard-24.svg": {
+   "bytes": 3406,
+   "sha256": "b4dc4414039bbe7ccb1a9bfb5dac11ba7c3bc476ea7ce40756c4d2aebbf33181"
+  },
+  "assets/icons/messages/location-16.svg": {
+   "bytes": 665,
+   "sha256": "c32614239bf73688cfca4a1b083f16a4136e8f77f3e1b85fa4d7830e09e769a5"
+  },
+  "assets/icons/messages/location-20.svg": {
+   "bytes": 1064,
+   "sha256": "621353a7a798781845f4ece16f5283273b85eb34e5f0836f98af840e23dfeb04"
+  },
+  "assets/icons/messages/location-24.svg": {
+   "bytes": 1200,
+   "sha256": "ee844830b80e6d7851a030baefc7b7e0c4e8b2753342c958109feb1095a049d8"
+  },
+  "assets/icons/messages/lock-closed-24.svg": {
+   "bytes": 1236,
+   "sha256": "b3ea3abef6beb37f171ceeb5fdbbaae70719edf88ee32e1c9f0f15dade00c439"
+  },
+  "assets/icons/messages/lucide-check-check-20.svg": {
+   "bytes": 375,
+   "sha256": "266013058c17df1d2253dc1094a494cfb0ba2ff303e597bcfc2682bb703d9db4"
+  },
+  "assets/icons/messages/lucide-check-check-24.svg": {
+   "bytes": 332,
+   "sha256": "81a789223a1394ad17bdd107d5a86fd06d6831f465348e9db30100ec693caf26"
+  },
+  "assets/icons/messages/mic-16.svg": {
+   "bytes": 1171,
+   "sha256": "e2d029cef0ecac9b4101107283682ab1314be55354ffa7b925936d027db3e619"
+  },
+  "assets/icons/messages/mic-20.svg": {
+   "bytes": 1402,
+   "sha256": "1c22fd4765591c1e9527e0b231d5b28d697684ed267d5274641f010e6449f4bf"
+  },
+  "assets/icons/messages/mic-24.svg": {
+   "bytes": 1305,
+   "sha256": "a7e8bc01b406255125c59440fc9fa59fb10c902cfc12f7eddd0dfce92474cccb"
+  },
+  "assets/icons/messages/more-vertical-20.svg": {
+   "bytes": 1519,
+   "sha256": "92c04a53d4f3ee8f982dde77c425117cc1c3f3bc9f71532a2da00b17c6993d0f"
+  },
+  "assets/icons/messages/more-vertical-24.svg": {
+   "bytes": 1055,
+   "sha256": "94c28b3571a28f70162feac20030d57ba825d4586dd226408ef58d1bac78e83f"
+  },
+  "assets/icons/messages/number-circle-1-20.svg": {
+   "bytes": 1241,
+   "sha256": "c1e978499e28eac85304a8a91e6f734f6e3ee0241a67b3e9517413bbceb0fe39"
+  },
+  "assets/icons/messages/pause-24.svg": {
+   "bytes": 387,
+   "sha256": "42c7ce51158fe6b3634ef9d76373800a2fed12b4809218b885ccc5d611cf5f17"
+  },
+  "assets/icons/messages/payment-24.svg": {
+   "bytes": 664,
+   "sha256": "eb5ef5b891ceaa3c575d4f6c7dc7c6cdec62c089f7ebfb26c1b4f7e8940d86c4"
+  },
+  "assets/icons/messages/people-16.svg": {
+   "bytes": 1417,
+   "sha256": "af46ccbb6ae19b81a2f52cb0e136800891166057778ddd74d5c98c2a58e1ff2c"
+  },
+  "assets/icons/messages/people-20.svg": {
+   "bytes": 1135,
+   "sha256": "7d8fb7a2d4e226c22137289639de004e68a3926a347742e8be9215665e939601"
+  },
+  "assets/icons/messages/people-24.svg": {
+   "bytes": 1322,
+   "sha256": "86c2d621943d2434133e8dbe7660009a150cd6a0103803278d36d0375ac9c3f0"
+  },
+  "assets/icons/messages/person-24.svg": {
+   "bytes": 686,
+   "sha256": "d7a11c18dba9f7df7efa939c1457475c1cfd9a0be87add8323a4d6fc38b6291b"
+  },
+  "assets/icons/messages/person-circle-24.svg": {
+   "bytes": 886,
+   "sha256": "b053eaf285c9784d63628e6ddaaaa7369459ac1e29bd55f60430361e8d97ff54"
+  },
+  "assets/icons/messages/person-circle-regular-24.svg": {
+   "bytes": 1217,
+   "sha256": "a605e41a5372ad2e317adb3e51718a7d6853780c6f230d4d2484ece0b942b144"
+  },
+  "assets/icons/messages/pin-16.svg": {
+   "bytes": 1033,
+   "sha256": "e12dd2fdb4252d420eafe2958fda648c38472d61bc69d3b82c0a305826716d81"
+  },
+  "assets/icons/messages/pin-20.svg": {
+   "bytes": 1081,
+   "sha256": "0d1b68e90526ad1186fb4816fb5d962a8191dacde1c05e40911398bddc6c7930"
+  },
+  "assets/icons/messages/pin-24.svg": {
+   "bytes": 935,
+   "sha256": "82f5f5579e299eee32ccb410db647ef394a232157ac2da5bf467bf25f7259ed1"
+  },
+  "assets/icons/messages/play-20.svg": {
+   "bytes": 733,
+   "sha256": "34fb366a7eeaed9e40e7145b711ff070691b3546c41dc764b75ed72bd15c0c8e"
+  },
+  "assets/icons/messages/play-24.svg": {
+   "bytes": 573,
+   "sha256": "8787bf524fa9e222b0a3f9b863aa70ed360dc45cd1f14e7e689e4baad2c20768"
+  },
+  "assets/icons/messages/poll-20.svg": {
+   "bytes": 482,
+   "sha256": "87a85fc5b9a85c70ab716143d5b1cf9d0ae58de72fa3ef5725e73e9f96380455"
+  },
+  "assets/icons/messages/prohibited-16.svg": {
+   "bytes": 959,
+   "sha256": "edd576be58f89c4b6dcca6c7ed3878b800c175a69b1be0528213bfadf81a4e63"
+  },
+  "assets/icons/messages/prohibited-20.svg": {
+   "bytes": 869,
+   "sha256": "f5e41b2f2b5d67c254d3f2f2eca78725a53c1445c4b8b552b003f8930fe436cf"
+  },
+  "assets/icons/messages/qr-code-24.svg": {
+   "bytes": 2054,
+   "sha256": "36d48feedfb5443baa2d7e7f47281db017f01d477dd9029367bc3dc86dc80afb"
+  },
+  "assets/icons/messages/question-circle-24.svg": {
+   "bytes": 1611,
+   "sha256": "3792b958eb1ab5d618f9375c80209955c11a23fae91264a66b41d30cc7aa0815"
+  },
+  "assets/icons/messages/receipt-16.svg": {
+   "bytes": 1854,
+   "sha256": "91921272cdf19e1b88cc0316d3568c5c462197a737ede8e0504562cac1976f30"
+  },
+  "assets/icons/messages/receipt-20.svg": {
+   "bytes": 1439,
+   "sha256": "f4e01a7d795099bfcddfb42b6150fc244c2a6a92a52fdcca953ce1f84e1fdb5a"
+  },
+  "assets/icons/messages/search-20.svg": {
+   "bytes": 1150,
+   "sha256": "ef31ad714fa2beba0b3a56169993909168c42e9614ef81a73dfebd1a96d77975"
+  },
+  "assets/icons/messages/search-regular-24.svg": {
+   "bytes": 567,
+   "sha256": "3ac0f405bc764c6252fce5e280dd1aabe43851307268e9594ee2044114aefb0e"
+  },
+  "assets/icons/messages/send-20.svg": {
+   "bytes": 992,
+   "sha256": "35e4d3a98d393de1d76a3b62240bb03bf8741291b3f2070d39a88569443f5240"
+  },
+  "assets/icons/messages/send-24.svg": {
+   "bytes": 1135,
+   "sha256": "b87299d368d5bae4f8a7d7ac64df83443d8c2d1126258c947333b5a88ac117b1"
+  },
+  "assets/icons/messages/settings-24.svg": {
+   "bytes": 1978,
+   "sha256": "6657df1eb539cba3e222126156864750c1a91f11bd653a928770e88ffa593b84"
+  },
+  "assets/icons/messages/shield-checkmark-16.svg": {
+   "bytes": 1483,
+   "sha256": "82b3170abd0918d4331bac81db559aafd232cbd5294d37ecaac958dee66fcd2d"
+  },
+  "assets/icons/messages/shield-checkmark-20.svg": {
+   "bytes": 1661,
+   "sha256": "542e2dc8f9bab8f4e503f740d7a706f2e64b152e11ba248c88ec179be2fc84c1"
+  },
+  "assets/icons/messages/shield-checkmark-24.svg": {
+   "bytes": 1308,
+   "sha256": "82486c40ecd3d044145beffa726d854a63a21d022aab38eca2e1e8cf1a34d9e5"
+  },
+  "assets/icons/messages/shield-error-16.svg": {
+   "bytes": 1366,
+   "sha256": "8026d6d560a2d7fbf84b1f15153b0b01604e5e9954f65a354f8bc0fc6da6904d"
+  },
+  "assets/icons/messages/sign-out-20.svg": {
+   "bytes": 2042,
+   "sha256": "f0d0e045f1c93d6790d3e4d82a69795e3d8f8d67749c23ba8de0937b622c0af9"
+  },
+  "assets/icons/messages/sparkle-24.svg": {
+   "bytes": 2583,
+   "sha256": "b067504a03807a1d3013891f6f8a099f882ba2ad084b4bdffa90c02082303ca8"
+  },
+  "assets/icons/messages/speaker-mute-16.svg": {
+   "bytes": 1811,
+   "sha256": "81f94b029c067bc923d0e77ab169ccea631878cb40338933f2c99ede8cb2bb48"
+  },
+  "assets/icons/messages/speaker-mute-20.svg": {
+   "bytes": 2078,
+   "sha256": "52c478556851bd3ae6f6849489f3de0e5fdf8aab0675bfaef3cf02f186d69f77"
+  },
+  "assets/icons/messages/star-16.svg": {
+   "bytes": 1230,
+   "sha256": "fa8dbeb180b4e7a6681a4a2b253184117cea2fdcf86457fa1681e76783b165f1"
+  },
+  "assets/icons/messages/star-20.svg": {
+   "bytes": 1236,
+   "sha256": "1a5bd17ee6b46728845d2a9b2f20b7ec5175ad4ac719b78536993bac12103a63"
+  },
+  "assets/icons/messages/star-24.svg": {
+   "bytes": 762,
+   "sha256": "50dae4197342dd04aba52081bf654f3cbc1417b05d06e3f87d12a1327cce8690"
+  },
+  "assets/icons/messages/sticker-24.svg": {
+   "bytes": 1620,
+   "sha256": "301014389342a3aa84040ff325de169eab538355ec8cd98a3d6074a6417cdbfd"
+  },
+  "assets/icons/messages/tabler-call-24.svg": {
+   "bytes": 841,
+   "sha256": "906c8fb4fe12107fd9fff1506b1b776f31b6758beb488631b98ad491cc600970"
+  },
+  "assets/icons/messages/tabler-call-in-24.svg": {
+   "bytes": 1049,
+   "sha256": "a3b86ba5414500e3444757b0888dde8a4732fc33821af9dacc40c42bec43af93"
+  },
+  "assets/icons/messages/tabler-call-missed-24.svg": {
+   "bytes": 1050,
+   "sha256": "faf5a6d9f27766d2300d0e5afb12c423e83c415af647c0fbf3ca71ff24bb3f3b"
+  },
+  "assets/icons/messages/tabler-call-out-24.svg": {
+   "bytes": 1060,
+   "sha256": "3b9b91cea113693a1a3199f93ded044ecfbe10a2e40c24291528d470bf2b5107"
+  },
+  "assets/icons/messages/tabler-video-24.svg": {
+   "bytes": 629,
+   "sha256": "67099f3b50a00417e77401afbb85bc01c64f08175657b882161ce2385f818b00"
+  },
+  "assets/icons/messages/task-list-ltr-20.svg": {
+   "bytes": 3211,
+   "sha256": "8112307bc7f9e7065f9adf05537507399ddde3bd243094e96a4c4ae7d39c0176"
+  },
+  "assets/icons/messages/translate-24.svg": {
+   "bytes": 4448,
+   "sha256": "b037590e2fd6e0f16f178ce5132d144dc4a05c675d2aea9705b6b6dff49e3fa8"
+  },
+  "assets/icons/messages/video-24.svg": {
+   "bytes": 563,
+   "sha256": "4fb22781b85d161d43dc6503d49c49d4313bf46ccac498e08db72d232b4c666a"
+  },
+  "assets/icons/messages/warning-16.svg": {
+   "bytes": 1546,
+   "sha256": "999112324a2f5e7f5a2da21f786bb2bf362d164e63dab5e759a77892ed88ce6c"
+  },
+  "assets/icons/messages/warning-20.svg": {
+   "bytes": 1554,
+   "sha256": "28a408dd07f2f8de3416b9af33c1e9195c8913bdd22a904d1cc9810fd9a2b826"
+  },
+  "assets/icons/messages/warning-24.svg": {
+   "bytes": 1422,
+   "sha256": "624809f6fcf314f0fda2473d46ee3b331536c61c552f25c70f5aae2d5865d47d"
+  },
+  "assets/icons/platform-map.json": {
+   "bytes": 10820,
+   "sha256": "8494ca19b09dd55d7800c3de68a5d7ad73944f6b168c24ca3e577ce0b0dab866"
+  },
+  "assets/illustrations/3d-addressesemptyillustration-dark.svg": {
+   "bytes": 497322,
+   "sha256": "cec3c8c22cb02cc3cc4d4f3a92d4f0bf4773f4907219c34422f2dd80e25e3c93"
+  },
+  "assets/illustrations/3d-addressesemptyillustration-light.svg": {
+   "bytes": 496626,
+   "sha256": "db6fdc8cc65ec62143c7770fcb3eba53a0502e632ca8bdd3116fe2742ea6e2b6"
+  },
+  "assets/illustrations/3d-aiconsentrobot.svg": {
+   "bytes": 21524,
+   "sha256": "17678065a676cf88c2daf3435fe78186263bdbd5fc0e1b0ccb1ca5eb59567c6a"
+  },
+  "assets/illustrations/3d-aiconsentshield.svg": {
+   "bytes": 39854,
+   "sha256": "e0baf1d79b6762652dd161354cdd8448d9640a270e763b7beb88675664083759"
+  },
+  "assets/illustrations/3d-aiconsentwarning.svg": {
+   "bytes": 17761,
+   "sha256": "5702a93f55bc8a47f9ffa1fe23c7b22020d2c27b7136948c9fe708bd32117931"
+  },
+  "assets/illustrations/3d-assistantofflarge.svg": {
+   "bytes": 99383,
+   "sha256": "fdfb086a946b2a1cf6ca264f918da4541f20be2ee4906ebe0fb0eb50ddfaa720"
+  },
+  "assets/illustrations/3d-backgrounderrorpattern.svg": {
+   "bytes": 558654,
+   "sha256": "b6cdd8aa4104182cd58dc4e7765d2b5e24e8e8e01c15cc19d7ecee645a6de459"
+  },
+  "assets/illustrations/3d-callpreferenceheader.svg": {
+   "bytes": 498252,
+   "sha256": "c0b15a88184d02d68870f0be7fd4bf11390fc13a5e293b7a61953773ccfad2a6"
+  },
+  "assets/illustrations/3d-chatsemptymascot.svg": {
+   "bytes": 243831,
+   "sha256": "5b9fa5212b2cd32304efa80c738cf779b53e81c52719a88f37094724faf08ab5"
+  },
+  "assets/illustrations/3d-contactsbook.svg": {
+   "bytes": 175927,
+   "sha256": "c2f3ce7a51af641a6fbd2cc7babde45155ea6a1bbb8a43ffeb9a197f1174ff30"
+  },
+  "assets/illustrations/3d-equalrobobigeyes.svg": {
+   "bytes": 276355,
+   "sha256": "90026330627dc473d403b02903f3f3de6d4ccb4273e66ecea2f73b922bf06970"
+  },
+  "assets/illustrations/3d-equalrobocalling.svg": {
+   "bytes": 265335,
+   "sha256": "835da2d3acbd269a387a65931e9dc2084d9617fbccb2d189cce10b973e19968e"
+  },
+  "assets/illustrations/3d-equalrobonormal.svg": {
+   "bytes": 242302,
+   "sha256": "abcc7987efe5a37ee5382a27b1e0870e39dabd3036e8e543e13f15d6d28d8762"
+  },
+  "assets/illustrations/3d-equalrobounhappy.svg": {
+   "bytes": 238010,
+   "sha256": "b19b620ec338ae953559b363726437dc3471d2f8ec52ac2b954c64dd737232d7"
+  },
+  "assets/illustrations/3d-errorstategeneric-dark.svg": {
+   "bytes": 238853,
+   "sha256": "a0c0550d887ef9610e06fd85f270c1fbed327fb7e0622e2dee3c8c664e2bbe41"
+  },
+  "assets/illustrations/3d-errorstategeneric-light.svg": {
+   "bytes": 243613,
+   "sha256": "27cbbde9fca3c4bc8db7e9e48d4f38380776206eb005051abc355f61320c78aa"
+  },
+  "assets/illustrations/3d-errorstatenointernet-dark.svg": {
+   "bytes": 260097,
+   "sha256": "16ad4df43e1f934a48795e28fba3148f304a3e82131e92ba8dfb542976215d9b"
+  },
+  "assets/illustrations/3d-errorstatenointernet-light.svg": {
+   "bytes": 264413,
+   "sha256": "8ad982b5a618113c74f8da0274c21f240cc1894deb0d04894d41a13b212df28a"
+  },
+  "assets/illustrations/3d-gear3d.svg": {
+   "bytes": 112950,
+   "sha256": "571521d1c3716c8dc56177b9680ddc724ed8f1da37f9e4cc1277d44f65e2e703"
+  },
+  "assets/illustrations/3d-icon3dcallquestion.svg": {
+   "bytes": 25657,
+   "sha256": "1b3daf1650876aac84c9ba4d7ba448bb406d97bcfe89b7fd1f3f44c38160d8b3"
+  },
+  "assets/illustrations/3d-icon3ddeliveryscooter.svg": {
+   "bytes": 38333,
+   "sha256": "8b6646038e57e42b67fb9cbfe454b1106ca45651c1178ce0b10ea05e32e79437"
+  },
+  "assets/illustrations/3d-icon3dheart.svg": {
+   "bytes": 24785,
+   "sha256": "49db70b58e644626d51ebcbd88c6ee24a257306e3e5caf41d4a315fe81f23555"
+  },
+  "assets/illustrations/3d-icon3dquestionmark.svg": {
+   "bytes": 79275,
+   "sha256": "8681c8d7c2d76e155de39ee35f5e0bd257d0b5a7799f1fe410c75a683ae725b8"
+  },
+  "assets/illustrations/3d-iconaccdeletepherror.svg": {
+   "bytes": 196115,
+   "sha256": "4ce4f2252f8dc7009ecfb1dca8b18f9926a325c100d9d0064bf25dc6378ffa51"
+  },
+  "assets/illustrations/3d-iconaccdeletephsuccess.svg": {
+   "bytes": 190291,
+   "sha256": "82f367395287b2bad832ae6102fa00d198aa91ec53df4f94f224a5063e6b579e"
+  },
+  "assets/illustrations/3d-iconaccdeletesad.svg": {
+   "bytes": 185017,
+   "sha256": "c7a44996ca4224564d07dc0531f167420fd8ef8d548caa11a45dc8e00cf5ea9b"
+  },
+  "assets/illustrations/3d-iconaccdeletetrash.svg": {
+   "bytes": 87831,
+   "sha256": "a4e049ad02dbc00fac1321559875bfdac7691fa26600955daa8b406d85be4cb9"
+  },
+  "assets/illustrations/3d-iconcallscreeningeveryone.svg": {
+   "bytes": 195639,
+   "sha256": "89cc0360c2d37510d3b960c2da93d31d423ae44824aa3798fea862bb369f1d3f"
+  },
+  "assets/illustrations/3d-iconcallscreeningfavcontacts.svg": {
+   "bytes": 13961,
+   "sha256": "b6d596304c5649187c0a1b5a19a1026f0318f2148c2a3492dd8d8f0e62a1c652"
+  },
+  "assets/illustrations/3d-iconcallscreeninghero.svg": {
+   "bytes": 274058,
+   "sha256": "e4a304deb3f47db5bdffe129d9e63289aa0e36ed0a181bd797465a3d045ffb4b"
+  },
+  "assets/illustrations/3d-iconcallscreeningpermission.svg": {
+   "bytes": 82431,
+   "sha256": "36691d44cc4816fa144120fb86387325de4cbb5092ac552d732f21b45e7e389e"
+  },
+  "assets/illustrations/3d-iconcallscreeningunknown.svg": {
+   "bytes": 95075,
+   "sha256": "f4812edd8f0255789a38c8413ec88125d08544616c4f71e3ae6e0d36ebe27e04"
+  },
+  "assets/illustrations/3d-iconerrorexclamation.svg": {
+   "bytes": 286113,
+   "sha256": "0e97b106f339575ed2b6de90f65ea6ac0093e3752a6fbbe55c626f1aa395a8ea"
+  },
+  "assets/illustrations/3d-iconsettingmenucallscreening.svg": {
+   "bytes": 22533,
+   "sha256": "2c8540bf00c7135fba694716a05bd078fc3148afec8e684fecd305fce6b4b156"
+  },
+  "assets/illustrations/3d-iconsuccess-dark.svg": {
+   "bytes": 17365,
+   "sha256": "62535c0320207f6826a45bc11bd980268e4377c55a656f444cf17bbf68942f1b"
+  },
+  "assets/illustrations/3d-iconsuccess-light.svg": {
+   "bytes": 17161,
+   "sha256": "b424f2a47968eea326f8b6f68bd17efe60d37029dab7bebff5f4f70f6fd6f679"
+  },
+  "assets/illustrations/3d-iconsuccessthumb.svg": {
+   "bytes": 227475,
+   "sha256": "6d5cb63f689158f9fd4ce893fd6e899dd51e2abc437642a00f3ee4a50ae6bb07"
+  },
+  "assets/illustrations/3d-illustrationaboutyoucoldstart.svg": {
+   "bytes": 294263,
+   "sha256": "54cb9a41bf926b6f931624fbb3da1bb4383b6cbee22bb0fba27f0ddafb94a7fc"
+  },
+  "assets/illustrations/3d-illustrationdeletelearning.svg": {
+   "bytes": 74135,
+   "sha256": "e87975e37c3679073b8b902dfc0dbed34b17b0ed78350e3b8abbdf590fe01eae"
+  },
+  "assets/illustrations/3d-illustrationinstructionsmascot.svg": {
+   "bytes": 143102,
+   "sha256": "ea943478f7a96c714e279f9ea236fe01d1f4d5dd6563de8386ac6e30199ca97c"
+  },
+  "assets/illustrations/3d-illustrationrecommendationscoming.svg": {
+   "bytes": 133367,
+   "sha256": "8dfe10f10a053c6837be328208e19ad9aeabcffc414c0e20cb855c87be62cc66"
+  },
+  "assets/illustrations/3d-illustrationstoplearning.svg": {
+   "bytes": 93371,
+   "sha256": "835465ac06fc9928745607b0e40f3460d55bc9ae5fb160ce845adf78d95ef089"
+  },
+  "assets/illustrations/3d-instructionsemptyillustration.svg": {
+   "bytes": 273946,
+   "sha256": "a869465cd967e435cebe4e54435a75ec3ecd5560fa7e89c8d78617a742d96625"
+  },
+  "assets/illustrations/3d-mutedcontactsicon.svg": {
+   "bytes": 98254,
+   "sha256": "9ce6a4bc496b0dd24e5b603f88245c7affc3d7ad3685cc277642991b4b4f468c"
+  },
+  "assets/illustrations/3d-myaemojismiling.svg": {
+   "bytes": 48597,
+   "sha256": "310648d1fb5cea00fdb47dff8ded7e8cfdcb0e9e407b4d693d0e2f6c4d125999"
+  },
+  "assets/illustrations/3d-myaemojisurprise.svg": {
+   "bytes": 79260,
+   "sha256": "3c6eea02b2e634dac194c40714a496db9ef2963a124899e20cfe11c71b7da364"
+  },
+  "assets/illustrations/3d-myaemojithinking.svg": {
+   "bytes": 64473,
+   "sha256": "4bb638a3236e5b938b72363f02268f4242c174f1717e70e536e7e12026e37bf4"
+  },
+  "assets/illustrations/3d-myamultistar.svg": {
+   "bytes": 32904,
+   "sha256": "49be61b6af96e31d9137a57181f4040475ab886475f065907d6d41ec483cfc6d"
+  },
+  "assets/illustrations/3d-myaopenbook.svg": {
+   "bytes": 102947,
+   "sha256": "4c9b4875bffbeff218851d36694499687ef173c4bf390636a40da77a91b9b1c7"
+  },
+  "assets/illustrations/3d-myaquestionmark.svg": {
+   "bytes": 79482,
+   "sha256": "fca85eba73ef60cb23d256b69b94e6f03f6f9dd04a97823eb71f580a84eaf7d1"
+  },
+  "assets/illustrations/3d-myasinglequote.svg": {
+   "bytes": 28235,
+   "sha256": "2b039e9a216f427b7ae083689e101f822fec4a240ce898da934fecee15c2781b"
+  },
+  "assets/illustrations/3d-myastar.svg": {
+   "bytes": 35094,
+   "sha256": "d15db65a60ec49c78362247d939f86f315aeaa1252c4c4a07988597f4e350736"
+  },
+  "assets/illustrations/3d-notification.svg": {
+   "bytes": 115567,
+   "sha256": "f398150094ec10833f5f506d358c06cfd47e44844192575663864a4d50cf3ad0"
+  },
+  "assets/illustrations/3d-robocallingmya.svg": {
+   "bytes": 106783,
+   "sha256": "17ac9ecd2139b0abfce6f5a831279cc0faed933f8e48aa6a5d9a72ba1ff5e96e"
+  },
+  "assets/illustrations/3d-roboexpiryicon.svg": {
+   "bytes": 101827,
+   "sha256": "882e1aabe77853f01d45e9433a1a2ad897f3128b71a19948a9ea24a37e2fd800"
+  },
+  "assets/illustrations/3d-searchemptymascot.svg": {
+   "bytes": 212573,
+   "sha256": "dc4801d41bb2531344307a9a8bcd4bceb42833b76283d31836421f04548b8017"
+  },
+  "assets/illustrations/3d-searchnoresultsmascot.svg": {
+   "bytes": 203309,
+   "sha256": "101bfd93d6bf40c8a4e7736ac16631714fe77d8b72c2b4fba7d180de033a365f"
+  },
+  "assets/illustrations/3d-snoozenointernet.svg": {
+   "bytes": 111617,
+   "sha256": "fb80fd74d0066c80175c28d91e8f5597e293293c257b7134b6f33481620b394e"
+  },
+  "assets/illustrations/3d-softtrialcrown.svg": {
+   "bytes": 151858,
+   "sha256": "f230da917fedc76055ea304488bf4c63620335d45598c068ec378c3d4b038165"
+  },
+  "assets/illustrations/3d-softtrialcrownended.svg": {
+   "bytes": 136583,
+   "sha256": "1dcb7e77c1416bdef7cc51ebfc9cf84c41e7c9ce6df686582b8cd7f49000050b"
+  },
+  "assets/illustrations/3d-softtrialendedbadge.svg": {
+   "bytes": 98643,
+   "sha256": "31c53e80b41af3c9af5dd15d007b50f3ab384f4c830354e3315a9ce2864b6818"
+  },
+  "assets/illustrations/3d-unmutedcontactsicon.svg": {
+   "bytes": 94943,
+   "sha256": "f21038af14c58e1ba74533be3bf4af405f48e50265e2d20499cc0176ed352beb"
+  },
+  "assets/illustrations/3d-whatsappupdateshero.svg": {
+   "bytes": 58290,
+   "sha256": "956c2108094a961ce303232ab010f87cb87ff7e67de422ab24415d2a72040853"
+  },
+  "assets/illustrations/caughtup.svg": {
+   "bytes": 12177,
+   "sha256": "b40a7231b47c3ca43f1f845c69c38f37cb5e8a1b9c47badc3ea02f5561026834"
+  },
+  "assets/illustrations/expired.svg": {
+   "bytes": 14041,
+   "sha256": "ee26ff69e0a48a9140b0229199e01c989baf89c038cecd8ddec223af98e9d255"
+  },
+  "assets/illustrations/index.json": {
+   "bytes": 12455,
+   "sha256": "f3647f6cbc161182cd5b5dbf0e0fb26abfd0d6f402ccd4b5823275cf8f0b24ec"
+  },
+  "assets/illustrations/notonequal.svg": {
+   "bytes": 12343,
+   "sha256": "31da6d3fa50ed9f6e4208ebac0c80ac5a918e5920a6d89d27814146de7c65189"
+  },
+  "assets/illustrations/payment.svg": {
+   "bytes": 22327,
+   "sha256": "3e003f976041032db53ca2c3b753eced6c5c92606ff5196e02c41fb2f9205269"
+  },
+  "assets/illustrations/permission.svg": {
+   "bytes": 21196,
+   "sha256": "a85766b4bea4f61276684f7bc378fa9581368469b0114b66792ccbdb4021ea3b"
+  },
+  "assets/illustrations/remembered.svg": {
+   "bytes": 11484,
+   "sha256": "1dac39002ff80105d8ba685e1417fe6c6c6840f31d5cffe415729ee725266b25"
+  },
+  "assets/illustrations/search.svg": {
+   "bytes": 11289,
+   "sha256": "6a4426c186a68466e59ec7033d22c02fa88ec44f229b04df1bfa6c7ff5102222"
+  },
+  "assets/illustrations/signedout.svg": {
+   "bytes": 26942,
+   "sha256": "a4e6588ac4b06741faaa8f1ee4ccec983e1dc577abe3408348e020e87bd1faae"
+  },
+  "assets/illustrations/unavailable.svg": {
+   "bytes": 17175,
+   "sha256": "dcb0a8458060c25beaacedc9e42c6144a939c136dbea1802890a4c2d75372d67"
+  },
+  "assets/illustrations/update.svg": {
+   "bytes": 10513,
+   "sha256": "f74fe541b2368bd5d458d89146a9d7f6c97ce8bb0ec41d61b5ef046277d417e0"
+  },
+  "assets/illustrations/wave.svg": {
+   "bytes": 19595,
+   "sha256": "e029c9cf192235a6f378178e858821e0fd1075567ecb51d62ae36ba641ba7c9a"
+  },
+  "components/components.json": {
+   "bytes": 563193,
+   "sha256": "ba768523ad66d6b93cf1a4c414f5ae068ab9f44e482452528f3367affba419e4"
+  },
+  "dist/android/tokens.core.dark.json": {
+   "bytes": 66278,
+   "sha256": "8e2356212a64d88192806f45a2e012bd924e561b1cf55eb28af2f7f0153f3515"
+  },
+  "dist/android/tokens.core.light.json": {
+   "bytes": 66267,
+   "sha256": "31f24659525ac0efef0bc64b1943c6e021a57e7ec2a95f120a6df3ad80c8c3d8"
+  },
+  "dist/android/tokens.messages.dark.json": {
+   "bytes": 66294,
+   "sha256": "d5c0a980cb8d31125878f83bf557ceb827eeef59b3a90256a64e7079f7bdf886"
+  },
+  "dist/android/tokens.messages.light.json": {
+   "bytes": 66283,
+   "sha256": "bce244036fd70ead1b36eabbf639f7579455aa9dfbb184951a2cf7b2372e25b8"
+  },
+  "dist/ios/tokens.core.dark.json": {
+   "bytes": 69631,
+   "sha256": "bc21b83fddfc4b6e75c0bfc7e9b82f2517d534675a1b4ed8117c8c62f8172c03"
+  },
+  "dist/ios/tokens.core.light.json": {
+   "bytes": 69620,
+   "sha256": "71e62d794c1434b007ab9bf6f00bc225c05e9397f83772b368286313e5f59d25"
+  },
+  "dist/ios/tokens.messages.dark.json": {
+   "bytes": 69647,
+   "sha256": "5f070ddea8437858a2ca5039f5fc4d82880573472b3e1348e9de21ae1af5c71c"
+  },
+  "dist/ios/tokens.messages.light.json": {
+   "bytes": 69636,
+   "sha256": "d9913ff1f11251ec29e1d5fcee2487dd4a93bdad757cfba66d25a2e3cc508a87"
+  },
+  "dist/platform-coverage.json": {
+   "bytes": 14150,
+   "sha256": "214f9338470914280e75979cc299b395a712c4012e10c6eded8e985b9d470655"
+  },
+  "dist/platform-names.json": {
+   "bytes": 52971,
+   "sha256": "c3764a43be39ddfcfbfb8efc3640cf5feb10907dafaee6f6ceeb10b1dd7fa438"
+  },
+  "dist/tokens.css": {
+   "bytes": 69698,
+   "sha256": "43f2df67ae4557203b2692be1387f6013265cd4ae4461be7b2ebd8d728cf9c2a"
+  },
+  "figma/snapshot/assets.json": {
+   "bytes": 121,
+   "sha256": "a24fa17b6d153b0a402143d665591de4687dc4186f543910bb15c131cc03a61b"
+  },
+  "figma/snapshot/fingerprint.json": {
+   "bytes": 11449,
+   "sha256": "27a1673a5717e9c74a828884eaeb78d67569e6476f859d2b1d01e221dfa90541"
+  },
+  "figma/snapshot/resolved-by-figma.json": {
+   "bytes": 98009,
+   "sha256": "b6d6ae8f927e06b91be44b73a6b867c788d717bb06dc205c8e8f8683c3a32771"
+  },
+  "figma/snapshot/structure.raw.json": {
+   "bytes": 309904,
+   "sha256": "1033e8e7f32a575ab734edaca7b2d90a18e09d838990ae81f639f0cea6063aa8"
+  },
+  "figma/snapshot/variables.raw.json": {
+   "bytes": 172942,
+   "sha256": "3096b865a81031e96715d359a32f0d7082335aab7e78a0d3a2a77e54748ba066"
+  },
+  "tokens/tokens.json": {
+   "bytes": 1006980,
+   "sha256": "4a7ea7f626bb4db62cae648588e2d16a07946d4358f5eb3863547fc62b172805"
+  }
+ }
+}

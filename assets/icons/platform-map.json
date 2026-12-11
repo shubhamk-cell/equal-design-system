@@ -1,0 +1,452 @@
+[
+ {
+  "name": "accountCircle",
+  "ios": "assets/icons/ios/accountcircle.svg",
+  "android": "assets/icons/android/accountcircle.svg"
+ },
+ {
+  "name": "add",
+  "ios": "assets/icons/ios/add.svg",
+  "android": "assets/icons/android/add.svg"
+ },
+ {
+  "name": "aiLanguage",
+  "ios": "assets/icons/ios/ailanguage.svg",
+  "android": "assets/icons/android/ailanguage.svg"
+ },
+ {
+  "name": "arrowRight",
+  "ios": "assets/icons/ios/arrowright.svg",
+  "android": "assets/icons/android/arrowright.svg"
+ },
+ {
+  "name": "arrowUp",
+  "ios": "assets/icons/ios/arrowup.svg",
+  "android": "assets/icons/android/arrowup.svg"
+ },
+ {
+  "name": "arrowUpBackwardCircle",
+  "ios": "assets/icons/ios/arrowupbackwardcircle.svg",
+  "android": "assets/icons/android/arrowupbackwardcircle.svg"
+ },
+ {
+  "name": "back",
+  "ios": "assets/icons/ios/back.svg",
+  "android": "assets/icons/android/back.svg"
+ },
+ {
+  "name": "backLight",
+  "ios": "assets/icons/ios/backlight.svg",
+  "android": "assets/icons/android/backlight.svg"
+ },
+ {
+  "name": "battery",
+  "ios": "assets/icons/ios/battery.svg",
+  "android": "assets/icons/android/battery.svg"
+ },
+ {
+  "name": "bell",
+  "ios": "assets/icons/ios/bell.svg",
+  "android": "assets/icons/android/bell.svg"
+ },
+ {
+  "name": "bolt",
+  "ios": "assets/icons/ios/bolt.svg",
+  "android": "assets/icons/android/bolt.svg"
+ },
+ {
+  "name": "calendar",
+  "ios": "assets/icons/ios/calendar.svg",
+  "android": "assets/icons/android/calendar.svg"
+ },
+ {
+  "name": "call",
+  "ios": "assets/icons/ios/call.svg",
+  "android": "assets/icons/android/call.svg"
+ },
+ {
+  "name": "callAssistant",
+  "ios": "assets/icons/ios/callassistant.svg",
+  "android": "assets/icons/android/callassistant.svg"
+ },
+ {
+  "name": "cellular",
+  "ios": "assets/icons/ios/cellular.svg",
+  "android": "assets/icons/android/cellular.svg"
+ },
+ {
+  "name": "chat",
+  "ios": "assets/icons/ios/chat.svg",
+  "android": "assets/icons/android/chat.svg"
+ },
+ {
+  "name": "chatFill",
+  "ios": "assets/icons/ios/chatfill.svg",
+  "android": "assets/icons/android/chatfill.svg"
+ },
+ {
+  "name": "checkCircle",
+  "ios": "assets/icons/ios/checkcircle.svg",
+  "android": "assets/icons/android/checkcircle.svg"
+ },
+ {
+  "name": "checkmark",
+  "ios": "assets/icons/ios/checkmark.svg",
+  "android": "assets/icons/android/checkmark.svg"
+ },
+ {
+  "name": "chevronBackward",
+  "ios": "assets/icons/ios/chevronbackward.svg",
+  "android": "assets/icons/android/chevronbackward.svg"
+ },
+ {
+  "name": "chevronDown",
+  "ios": "assets/icons/ios/chevrondown.svg",
+  "android": "assets/icons/android/chevrondown.svg"
+ },
+ {
+  "name": "chevronForward",
+  "ios": "assets/icons/ios/chevronforward.svg",
+  "android": "assets/icons/android/chevronforward.svg"
+ },
+ {
+  "name": "chevronLeft",
+  "ios": "assets/icons/ios/chevronleft.svg",
+  "android": "assets/icons/android/chevronleft.svg"
+ },
+ {
+  "name": "chevronRight",
+  "ios": "assets/icons/ios/chevronright.svg",
+  "android": "assets/icons/android/chevronright.svg"
+ },
+ {
+  "name": "chevronRightCircle",
+  "ios": "assets/icons/ios/chevronrightcircle.svg",
+  "android": "assets/icons/android/chevronrightcircle.svg"
+ },
+ {
+  "name": "close",
+  "ios": "assets/icons/ios/close.svg",
+  "android": "assets/icons/android/close.svg"
+ },
+ {
+  "name": "closeCircle",
+  "ios": "assets/icons/ios/closecircle.svg",
+  "android": "assets/icons/android/closecircle.svg"
+ },
+ {
+  "name": "copy",
+  "ios": "assets/icons/ios/copy.svg",
+  "android": "assets/icons/android/copy.svg"
+ },
+ {
+  "name": "crown",
+  "ios": "assets/icons/ios/crown.svg",
+  "android": "assets/icons/android/crown.svg"
+ },
+ {
+  "name": "delete",
+  "ios": "assets/icons/ios/delete.svg",
+  "android": "assets/icons/android/delete.svg"
+ },
+ {
+  "name": "doneAll",
+  "ios": "assets/icons/ios/doneall.svg",
+  "android": "assets/icons/android/doneall.svg"
+ },
+ {
+  "name": "dot",
+  "ios": "assets/icons/ios/dot.svg",
+  "android": "assets/icons/android/dot.svg"
+ },
+ {
+  "name": "download",
+  "ios": "assets/icons/ios/download.svg",
+  "android": "assets/icons/android/download.svg"
+ },
+ {
+  "name": "edit",
+  "ios": "assets/icons/ios/edit.svg",
+  "android": "assets/icons/android/edit.svg"
+ },
+ {
+  "name": "errorCircle",
+  "ios": "assets/icons/ios/errorcircle.svg",
+  "android": "assets/icons/android/errorcircle.svg"
+ },
+ {
+  "name": "exclamationmark.circle",
+  "ios": "assets/icons/ios/exclamationmark-circle.svg",
+  "android": null
+ },
+ {
+  "name": "gear",
+  "ios": "assets/icons/ios/gear.svg",
+  "android": "assets/icons/android/gear.svg"
+ },
+ {
+  "name": "globe",
+  "ios": "assets/icons/ios/globe.svg",
+  "android": "assets/icons/android/globe.svg"
+ },
+ {
+  "name": "hand.thumbsdown",
+  "ios": "assets/icons/ios/hand-thumbsdown.svg",
+  "android": null
+ },
+ {
+  "name": "hand.thumbsdown.fill",
+  "ios": "assets/icons/ios/hand-thumbsdown-fill.svg",
+  "android": null
+ },
+ {
+  "name": "hand.thumbsup",
+  "ios": "assets/icons/ios/hand-thumbsup.svg",
+  "android": null
+ },
+ {
+  "name": "hand.thumbsup.fill",
+  "ios": "assets/icons/ios/hand-thumbsup-fill.svg",
+  "android": null
+ },
+ {
+  "name": "hangUp",
+  "ios": "assets/icons/ios/hangup.svg",
+  "android": "assets/icons/android/hangup.svg"
+ },
+ {
+  "name": "headphones",
+  "ios": "assets/icons/ios/headphones.svg",
+  "android": "assets/icons/android/headphones.svg"
+ },
+ {
+  "name": "help",
+  "ios": "assets/icons/ios/help.svg",
+  "android": "assets/icons/android/help.svg"
+ },
+ {
+  "name": "home",
+  "ios": "assets/icons/ios/home.svg",
+  "android": "assets/icons/android/home.svg"
+ },
+ {
+  "name": "info",
+  "ios": "assets/icons/ios/info.svg",
+  "android": "assets/icons/android/info.svg"
+ },
+ {
+  "name": "keyboard",
+  "ios": "assets/icons/ios/keyboard.svg",
+  "android": "assets/icons/android/keyboard.svg"
+ },
+ {
+  "name": "lock",
+  "ios": "assets/icons/ios/lock.svg",
+  "android": "assets/icons/android/lock.svg"
+ },
+ {
+  "name": "logout",
+  "ios": "assets/icons/ios/logout.svg",
+  "android": "assets/icons/android/logout.svg"
+ },
+ {
+  "name": "mail",
+  "ios": "assets/icons/ios/mail.svg",
+  "android": "assets/icons/android/mail.svg"
+ },
+ {
+  "name": "mailOpen",
+  "ios": "assets/icons/ios/mailopen.svg",
+  "android": "assets/icons/android/mailopen.svg"
+ },
+ {
+  "name": "messageCheck",
+  "ios": "assets/icons/ios/messagecheck.svg",
+  "android": "assets/icons/android/messagecheck.svg"
+ },
+ {
+  "name": "microphone",
+  "ios": "assets/icons/ios/microphone.svg",
+  "android": "assets/icons/android/microphone.svg"
+ },
+ {
+  "name": "missedCall",
+  "ios": "assets/icons/ios/missedcall.svg",
+  "android": "assets/icons/android/missedcall.svg"
+ },
+ {
+  "name": "moreVertical",
+  "ios": "assets/icons/ios/morevertical.svg",
+  "android": "assets/icons/android/morevertical.svg"
+ },
+ {
+  "name": "mute",
+  "ios": "assets/icons/ios/mute.svg",
+  "android": "assets/icons/android/mute.svg"
+ },
+ {
+  "name": "notification",
+  "ios": "assets/icons/ios/notification.svg",
+  "android": "assets/icons/android/notification.svg"
+ },
+ {
+  "name": "notificationsActive",
+  "ios": "assets/icons/ios/notificationsactive.svg",
+  "android": "assets/icons/android/notificationsactive.svg"
+ },
+ {
+  "name": "notificationsOff",
+  "ios": "assets/icons/ios/notificationsoff.svg",
+  "android": "assets/icons/android/notificationsoff.svg"
+ },
+ {
+  "name": "notificationsOffOutline",
+  "ios": "assets/icons/ios/notificationsoffoutline.svg",
+  "android": "assets/icons/android/notificationsoffoutline.svg"
+ },
+ {
+  "name": "offline",
+  "ios": "assets/icons/ios/offline.svg",
+  "android": "assets/icons/android/offline.svg"
+ },
+ {
+  "name": "outgoingCall",
+  "ios": "assets/icons/ios/outgoingcall.svg",
+  "android": "assets/icons/android/outgoingcall.svg"
+ },
+ {
+  "name": "pause",
+  "ios": "assets/icons/ios/pause.svg",
+  "android": "assets/icons/android/pause.svg"
+ },
+ {
+  "name": "pauseCircle",
+  "ios": "assets/icons/ios/pausecircle.svg",
+  "android": "assets/icons/android/pausecircle.svg"
+ },
+ {
+  "name": "person",
+  "ios": "assets/icons/ios/person.svg",
+  "android": "assets/icons/android/person.svg"
+ },
+ {
+  "name": "phone.down",
+  "ios": "assets/icons/ios/phone-down.svg",
+  "android": null
+ },
+ {
+  "name": "phoneEnabled",
+  "ios": "assets/icons/ios/phoneenabled.svg",
+  "android": "assets/icons/android/phoneenabled.svg"
+ },
+ {
+  "name": "play",
+  "ios": "assets/icons/ios/play.svg",
+  "android": "assets/icons/android/play.svg"
+ },
+ {
+  "name": "playCircle",
+  "ios": "assets/icons/ios/playcircle.svg",
+  "android": "assets/icons/android/playcircle.svg"
+ },
+ {
+  "name": "playCircleOutline",
+  "ios": "assets/icons/ios/playcircleoutline.svg",
+  "android": "assets/icons/android/playcircleoutline.svg"
+ },
+ {
+  "name": "radioChecked",
+  "ios": "assets/icons/ios/radiochecked.svg",
+  "android": "assets/icons/android/radiochecked.svg"
+ },
+ {
+  "name": "refresh",
+  "ios": "assets/icons/ios/refresh.svg",
+  "android": "assets/icons/android/refresh.svg"
+ },
+ {
+  "name": "search",
+  "ios": "assets/icons/ios/search.svg",
+  "android": "assets/icons/android/search.svg"
+ },
+ {
+  "name": "settings",
+  "ios": "assets/icons/ios/settings.svg",
+  "android": "assets/icons/android/settings.svg"
+ },
+ {
+  "name": "settingsFill",
+  "ios": "assets/icons/ios/settingsfill.svg",
+  "android": "assets/icons/android/settingsfill.svg"
+ },
+ {
+  "name": "share",
+  "ios": "assets/icons/ios/share.svg",
+  "android": "assets/icons/android/share.svg"
+ },
+ {
+  "name": "shield",
+  "ios": "assets/icons/ios/shield.svg",
+  "android": "assets/icons/android/shield.svg"
+ },
+ {
+  "name": "sparkle",
+  "ios": "assets/icons/ios/sparkle.svg",
+  "android": "assets/icons/android/sparkle.svg"
+ },
+ {
+  "name": "sparkles",
+  "ios": "assets/icons/ios/sparkles.svg",
+  "android": "assets/icons/android/sparkles.svg"
+ },
+ {
+  "name": "sparklesDouble",
+  "ios": "assets/icons/ios/sparklesdouble.svg",
+  "android": "assets/icons/android/sparklesdouble.svg"
+ },
+ {
+  "name": "star",
+  "ios": "assets/icons/ios/star.svg",
+  "android": "assets/icons/android/star.svg"
+ },
+ {
+  "name": "star.fill",
+  "ios": "assets/icons/ios/star-fill.svg",
+  "android": null
+ },
+ {
+  "name": "stop",
+  "ios": "assets/icons/ios/stop.svg",
+  "android": "assets/icons/android/stop.svg"
+ },
+ {
+  "name": "unlock",
+  "ios": "assets/icons/ios/unlock.svg",
+  "android": "assets/icons/android/unlock.svg"
+ },
+ {
+  "name": "verified",
+  "ios": "assets/icons/ios/verified.svg",
+  "android": "assets/icons/android/verified.svg"
+ },
+ {
+  "name": "warning",
+  "ios": "assets/icons/ios/warning.svg",
+  "android": "assets/icons/android/warning.svg"
+ },
+ {
+  "name": "warningFill",
+  "ios": "assets/icons/ios/warningfill.svg",
+  "android": "assets/icons/android/warningfill.svg"
+ },
+ {
+  "name": "waveform",
+  "ios": "assets/icons/ios/waveform.svg",
+  "android": "assets/icons/android/waveform.svg"
+ },
+ {
+  "name": "wifi",
+  "ios": "assets/icons/ios/wifi.svg",
+  "android": "assets/icons/android/wifi.svg"
+ }
+]

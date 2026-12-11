@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Build the website into _site/ from the files in this repo. Standard library only.
+"""Build the website into _site/ from the files in this repository. Standard library only.
 
     python3 scripts/build_site.py            then open _site/index.html
+
+The site is a view of the repository: it reads tokens/, components/, assets/, the reports and the guides, and
+runs scripts/check_sync.py so the Sync page shows the real result. It adds nothing of its own.
 """
-import datetime, html, json, os, re, shutil, sys
+import datetime, hashlib, html, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ingest, check_sync  # noqa: E402
@@ -39,11 +42,11 @@ def markdown(src):
             out.append('<h%d>%s</h%d>' % (min(n + 1, 5), inline(ln[n:].strip()), min(n + 1, 5)))
             i += 1
         elif ln.startswith('|') and i + 1 < len(lines) and re.match(r'\|[\s:|-]+\|?\s*$', lines[i + 1]):
-            cells = lambda r: [c.strip() for c in r.strip().strip('|').split('|')]
+            cells = lambda r: [c.strip() for c in re.split(r'(?<!\\)\|', r.strip().strip('|'))]
             rows = ['<thead><tr>%s</tr></thead><tbody>' % ''.join('<th>%s</th>' % inline(c) for c in cells(ln))]
             i += 2
             while i < len(lines) and lines[i].startswith('|'):
-                rows.append('<tr>%s</tr>' % ''.join('<td>%s</td>' % inline(c) for c in cells(lines[i])))
+                rows.append('<tr>%s</tr>' % ''.join('<td>%s</td>' % inline(c.replace('\\|', '|')) for c in cells(lines[i])))
                 i += 1
             out.append('<div class="scroll"><table>%s</tbody></table></div>' % ''.join(rows))
         elif re.match(r'\s*([-*]|\d+\.) ', ln):
@@ -79,9 +82,9 @@ def js(name, data):
         f.write(';\n')
 
 
-def copytree(src, dst):
-    if os.path.exists(src):
-        shutil.copytree(src, dst, dirs_exist_ok=True)
+def text(path):
+    with open(path, encoding='utf-8') as f:
+        return f.read()
 
 
 def mono_svg(svg):
@@ -98,116 +101,94 @@ def main():
     os.makedirs(OUT)
     tokens = ingest.read(P('tokens/tokens.json'))
     comp = ingest.read(P('components/components.json'))
-    meta_snap = ingest.read(P('figma/snapshot/meta.json'))
+    coverage = ingest.read(P('dist/platform-coverage.json'))
     fp = ingest.read(P('figma/snapshot/fingerprint.json'))
 
-    # which components use each token
+    # which components use each token (for the site only; the repository files are not touched)
     used = {}
     for p in comp['pages']:
         for c in p['components']:
-            for ref in c.get('tokens', []):
-                used.setdefault(ref, []).append([p['slug'], c['name']])
+            for ref in c['tokens']:
+                used.setdefault(ref, []).append([p['slug'], c['id'], c['name']])
     for t in tokens['tokens']:
-        u = used.get(t['collection'] + '/' + t['name'])
+        u = used.get(t['key'])
         if u:
             t['usedBy'] = u[:14]
             t['usedCount'] = len(u)
     js('tokens', tokens)
 
-    pages = []
     for p in comp['pages']:
-        q = {k: p[k] for k in ('id', 'name', 'slug', 'group', 'intro') if k in p}
-        if p.get('cover'):
-            q['cover'] = p['cover']
-        q['sections'] = [{k: s[k] for k in ('id', 'title', 'tag', 'lead', 'image', 'uses') if k in s} for s in p['sections']]
-        asset_page = p['slug'] in ('iconography', 'illustrations')
-        q['components'] = [] if asset_page else p['components']
-        q['assetCount'] = len(p['components']) if asset_page else 0
-        pages.append(q)
-    js('components', {'figmaFile': comp['figmaFile'], 'pages': pages})
+        if p['slug'] in ('iconography', 'illustrations'):
+            p['assetCount'] = len(p['components'])
+            p['components'] = []
+    js('components', comp)
 
-    icons = ingest.read(P('assets/icons/index.json')) if os.path.exists(P('assets/icons/index.json')) else []
+    icons = ingest.read(P('assets/icons/index.json'))
     for ic in icons:
-        with open(P(ic['file']), encoding='utf-8') as f:
-            ic['svg'] = mono_svg(f.read())
+        ic['svg'] = mono_svg(text(P(ic['file'])))
     js('icons', icons)
-    js('illustrations', ingest.read(P('assets/illustrations/index.json')) if os.path.exists(P('assets/illustrations/index.json')) else [])
+    js('illustrations', ingest.read(P('assets/illustrations/index.json')))
 
-    # written guides
+    # long-form pages: this repository's own reference documents first, then the Messages build's guides
     guides = []
+    for path, slug, title in (('SCHEMA.md', 'guide-schema', 'File formats (schema)'), ('AUDIT.md', 'guide-audit', 'Audit of the Figma export')):
+        guides.append({'slug': slug, 'title': title, 'html': markdown(text(P(path))), 'source': path})
     gdir = P('build/messages-ios/guides')
     titles = {'0-foundations': 'Messages: foundations', '1-chats-and-messages': 'Messages: chats and messages',
               '2-profile-settings-and-sheets': 'Messages: profile, settings and sheets', '3-the-two-looks': 'Messages: the two looks',
               '4-sizes': 'Messages: sizes', '5-component-contracts': 'Messages: component contracts', '6-motion': 'Messages: motion'}
-    for name in sorted(os.listdir(gdir)) if os.path.exists(gdir) else []:
+    for name in sorted(os.listdir(gdir)):
         key = name[:-3]
-        with open(os.path.join(gdir, name), encoding='utf-8') as f:
-            guides.append({'slug': 'guide-' + ingest.slug(key), 'title': titles.get(key, key), 'html': markdown(f.read()), 'source': 'build/messages-ios/guides/' + name})
-    if os.path.exists(P('build/messages-ios/EQUAL-DS.md')):
-        with open(P('build/messages-ios/EQUAL-DS.md'), encoding='utf-8') as f:
-            guides.append({'slug': 'guide-build-notes', 'title': 'Messages iOS: build notes', 'html': markdown(f.read()), 'source': 'build/messages-ios/EQUAL-DS.md'})
-    for name in sorted(os.listdir(P('guides'))) if os.path.exists(P('guides')) else []:
-        if name.endswith('.md'):
-            with open(P('guides', name), encoding='utf-8') as f:
-                src = f.read()
-            m = re.match(r'# (.+)', src)
-            guides.insert(0, {'slug': 'guide-' + ingest.slug(name[:-3]), 'title': m.group(1) if m else name[:-3], 'html': markdown(src), 'source': 'guides/' + name})
+        guides.append({'slug': 'guide-' + ingest.slug(key), 'title': titles.get(key, key), 'html': markdown(text(os.path.join(gdir, name))), 'source': 'build/messages-ios/guides/' + name})
+    guides.append({'slug': 'guide-build-notes', 'title': 'Messages iOS: build notes', 'html': markdown(text(P('build/messages-ios/EQUAL-DS.md'))), 'source': 'build/messages-ios/EQUAL-DS.md'})
     js('guides', guides)
 
     # coded previews of the Messages iOS build
     previews = []
     pdir = P('build/messages-ios/previews')
-    btok = P('build/messages-ios/tokens.json')
-    if os.path.exists(pdir) and os.path.exists(btok):
-        bt = ingest.read(btok)
-        light, dark = ['--font-sans: %s;' % bt['type']['families']['sans']], []
-        for t in bt['color']['tokens']:
-            light.append('--%s: %s;' % (t['name'], t['value']['light']))
-            dark.append('--%s: %s;' % (t['name'], t['value']['dark']))
-        for group in ('spacing', 'radius', 'shadow', 'stroke', 'size', 'opacity', 'ratio'):
-            for t in bt.get(group, {}).get('tokens', []):
-                v = t['value']
-                if isinstance(v, dict):
-                    light.append('--%s: %s;' % (t['name'], v.get('light')))
-                    dark.append('--%s: %s;' % (t['name'], v.get('dark')))
-                else:
-                    light.append('--%s: %s;' % (t['name'], v))
-        css = ':root, [data-theme="light"] {\n  %s\n}\n[data-theme="dark"] {\n  %s\n}\n' % ('\n  '.join(light), '\n  '.join(dark))
-        os.makedirs(os.path.join(OUT, 'previews'), exist_ok=True)
-        with open(os.path.join(OUT, 'previews', 'tokens.css'), 'w', encoding='utf-8') as f:
-            f.write(css)
-        for name in sorted(os.listdir(pdir)):
-            src = os.path.join(pdir, name, 'preview.html')
-            if not os.path.exists(src):
-                continue
-            with open(src, encoding='utf-8') as f:
-                page = f.read()
-            m = re.search(r'@dsCard group="([^"]*)" height=(\d+)(?: subtitle="([^"]*)")?', page)
-            page = page.replace('<head>', '<head>\n<link rel="stylesheet" href="tokens.css">', 1)
-            with open(os.path.join(OUT, 'previews', name + '.html'), 'w', encoding='utf-8') as f:
-                f.write(page)
-            readme = os.path.join(pdir, name, 'README.md')
-            notes = ''
-            if os.path.exists(readme):
-                with open(readme, encoding='utf-8') as f:
-                    notes = markdown(f.read())
-            previews.append({'name': name, 'file': 'previews/%s.html' % name, 'group': m.group(1) if m else '', 'height': int(m.group(2)) if m else 900,
-                             'subtitle': (m.group(3) or '') if m else '', 'notes': notes})
+    bt = ingest.read(P('build/messages-ios/tokens.json'))
+    light, dark = ['--font-sans: %s;' % bt['type']['families']['sans']], []
+    for t in bt['color']['tokens']:
+        light.append('--%s: %s;' % (t['name'], t['value']['light']))
+        dark.append('--%s: %s;' % (t['name'], t['value']['dark']))
+    for group in ('spacing', 'radius', 'shadow', 'stroke', 'size', 'opacity', 'ratio'):
+        for t in bt.get(group, {}).get('tokens', []):
+            v = t['value']
+            if isinstance(v, dict):
+                light.append('--%s: %s;' % (t['name'], v.get('light')))
+                dark.append('--%s: %s;' % (t['name'], v.get('dark')))
+            else:
+                light.append('--%s: %s;' % (t['name'], v))
+    os.makedirs(os.path.join(OUT, 'previews'), exist_ok=True)
+    with open(os.path.join(OUT, 'previews', 'tokens.css'), 'w', encoding='utf-8') as f:
+        f.write(':root, [data-theme="light"] {\n  %s\n}\n[data-theme="dark"] {\n  %s\n}\n' % ('\n  '.join(light), '\n  '.join(dark)))
+    for name in sorted(os.listdir(pdir)):
+        src = os.path.join(pdir, name, 'preview.html')
+        if not os.path.exists(src):
+            continue
+        page = text(src)
+        m = re.search(r'@dsCard group="([^"]*)" height=(\d+)(?: subtitle="([^"]*)")?', page)
+        with open(os.path.join(OUT, 'previews', name + '.html'), 'w', encoding='utf-8') as f:
+            f.write(page.replace('<head>', '<head>\n<link rel="stylesheet" href="tokens.css">', 1))
+        readme = os.path.join(pdir, name, 'README.md')
+        previews.append({'name': name, 'file': 'previews/%s.html' % name, 'group': m.group(1) if m else '', 'height': int(m.group(2)) if m else 900,
+                         'subtitle': (m.group(3) or '') if m else '', 'notes': markdown(text(readme)) if os.path.exists(readme) else ''})
     js('previews', previews)
 
     checks = check_sync.run()
-    counts = dict(tokens['meta']['counts'])
-    counts.update({'components': sum(len(p['components']) for p in pages), 'pages': len(pages), 'sections': sum(len(p['sections']) for p in pages),
-                   'icons': len(icons), 'illustrations': len(ingest.read(P('assets/illustrations/index.json'))) if os.path.exists(P('assets/illustrations/index.json')) else 0,
-                   'semantic': sum(1 for t in tokens['tokens'] if t['collection'] != 'Primitives'), 'previews': len(previews)})
-    js('meta', {'built': datetime.date.today().isoformat(), 'figmaFile': comp['figmaFile'], 'figmaName': 'Equal design system (unified)', 'snapshot': meta_snap, 'counts': counts,
-                'collections': tokens['meta']['collections'], 'fingerprint': {'variables': fp['count'], 'primitives': fp['prims'], 'primHash': fp['primHash'], 'styles': fp['styleCount']},
-                'checks': checks})
+    semantic = [t for t in tokens['tokens'] if t['collection'] != 'Primitives']
+    counts = {'tokens': len(tokens['tokens']), 'semantic': len(semantic), 'textStyles': len(tokens['textStyles']), 'effectStyles': len(tokens['effectStyles']),
+              'components': sum(len(p['components']) for p in comp['pages']), 'pages': len(comp['pages']), 'sections': sum(len(p['sections']) for p in comp['pages']),
+              'icons': len(icons), 'illustrations': len(ingest.read(P('assets/illustrations/index.json'))), 'previews': len(previews),
+              'iosNamed': sum(1 for t in semantic if t['platforms']['ios']['name']), 'androidNamed': sum(1 for t in semantic if t['platforms']['android']['name']),
+              'differsByPlatform': sum(1 for t in semantic if 'platform' in t['variesBy'])}
+    js('meta', {'built': datetime.date.today().isoformat(), 'figma': tokens['figma'], 'assets': ingest.read(P('figma/snapshot/assets.json')), 'counts': counts,
+                'collections': tokens['collections'], 'coverage': coverage['collections'], 'iconPlatformMap': ingest.read(P('assets/icons/platform-map.json')),
+                'fingerprint': {'variables': fp['count'], 'primitives': fp['prims'], 'primHash': fp['primHash'], 'styles': fp['styleCount']}, 'checks': checks})
 
     for name in os.listdir(P('site')):
         shutil.copy(P('site', name), os.path.join(OUT, name))
     # a version stamp on the page's own scripts and styles, so a rebuilt site is never mixed with cached files
-    import hashlib
     digest = hashlib.sha1()
     for d, _, files in sorted(os.walk(OUT)):
         for x in sorted(files):
@@ -215,23 +196,18 @@ def main():
                 with open(os.path.join(d, x), 'rb') as f:
                     digest.update(f.read())
     stamp = digest.hexdigest()[:10]
-    with open(os.path.join(OUT, 'index.html'), encoding='utf-8') as f:
-        page = f.read()
+    page = text(os.path.join(OUT, 'index.html'))
     page = re.sub(r'(src|href)="((?:data/)?[a-z]+\.(?:js|css))"', lambda m: '%s="%s?v=%s"' % (m.group(1), m.group(2), stamp), page)
     with open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8') as f:
         f.write(page)
-    copytree(P('assets/figma'), os.path.join(OUT, 'assets/figma'))
-    copytree(P('assets/illustrations'), os.path.join(OUT, 'assets/illustrations'))
-    for junk in ('assets/illustrations/index.json',):
-        if os.path.exists(os.path.join(OUT, junk)):
-            os.remove(os.path.join(OUT, junk))
+    shutil.copytree(P('assets/figma'), os.path.join(OUT, 'assets/figma'))
+    shutil.copytree(P('assets/illustrations'), os.path.join(OUT, 'assets/illustrations'), ignore=shutil.ignore_patterns('index.json'))
     n = sum(len(f) for _, _, f in os.walk(OUT))
     size = sum(os.path.getsize(os.path.join(d, x)) for d, _, f in os.walk(OUT) for x in f)
     print('site: %d files, %.1f MB -> %s' % (n, size / 1e6, OUT))
-    bad = [c for c in checks if not c['ok']]
     for c in checks:
-        print('  %s %s — %s' % ('ok  ' if c['ok'] else 'FAIL', c['title'], c['detail']))
-    return 1 if bad else 0
+        print('  %s %s: %s' % ('ok  ' if c['ok'] else 'FAIL', c['title'], c['detail']))
+    return 0 if all(c['ok'] for c in checks) else 1
 
 
 if __name__ == '__main__':

@@ -1,10 +1,10 @@
 // Data channel out of Figma without a REST token: the payload string is written into the pixels of a PNG
 // (3 bits per pixel, one bit per colour channel), placed on a temporary page, and fetched as a screenshot.
-// scripts/decode_channel.py turns the screenshot back into the string. Paste this above an export script and
-// end the script with `return await emit(JSON.stringify(data), 'name')`.
+// scripts/decode_channel.py turns the screenshot back into the string. Paste this above an export script.
+// Figma refuses very large images: keep one payload under about 1.2 MB and split bigger exports into parts.
 async function emit(str, label) {
   str = str.replace(/[\u0080-￿]/g, c => '\\u' + c.charCodeAt(0).toString(16).padStart(4, '0'));
-  const n = str.length, W = 1024, total = n + 8;
+  const n = str.length, total = n + 8, W = Math.ceil(total * 8 / 3) > 1024 * 4000 ? 2048 : 1024;
   const bytes = new Uint8Array(total); let sum = 0;
   bytes[0] = n >>> 24; bytes[1] = (n >>> 16) & 255; bytes[2] = (n >>> 8) & 255; bytes[3] = n & 255;
   for (let i = 0; i < n; i++) { const c = str.charCodeAt(i) & 255; bytes[4 + i] = c; sum = (sum + c) >>> 0; }
@@ -28,5 +28,5 @@ async function emit(str, label) {
   let page = figma.root.children.find(p => p.name === NAME); if (!page) { page = figma.createPage(); page.name = NAME; }
   const r = figma.createRectangle(); page.appendChild(r); r.name = 'channel/' + label; r.resize(W, H); r.x = 0; r.y = page.children.reduce((m, c) => c === r ? m : Math.max(m, c.y + c.height + 40), 0);
   r.fills = [{ type: 'IMAGE', imageHash: img.hash, scaleMode: 'FILL' }];
-  return { channel: r.id, label, w: W, h: H, bytes: n, sum };
+  return { channel: r.id, label, w: W, h: H, bytes: n };
 }

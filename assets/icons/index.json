@@ -1,2409 +1,2409 @@
 [
  {
   "id": "46:468",
-  "name": "Icon · Android/accountCircle",
+  "figmaName": "Icon · Android/accountCircle",
   "family": "android",
-  "label": "accountCircle",
+  "name": "accountCircle",
   "size": 24,
   "file": "assets/icons/android/accountcircle.svg"
  },
  {
   "id": "46:440",
-  "name": "Icon · Android/add",
+  "figmaName": "Icon · Android/add",
   "family": "android",
-  "label": "add",
+  "name": "add",
   "size": 24,
   "file": "assets/icons/android/add.svg"
  },
  {
   "id": "46:578",
-  "name": "Icon · Android/aiLanguage",
+  "figmaName": "Icon · Android/aiLanguage",
   "family": "android",
-  "label": "aiLanguage",
+  "name": "aiLanguage",
   "size": 24,
   "file": "assets/icons/android/ailanguage.svg"
  },
  {
   "id": "46:520",
-  "name": "Icon · Android/arrowRight",
+  "figmaName": "Icon · Android/arrowRight",
   "family": "android",
-  "label": "arrowRight",
+  "name": "arrowRight",
   "size": 24,
   "file": "assets/icons/android/arrowright.svg"
  },
  {
   "id": "46:548",
-  "name": "Icon · Android/arrowUp",
+  "figmaName": "Icon · Android/arrowUp",
   "family": "android",
-  "label": "arrowUp",
+  "name": "arrowUp",
   "size": 24,
   "file": "assets/icons/android/arrowup.svg"
  },
  {
   "id": "46:586",
-  "name": "Icon · Android/arrowUpBackwardCircle",
+  "figmaName": "Icon · Android/arrowUpBackwardCircle",
   "family": "android",
-  "label": "arrowUpBackwardCircle",
+  "name": "arrowUpBackwardCircle",
   "size": 24,
   "file": "assets/icons/android/arrowupbackwardcircle.svg"
  },
  {
   "id": "46:450",
-  "name": "Icon · Android/back",
+  "figmaName": "Icon · Android/back",
   "family": "android",
-  "label": "back",
+  "name": "back",
   "size": 24,
   "file": "assets/icons/android/back.svg"
  },
  {
   "id": "46:452",
-  "name": "Icon · Android/backLight",
+  "figmaName": "Icon · Android/backLight",
   "family": "android",
-  "label": "backLight",
+  "name": "backLight",
   "size": 24,
   "file": "assets/icons/android/backlight.svg"
  },
  {
   "id": "46:584",
-  "name": "Icon · Android/battery",
+  "figmaName": "Icon · Android/battery",
   "family": "android",
-  "label": "battery",
+  "name": "battery",
   "size": 24,
   "file": "assets/icons/android/battery.svg"
  },
  {
   "id": "46:582",
-  "name": "Icon · Android/bell",
+  "figmaName": "Icon · Android/bell",
   "family": "android",
-  "label": "bell",
+  "name": "bell",
   "size": 24,
   "file": "assets/icons/android/bell.svg"
  },
  {
   "id": "46:454",
-  "name": "Icon · Android/bolt",
+  "figmaName": "Icon · Android/bolt",
   "family": "android",
-  "label": "bolt",
+  "name": "bolt",
   "size": 24,
   "file": "assets/icons/android/bolt.svg"
  },
  {
   "id": "46:544",
-  "name": "Icon · Android/calendar",
+  "figmaName": "Icon · Android/calendar",
   "family": "android",
-  "label": "calendar",
+  "name": "calendar",
   "size": 24,
   "file": "assets/icons/android/calendar.svg"
  },
  {
   "id": "46:460",
-  "name": "Icon · Android/call",
+  "figmaName": "Icon · Android/call",
   "family": "android",
-  "label": "call",
+  "name": "call",
   "size": 24,
   "file": "assets/icons/android/call.svg"
  },
  {
   "id": "46:528",
-  "name": "Icon · Android/callAssistant",
+  "figmaName": "Icon · Android/callAssistant",
   "family": "android",
-  "label": "callAssistant",
+  "name": "callAssistant",
   "size": 24,
   "file": "assets/icons/android/callassistant.svg"
  },
  {
   "id": "46:580",
-  "name": "Icon · Android/cellular",
+  "figmaName": "Icon · Android/cellular",
   "family": "android",
-  "label": "cellular",
+  "name": "cellular",
   "size": 24,
   "file": "assets/icons/android/cellular.svg"
  },
  {
   "id": "46:466",
-  "name": "Icon · Android/chat",
+  "figmaName": "Icon · Android/chat",
   "family": "android",
-  "label": "chat",
+  "name": "chat",
   "size": 24,
   "file": "assets/icons/android/chat.svg"
  },
  {
   "id": "46:560",
-  "name": "Icon · Android/chatFill",
+  "figmaName": "Icon · Android/chatFill",
   "family": "android",
-  "label": "chatFill",
+  "name": "chatFill",
   "size": 24,
   "file": "assets/icons/android/chatfill.svg"
  },
  {
   "id": "46:446",
-  "name": "Icon · Android/checkCircle",
+  "figmaName": "Icon · Android/checkCircle",
   "family": "android",
-  "label": "checkCircle",
+  "name": "checkCircle",
   "size": 24,
   "file": "assets/icons/android/checkcircle.svg"
  },
  {
   "id": "46:448",
-  "name": "Icon · Android/checkmark",
+  "figmaName": "Icon · Android/checkmark",
   "family": "android",
-  "label": "checkmark",
+  "name": "checkmark",
   "size": 24,
   "file": "assets/icons/android/checkmark.svg"
  },
  {
   "id": "46:518",
-  "name": "Icon · Android/chevronBackward",
+  "figmaName": "Icon · Android/chevronBackward",
   "family": "android",
-  "label": "chevronBackward",
+  "name": "chevronBackward",
   "size": 24,
   "file": "assets/icons/android/chevronbackward.svg"
  },
  {
   "id": "46:540",
-  "name": "Icon · Android/chevronDown",
+  "figmaName": "Icon · Android/chevronDown",
   "family": "android",
-  "label": "chevronDown",
+  "name": "chevronDown",
   "size": 24,
   "file": "assets/icons/android/chevrondown.svg"
  },
  {
   "id": "46:464",
-  "name": "Icon · Android/chevronForward",
+  "figmaName": "Icon · Android/chevronForward",
   "family": "android",
-  "label": "chevronForward",
+  "name": "chevronForward",
   "size": 24,
   "file": "assets/icons/android/chevronforward.svg"
  },
  {
   "id": "46:538",
-  "name": "Icon · Android/chevronLeft",
+  "figmaName": "Icon · Android/chevronLeft",
   "family": "android",
-  "label": "chevronLeft",
+  "name": "chevronLeft",
   "size": 24,
   "file": "assets/icons/android/chevronleft.svg"
  },
  {
   "id": "46:504",
-  "name": "Icon · Android/chevronRight",
+  "figmaName": "Icon · Android/chevronRight",
   "family": "android",
-  "label": "chevronRight",
+  "name": "chevronRight",
   "size": 24,
   "file": "assets/icons/android/chevronright.svg"
  },
  {
   "id": "46:574",
-  "name": "Icon · Android/chevronRightCircle",
+  "figmaName": "Icon · Android/chevronRightCircle",
   "family": "android",
-  "label": "chevronRightCircle",
+  "name": "chevronRightCircle",
   "size": 24,
   "file": "assets/icons/android/chevronrightcircle.svg"
  },
  {
   "id": "46:438",
-  "name": "Icon · Android/close",
+  "figmaName": "Icon · Android/close",
   "family": "android",
-  "label": "close",
+  "name": "close",
   "size": 24,
   "file": "assets/icons/android/close.svg"
  },
  {
   "id": "46:506",
-  "name": "Icon · Android/closeCircle",
+  "figmaName": "Icon · Android/closeCircle",
   "family": "android",
-  "label": "closeCircle",
+  "name": "closeCircle",
   "size": 24,
   "file": "assets/icons/android/closecircle.svg"
  },
  {
   "id": "46:570",
-  "name": "Icon · Android/copy",
+  "figmaName": "Icon · Android/copy",
   "family": "android",
-  "label": "copy",
+  "name": "copy",
   "size": 24,
   "file": "assets/icons/android/copy.svg"
  },
  {
   "id": "46:572",
-  "name": "Icon · Android/crown",
+  "figmaName": "Icon · Android/crown",
   "family": "android",
-  "label": "crown",
+  "name": "crown",
   "size": 24,
   "file": "assets/icons/android/crown.svg"
  },
  {
   "id": "46:434",
-  "name": "Icon · Android/delete",
+  "figmaName": "Icon · Android/delete",
   "family": "android",
-  "label": "delete",
+  "name": "delete",
   "size": 24,
   "file": "assets/icons/android/delete.svg"
  },
  {
   "id": "46:436",
-  "name": "Icon · Android/doneAll",
+  "figmaName": "Icon · Android/doneAll",
   "family": "android",
-  "label": "doneAll",
+  "name": "doneAll",
   "size": 24,
   "file": "assets/icons/android/doneall.svg"
  },
  {
   "id": "46:536",
-  "name": "Icon · Android/dot",
+  "figmaName": "Icon · Android/dot",
   "family": "android",
-  "label": "dot",
+  "name": "dot",
   "size": 24,
   "file": "assets/icons/android/dot.svg"
  },
  {
   "id": "46:588",
-  "name": "Icon · Android/download",
+  "figmaName": "Icon · Android/download",
   "family": "android",
-  "label": "download",
+  "name": "download",
   "size": 24,
   "file": "assets/icons/android/download.svg"
  },
  {
   "id": "46:482",
-  "name": "Icon · Android/edit",
+  "figmaName": "Icon · Android/edit",
   "family": "android",
-  "label": "edit",
+  "name": "edit",
   "size": 24,
   "file": "assets/icons/android/edit.svg"
  },
  {
   "id": "46:516",
-  "name": "Icon · Android/errorCircle",
+  "figmaName": "Icon · Android/errorCircle",
   "family": "android",
-  "label": "errorCircle",
+  "name": "errorCircle",
   "size": 24,
   "file": "assets/icons/android/errorcircle.svg"
  },
  {
   "id": "46:444",
-  "name": "Icon · Android/gear",
+  "figmaName": "Icon · Android/gear",
   "family": "android",
-  "label": "gear",
+  "name": "gear",
   "size": 24,
   "file": "assets/icons/android/gear.svg"
  },
  {
   "id": "46:490",
-  "name": "Icon · Android/globe",
+  "figmaName": "Icon · Android/globe",
   "family": "android",
-  "label": "globe",
+  "name": "globe",
   "size": 24,
   "file": "assets/icons/android/globe.svg"
  },
  {
   "id": "46:556",
-  "name": "Icon · Android/hangUp",
+  "figmaName": "Icon · Android/hangUp",
   "family": "android",
-  "label": "hangUp",
+  "name": "hangUp",
   "size": 24,
   "file": "assets/icons/android/hangup.svg"
  },
  {
   "id": "46:564",
-  "name": "Icon · Android/headphones",
+  "figmaName": "Icon · Android/headphones",
   "family": "android",
-  "label": "headphones",
+  "name": "headphones",
   "size": 24,
   "file": "assets/icons/android/headphones.svg"
  },
  {
   "id": "46:488",
-  "name": "Icon · Android/help",
+  "figmaName": "Icon · Android/help",
   "family": "android",
-  "label": "help",
+  "name": "help",
   "size": 24,
   "file": "assets/icons/android/help.svg"
  },
  {
   "id": "46:462",
-  "name": "Icon · Android/home",
+  "figmaName": "Icon · Android/home",
   "family": "android",
-  "label": "home",
+  "name": "home",
   "size": 24,
   "file": "assets/icons/android/home.svg"
  },
  {
   "id": "46:530",
-  "name": "Icon · Android/info",
+  "figmaName": "Icon · Android/info",
   "family": "android",
-  "label": "info",
+  "name": "info",
   "size": 24,
   "file": "assets/icons/android/info.svg"
  },
  {
   "id": "46:474",
-  "name": "Icon · Android/keyboard",
+  "figmaName": "Icon · Android/keyboard",
   "family": "android",
-  "label": "keyboard",
+  "name": "keyboard",
   "size": 24,
   "file": "assets/icons/android/keyboard.svg"
  },
  {
   "id": "46:508",
-  "name": "Icon · Android/lock",
+  "figmaName": "Icon · Android/lock",
   "family": "android",
-  "label": "lock",
+  "name": "lock",
   "size": 24,
   "file": "assets/icons/android/lock.svg"
  },
  {
   "id": "46:480",
-  "name": "Icon · Android/logout",
+  "figmaName": "Icon · Android/logout",
   "family": "android",
-  "label": "logout",
+  "name": "logout",
   "size": 24,
   "file": "assets/icons/android/logout.svg"
  },
  {
   "id": "46:534",
-  "name": "Icon · Android/mail",
+  "figmaName": "Icon · Android/mail",
   "family": "android",
-  "label": "mail",
+  "name": "mail",
   "size": 24,
   "file": "assets/icons/android/mail.svg"
  },
  {
   "id": "46:568",
-  "name": "Icon · Android/mailOpen",
+  "figmaName": "Icon · Android/mailOpen",
   "family": "android",
-  "label": "mailOpen",
+  "name": "mailOpen",
   "size": 24,
   "file": "assets/icons/android/mailopen.svg"
  },
  {
   "id": "46:576",
-  "name": "Icon · Android/messageCheck",
+  "figmaName": "Icon · Android/messageCheck",
   "family": "android",
-  "label": "messageCheck",
+  "name": "messageCheck",
   "size": 24,
   "file": "assets/icons/android/messagecheck.svg"
  },
  {
   "id": "46:472",
-  "name": "Icon · Android/microphone",
+  "figmaName": "Icon · Android/microphone",
   "family": "android",
-  "label": "microphone",
+  "name": "microphone",
   "size": 24,
   "file": "assets/icons/android/microphone.svg"
  },
  {
   "id": "46:432",
-  "name": "Icon · Android/missedCall",
+  "figmaName": "Icon · Android/missedCall",
   "family": "android",
-  "label": "missedCall",
+  "name": "missedCall",
   "size": 24,
   "file": "assets/icons/android/missedcall.svg"
  },
  {
   "id": "46:502",
-  "name": "Icon · Android/moreVertical",
+  "figmaName": "Icon · Android/moreVertical",
   "family": "android",
-  "label": "moreVertical",
+  "name": "moreVertical",
   "size": 24,
   "file": "assets/icons/android/morevertical.svg"
  },
  {
   "id": "46:442",
-  "name": "Icon · Android/mute",
+  "figmaName": "Icon · Android/mute",
   "family": "android",
-  "label": "mute",
+  "name": "mute",
   "size": 24,
   "file": "assets/icons/android/mute.svg"
  },
  {
   "id": "46:546",
-  "name": "Icon · Android/notification",
+  "figmaName": "Icon · Android/notification",
   "family": "android",
-  "label": "notification",
+  "name": "notification",
   "size": 24,
   "file": "assets/icons/android/notification.svg"
  },
  {
   "id": "46:458",
-  "name": "Icon · Android/notificationsActive",
+  "figmaName": "Icon · Android/notificationsActive",
   "family": "android",
-  "label": "notificationsActive",
+  "name": "notificationsActive",
   "size": 24,
   "file": "assets/icons/android/notificationsactive.svg"
  },
  {
   "id": "46:478",
-  "name": "Icon · Android/notificationsOff",
+  "figmaName": "Icon · Android/notificationsOff",
   "family": "android",
-  "label": "notificationsOff",
+  "name": "notificationsOff",
   "size": 24,
   "file": "assets/icons/android/notificationsoff.svg"
  },
  {
   "id": "46:510",
-  "name": "Icon · Android/notificationsOffOutline",
+  "figmaName": "Icon · Android/notificationsOffOutline",
   "family": "android",
-  "label": "notificationsOffOutline",
+  "name": "notificationsOffOutline",
   "size": 24,
   "file": "assets/icons/android/notificationsoffoutline.svg"
  },
  {
   "id": "46:512",
-  "name": "Icon · Android/offline",
+  "figmaName": "Icon · Android/offline",
   "family": "android",
-  "label": "offline",
+  "name": "offline",
   "size": 24,
   "file": "assets/icons/android/offline.svg"
  },
  {
   "id": "46:558",
-  "name": "Icon · Android/outgoingCall",
+  "figmaName": "Icon · Android/outgoingCall",
   "family": "android",
-  "label": "outgoingCall",
+  "name": "outgoingCall",
   "size": 24,
   "file": "assets/icons/android/outgoingcall.svg"
  },
  {
   "id": "46:590",
-  "name": "Icon · Android/pause",
+  "figmaName": "Icon · Android/pause",
   "family": "android",
-  "label": "pause",
+  "name": "pause",
   "size": 24,
   "file": "assets/icons/android/pause.svg"
  },
  {
   "id": "46:498",
-  "name": "Icon · Android/pauseCircle",
+  "figmaName": "Icon · Android/pauseCircle",
   "family": "android",
-  "label": "pauseCircle",
+  "name": "pauseCircle",
   "size": 24,
   "file": "assets/icons/android/pausecircle.svg"
  },
  {
   "id": "46:430",
-  "name": "Icon · Android/person",
+  "figmaName": "Icon · Android/person",
   "family": "android",
-  "label": "person",
+  "name": "person",
   "size": 24,
   "file": "assets/icons/android/person.svg"
  },
  {
   "id": "46:476",
-  "name": "Icon · Android/phoneEnabled",
+  "figmaName": "Icon · Android/phoneEnabled",
   "family": "android",
-  "label": "phoneEnabled",
+  "name": "phoneEnabled",
   "size": 24,
   "file": "assets/icons/android/phoneenabled.svg"
  },
  {
   "id": "46:484",
-  "name": "Icon · Android/play",
+  "figmaName": "Icon · Android/play",
   "family": "android",
-  "label": "play",
+  "name": "play",
   "size": 24,
   "file": "assets/icons/android/play.svg"
  },
  {
   "id": "46:496",
-  "name": "Icon · Android/playCircle",
+  "figmaName": "Icon · Android/playCircle",
   "family": "android",
-  "label": "playCircle",
+  "name": "playCircle",
   "size": 24,
   "file": "assets/icons/android/playcircle.svg"
  },
  {
   "id": "46:554",
-  "name": "Icon · Android/playCircleOutline",
+  "figmaName": "Icon · Android/playCircleOutline",
   "family": "android",
-  "label": "playCircleOutline",
+  "name": "playCircleOutline",
   "size": 24,
   "file": "assets/icons/android/playcircleoutline.svg"
  },
  {
   "id": "46:492",
-  "name": "Icon · Android/radioChecked",
+  "figmaName": "Icon · Android/radioChecked",
   "family": "android",
-  "label": "radioChecked",
+  "name": "radioChecked",
   "size": 24,
   "file": "assets/icons/android/radiochecked.svg"
  },
  {
   "id": "46:500",
-  "name": "Icon · Android/refresh",
+  "figmaName": "Icon · Android/refresh",
   "family": "android",
-  "label": "refresh",
+  "name": "refresh",
   "size": 24,
   "file": "assets/icons/android/refresh.svg"
  },
  {
   "id": "46:428",
-  "name": "Icon · Android/search",
+  "figmaName": "Icon · Android/search",
   "family": "android",
-  "label": "search",
+  "name": "search",
   "size": 24,
   "file": "assets/icons/android/search.svg"
  },
  {
   "id": "46:470",
-  "name": "Icon · Android/settings",
+  "figmaName": "Icon · Android/settings",
   "family": "android",
-  "label": "settings",
+  "name": "settings",
   "size": 24,
   "file": "assets/icons/android/settings.svg"
  },
  {
   "id": "46:532",
-  "name": "Icon · Android/settingsFill",
+  "figmaName": "Icon · Android/settingsFill",
   "family": "android",
-  "label": "settingsFill",
+  "name": "settingsFill",
   "size": 24,
   "file": "assets/icons/android/settingsfill.svg"
  },
  {
   "id": "46:456",
-  "name": "Icon · Android/share",
+  "figmaName": "Icon · Android/share",
   "family": "android",
-  "label": "share",
+  "name": "share",
   "size": 24,
   "file": "assets/icons/android/share.svg"
  },
  {
   "id": "46:486",
-  "name": "Icon · Android/shield",
+  "figmaName": "Icon · Android/shield",
   "family": "android",
-  "label": "shield",
+  "name": "shield",
   "size": 24,
   "file": "assets/icons/android/shield.svg"
  },
  {
   "id": "46:526",
-  "name": "Icon · Android/sparkle",
+  "figmaName": "Icon · Android/sparkle",
   "family": "android",
-  "label": "sparkle",
+  "name": "sparkle",
   "size": 24,
   "file": "assets/icons/android/sparkle.svg"
  },
  {
   "id": "46:524",
-  "name": "Icon · Android/sparkles",
+  "figmaName": "Icon · Android/sparkles",
   "family": "android",
-  "label": "sparkles",
+  "name": "sparkles",
   "size": 24,
   "file": "assets/icons/android/sparkles.svg"
  },
  {
   "id": "46:522",
-  "name": "Icon · Android/sparklesDouble",
+  "figmaName": "Icon · Android/sparklesDouble",
   "family": "android",
-  "label": "sparklesDouble",
+  "name": "sparklesDouble",
   "size": 24,
   "file": "assets/icons/android/sparklesdouble.svg"
  },
  {
   "id": "46:494",
-  "name": "Icon · Android/star",
+  "figmaName": "Icon · Android/star",
   "family": "android",
-  "label": "star",
+  "name": "star",
   "size": 24,
   "file": "assets/icons/android/star.svg"
  },
  {
   "id": "46:592",
-  "name": "Icon · Android/stop",
+  "figmaName": "Icon · Android/stop",
   "family": "android",
-  "label": "stop",
+  "name": "stop",
   "size": 24,
   "file": "assets/icons/android/stop.svg"
  },
  {
   "id": "46:562",
-  "name": "Icon · Android/unlock",
+  "figmaName": "Icon · Android/unlock",
   "family": "android",
-  "label": "unlock",
+  "name": "unlock",
   "size": 24,
   "file": "assets/icons/android/unlock.svg"
  },
  {
   "id": "46:542",
-  "name": "Icon · Android/verified",
+  "figmaName": "Icon · Android/verified",
   "family": "android",
-  "label": "verified",
+  "name": "verified",
   "size": 24,
   "file": "assets/icons/android/verified.svg"
  },
  {
   "id": "46:514",
-  "name": "Icon · Android/warning",
+  "figmaName": "Icon · Android/warning",
   "family": "android",
-  "label": "warning",
+  "name": "warning",
   "size": 24,
   "file": "assets/icons/android/warning.svg"
  },
  {
   "id": "46:566",
-  "name": "Icon · Android/warningFill",
+  "figmaName": "Icon · Android/warningFill",
   "family": "android",
-  "label": "warningFill",
+  "name": "warningFill",
   "size": 24,
   "file": "assets/icons/android/warningfill.svg"
  },
  {
   "id": "46:552",
-  "name": "Icon · Android/waveform",
+  "figmaName": "Icon · Android/waveform",
   "family": "android",
-  "label": "waveform",
+  "name": "waveform",
   "size": 24,
   "file": "assets/icons/android/waveform.svg"
  },
  {
   "id": "46:550",
-  "name": "Icon · Android/wifi",
+  "figmaName": "Icon · Android/wifi",
   "family": "android",
-  "label": "wifi",
+  "name": "wifi",
   "size": 24,
   "file": "assets/icons/android/wifi.svg"
  },
  {
   "id": "45:576",
-  "name": "Icon · iOS/accountCircle",
+  "figmaName": "Icon · iOS/accountCircle",
   "family": "ios",
-  "label": "accountCircle",
+  "name": "accountCircle",
   "size": 24,
   "file": "assets/icons/ios/accountcircle.svg"
  },
  {
   "id": "45:548",
-  "name": "Icon · iOS/add",
+  "figmaName": "Icon · iOS/add",
   "family": "ios",
-  "label": "add",
+  "name": "add",
   "size": 24,
   "file": "assets/icons/ios/add.svg"
  },
  {
   "id": "45:686",
-  "name": "Icon · iOS/aiLanguage",
+  "figmaName": "Icon · iOS/aiLanguage",
   "family": "ios",
-  "label": "aiLanguage",
+  "name": "aiLanguage",
   "size": 24,
   "file": "assets/icons/ios/ailanguage.svg"
  },
  {
   "id": "45:628",
-  "name": "Icon · iOS/arrowRight",
+  "figmaName": "Icon · iOS/arrowRight",
   "family": "ios",
-  "label": "arrowRight",
+  "name": "arrowRight",
   "size": 24,
   "file": "assets/icons/ios/arrowright.svg"
  },
  {
   "id": "45:656",
-  "name": "Icon · iOS/arrowUp",
+  "figmaName": "Icon · iOS/arrowUp",
   "family": "ios",
-  "label": "arrowUp",
+  "name": "arrowUp",
   "size": 24,
   "file": "assets/icons/ios/arrowup.svg"
  },
  {
   "id": "45:694",
-  "name": "Icon · iOS/arrowUpBackwardCircle",
+  "figmaName": "Icon · iOS/arrowUpBackwardCircle",
   "family": "ios",
-  "label": "arrowUpBackwardCircle",
+  "name": "arrowUpBackwardCircle",
   "size": 24,
   "file": "assets/icons/ios/arrowupbackwardcircle.svg"
  },
  {
   "id": "45:558",
-  "name": "Icon · iOS/back",
+  "figmaName": "Icon · iOS/back",
   "family": "ios",
-  "label": "back",
+  "name": "back",
   "size": 24,
   "file": "assets/icons/ios/back.svg"
  },
  {
   "id": "45:560",
-  "name": "Icon · iOS/backLight",
+  "figmaName": "Icon · iOS/backLight",
   "family": "ios",
-  "label": "backLight",
+  "name": "backLight",
   "size": 24,
   "file": "assets/icons/ios/backlight.svg"
  },
  {
   "id": "45:692",
-  "name": "Icon · iOS/battery",
+  "figmaName": "Icon · iOS/battery",
   "family": "ios",
-  "label": "battery",
+  "name": "battery",
   "size": 24,
   "file": "assets/icons/ios/battery.svg"
  },
  {
   "id": "45:690",
-  "name": "Icon · iOS/bell",
+  "figmaName": "Icon · iOS/bell",
   "family": "ios",
-  "label": "bell",
+  "name": "bell",
   "size": 24,
   "file": "assets/icons/ios/bell.svg"
  },
  {
   "id": "45:562",
-  "name": "Icon · iOS/bolt",
+  "figmaName": "Icon · iOS/bolt",
   "family": "ios",
-  "label": "bolt",
+  "name": "bolt",
   "size": 24,
   "file": "assets/icons/ios/bolt.svg"
  },
  {
   "id": "45:652",
-  "name": "Icon · iOS/calendar",
+  "figmaName": "Icon · iOS/calendar",
   "family": "ios",
-  "label": "calendar",
+  "name": "calendar",
   "size": 24,
   "file": "assets/icons/ios/calendar.svg"
  },
  {
   "id": "45:568",
-  "name": "Icon · iOS/call",
+  "figmaName": "Icon · iOS/call",
   "family": "ios",
-  "label": "call",
+  "name": "call",
   "size": 24,
   "file": "assets/icons/ios/call.svg"
  },
  {
   "id": "45:636",
-  "name": "Icon · iOS/callAssistant",
+  "figmaName": "Icon · iOS/callAssistant",
   "family": "ios",
-  "label": "callAssistant",
+  "name": "callAssistant",
   "size": 24,
   "file": "assets/icons/ios/callassistant.svg"
  },
  {
   "id": "45:688",
-  "name": "Icon · iOS/cellular",
+  "figmaName": "Icon · iOS/cellular",
   "family": "ios",
-  "label": "cellular",
+  "name": "cellular",
   "size": 24,
   "file": "assets/icons/ios/cellular.svg"
  },
  {
   "id": "45:574",
-  "name": "Icon · iOS/chat",
+  "figmaName": "Icon · iOS/chat",
   "family": "ios",
-  "label": "chat",
+  "name": "chat",
   "size": 24,
   "file": "assets/icons/ios/chat.svg"
  },
  {
   "id": "45:668",
-  "name": "Icon · iOS/chatFill",
+  "figmaName": "Icon · iOS/chatFill",
   "family": "ios",
-  "label": "chatFill",
+  "name": "chatFill",
   "size": 24,
   "file": "assets/icons/ios/chatfill.svg"
  },
  {
   "id": "45:554",
-  "name": "Icon · iOS/checkCircle",
+  "figmaName": "Icon · iOS/checkCircle",
   "family": "ios",
-  "label": "checkCircle",
+  "name": "checkCircle",
   "size": 24,
   "file": "assets/icons/ios/checkcircle.svg"
  },
  {
   "id": "45:556",
-  "name": "Icon · iOS/checkmark",
+  "figmaName": "Icon · iOS/checkmark",
   "family": "ios",
-  "label": "checkmark",
+  "name": "checkmark",
   "size": 24,
   "file": "assets/icons/ios/checkmark.svg"
  },
  {
   "id": "45:626",
-  "name": "Icon · iOS/chevronBackward",
+  "figmaName": "Icon · iOS/chevronBackward",
   "family": "ios",
-  "label": "chevronBackward",
+  "name": "chevronBackward",
   "size": 24,
   "file": "assets/icons/ios/chevronbackward.svg"
  },
  {
   "id": "45:648",
-  "name": "Icon · iOS/chevronDown",
+  "figmaName": "Icon · iOS/chevronDown",
   "family": "ios",
-  "label": "chevronDown",
+  "name": "chevronDown",
   "size": 24,
   "file": "assets/icons/ios/chevrondown.svg"
  },
  {
   "id": "45:572",
-  "name": "Icon · iOS/chevronForward",
+  "figmaName": "Icon · iOS/chevronForward",
   "family": "ios",
-  "label": "chevronForward",
+  "name": "chevronForward",
   "size": 24,
   "file": "assets/icons/ios/chevronforward.svg"
  },
  {
   "id": "45:646",
-  "name": "Icon · iOS/chevronLeft",
+  "figmaName": "Icon · iOS/chevronLeft",
   "family": "ios",
-  "label": "chevronLeft",
+  "name": "chevronLeft",
   "size": 24,
   "file": "assets/icons/ios/chevronleft.svg"
  },
  {
   "id": "45:612",
-  "name": "Icon · iOS/chevronRight",
+  "figmaName": "Icon · iOS/chevronRight",
   "family": "ios",
-  "label": "chevronRight",
+  "name": "chevronRight",
   "size": 24,
   "file": "assets/icons/ios/chevronright.svg"
  },
  {
   "id": "45:682",
-  "name": "Icon · iOS/chevronRightCircle",
+  "figmaName": "Icon · iOS/chevronRightCircle",
   "family": "ios",
-  "label": "chevronRightCircle",
+  "name": "chevronRightCircle",
   "size": 24,
   "file": "assets/icons/ios/chevronrightcircle.svg"
  },
  {
   "id": "45:546",
-  "name": "Icon · iOS/close",
+  "figmaName": "Icon · iOS/close",
   "family": "ios",
-  "label": "close",
+  "name": "close",
   "size": 24,
   "file": "assets/icons/ios/close.svg"
  },
  {
   "id": "45:614",
-  "name": "Icon · iOS/closeCircle",
+  "figmaName": "Icon · iOS/closeCircle",
   "family": "ios",
-  "label": "closeCircle",
+  "name": "closeCircle",
   "size": 24,
   "file": "assets/icons/ios/closecircle.svg"
  },
  {
   "id": "45:678",
-  "name": "Icon · iOS/copy",
+  "figmaName": "Icon · iOS/copy",
   "family": "ios",
-  "label": "copy",
+  "name": "copy",
   "size": 24,
   "file": "assets/icons/ios/copy.svg"
  },
  {
   "id": "45:680",
-  "name": "Icon · iOS/crown",
+  "figmaName": "Icon · iOS/crown",
   "family": "ios",
-  "label": "crown",
+  "name": "crown",
   "size": 24,
   "file": "assets/icons/ios/crown.svg"
  },
  {
   "id": "45:542",
-  "name": "Icon · iOS/delete",
+  "figmaName": "Icon · iOS/delete",
   "family": "ios",
-  "label": "delete",
+  "name": "delete",
   "size": 24,
   "file": "assets/icons/ios/delete.svg"
  },
  {
   "id": "45:544",
-  "name": "Icon · iOS/doneAll",
+  "figmaName": "Icon · iOS/doneAll",
   "family": "ios",
-  "label": "doneAll",
+  "name": "doneAll",
   "size": 24,
   "file": "assets/icons/ios/doneall.svg"
  },
  {
   "id": "45:644",
-  "name": "Icon · iOS/dot",
+  "figmaName": "Icon · iOS/dot",
   "family": "ios",
-  "label": "dot",
+  "name": "dot",
   "size": 24,
   "file": "assets/icons/ios/dot.svg"
  },
  {
   "id": "45:696",
-  "name": "Icon · iOS/download",
+  "figmaName": "Icon · iOS/download",
   "family": "ios",
-  "label": "download",
+  "name": "download",
   "size": 24,
   "file": "assets/icons/ios/download.svg"
  },
  {
   "id": "45:590",
-  "name": "Icon · iOS/edit",
+  "figmaName": "Icon · iOS/edit",
   "family": "ios",
-  "label": "edit",
+  "name": "edit",
   "size": 24,
   "file": "assets/icons/ios/edit.svg"
  },
  {
   "id": "45:624",
-  "name": "Icon · iOS/errorCircle",
+  "figmaName": "Icon · iOS/errorCircle",
   "family": "ios",
-  "label": "errorCircle",
+  "name": "errorCircle",
   "size": 24,
   "file": "assets/icons/ios/errorcircle.svg"
  },
  {
   "id": "167:199",
-  "name": "Icon · iOS/exclamationmark.circle",
+  "figmaName": "Icon · iOS/exclamationmark.circle",
   "family": "ios",
-  "label": "exclamationmark.circle",
+  "name": "exclamationmark.circle",
   "size": 24,
   "file": "assets/icons/ios/exclamationmark-circle.svg"
  },
  {
   "id": "45:552",
-  "name": "Icon · iOS/gear",
+  "figmaName": "Icon · iOS/gear",
   "family": "ios",
-  "label": "gear",
+  "name": "gear",
   "size": 24,
   "file": "assets/icons/ios/gear.svg"
  },
  {
   "id": "45:598",
-  "name": "Icon · iOS/globe",
+  "figmaName": "Icon · iOS/globe",
   "family": "ios",
-  "label": "globe",
+  "name": "globe",
   "size": 24,
   "file": "assets/icons/ios/globe.svg"
  },
  {
   "id": "167:205",
-  "name": "Icon · iOS/hand.thumbsdown",
+  "figmaName": "Icon · iOS/hand.thumbsdown",
   "family": "ios",
-  "label": "hand.thumbsdown",
+  "name": "hand.thumbsdown",
   "size": 24,
   "file": "assets/icons/ios/hand-thumbsdown.svg"
  },
  {
   "id": "167:211",
-  "name": "Icon · iOS/hand.thumbsdown.fill",
+  "figmaName": "Icon · iOS/hand.thumbsdown.fill",
   "family": "ios",
-  "label": "hand.thumbsdown.fill",
+  "name": "hand.thumbsdown.fill",
   "size": 24,
   "file": "assets/icons/ios/hand-thumbsdown-fill.svg"
  },
  {
   "id": "167:202",
-  "name": "Icon · iOS/hand.thumbsup",
+  "figmaName": "Icon · iOS/hand.thumbsup",
   "family": "ios",
-  "label": "hand.thumbsup",
+  "name": "hand.thumbsup",
   "size": 24,
   "file": "assets/icons/ios/hand-thumbsup.svg"
  },
  {
   "id": "167:208",
-  "name": "Icon · iOS/hand.thumbsup.fill",
+  "figmaName": "Icon · iOS/hand.thumbsup.fill",
   "family": "ios",
-  "label": "hand.thumbsup.fill",
+  "name": "hand.thumbsup.fill",
   "size": 24,
   "file": "assets/icons/ios/hand-thumbsup-fill.svg"
  },
  {
   "id": "45:664",
-  "name": "Icon · iOS/hangUp",
+  "figmaName": "Icon · iOS/hangUp",
   "family": "ios",
-  "label": "hangUp",
+  "name": "hangUp",
   "size": 24,
   "file": "assets/icons/ios/hangup.svg"
  },
  {
   "id": "45:672",
-  "name": "Icon · iOS/headphones",
+  "figmaName": "Icon · iOS/headphones",
   "family": "ios",
-  "label": "headphones",
+  "name": "headphones",
   "size": 24,
   "file": "assets/icons/ios/headphones.svg"
  },
  {
   "id": "45:596",
-  "name": "Icon · iOS/help",
+  "figmaName": "Icon · iOS/help",
   "family": "ios",
-  "label": "help",
+  "name": "help",
   "size": 24,
   "file": "assets/icons/ios/help.svg"
  },
  {
   "id": "45:570",
-  "name": "Icon · iOS/home",
+  "figmaName": "Icon · iOS/home",
   "family": "ios",
-  "label": "home",
+  "name": "home",
   "size": 24,
   "file": "assets/icons/ios/home.svg"
  },
  {
   "id": "45:638",
-  "name": "Icon · iOS/info",
+  "figmaName": "Icon · iOS/info",
   "family": "ios",
-  "label": "info",
+  "name": "info",
   "size": 24,
   "file": "assets/icons/ios/info.svg"
  },
  {
   "id": "45:582",
-  "name": "Icon · iOS/keyboard",
+  "figmaName": "Icon · iOS/keyboard",
   "family": "ios",
-  "label": "keyboard",
+  "name": "keyboard",
   "size": 24,
   "file": "assets/icons/ios/keyboard.svg"
  },
  {
   "id": "45:616",
-  "name": "Icon · iOS/lock",
+  "figmaName": "Icon · iOS/lock",
   "family": "ios",
-  "label": "lock",
+  "name": "lock",
   "size": 24,
   "file": "assets/icons/ios/lock.svg"
  },
  {
   "id": "45:588",
-  "name": "Icon · iOS/logout",
+  "figmaName": "Icon · iOS/logout",
   "family": "ios",
-  "label": "logout",
+  "name": "logout",
   "size": 24,
   "file": "assets/icons/ios/logout.svg"
  },
  {
   "id": "45:642",
-  "name": "Icon · iOS/mail",
+  "figmaName": "Icon · iOS/mail",
   "family": "ios",
-  "label": "mail",
+  "name": "mail",
   "size": 24,
   "file": "assets/icons/ios/mail.svg"
  },
  {
   "id": "45:676",
-  "name": "Icon · iOS/mailOpen",
+  "figmaName": "Icon · iOS/mailOpen",
   "family": "ios",
-  "label": "mailOpen",
+  "name": "mailOpen",
   "size": 24,
   "file": "assets/icons/ios/mailopen.svg"
  },
  {
   "id": "45:684",
-  "name": "Icon · iOS/messageCheck",
+  "figmaName": "Icon · iOS/messageCheck",
   "family": "ios",
-  "label": "messageCheck",
+  "name": "messageCheck",
   "size": 24,
   "file": "assets/icons/ios/messagecheck.svg"
  },
  {
   "id": "45:580",
-  "name": "Icon · iOS/microphone",
+  "figmaName": "Icon · iOS/microphone",
   "family": "ios",
-  "label": "microphone",
+  "name": "microphone",
   "size": 24,
   "file": "assets/icons/ios/microphone.svg"
  },
  {
   "id": "45:540",
-  "name": "Icon · iOS/missedCall",
+  "figmaName": "Icon · iOS/missedCall",
   "family": "ios",
-  "label": "missedCall",
+  "name": "missedCall",
   "size": 24,
   "file": "assets/icons/ios/missedcall.svg"
  },
  {
   "id": "45:610",
-  "name": "Icon · iOS/moreVertical",
+  "figmaName": "Icon · iOS/moreVertical",
   "family": "ios",
-  "label": "moreVertical",
+  "name": "moreVertical",
   "size": 24,
   "file": "assets/icons/ios/morevertical.svg"
  },
  {
   "id": "45:550",
-  "name": "Icon · iOS/mute",
+  "figmaName": "Icon · iOS/mute",
   "family": "ios",
-  "label": "mute",
+  "name": "mute",
   "size": 24,
   "file": "assets/icons/ios/mute.svg"
  },
  {
   "id": "45:654",
-  "name": "Icon · iOS/notification",
+  "figmaName": "Icon · iOS/notification",
   "family": "ios",
-  "label": "notification",
+  "name": "notification",
   "size": 24,
   "file": "assets/icons/ios/notification.svg"
  },
  {
   "id": "45:566",
-  "name": "Icon · iOS/notificationsActive",
+  "figmaName": "Icon · iOS/notificationsActive",
   "family": "ios",
-  "label": "notificationsActive",
+  "name": "notificationsActive",
   "size": 24,
   "file": "assets/icons/ios/notificationsactive.svg"
  },
  {
   "id": "45:586",
-  "name": "Icon · iOS/notificationsOff",
+  "figmaName": "Icon · iOS/notificationsOff",
   "family": "ios",
-  "label": "notificationsOff",
+  "name": "notificationsOff",
   "size": 24,
   "file": "assets/icons/ios/notificationsoff.svg"
  },
  {
   "id": "45:618",
-  "name": "Icon · iOS/notificationsOffOutline",
+  "figmaName": "Icon · iOS/notificationsOffOutline",
   "family": "ios",
-  "label": "notificationsOffOutline",
+  "name": "notificationsOffOutline",
   "size": 24,
   "file": "assets/icons/ios/notificationsoffoutline.svg"
  },
  {
   "id": "45:620",
-  "name": "Icon · iOS/offline",
+  "figmaName": "Icon · iOS/offline",
   "family": "ios",
-  "label": "offline",
+  "name": "offline",
   "size": 24,
   "file": "assets/icons/ios/offline.svg"
  },
  {
   "id": "45:666",
-  "name": "Icon · iOS/outgoingCall",
+  "figmaName": "Icon · iOS/outgoingCall",
   "family": "ios",
-  "label": "outgoingCall",
+  "name": "outgoingCall",
   "size": 24,
   "file": "assets/icons/ios/outgoingcall.svg"
  },
  {
   "id": "45:698",
-  "name": "Icon · iOS/pause",
+  "figmaName": "Icon · iOS/pause",
   "family": "ios",
-  "label": "pause",
+  "name": "pause",
   "size": 24,
   "file": "assets/icons/ios/pause.svg"
  },
  {
   "id": "45:606",
-  "name": "Icon · iOS/pauseCircle",
+  "figmaName": "Icon · iOS/pauseCircle",
   "family": "ios",
-  "label": "pauseCircle",
+  "name": "pauseCircle",
   "size": 24,
   "file": "assets/icons/ios/pausecircle.svg"
  },
  {
   "id": "45:538",
-  "name": "Icon · iOS/person",
+  "figmaName": "Icon · iOS/person",
   "family": "ios",
-  "label": "person",
+  "name": "person",
   "size": 24,
   "file": "assets/icons/ios/person.svg"
  },
  {
   "id": "167:190",
-  "name": "Icon · iOS/phone.down",
+  "figmaName": "Icon · iOS/phone.down",
   "family": "ios",
-  "label": "phone.down",
+  "name": "phone.down",
   "size": 24,
   "file": "assets/icons/ios/phone-down.svg"
  },
  {
   "id": "45:584",
-  "name": "Icon · iOS/phoneEnabled",
+  "figmaName": "Icon · iOS/phoneEnabled",
   "family": "ios",
-  "label": "phoneEnabled",
+  "name": "phoneEnabled",
   "size": 24,
   "file": "assets/icons/ios/phoneenabled.svg"
  },
  {
   "id": "45:592",
-  "name": "Icon · iOS/play",
+  "figmaName": "Icon · iOS/play",
   "family": "ios",
-  "label": "play",
+  "name": "play",
   "size": 24,
   "file": "assets/icons/ios/play.svg"
  },
  {
   "id": "45:604",
-  "name": "Icon · iOS/playCircle",
+  "figmaName": "Icon · iOS/playCircle",
   "family": "ios",
-  "label": "playCircle",
+  "name": "playCircle",
   "size": 24,
   "file": "assets/icons/ios/playcircle.svg"
  },
  {
   "id": "45:662",
-  "name": "Icon · iOS/playCircleOutline",
+  "figmaName": "Icon · iOS/playCircleOutline",
   "family": "ios",
-  "label": "playCircleOutline",
+  "name": "playCircleOutline",
   "size": 24,
   "file": "assets/icons/ios/playcircleoutline.svg"
  },
  {
   "id": "45:600",
-  "name": "Icon · iOS/radioChecked",
+  "figmaName": "Icon · iOS/radioChecked",
   "family": "ios",
-  "label": "radioChecked",
+  "name": "radioChecked",
   "size": 24,
   "file": "assets/icons/ios/radiochecked.svg"
  },
  {
   "id": "45:608",
-  "name": "Icon · iOS/refresh",
+  "figmaName": "Icon · iOS/refresh",
   "family": "ios",
-  "label": "refresh",
+  "name": "refresh",
   "size": 24,
   "file": "assets/icons/ios/refresh.svg"
  },
  {
   "id": "45:536",
-  "name": "Icon · iOS/search",
+  "figmaName": "Icon · iOS/search",
   "family": "ios",
-  "label": "search",
+  "name": "search",
   "size": 24,
   "file": "assets/icons/ios/search.svg"
  },
  {
   "id": "45:578",
-  "name": "Icon · iOS/settings",
+  "figmaName": "Icon · iOS/settings",
   "family": "ios",
-  "label": "settings",
+  "name": "settings",
   "size": 24,
   "file": "assets/icons/ios/settings.svg"
  },
  {
   "id": "45:640",
-  "name": "Icon · iOS/settingsFill",
+  "figmaName": "Icon · iOS/settingsFill",
   "family": "ios",
-  "label": "settingsFill",
+  "name": "settingsFill",
   "size": 24,
   "file": "assets/icons/ios/settingsfill.svg"
  },
  {
   "id": "45:564",
-  "name": "Icon · iOS/share",
+  "figmaName": "Icon · iOS/share",
   "family": "ios",
-  "label": "share",
+  "name": "share",
   "size": 24,
   "file": "assets/icons/ios/share.svg"
  },
  {
   "id": "45:594",
-  "name": "Icon · iOS/shield",
+  "figmaName": "Icon · iOS/shield",
   "family": "ios",
-  "label": "shield",
+  "name": "shield",
   "size": 24,
   "file": "assets/icons/ios/shield.svg"
  },
  {
   "id": "45:634",
-  "name": "Icon · iOS/sparkle",
+  "figmaName": "Icon · iOS/sparkle",
   "family": "ios",
-  "label": "sparkle",
+  "name": "sparkle",
   "size": 24,
   "file": "assets/icons/ios/sparkle.svg"
  },
  {
   "id": "45:632",
-  "name": "Icon · iOS/sparkles",
+  "figmaName": "Icon · iOS/sparkles",
   "family": "ios",
-  "label": "sparkles",
+  "name": "sparkles",
   "size": 24,
   "file": "assets/icons/ios/sparkles.svg"
  },
  {
   "id": "45:630",
-  "name": "Icon · iOS/sparklesDouble",
+  "figmaName": "Icon · iOS/sparklesDouble",
   "family": "ios",
-  "label": "sparklesDouble",
+  "name": "sparklesDouble",
   "size": 24,
   "file": "assets/icons/ios/sparklesdouble.svg"
  },
  {
   "id": "45:602",
-  "name": "Icon · iOS/star",
+  "figmaName": "Icon · iOS/star",
   "family": "ios",
-  "label": "star",
+  "name": "star",
   "size": 24,
   "file": "assets/icons/ios/star.svg"
  },
  {
   "id": "167:193",
-  "name": "Icon · iOS/star.fill",
+  "figmaName": "Icon · iOS/star.fill",
   "family": "ios",
-  "label": "star.fill",
+  "name": "star.fill",
   "size": 24,
   "file": "assets/icons/ios/star-fill.svg"
  },
  {
   "id": "45:700",
-  "name": "Icon · iOS/stop",
+  "figmaName": "Icon · iOS/stop",
   "family": "ios",
-  "label": "stop",
+  "name": "stop",
   "size": 24,
   "file": "assets/icons/ios/stop.svg"
  },
  {
   "id": "45:670",
-  "name": "Icon · iOS/unlock",
+  "figmaName": "Icon · iOS/unlock",
   "family": "ios",
-  "label": "unlock",
+  "name": "unlock",
   "size": 24,
   "file": "assets/icons/ios/unlock.svg"
  },
  {
   "id": "45:650",
-  "name": "Icon · iOS/verified",
+  "figmaName": "Icon · iOS/verified",
   "family": "ios",
-  "label": "verified",
+  "name": "verified",
   "size": 24,
   "file": "assets/icons/ios/verified.svg"
  },
  {
   "id": "45:622",
-  "name": "Icon · iOS/warning",
+  "figmaName": "Icon · iOS/warning",
   "family": "ios",
-  "label": "warning",
+  "name": "warning",
   "size": 24,
   "file": "assets/icons/ios/warning.svg"
  },
  {
   "id": "45:674",
-  "name": "Icon · iOS/warningFill",
+  "figmaName": "Icon · iOS/warningFill",
   "family": "ios",
-  "label": "warningFill",
+  "name": "warningFill",
   "size": 24,
   "file": "assets/icons/ios/warningfill.svg"
  },
  {
   "id": "45:660",
-  "name": "Icon · iOS/waveform",
+  "figmaName": "Icon · iOS/waveform",
   "family": "ios",
-  "label": "waveform",
+  "name": "waveform",
   "size": 24,
   "file": "assets/icons/ios/waveform.svg"
  },
  {
   "id": "45:658",
-  "name": "Icon · iOS/wifi",
+  "figmaName": "Icon · iOS/wifi",
   "family": "ios",
-  "label": "wifi",
+  "name": "wifi",
   "size": 24,
   "file": "assets/icons/ios/wifi.svg"
  },
  {
   "id": "11:256",
-  "name": "Icon/add/16",
+  "figmaName": "Icon/add/16",
   "family": "messages",
-  "label": "add/16",
+  "name": "add/16",
   "size": 16,
   "file": "assets/icons/messages/add-16.svg"
  },
  {
   "id": "11:193",
-  "name": "Icon/add/20",
+  "figmaName": "Icon/add/20",
   "family": "messages",
-  "label": "add/20",
+  "name": "add/20",
   "size": 20,
   "file": "assets/icons/messages/add-20.svg"
  },
  {
   "id": "9:23",
-  "name": "Icon/add/24",
+  "figmaName": "Icon/add/24",
   "family": "messages",
-  "label": "add/24",
+  "name": "add/24",
   "size": 24,
   "file": "assets/icons/messages/add-24.svg"
  },
  {
   "id": "91:213",
-  "name": "Icon/alert/16",
+  "figmaName": "Icon/alert/16",
   "family": "messages",
-  "label": "alert/16",
+  "name": "alert/16",
   "size": 16,
   "file": "assets/icons/messages/alert-16.svg"
  },
  {
   "id": "91:303",
-  "name": "Icon/alert/20",
+  "figmaName": "Icon/alert/20",
   "family": "messages",
-  "label": "alert/20",
+  "name": "alert/20",
   "size": 20,
   "file": "assets/icons/messages/alert-20.svg"
  },
  {
   "id": "11:163",
-  "name": "Icon/alert/24",
+  "figmaName": "Icon/alert/24",
   "family": "messages",
-  "label": "alert/24",
+  "name": "alert/24",
   "size": 24,
   "file": "assets/icons/messages/alert-24.svg"
  },
  {
   "id": "11:241",
-  "name": "Icon/alert_off/16",
+  "figmaName": "Icon/alert_off/16",
   "family": "messages",
-  "label": "alert_off/16",
+  "name": "alert_off/16",
   "size": 16,
   "file": "assets/icons/messages/alert-off-16.svg"
  },
  {
   "id": "11:214",
-  "name": "Icon/alert_off/20",
+  "figmaName": "Icon/alert_off/20",
   "family": "messages",
-  "label": "alert_off/20",
+  "name": "alert_off/20",
   "size": 20,
   "file": "assets/icons/messages/alert-off-20.svg"
  },
  {
   "id": "11:166",
-  "name": "Icon/alert_off/24",
+  "figmaName": "Icon/alert_off/24",
   "family": "messages",
-  "label": "alert_off/24",
+  "name": "alert_off/24",
   "size": 24,
   "file": "assets/icons/messages/alert-off-24.svg"
  },
  {
   "id": "91:263",
-  "name": "Icon/archive/16",
+  "figmaName": "Icon/archive/16",
   "family": "messages",
-  "label": "archive/16",
+  "name": "archive/16",
   "size": 16,
   "file": "assets/icons/messages/archive-16.svg"
  },
  {
   "id": "91:298",
-  "name": "Icon/archive/20",
+  "figmaName": "Icon/archive/20",
   "family": "messages",
-  "label": "archive/20",
+  "name": "archive/20",
   "size": 20,
   "file": "assets/icons/messages/archive-20.svg"
  },
  {
   "id": "91:363",
-  "name": "Icon/archive/24",
+  "figmaName": "Icon/archive/24",
   "family": "messages",
-  "label": "archive/24",
+  "name": "archive/24",
   "size": 24,
   "file": "assets/icons/messages/archive-24.svg"
  },
  {
   "id": "91:243",
-  "name": "Icon/arrow_counterclockwise/16",
+  "figmaName": "Icon/arrow_counterclockwise/16",
   "family": "messages",
-  "label": "arrow_counterclockwise/16",
+  "name": "arrow_counterclockwise/16",
   "size": 16,
   "file": "assets/icons/messages/arrow-counterclockwise-16.svg"
  },
  {
   "id": "91:283",
-  "name": "Icon/arrow_counterclockwise/20",
+  "figmaName": "Icon/arrow_counterclockwise/20",
   "family": "messages",
-  "label": "arrow_counterclockwise/20",
+  "name": "arrow_counterclockwise/20",
   "size": 20,
   "file": "assets/icons/messages/arrow-counterclockwise-20.svg"
  },
  {
   "id": "11:287",
-  "name": "Icon/arrow_reply/20",
+  "figmaName": "Icon/arrow_reply/20",
   "family": "messages",
-  "label": "arrow_reply/20",
+  "name": "arrow_reply/20",
   "size": 20,
   "file": "assets/icons/messages/arrow-reply-20.svg"
  },
  {
   "id": "91:193",
-  "name": "Icon/arrow_up_right/16",
+  "figmaName": "Icon/arrow_up_right/16",
   "family": "messages",
-  "label": "arrow_up_right/16",
+  "name": "arrow_up_right/16",
   "size": 16,
   "file": "assets/icons/messages/arrow-up-right-16.svg"
  },
  {
   "id": "91:353",
-  "name": "Icon/arrow_up_right/20",
+  "figmaName": "Icon/arrow_up_right/20",
   "family": "messages",
-  "label": "arrow_up_right/20",
+  "name": "arrow_up_right/20",
   "size": 20,
   "file": "assets/icons/messages/arrow-up-right-20.svg"
  },
  {
   "id": "91:278",
-  "name": "Icon/brain_circuit/20",
+  "figmaName": "Icon/brain_circuit/20",
   "family": "messages",
-  "label": "brain_circuit/20",
+  "name": "brain_circuit/20",
   "size": 20,
   "file": "assets/icons/messages/brain-circuit-20.svg"
  },
  {
   "id": "91:203",
-  "name": "Icon/briefcase/16",
+  "figmaName": "Icon/briefcase/16",
   "family": "messages",
-  "label": "briefcase/16",
+  "name": "briefcase/16",
   "size": 16,
   "file": "assets/icons/messages/briefcase-16.svg"
  },
  {
   "id": "91:328",
-  "name": "Icon/briefcase/20",
+  "figmaName": "Icon/briefcase/20",
   "family": "messages",
-  "label": "briefcase/20",
+  "name": "briefcase/20",
   "size": 20,
   "file": "assets/icons/messages/briefcase-20.svg"
  },
  {
   "id": "13:2",
-  "name": "Icon/calendar/24",
+  "figmaName": "Icon/calendar/24",
   "family": "messages",
-  "label": "calendar/24",
+  "name": "calendar/24",
   "size": 24,
   "file": "assets/icons/messages/calendar-24.svg"
  },
  {
   "id": "91:228",
-  "name": "Icon/calendar_month/16",
+  "figmaName": "Icon/calendar_month/16",
   "family": "messages",
-  "label": "calendar_month/16",
+  "name": "calendar_month/16",
   "size": 16,
   "file": "assets/icons/messages/calendar-month-16.svg"
  },
  {
   "id": "91:313",
-  "name": "Icon/calendar_month/20",
+  "figmaName": "Icon/calendar_month/20",
   "family": "messages",
-  "label": "calendar_month/20",
+  "name": "calendar_month/20",
   "size": 20,
   "file": "assets/icons/messages/calendar-month-20.svg"
  },
  {
   "id": "11:229",
-  "name": "Icon/call/16",
+  "figmaName": "Icon/call/16",
   "family": "messages",
-  "label": "call/16",
+  "name": "call/16",
   "size": 16,
   "file": "assets/icons/messages/call-16.svg"
  },
  {
   "id": "11:199",
-  "name": "Icon/call/20",
+  "figmaName": "Icon/call/20",
   "family": "messages",
-  "label": "call/20",
+  "name": "call/20",
   "size": 20,
   "file": "assets/icons/messages/call-20.svg"
  },
  {
   "id": "9:78",
-  "name": "Icon/call/24",
+  "figmaName": "Icon/call/24",
   "family": "messages",
-  "label": "call/24",
+  "name": "call/24",
   "size": 24,
   "file": "assets/icons/messages/call-24.svg"
  },
  {
   "id": "11:272",
-  "name": "Icon/call_equal/20",
+  "figmaName": "Icon/call_equal/20",
   "family": "messages",
-  "label": "call_equal/20",
+  "name": "call_equal/20",
   "size": 20,
   "file": "assets/icons/messages/call-equal-20.svg"
  },
  {
   "id": "11:250",
-  "name": "Icon/call_missed/16",
+  "figmaName": "Icon/call_missed/16",
   "family": "messages",
-  "label": "call_missed/16",
+  "name": "call_missed/16",
   "size": 16,
   "file": "assets/icons/messages/call-missed-16.svg"
  },
  {
   "id": "9:38",
-  "name": "Icon/camera/24",
+  "figmaName": "Icon/camera/24",
   "family": "messages",
-  "label": "camera/24",
+  "name": "camera/24",
   "size": 24,
   "file": "assets/icons/messages/camera-24.svg"
  },
  {
   "id": "9:98",
-  "name": "Icon/chat-regular/24",
+  "figmaName": "Icon/chat-regular/24",
   "family": "messages",
-  "label": "chat-regular/24",
+  "name": "chat-regular/24",
   "size": 24,
   "file": "assets/icons/messages/chat-regular-24.svg"
  },
  {
   "id": "91:258",
-  "name": "Icon/chat/16",
+  "figmaName": "Icon/chat/16",
   "family": "messages",
-  "label": "chat/16",
+  "name": "chat/16",
   "size": 16,
   "file": "assets/icons/messages/chat-16.svg"
  },
  {
   "id": "91:338",
-  "name": "Icon/chat/20",
+  "figmaName": "Icon/chat/20",
   "family": "messages",
-  "label": "chat/20",
+  "name": "chat/20",
   "size": 20,
   "file": "assets/icons/messages/chat-20.svg"
  },
  {
   "id": "9:93",
-  "name": "Icon/chat/24",
+  "figmaName": "Icon/chat/24",
   "family": "messages",
-  "label": "chat/24",
+  "name": "chat/24",
   "size": 24,
   "file": "assets/icons/messages/chat-24.svg"
  },
  {
   "id": "11:223",
-  "name": "Icon/checkmark/16",
+  "figmaName": "Icon/checkmark/16",
   "family": "messages",
-  "label": "checkmark/16",
+  "name": "checkmark/16",
   "size": 16,
   "file": "assets/icons/messages/checkmark-16.svg"
  },
  {
   "id": "11:190",
-  "name": "Icon/checkmark/20",
+  "figmaName": "Icon/checkmark/20",
   "family": "messages",
-  "label": "checkmark/20",
+  "name": "checkmark/20",
   "size": 20,
   "file": "assets/icons/messages/checkmark-20.svg"
  },
  {
   "id": "9:58",
-  "name": "Icon/checkmark/24",
+  "figmaName": "Icon/checkmark/24",
   "family": "messages",
-  "label": "checkmark/24",
+  "name": "checkmark/24",
   "size": 24,
   "file": "assets/icons/messages/checkmark-24.svg"
  },
  {
   "id": "91:253",
-  "name": "Icon/checkmark_circle/16",
+  "figmaName": "Icon/checkmark_circle/16",
   "family": "messages",
-  "label": "checkmark_circle/16",
+  "name": "checkmark_circle/16",
   "size": 16,
   "file": "assets/icons/messages/checkmark-circle-16.svg"
  },
  {
   "id": "11:208",
-  "name": "Icon/checkmark_circle/20",
+  "figmaName": "Icon/checkmark_circle/20",
   "family": "messages",
-  "label": "checkmark_circle/20",
+  "name": "checkmark_circle/20",
   "size": 20,
   "file": "assets/icons/messages/checkmark-circle-20.svg"
  },
  {
   "id": "9:63",
-  "name": "Icon/checkmark_circle/24",
+  "figmaName": "Icon/checkmark_circle/24",
   "family": "messages",
-  "label": "checkmark_circle/24",
+  "name": "checkmark_circle/24",
   "size": 24,
   "file": "assets/icons/messages/checkmark-circle-24.svg"
  },
  {
   "id": "11:253",
-  "name": "Icon/checkmark_starburst/16",
+  "figmaName": "Icon/checkmark_starburst/16",
   "family": "messages",
-  "label": "checkmark_starburst/16",
+  "name": "checkmark_starburst/16",
   "size": 16,
   "file": "assets/icons/messages/checkmark-starburst-16.svg"
  },
  {
   "id": "11:275",
-  "name": "Icon/checkmark_starburst/20",
+  "figmaName": "Icon/checkmark_starburst/20",
   "family": "messages",
-  "label": "checkmark_starburst/20",
+  "name": "checkmark_starburst/20",
   "size": 20,
   "file": "assets/icons/messages/checkmark-starburst-20.svg"
  },
  {
   "id": "9:18",
-  "name": "Icon/chevron_down/24",
+  "figmaName": "Icon/chevron_down/24",
   "family": "messages",
-  "label": "chevron_down/24",
+  "name": "chevron_down/24",
   "size": 24,
   "file": "assets/icons/messages/chevron-down-24.svg"
  },
  {
   "id": "9:8",
-  "name": "Icon/chevron_left/24",
+  "figmaName": "Icon/chevron_left/24",
   "family": "messages",
-  "label": "chevron_left/24",
+  "name": "chevron_left/24",
   "size": 24,
   "file": "assets/icons/messages/chevron-left-24.svg"
  },
  {
   "id": "11:220",
-  "name": "Icon/chevron_right/16",
+  "figmaName": "Icon/chevron_right/16",
   "family": "messages",
-  "label": "chevron_right/16",
+  "name": "chevron_right/16",
   "size": 16,
   "file": "assets/icons/messages/chevron-right-16.svg"
  },
  {
   "id": "11:187",
-  "name": "Icon/chevron_right/20",
+  "figmaName": "Icon/chevron_right/20",
   "family": "messages",
-  "label": "chevron_right/20",
+  "name": "chevron_right/20",
   "size": 20,
   "file": "assets/icons/messages/chevron-right-20.svg"
  },
  {
   "id": "9:13",
-  "name": "Icon/chevron_right/24",
+  "figmaName": "Icon/chevron_right/24",
   "family": "messages",
-  "label": "chevron_right/24",
+  "name": "chevron_right/24",
   "size": 24,
   "file": "assets/icons/messages/chevron-right-24.svg"
  },
  {
   "id": "91:188",
-  "name": "Icon/clock/16",
+  "figmaName": "Icon/clock/16",
   "family": "messages",
-  "label": "clock/16",
+  "name": "clock/16",
   "size": 16,
   "file": "assets/icons/messages/clock-16.svg"
  },
  {
   "id": "91:293",
-  "name": "Icon/clock/20",
+  "figmaName": "Icon/clock/20",
   "family": "messages",
-  "label": "clock/20",
+  "name": "clock/20",
   "size": 20,
   "file": "assets/icons/messages/clock-20.svg"
  },
  {
   "id": "91:368",
-  "name": "Icon/clock/24",
+  "figmaName": "Icon/clock/24",
   "family": "messages",
-  "label": "clock/24",
+  "name": "clock/24",
   "size": 24,
   "file": "assets/icons/messages/clock-24.svg"
  },
  {
   "id": "9:118",
-  "name": "Icon/compass_northwest-regular/24",
+  "figmaName": "Icon/compass_northwest-regular/24",
   "family": "messages",
-  "label": "compass_northwest-regular/24",
+  "name": "compass_northwest-regular/24",
   "size": 24,
   "file": "assets/icons/messages/compass-northwest-regular-24.svg"
  },
  {
   "id": "9:113",
-  "name": "Icon/compass_northwest/24",
+  "figmaName": "Icon/compass_northwest/24",
   "family": "messages",
-  "label": "compass_northwest/24",
+  "name": "compass_northwest/24",
   "size": 24,
   "file": "assets/icons/messages/compass-northwest-24.svg"
  },
  {
   "id": "11:172",
-  "name": "Icon/compose-regular/24",
+  "figmaName": "Icon/compose-regular/24",
   "family": "messages",
-  "label": "compose-regular/24",
+  "name": "compose-regular/24",
   "size": 24,
   "file": "assets/icons/messages/compose-regular-24.svg"
  },
  {
   "id": "91:288",
-  "name": "Icon/copy/20",
+  "figmaName": "Icon/copy/20",
   "family": "messages",
-  "label": "copy/20",
+  "name": "copy/20",
   "size": 20,
   "file": "assets/icons/messages/copy-20.svg"
  },
  {
   "id": "9:48",
-  "name": "Icon/currency_rupee/24",
+  "figmaName": "Icon/currency_rupee/24",
   "family": "messages",
-  "label": "currency_rupee/24",
+  "name": "currency_rupee/24",
   "size": 24,
   "file": "assets/icons/messages/currency-rupee-24.svg"
  },
  {
   "id": "9:123",
-  "name": "Icon/delete/24",
+  "figmaName": "Icon/delete/24",
   "family": "messages",
-  "label": "delete/24",
+  "name": "delete/24",
   "size": 24,
   "file": "assets/icons/messages/delete-24.svg"
  },
  {
   "id": "11:226",
-  "name": "Icon/dismiss/16",
+  "figmaName": "Icon/dismiss/16",
   "family": "messages",
-  "label": "dismiss/16",
+  "name": "dismiss/16",
   "size": 16,
   "file": "assets/icons/messages/dismiss-16.svg"
  },
  {
   "id": "11:184",
-  "name": "Icon/dismiss/20",
+  "figmaName": "Icon/dismiss/20",
   "family": "messages",
-  "label": "dismiss/20",
+  "name": "dismiss/20",
   "size": 20,
   "file": "assets/icons/messages/dismiss-20.svg"
  },
  {
   "id": "9:53",
-  "name": "Icon/dismiss/24",
+  "figmaName": "Icon/dismiss/24",
   "family": "messages",
-  "label": "dismiss/24",
+  "name": "dismiss/24",
   "size": 24,
   "file": "assets/icons/messages/dismiss-24.svg"
  },
  {
   "id": "13:5",
-  "name": "Icon/document_text/24",
+  "figmaName": "Icon/document_text/24",
   "family": "messages",
-  "label": "document_text/24",
+  "name": "document_text/24",
   "size": 24,
   "file": "assets/icons/messages/document-text-24.svg"
  },
  {
   "id": "9:153",
-  "name": "Icon/edit/24",
+  "figmaName": "Icon/edit/24",
   "family": "messages",
-  "label": "edit/24",
+  "name": "edit/24",
   "size": 24,
   "file": "assets/icons/messages/edit-24.svg"
  },
  {
   "id": "11:278",
-  "name": "Icon/emoji/20",
+  "figmaName": "Icon/emoji/20",
   "family": "messages",
-  "label": "emoji/20",
+  "name": "emoji/20",
   "size": 20,
   "file": "assets/icons/messages/emoji-20.svg"
  },
  {
   "id": "11:269",
-  "name": "Icon/equal_glyph/brand",
+  "figmaName": "Icon/equal_glyph/brand",
   "family": "messages",
-  "label": "equal_glyph/brand",
+  "name": "equal_glyph/brand",
   "size": 21,
   "file": "assets/icons/messages/equal-glyph-brand.svg"
  },
  {
   "id": "11:175",
-  "name": "Icon/eye/24",
+  "figmaName": "Icon/eye/24",
   "family": "messages",
-  "label": "eye/24",
+  "name": "eye/24",
   "size": 24,
   "file": "assets/icons/messages/eye-24.svg"
  },
  {
   "id": "11:247",
-  "name": "Icon/image/16",
+  "figmaName": "Icon/image/16",
   "family": "messages",
-  "label": "image/16",
+  "name": "image/16",
   "size": 16,
   "file": "assets/icons/messages/image-16.svg"
  },
  {
   "id": "9:133",
-  "name": "Icon/image/24",
+  "figmaName": "Icon/image/24",
   "family": "messages",
-  "label": "image/24",
+  "name": "image/24",
   "size": 24,
   "file": "assets/icons/messages/image-24.svg"
  },
  {
   "id": "11:205",
-  "name": "Icon/info/20",
+  "figmaName": "Icon/info/20",
   "family": "messages",
-  "label": "info/20",
+  "name": "info/20",
   "size": 20,
   "file": "assets/icons/messages/info-20.svg"
  },
  {
   "id": "9:73",
-  "name": "Icon/info/24",
+  "figmaName": "Icon/info/24",
   "family": "messages",
-  "label": "info/24",
+  "name": "info/24",
   "size": 24,
   "file": "assets/icons/messages/info-24.svg"
  },
  {
   "id": "9:163",
-  "name": "Icon/keyboard/24",
+  "figmaName": "Icon/keyboard/24",
   "family": "messages",
-  "label": "keyboard/24",
+  "name": "keyboard/24",
   "size": 24,
   "file": "assets/icons/messages/keyboard-24.svg"
  },
  {
   "id": "91:238",
-  "name": "Icon/location/16",
+  "figmaName": "Icon/location/16",
   "family": "messages",
-  "label": "location/16",
+  "name": "location/16",
   "size": 16,
   "file": "assets/icons/messages/location-16.svg"
  },
  {
   "id": "91:318",
-  "name": "Icon/location/20",
+  "figmaName": "Icon/location/20",
   "family": "messages",
-  "label": "location/20",
+  "name": "location/20",
   "size": 20,
   "file": "assets/icons/messages/location-20.svg"
  },
  {
   "id": "13:8",
-  "name": "Icon/location/24",
+  "figmaName": "Icon/location/24",
   "family": "messages",
-  "label": "location/24",
+  "name": "location/24",
   "size": 24,
   "file": "assets/icons/messages/location-24.svg"
  },
  {
   "id": "9:128",
-  "name": "Icon/lock_closed/24",
+  "figmaName": "Icon/lock_closed/24",
   "family": "messages",
-  "label": "lock_closed/24",
+  "name": "lock_closed/24",
   "size": 24,
   "file": "assets/icons/messages/lock-closed-24.svg"
  },
  {
   "id": "165:194",
-  "name": "Icon/lucide-check_check/20",
+  "figmaName": "Icon/lucide-check_check/20",
   "family": "messages",
-  "label": "lucide-check_check/20",
+  "name": "lucide-check_check/20",
   "size": 20,
   "file": "assets/icons/messages/lucide-check-check-20.svg"
  },
  {
   "id": "11:259",
-  "name": "Icon/lucide-check_check/24",
+  "figmaName": "Icon/lucide-check_check/24",
   "family": "messages",
-  "label": "lucide-check_check/24",
+  "name": "lucide-check_check/24",
   "size": 24,
   "file": "assets/icons/messages/lucide-check-check-24.svg"
  },
  {
   "id": "11:244",
-  "name": "Icon/mic/16",
+  "figmaName": "Icon/mic/16",
   "family": "messages",
-  "label": "mic/16",
+  "name": "mic/16",
   "size": 16,
   "file": "assets/icons/messages/mic-16.svg"
  },
  {
   "id": "11:178",
-  "name": "Icon/mic/20",
+  "figmaName": "Icon/mic/20",
   "family": "messages",
-  "label": "mic/20",
+  "name": "mic/20",
   "size": 20,
   "file": "assets/icons/messages/mic-20.svg"
  },
  {
   "id": "9:28",
-  "name": "Icon/mic/24",
+  "figmaName": "Icon/mic/24",
   "family": "messages",
-  "label": "mic/24",
+  "name": "mic/24",
   "size": 24,
   "file": "assets/icons/messages/mic-24.svg"
  },
  {
   "id": "11:217",
-  "name": "Icon/more_vertical/20",
+  "figmaName": "Icon/more_vertical/20",
   "family": "messages",
-  "label": "more_vertical/20",
+  "name": "more_vertical/20",
   "size": 20,
   "file": "assets/icons/messages/more-vertical-20.svg"
  },
  {
   "id": "9:88",
-  "name": "Icon/more_vertical/24",
+  "figmaName": "Icon/more_vertical/24",
   "family": "messages",
-  "label": "more_vertical/24",
+  "name": "more_vertical/24",
   "size": 24,
   "file": "assets/icons/messages/more-vertical-24.svg"
  },
  {
   "id": "91:273",
-  "name": "Icon/number_circle_1/20",
+  "figmaName": "Icon/number_circle_1/20",
   "family": "messages",
-  "label": "number_circle_1/20",
+  "name": "number_circle_1/20",
   "size": 20,
   "file": "assets/icons/messages/number-circle-1-20.svg"
  },
  {
   "id": "9:143",
-  "name": "Icon/pause/24",
+  "figmaName": "Icon/pause/24",
   "family": "messages",
-  "label": "pause/24",
+  "name": "pause/24",
   "size": 24,
   "file": "assets/icons/messages/pause-24.svg"
  },
  {
   "id": "13:11",
-  "name": "Icon/payment/24",
+  "figmaName": "Icon/payment/24",
   "family": "messages",
-  "label": "payment/24",
+  "name": "payment/24",
   "size": 24,
   "file": "assets/icons/messages/payment-24.svg"
  },
  {
   "id": "91:223",
-  "name": "Icon/people/16",
+  "figmaName": "Icon/people/16",
   "family": "messages",
-  "label": "people/16",
+  "name": "people/16",
   "size": 16,
   "file": "assets/icons/messages/people-16.svg"
  },
  {
   "id": "91:308",
-  "name": "Icon/people/20",
+  "figmaName": "Icon/people/20",
   "family": "messages",
-  "label": "people/20",
+  "name": "people/20",
   "size": 20,
   "file": "assets/icons/messages/people-20.svg"
  },
  {
   "id": "13:14",
-  "name": "Icon/people/24",
+  "figmaName": "Icon/people/24",
   "family": "messages",
-  "label": "people/24",
+  "name": "people/24",
   "size": 24,
   "file": "assets/icons/messages/people-24.svg"
  },
  {
   "id": "11:169",
-  "name": "Icon/person/24",
+  "figmaName": "Icon/person/24",
   "family": "messages",
-  "label": "person/24",
+  "name": "person/24",
   "size": 24,
   "file": "assets/icons/messages/person-24.svg"
  },
  {
   "id": "9:108",
-  "name": "Icon/person_circle-regular/24",
+  "figmaName": "Icon/person_circle-regular/24",
   "family": "messages",
-  "label": "person_circle-regular/24",
+  "name": "person_circle-regular/24",
   "size": 24,
   "file": "assets/icons/messages/person-circle-regular-24.svg"
  },
  {
   "id": "9:103",
-  "name": "Icon/person_circle/24",
+  "figmaName": "Icon/person_circle/24",
   "family": "messages",
-  "label": "person_circle/24",
+  "name": "person_circle/24",
   "size": 24,
   "file": "assets/icons/messages/person-circle-24.svg"
  },
  {
   "id": "11:238",
-  "name": "Icon/pin/16",
+  "figmaName": "Icon/pin/16",
   "family": "messages",
-  "label": "pin/16",
+  "name": "pin/16",
   "size": 16,
   "file": "assets/icons/messages/pin-16.svg"
  },
  {
   "id": "91:348",
-  "name": "Icon/pin/20",
+  "figmaName": "Icon/pin/20",
   "family": "messages",
-  "label": "pin/20",
+  "name": "pin/20",
   "size": 20,
   "file": "assets/icons/messages/pin-20.svg"
  },
  {
   "id": "11:160",
-  "name": "Icon/pin/24",
+  "figmaName": "Icon/pin/24",
   "family": "messages",
-  "label": "pin/24",
+  "name": "pin/24",
   "size": 24,
   "file": "assets/icons/messages/pin-24.svg"
  },
  {
   "id": "11:196",
-  "name": "Icon/play/20",
+  "figmaName": "Icon/play/20",
   "family": "messages",
-  "label": "play/20",
+  "name": "play/20",
   "size": 20,
   "file": "assets/icons/messages/play-20.svg"
  },
  {
   "id": "9:138",
-  "name": "Icon/play/24",
+  "figmaName": "Icon/play/24",
   "family": "messages",
-  "label": "play/24",
+  "name": "play/24",
   "size": 24,
   "file": "assets/icons/messages/play-24.svg"
  },
  {
   "id": "11:284",
-  "name": "Icon/poll/20",
+  "figmaName": "Icon/poll/20",
   "family": "messages",
-  "label": "poll/20",
+  "name": "poll/20",
   "size": 20,
   "file": "assets/icons/messages/poll-20.svg"
  },
  {
   "id": "91:198",
-  "name": "Icon/prohibited/16",
+  "figmaName": "Icon/prohibited/16",
   "family": "messages",
-  "label": "prohibited/16",
+  "name": "prohibited/16",
   "size": 16,
   "file": "assets/icons/messages/prohibited-16.svg"
  },
  {
   "id": "91:358",
-  "name": "Icon/prohibited/20",
+  "figmaName": "Icon/prohibited/20",
   "family": "messages",
-  "label": "prohibited/20",
+  "name": "prohibited/20",
   "size": 20,
   "file": "assets/icons/messages/prohibited-20.svg"
  },
  {
   "id": "13:17",
-  "name": "Icon/qr_code/24",
+  "figmaName": "Icon/qr_code/24",
   "family": "messages",
-  "label": "qr_code/24",
+  "name": "qr_code/24",
   "size": 24,
   "file": "assets/icons/messages/qr-code-24.svg"
  },
  {
   "id": "11:157",
-  "name": "Icon/question_circle/24",
+  "figmaName": "Icon/question_circle/24",
   "family": "messages",
-  "label": "question_circle/24",
+  "name": "question_circle/24",
   "size": 24,
   "file": "assets/icons/messages/question-circle-24.svg"
  },
  {
   "id": "91:208",
-  "name": "Icon/receipt/16",
+  "figmaName": "Icon/receipt/16",
   "family": "messages",
-  "label": "receipt/16",
+  "name": "receipt/16",
   "size": 16,
   "file": "assets/icons/messages/receipt-16.svg"
  },
  {
   "id": "91:323",
-  "name": "Icon/receipt/20",
+  "figmaName": "Icon/receipt/20",
   "family": "messages",
-  "label": "receipt/20",
+  "name": "receipt/20",
   "size": 20,
   "file": "assets/icons/messages/receipt-20.svg"
  },
  {
   "id": "11:290",
-  "name": "Icon/search-regular/24",
+  "figmaName": "Icon/search-regular/24",
   "family": "messages",
-  "label": "search-regular/24",
+  "name": "search-regular/24",
   "size": 24,
   "file": "assets/icons/messages/search-regular-24.svg"
  },
  {
   "id": "11:181",
-  "name": "Icon/search/20",
+  "figmaName": "Icon/search/20",
   "family": "messages",
-  "label": "search/20",
+  "name": "search/20",
   "size": 20,
   "file": "assets/icons/messages/search-20.svg"
  },
  {
   "id": "165:190",
-  "name": "Icon/send/20",
+  "figmaName": "Icon/send/20",
   "family": "messages",
-  "label": "send/20",
+  "name": "send/20",
   "size": 20,
   "file": "assets/icons/messages/send-20.svg"
  },
  {
   "id": "9:33",
-  "name": "Icon/send/24",
+  "figmaName": "Icon/send/24",
   "family": "messages",
-  "label": "send/24",
+  "name": "send/24",
   "size": 24,
   "file": "assets/icons/messages/send-24.svg"
  },
  {
   "id": "13:20",
-  "name": "Icon/settings/24",
+  "figmaName": "Icon/settings/24",
   "family": "messages",
-  "label": "settings/24",
+  "name": "settings/24",
   "size": 24,
   "file": "assets/icons/messages/settings-24.svg"
  },
  {
   "id": "91:233",
-  "name": "Icon/shield_checkmark/16",
+  "figmaName": "Icon/shield_checkmark/16",
   "family": "messages",
-  "label": "shield_checkmark/16",
+  "name": "shield_checkmark/16",
   "size": 16,
   "file": "assets/icons/messages/shield-checkmark-16.svg"
  },
  {
   "id": "91:333",
-  "name": "Icon/shield_checkmark/20",
+  "figmaName": "Icon/shield_checkmark/20",
   "family": "messages",
-  "label": "shield_checkmark/20",
+  "name": "shield_checkmark/20",
   "size": 20,
   "file": "assets/icons/messages/shield-checkmark-20.svg"
  },
  {
   "id": "9:168",
-  "name": "Icon/shield_checkmark/24",
+  "figmaName": "Icon/shield_checkmark/24",
   "family": "messages",
-  "label": "shield_checkmark/24",
+  "name": "shield_checkmark/24",
   "size": 24,
   "file": "assets/icons/messages/shield-checkmark-24.svg"
  },
  {
   "id": "91:218",
-  "name": "Icon/shield_error/16",
+  "figmaName": "Icon/shield_error/16",
   "family": "messages",
-  "label": "shield_error/16",
+  "name": "shield_error/16",
   "size": 16,
   "file": "assets/icons/messages/shield-error-16.svg"
  },
  {
   "id": "11:281",
-  "name": "Icon/sign_out/20",
+  "figmaName": "Icon/sign_out/20",
   "family": "messages",
-  "label": "sign_out/20",
+  "name": "sign_out/20",
   "size": 20,
   "file": "assets/icons/messages/sign-out-20.svg"
  },
  {
   "id": "9:158",
-  "name": "Icon/sparkle/24",
+  "figmaName": "Icon/sparkle/24",
   "family": "messages",
-  "label": "sparkle/24",
+  "name": "sparkle/24",
   "size": 24,
   "file": "assets/icons/messages/sparkle-24.svg"
  },
  {
   "id": "91:248",
-  "name": "Icon/speaker_mute/16",
+  "figmaName": "Icon/speaker_mute/16",
   "family": "messages",
-  "label": "speaker_mute/16",
+  "name": "speaker_mute/16",
   "size": 16,
   "file": "assets/icons/messages/speaker-mute-16.svg"
  },
  {
   "id": "91:343",
-  "name": "Icon/speaker_mute/20",
+  "figmaName": "Icon/speaker_mute/20",
   "family": "messages",
-  "label": "speaker_mute/20",
+  "name": "speaker_mute/20",
   "size": 20,
   "file": "assets/icons/messages/speaker-mute-20.svg"
  },
  {
   "id": "11:235",
-  "name": "Icon/star/16",
+  "figmaName": "Icon/star/16",
   "family": "messages",
-  "label": "star/16",
+  "name": "star/16",
   "size": 16,
   "file": "assets/icons/messages/star-16.svg"
  },
  {
   "id": "11:211",
-  "name": "Icon/star/20",
+  "figmaName": "Icon/star/20",
   "family": "messages",
-  "label": "star/20",
+  "name": "star/20",
   "size": 20,
   "file": "assets/icons/messages/star-20.svg"
  },
  {
   "id": "9:148",
-  "name": "Icon/star/24",
+  "figmaName": "Icon/star/24",
   "family": "messages",
-  "label": "star/24",
+  "name": "star/24",
   "size": 24,
   "file": "assets/icons/messages/star-24.svg"
  },
  {
   "id": "9:43",
-  "name": "Icon/sticker/24",
+  "figmaName": "Icon/sticker/24",
   "family": "messages",
-  "label": "sticker/24",
+  "name": "sticker/24",
   "size": 24,
   "file": "assets/icons/messages/sticker-24.svg"
  },
  {
   "id": "11:260",
-  "name": "Icon/tabler-call/24",
+  "figmaName": "Icon/tabler-call/24",
   "family": "messages",
-  "label": "tabler-call/24",
+  "name": "tabler-call/24",
   "size": 24,
   "file": "assets/icons/messages/tabler-call-24.svg"
  },
  {
   "id": "11:267",
-  "name": "Icon/tabler-call_in/24",
+  "figmaName": "Icon/tabler-call_in/24",
   "family": "messages",
-  "label": "tabler-call_in/24",
+  "name": "tabler-call_in/24",
   "size": 24,
   "file": "assets/icons/messages/tabler-call-in-24.svg"
  },
  {
   "id": "11:266",
-  "name": "Icon/tabler-call_missed/24",
+  "figmaName": "Icon/tabler-call_missed/24",
   "family": "messages",
-  "label": "tabler-call_missed/24",
+  "name": "tabler-call_missed/24",
   "size": 24,
   "file": "assets/icons/messages/tabler-call-missed-24.svg"
  },
  {
   "id": "11:268",
-  "name": "Icon/tabler-call_out/24",
+  "figmaName": "Icon/tabler-call_out/24",
   "family": "messages",
-  "label": "tabler-call_out/24",
+  "name": "tabler-call_out/24",
   "size": 24,
   "file": "assets/icons/messages/tabler-call-out-24.svg"
  },
  {
   "id": "11:263",
-  "name": "Icon/tabler-video/24",
+  "figmaName": "Icon/tabler-video/24",
   "family": "messages",
-  "label": "tabler-video/24",
+  "name": "tabler-video/24",
   "size": 24,
   "file": "assets/icons/messages/tabler-video-24.svg"
  },
  {
   "id": "91:268",
-  "name": "Icon/task_list_ltr/20",
+  "figmaName": "Icon/task_list_ltr/20",
   "family": "messages",
-  "label": "task_list_ltr/20",
+  "name": "task_list_ltr/20",
   "size": 20,
   "file": "assets/icons/messages/task-list-ltr-20.svg"
  },
  {
   "id": "13:23",
-  "name": "Icon/translate/24",
+  "figmaName": "Icon/translate/24",
   "family": "messages",
-  "label": "translate/24",
+  "name": "translate/24",
   "size": 24,
   "file": "assets/icons/messages/translate-24.svg"
  },
  {
   "id": "9:83",
-  "name": "Icon/video/24",
+  "figmaName": "Icon/video/24",
   "family": "messages",
-  "label": "video/24",
+  "name": "video/24",
   "size": 24,
   "file": "assets/icons/messages/video-24.svg"
  },
  {
   "id": "11:232",
-  "name": "Icon/warning/16",
+  "figmaName": "Icon/warning/16",
   "family": "messages",
-  "label": "warning/16",
+  "name": "warning/16",
   "size": 16,
   "file": "assets/icons/messages/warning-16.svg"
  },
  {
   "id": "11:202",
-  "name": "Icon/warning/20",
+  "figmaName": "Icon/warning/20",
   "family": "messages",
-  "label": "warning/20",
+  "name": "warning/20",
   "size": 20,
   "file": "assets/icons/messages/warning-20.svg"
  },
  {
   "id": "9:68",
-  "name": "Icon/warning/24",
+  "figmaName": "Icon/warning/24",
   "family": "messages",
-  "label": "warning/24",
+  "name": "warning/24",
   "size": 24,
   "file": "assets/icons/messages/warning-24.svg"
  }

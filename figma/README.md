@@ -1,38 +1,44 @@
 # Exporting from Figma
 
-The Figma file is read through the plugin API. The scripts here run in any plugin console inside the file, or through an agent that can run plugin code in it.
+The Figma file is read through the plugin API. The scripts in `figma/scripts/` run in a plugin console inside the file, or through an agent that can run plugin code in it.
 
-## Why there is an "export channel"
+## The export channel
 
-A full export is several megabytes of JSON, and the Figma variables REST API is only available on some plans. So an export script writes its result into the pixels of an image on a temporary page (`zz · export channel (temporary, safe to delete)`), three bits per pixel with a length and a checksum. A screenshot of that image at its natural size is downloaded and `scripts/decode_channel.py` turns it back into the exact JSON. The decode fails loudly if a single byte differs.
-
-## The scripts
-
-| Script | Exports | Decode into |
-|---|---|---|
-| `_channel.js` | The `emit()` helper. Paste it above any export script. | |
-| `export-variables.js` | Collections, modes, variables, text styles, effect styles. | `figma/snapshot/variables.raw.json` |
-| `export-structure.js` | Pages, documentation sections, components with properties, variants and bindings. | `figma/snapshot/structure.raw.json` |
-| `export-resolved.js` | Figma's own resolved value of every variable in each product, theme and platform mode, for the resolver check. | `figma/snapshot/resolved-by-figma.json` |
-| `export-vectors.js` | Icons and illustrations as SVG, in parts of about 1 MB. | any temporary file, then `scripts/ingest.py vectors <files>` |
-| `fingerprint.js` | A small fingerprint of every variable and text style, for `check_sync.py --live`. No channel needed. | |
-
-Each export returns the node id of its channel image. Take a screenshot of that node at exactly its own width and height, save it as PNG, then:
+A full export is several megabytes of JSON, and Figma's variables REST API is only available on some plans. So an export script writes its result into the pixels of an image on a temporary page (`zz · export channel (temporary, safe to delete)`): three bits per pixel, with a length and a checksum. A screenshot of that image at its natural size is downloaded, and `scripts/decode_channel.py` turns it back into the exact JSON. The decode fails if a single byte differs.
 
 ```bash
 python3 scripts/decode_channel.py screenshot.png figma/snapshot/variables.raw.json
 ```
 
-## Documentation images
+## The scripts
 
-Take a screenshot of each `Doc · …` frame at its natural size, save it as `<frame id with a dash>.png` (for example `24-176.png`) in one folder, then:
+| Script | What it does |
+|---|---|
+| `_channel.js` | The `emit()` helper. Paste it above `export.js` or `export-vectors.js`. |
+| `export.js` | One run, one time stamp, three channel images: the variables and styles (decode into `figma/snapshot/variables.raw.json`), Figma's own resolved values (`resolved-by-figma.json`) and the pages, sections and components (`structure.raw.json`). |
+| `export-vectors.js` | Every icon and illustration as SVG, in parts of about 1.2 MB. Decode each part into a temporary file. |
+| `fingerprint.js` | A small fingerprint of every variable and text style, for `check_sync.py --live`. It returns its result directly; no channel. |
 
-```bash
-python3 scripts/ingest.py docs <folder>
-```
+The three files from `export.js` must come from the same run. `ingest.py` refuses to mix exports.
 
-crops one image per section into `assets/figma/`. This step and the illustration step use macOS `sips`.
+## Steps
 
-## Afterwards
+1. Run `_channel.js` + `export.js`. Screenshot each of the three channel images at exactly its own width and height and decode it into `figma/snapshot/`.
+2. If icons or illustrations changed: run `_channel.js` + `export-vectors.js`, decode each part, then
 
-Delete the temporary page in Figma, then run `python3 scripts/ingest.py all`, `python3 scripts/check_sync.py` and `python3 scripts/build_site.py`.
+   ```bash
+   python3 scripts/ingest.py vectors 2026-12-11 part0.json part1.json
+   ```
+
+   with the day of the export in place of the date.
+3. If any documentation page changed: screenshot each `Doc · …` frame (and the `Cover` frame) at its natural size, save each as `<frame id with a dash>.png` (for example `24-176.png`) in one folder, then
+
+   ```bash
+   python3 scripts/ingest.py docs 2026-12-11 <folder>
+   ```
+
+   It needs a screenshot of every page, each at exactly the frame's size, and crops one image per section.
+4. Delete the temporary page in Figma.
+5. `python3 scripts/ingest.py all`, then `python3 scripts/check_sync.py`.
+
+Steps 2 and 3 use macOS `sips`.
