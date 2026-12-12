@@ -3,7 +3,7 @@
 
     python3 scripts/ingest.py all                       regenerate tokens/, dist/, components/ and STATUS.md from figma/snapshot
     python3 scripts/ingest.py vectors DATE FILE...      decoded icon / illustration exports -> assets/icons, assets/illustrations
-    python3 scripts/ingest.py docs DATE DIR             page screenshots (<doc-id>.png) -> assets/figma/<page>/<section>.png
+    python3 scripts/ingest.py docs DATE DIR [PAGE…]     page screenshots (<doc-id>.png) -> assets/figma/<page>/<section>.png
     python3 scripts/ingest.py layers FILE...            decoded layer exports -> figma/snapshot/layers, assets/figma/images
     python3 scripts/ingest.py manifest                  rewrite MANIFEST.json (every command above does this too)
 
@@ -125,12 +125,16 @@ def png_size(path):
     return int.from_bytes(head[16:20], 'big'), int.from_bytes(head[20:24], 'big')
 
 
-def do_docs(date, folder):
+def do_docs(date, folder, only=()):
+    """Cut each section's image out of a screenshot of its documentation frame. With page slugs, only those pages."""
     comp = read(P('components/components.json'))
+    unknown = set(only) - {p['slug'] for p in comp['pages']}
+    if unknown:
+        raise SystemExit('No such page: ' + ', '.join(sorted(unknown)))
     n = 0
     for page in comp['pages']:
         doc = page['documentationFrame']
-        if not doc:
+        if not doc or (only and page['slug'] not in only):
             continue
         src = os.path.join(folder, doc['id'].replace(':', '-') + '.png')
         if not os.path.exists(src):
@@ -148,7 +152,18 @@ def do_docs(date, folder):
             if png_size(P(img['file'])) != (img['width'], img['height']):
                 raise SystemExit('%s came out the wrong size' % img['file'])
             n += 1
-    stamp_assets('documentationImages', date)
+    if only:
+        if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', date or ''):
+            raise SystemExit('Give the day the images were taken from Figma as YYYY-MM-DD')
+        path = P('figma/snapshot/assets.json')
+        meta = read(path)
+        later = meta['documentationImages'].setdefault('pagesRetakenLater', {})
+        for slug in only:
+            later[slug] = date
+        meta['documentationImages']['pagesRetakenLater'] = dict(sorted(later.items()))
+        write(path, meta)
+    else:
+        stamp_assets('documentationImages', date)
     print('docs: %d images' % n)
 
 
@@ -220,7 +235,7 @@ def main():
     elif cmd == 'vectors':
         do_vectors(sys.argv[2], sys.argv[3:])
     elif cmd == 'docs':
-        do_docs(sys.argv[2], sys.argv[3])
+        do_docs(sys.argv[2], sys.argv[3], tuple(sys.argv[4:]))
     elif cmd == 'layers':
         do_layers(sys.argv[2:])
     elif cmd != 'manifest':

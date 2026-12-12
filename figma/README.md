@@ -39,7 +39,7 @@ The three files from `export.js` must come from the same run. `ingest.py` refuse
    python3 scripts/ingest.py docs 2026-12-11 <folder>
    ```
 
-   It needs a screenshot of every page, each at exactly the frame's size, and crops one image per section.
+   It needs a screenshot of every page, each at exactly the frame's size, and crops one image per section. To retake only some pages, add their page slugs after the folder (for example `… docs 2026-12-12 <folder> typography`); `figma/snapshot/assets.json` then records the day for those pages.
 4. If any documentation page changed: run `_channel.js` + `export-layers.js`, decode each part, then
 
    ```bash

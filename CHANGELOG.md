@@ -2,6 +2,11 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 1.1.1 (2026-12-12)
+
+- The sample person's name in the text-field, typography and chat-timeline examples is now a made-up one ("Karan Mehta"), in Figma and here. No token or component changed.
+- `ingest.py docs` can retake the images of named pages only.
+
 ## 1.1.0 (2026-12-12)
 
 - The layers of every documentation section are now part of the export (`figma/snapshot/layers/`). The website draws the documentation live from them with the tokens; it no longer shows pictures of Figma.
