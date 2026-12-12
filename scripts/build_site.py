@@ -196,7 +196,7 @@ def main():
     js('meta', {'version': package['version'], 'built': datetime.date.today().isoformat(), 'figma': ref['figma'], 'assets': core.read(P('figma/snapshot/assets.json')),
                 'counts': counts, 'iconPlatformMap': core.read(P('assets/icons/platform-map.json')),
                 'fingerprint': {'variables': fp['count'], 'primitives': fp['prims'], 'primHash': fp['primHash']}, 'checks': checks,
-                'repo': 'https://github.com/shubhamk-cell/equal-design-system'})
+                'repo': package.get('repository')})   # a link to the repository is shown only if package.json names one
 
     for name in os.listdir(P('site')):
         shutil.copy(P('site', name), os.path.join(OUT, name))

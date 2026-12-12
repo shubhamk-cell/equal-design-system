@@ -369,7 +369,7 @@
       h('header', {}, h('p', { class: 'eyebrow' }, 'Equal'), h('h1', {}, 'Equal Design System'),
         h('p', { class: 'lead' }, 'One design system for Equal AI and Equal Messages, on iOS and Android. This site is the visual reference; the tokens and specifications live in the repository and in Figma.'),
         h('div', { class: 'head-row' }, h('span', { class: 'pill ' + (allOk() ? 'ok' : 'bad') }, allOk() ? 'In sync with Figma · ' + EXPORTED : 'Out of sync with Figma'), h('span', { class: 'pill' }, 'Version ' + META.version),
-          h('a', { class: 'ext', href: FIGMA, target: '_blank', rel: 'noopener' }, 'Figma ↗'), h('a', { class: 'ext', href: META.repo, target: '_blank', rel: 'noopener' }, 'GitHub ↗'))),
+          h('a', { class: 'ext', href: FIGMA, target: '_blank', rel: 'noopener' }, 'Figma ↗'), META.repo ? h('a', { class: 'ext', href: META.repo, target: '_blank', rel: 'noopener' }, 'GitHub ↗') : null)),
       h('div', { class: 'grid', style: 'grid-template-columns:repeat(auto-fill,minmax(220px,1fr))' }, cards.map(function (c) { return h('a', { class: 'tile', href: '#' + c[0] }, h('strong', {}, c[1]), h('span', {}, c[2])); })),
       h('div', { class: 'block' }, h('h2', {}, 'How it is organised'),
         h('div', { class: 'grid', style: 'grid-template-columns:repeat(auto-fill,minmax(260px,1fr))' },
@@ -397,7 +397,7 @@
           h('li', {}, 'A component colour (', h('code', {}, 'color.component.…'), ') belongs to that component only.'),
           h('li', {}, 'If no token fits, add one in Figma. It reaches every platform through the next export.'))),
       h('div', { class: 'block' }, h('h2', {}, 'Other formats'), h('p', { class: 'sub' }, 'dist/json holds every token’s final value for each brand, theme and platform. tokens/ holds the source files in the W3C Design Tokens format, for any tool that reads it.'),
-        h('div', { class: 'head-row', style: 'margin-top:0' }, h('a', { class: 'ext', href: '#token-format' }, 'Token format'), h('a', { class: 'ext', href: META.repo, target: '_blank', rel: 'noopener' }, 'Repository ↗'))));
+        h('div', { class: 'head-row', style: 'margin-top:0' }, h('a', { class: 'ext', href: '#token-format' }, 'Token format'), META.repo ? h('a', { class: 'ext', href: META.repo, target: '_blank', rel: 'noopener' }, 'Repository ↗') : null)));
   }
   function cmpSide(t, brand, platform) {
     var el = h('div', { class: 'side' });
