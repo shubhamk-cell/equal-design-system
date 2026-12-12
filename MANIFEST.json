@@ -1,9 +1,8 @@
 {
- "schema": 2,
  "files": {
-  "AUDIT.md": {
-   "bytes": 2476,
-   "sha256": "7c592383908dbff55455b35633159f899f5178c026980c020fb5dd2f6cf237ff"
+  "STATUS.md": {
+   "bytes": 1201,
+   "sha256": "f55af1ec272b529d0f44621d83519e20656c481c9c2676b214b2ff9a8b97eb2a"
   },
   "assets/figma/avatars/30-142.png": {
    "bytes": 28207,
@@ -2250,52 +2249,76 @@
    "sha256": "e029c9cf192235a6f378178e858821e0fd1075567ecb51d62ae36ba641ba7c9a"
   },
   "components/components.json": {
-   "bytes": 563632,
-   "sha256": "c108cbec8057e1050bacc270ffb412f5d388cd1dba784ce2f5d4fa69720e9554"
+   "bytes": 560062,
+   "sha256": "fbec99035b0576d3d1bd514f350c7d80d9364175b1cdca0685f0db9d7ac7d4b1"
   },
-  "dist/android/tokens.core.dark.json": {
-   "bytes": 66278,
-   "sha256": "4b33fbd0a3303b89463e522b7efb22b082edd0853d1cbca29b2e2027d82d6b6b"
+  "dist/android/equal-ai/res/values-night/equal_tokens.xml": {
+   "bytes": 10691,
+   "sha256": "bac7d59ebf01494e13e2ec472af11127c27760e2045e0550595ea88de5f5b314"
   },
-  "dist/android/tokens.core.light.json": {
-   "bytes": 66267,
-   "sha256": "542123e75aaa48bf9c6bc7ede53e12de2f88d044217cdfe9334580d16af4364e"
+  "dist/android/equal-ai/res/values/equal_tokens.xml": {
+   "bytes": 31117,
+   "sha256": "5e69dce4b99261caa4e8766dd9478c532aef2e5376638736955f920203c5cafe"
   },
-  "dist/android/tokens.messages.dark.json": {
-   "bytes": 66294,
-   "sha256": "c942389c9aa7b0adefa6c5acd868a58c650c109ac1c20e9ad5dda41862bc3f29"
+  "dist/android/messages/res/values-night/equal_tokens.xml": {
+   "bytes": 10755,
+   "sha256": "80d8294935541aa19012c09463886458d43ccb1fa18d170a75f4ec378af01f03"
   },
-  "dist/android/tokens.messages.light.json": {
-   "bytes": 66283,
-   "sha256": "55da8e6885fa5669a8ef7c96267c5865e82c9ba78099de84e0f87fe43949e36e"
+  "dist/android/messages/res/values/equal_tokens.xml": {
+   "bytes": 31116,
+   "sha256": "c9d6d09a9286782381a26d48ee47a897a58fba7c55789bf0e10179dedfd7d18a"
   },
-  "dist/ios/tokens.core.dark.json": {
-   "bytes": 69631,
-   "sha256": "34b833f93afa8964968524830427fef448e41ce31a2e31b6cfc3a1a861859926"
+  "dist/app-code-names.json": {
+   "bytes": 53492,
+   "sha256": "bd315c789bf18a8a5d700ae4a6c8d2ab589944f55d609e2cc2a9f37bc75e25c9"
   },
-  "dist/ios/tokens.core.light.json": {
-   "bytes": 69620,
-   "sha256": "22a6c848d3ba3c00ae5b327d46fff7e0156159a5f8d96a70df17500633fcbef6"
+  "dist/css/tokens.css": {
+   "bytes": 68900,
+   "sha256": "54b1b96620d6f631420bcd5fb9be95ca619bfac3cfea5ba39322319bc947588d"
   },
-  "dist/ios/tokens.messages.dark.json": {
-   "bytes": 69647,
-   "sha256": "65a983441780544e3d7b4e6568116bf14075e9901f2c3592fd7fe714f16a70e8"
+  "dist/ios/EqualAI/EqualTokens.swift": {
+   "bytes": 70942,
+   "sha256": "6ad3599974f5e4e521b19587e990e0e86dc65af2481ebe4bc40a8fb3b30f4e8b"
   },
-  "dist/ios/tokens.messages.light.json": {
-   "bytes": 69636,
-   "sha256": "8d76f6ba29a16dd50f19cd71372161a796e1aef534dc22f212fc681cad857738"
+  "dist/ios/Messages/EqualTokens.swift": {
+   "bytes": 70949,
+   "sha256": "41875f8721fbce766f3469d29789e019c8482983725e0ad1869c97f2b1966885"
   },
-  "dist/platform-coverage.json": {
-   "bytes": 14150,
-   "sha256": "a5d6cd8b35e86b5e0333df1828b1d120ebad145591d83441d821e3177afb9875"
+  "dist/json/equal-ai.dark.android.json": {
+   "bytes": 118276,
+   "sha256": "888009d1668d2130a673c9574dfce91e8bd94758e091653e8651b623e93820e7"
   },
-  "dist/platform-names.json": {
-   "bytes": 52971,
-   "sha256": "c3764a43be39ddfcfbfb8efc3640cf5feb10907dafaee6f6ceeb10b1dd7fa438"
+  "dist/json/equal-ai.dark.ios.json": {
+   "bytes": 118276,
+   "sha256": "fb46742c63f4442ec9a2a3f85bdb3bd5770718b2935d3637e1b8cff8e920c081"
   },
-  "dist/tokens.css": {
-   "bytes": 69698,
-   "sha256": "02e64f20f68e1c831a373859d2a144e2932a3d10edaf9a147058c9d20b506db6"
+  "dist/json/equal-ai.light.android.json": {
+   "bytes": 118008,
+   "sha256": "67afac7f0696c8e65a1da93cee9380433e1307155379ce9d9f820774008c6d72"
+  },
+  "dist/json/equal-ai.light.ios.json": {
+   "bytes": 118008,
+   "sha256": "3c73f7daeaa264704701c919ae5e71aa88271b697a0a3c3d35152c2036e3e2ea"
+  },
+  "dist/json/messages.dark.android.json": {
+   "bytes": 118389,
+   "sha256": "aa46efdfea1d22be7a946e57429ef0105127b55881ad71684e5dbf3c36349f46"
+  },
+  "dist/json/messages.dark.ios.json": {
+   "bytes": 118389,
+   "sha256": "623eaf1a9b3f5f6d27058965e41a7a33d5e1ce8d9dd6a755673be83be8ff15c4"
+  },
+  "dist/json/messages.light.android.json": {
+   "bytes": 118049,
+   "sha256": "cdc5c464d283633325ea2c3c8a260d09ab6964cde30214216ca727f2ae8d97cb"
+  },
+  "dist/json/messages.light.ios.json": {
+   "bytes": 118049,
+   "sha256": "923d64d477acfa2017fe366ca7805db88af24b60c4de8176c2002c537abcab93"
+  },
+  "dist/tokens.json": {
+   "bytes": 1592052,
+   "sha256": "29be59862212841ebd7e107cae3d98d444f7e8c1418a28327a6073bef2d4ff4e"
   },
   "figma/snapshot/assets.json": {
    "bytes": 121,
@@ -2317,9 +2340,69 @@
    "bytes": 175393,
    "sha256": "92a3fa757988344154cab9c3871d7d09e42aed9cc9fa58e5287d11baf99eeb13"
   },
-  "tokens/tokens.json": {
-   "bytes": 1013886,
-   "sha256": "6469731d651d6155ff8a01a521134be24b9a3c37f61e6aaac288da669511d9f3"
+  "tokens/brand/equal-ai.tokens.json": {
+   "bytes": 11824,
+   "sha256": "5dad1b64caa422473bb1c25cbad4fe1812b37a11fe0ea33f9c88b33806ecb9cc"
+  },
+  "tokens/brand/messages.tokens.json": {
+   "bytes": 11831,
+   "sha256": "4fa715ef4cc804ca0759b739360616463ca870e04da12e47faa9014fc0fc4d0f"
+  },
+  "tokens/core/elevation.tokens.json": {
+   "bytes": 6956,
+   "sha256": "a33b791e446a0fcb092b25f950f072a6a6bb20ea789db758d091f16bd7df8566"
+  },
+  "tokens/core/motion.tokens.json": {
+   "bytes": 12116,
+   "sha256": "dfa8a0c7fabb925ee32350e3d7da8ba5adbd428bee2af0d86b4187ff95e94c87"
+  },
+  "tokens/core/opacity.tokens.json": {
+   "bytes": 4974,
+   "sha256": "d1cf731b61e40eac8d8e0120c72ff66e0d1e94fc37c061b08f88c52818ba751a"
+  },
+  "tokens/core/palette.tokens.json": {
+   "bytes": 141284,
+   "sha256": "8fc2227ff9e64f5a21ba690473d33352fcff71b7c23c4cc07c4f0e061e994e19"
+  },
+  "tokens/core/radius.tokens.json": {
+   "bytes": 8316,
+   "sha256": "93d8d7a06a1e45e2617e92f557593b69b0c85d1d179f7584627cb171aef81ef6"
+  },
+  "tokens/core/size.tokens.json": {
+   "bytes": 18865,
+   "sha256": "d7dec4d7dd31d2d4aee3f27425682ed141f6719c15e53b6d4653e2bb72bbc636"
+  },
+  "tokens/core/spacing.tokens.json": {
+   "bytes": 18081,
+   "sha256": "7eedda58e9ab824b2a0741d52e5101b89398efe61d8d8a9ae4ed7050f2ff9750"
+  },
+  "tokens/core/stroke.tokens.json": {
+   "bytes": 5231,
+   "sha256": "2459af51811607986835690844c64d57b8606ec6c5e39016453ff31ed07eee53"
+  },
+  "tokens/core/typography.tokens.json": {
+   "bytes": 32013,
+   "sha256": "6c34debda4c0d3f4c24a22e732260d0a6eb7c412835bed41e3e3fd5841d192aa"
+  },
+  "tokens/equal.resolver.json": {
+   "bytes": 1912,
+   "sha256": "299ffc446f11f5b6b905de7974183050c1728ea156b92705eb0b65a8d057d3c6"
+  },
+  "tokens/platform/android.tokens.json": {
+   "bytes": 111495,
+   "sha256": "380498dbfca657a352f38c7b22f9e372f49a15e06f7232e3a09a23630af34a87"
+  },
+  "tokens/platform/ios.tokens.json": {
+   "bytes": 111160,
+   "sha256": "6de3e5fa1af6168b2b5b2aebe7691e7718dc98a29e3b6d64fe07137284517057"
+  },
+  "tokens/theme/dark.tokens.json": {
+   "bytes": 105139,
+   "sha256": "98085423833555d98d443a1deb4e07f4af103712dfeca31b969aa307110361bb"
+  },
+  "tokens/theme/light.tokens.json": {
+   "bytes": 105240,
+   "sha256": "70f9e8e413b9fe50fea07df6d32f4843fc3e217c1f89aeb4fd76441bcf677294"
   }
  }
 }

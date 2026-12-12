@@ -1,0 +1,597 @@
+{
+ "motion": {
+  "duration": {
+   "instant": {
+    "$type": "duration",
+    "$value": {
+     "value": 100,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:106",
+      "figmaName": "duration/instant",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSMotion.duration.instant",
+       "android": "EqualMotion.Duration.INSTANT"
+      }
+     }
+    }
+   },
+   "fast": {
+    "$type": "duration",
+    "$value": {
+     "value": 150,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:107",
+      "figmaName": "duration/fast",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSMotion.duration.fast",
+       "android": "EqualMotion.Duration.SHORT"
+      }
+     }
+    }
+   },
+   "quick": {
+    "$type": "duration",
+    "$value": {
+     "value": 200,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:108",
+      "figmaName": "duration/quick",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSMotion.duration.quick",
+       "android": "EqualMotion.Duration.QUICK"
+      }
+     }
+    }
+   },
+   "standard": {
+    "$type": "duration",
+    "$value": {
+     "value": 250,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:109",
+      "figmaName": "duration/standard",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSMotion.duration.standard",
+       "android": "EqualMotion.Duration.STANDARD"
+      }
+     }
+    }
+   },
+   "moderate": {
+    "$type": "duration",
+    "$value": {
+     "value": 300,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:110",
+      "figmaName": "duration/moderate",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSMotion.duration.moderate",
+       "android": "EqualMotion.Duration.MEDIUM"
+      }
+     }
+    }
+   },
+   "slow": {
+    "$type": "duration",
+    "$value": {
+     "value": 400,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:111",
+      "figmaName": "duration/slow",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSMotion.duration.slow",
+       "android": "EqualMotion.Duration.SLOW"
+      }
+     }
+    }
+   },
+   "deliberate": {
+    "$type": "duration",
+    "$value": {
+     "value": 600,
+     "unit": "ms"
+    },
+    "$description": "ms · Android code today: EqualMotion.Duration.DELIBERATE is 700ms today → change to 600",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:112",
+      "figmaName": "duration/deliberate",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSMotion.duration.deliberate",
+       "android": "EqualMotion.Duration.DELIBERATE"
+      }
+     }
+    }
+   },
+   "long": {
+    "$type": "duration",
+    "$value": {
+     "value": 800,
+     "unit": "ms"
+    },
+    "$description": "ms · Android code today: EqualMotion.Duration.LONG is 500ms today → change to 800",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:113",
+      "figmaName": "duration/long",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSMotion.duration.long",
+       "android": "EqualMotion.Duration.LONG"
+      }
+     }
+    }
+   },
+   "loop": {
+    "$type": "duration",
+    "$value": {
+     "value": 1200,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:114",
+      "figmaName": "duration/loop",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSMotion.duration.loop",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      }
+     }
+    }
+   },
+   "loop-slow": {
+    "$type": "duration",
+    "$value": {
+     "value": 2000,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:115",
+      "figmaName": "duration/loop-slow",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSMotion.duration.loopSlow",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      }
+     }
+    }
+   }
+  },
+  "spring": {
+   "default-response": {
+    "$type": "duration",
+    "$value": {
+     "value": 0.4,
+     "unit": "s"
+    },
+    "$description": "damping 0.8",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:116",
+      "figmaName": "spring/default-response",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSMotion.spring",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "spring": {
+       "dampingFraction": 0.8
+      }
+     }
+    }
+   },
+   "snappy-response": {
+    "$type": "duration",
+    "$value": {
+     "value": 0.3,
+     "unit": "s"
+    },
+    "$description": "damping 0.9",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:117",
+      "figmaName": "spring/snappy-response",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSMotion.springSnappy",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "spring": {
+       "dampingFraction": 0.9
+      }
+     }
+    }
+   },
+   "bouncy-response": {
+    "$type": "duration",
+    "$value": {
+     "value": 0.5,
+     "unit": "s"
+    },
+    "$description": "damping 0.6",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:118",
+      "figmaName": "spring/bouncy-response",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSMotion.springBouncy",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "spring": {
+       "dampingFraction": 0.6
+      }
+     }
+    }
+   },
+   "lively-response": {
+    "$type": "duration",
+    "$value": {
+     "value": 0.35,
+     "unit": "s"
+    },
+    "$description": "damping 0.7",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:119",
+      "figmaName": "spring/lively-response",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSMotion.springLively",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "spring": {
+       "dampingFraction": 0.7
+      }
+     }
+    }
+   },
+   "gentle-response": {
+    "$type": "duration",
+    "$value": {
+     "value": 0.55,
+     "unit": "s"
+    },
+    "$description": "damping 0.85",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:120",
+      "figmaName": "spring/gentle-response",
+      "collection": "Motion",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSMotion.springGentle",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "spring": {
+       "dampingFraction": 0.85
+      }
+     }
+    }
+   }
+  },
+  "messages": {
+   "think": {
+    "$type": "duration",
+    "$value": {
+     "value": 2400,
+     "unit": "ms"
+    },
+    "$description": "ms, cubic(0.4,0,0.2,1)",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:121",
+      "figmaName": "messages/think",
+      "collection": "Motion",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSMotion.Messages.think",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "easing": [
+       0.4,
+       0,
+       0.2,
+       1
+      ]
+     }
+    }
+   },
+   "swirl": {
+    "$type": "duration",
+    "$value": {
+     "value": 6000,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:122",
+      "figmaName": "messages/swirl",
+      "collection": "Motion",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSMotion.Messages.swirl",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      }
+     }
+    }
+   },
+   "dissolve": {
+    "$type": "duration",
+    "$value": {
+     "value": 700,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:123",
+      "figmaName": "messages/dissolve",
+      "collection": "Motion",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSMotion.Messages.dissolve",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      }
+     }
+    }
+   },
+   "burst": {
+    "$type": "duration",
+    "$value": {
+     "value": 450,
+     "unit": "ms"
+    },
+    "$description": "ms, cubic(0.2,0,0,1)",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:124",
+      "figmaName": "messages/burst",
+      "collection": "Motion",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSMotion.Messages.burst",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "easing": [
+       0.2,
+       0,
+       0,
+       1
+      ]
+     }
+    }
+   },
+   "glow": {
+    "$type": "duration",
+    "$value": {
+     "value": 900,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:125",
+      "figmaName": "messages/glow",
+      "collection": "Motion",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSMotion.Messages.glow",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      }
+     }
+    }
+   },
+   "confetti": {
+    "$type": "duration",
+    "$value": {
+     "value": 900,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:126",
+      "figmaName": "messages/confetti",
+      "collection": "Motion",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSMotion.Messages.confetti",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      }
+     }
+    }
+   },
+   "pop-delay": {
+    "$type": "duration",
+    "$value": {
+     "value": 170,
+     "unit": "ms"
+    },
+    "$description": "ms",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:127",
+      "figmaName": "messages/pop-delay",
+      "collection": "Motion",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSMotion.Messages.popDelay",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      }
+     }
+    }
+   }
+  }
+ }
+}

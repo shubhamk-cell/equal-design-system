@@ -1,2316 +1,2316 @@
 [
  {
-  "key": "Product/action/light",
+  "token": "brand.action.light",
   "ios": null,
   "android": null
  },
  {
-  "key": "Product/action/dark",
+  "token": "brand.action.dark",
   "ios": null,
   "android": null
  },
  {
-  "key": "Product/action/light-08",
+  "token": "brand.action.light-08",
   "ios": null,
   "android": null
  },
  {
-  "key": "Product/action/dark-08",
+  "token": "brand.action.dark-08",
   "ios": null,
   "android": null
  },
  {
-  "key": "Product/action/light-16",
+  "token": "brand.action.light-16",
   "ios": null,
   "android": null
  },
  {
-  "key": "Product/action/dark-16",
+  "token": "brand.action.dark-16",
   "ios": null,
   "android": null
  },
  {
-  "key": "Product/action/light-36",
+  "token": "brand.action.light-36",
   "ios": null,
   "android": null
  },
  {
-  "key": "Product/action/dark-36",
+  "token": "brand.action.dark-36",
   "ios": null,
   "android": null
  },
  {
-  "key": "Product/unread-fill/light",
+  "token": "brand.unread-fill.light",
   "ios": null,
   "android": null
  },
  {
-  "key": "Product/unread-fill/dark",
+  "token": "brand.unread-fill.dark",
   "ios": null,
   "android": null
  },
  {
-  "key": "Color/bg/primary",
+  "token": "color.bg.primary",
   "ios": "DSColors.background.primary",
   "android": "EqualTheme.colors.background.primary"
  },
  {
-  "key": "Color/bg/surface",
+  "token": "color.bg.surface",
   "ios": "DSColors.background.surface",
   "android": "EqualTheme.colors.background.surface"
  },
  {
-  "key": "Color/bg/sheet",
+  "token": "color.bg.sheet",
   "ios": "DSColors.background.sheet",
   "android": "EqualTheme.colors.background.sheet"
  },
  {
-  "key": "Color/bg/raised",
+  "token": "color.bg.raised",
   "ios": "DSColors.background.raised",
   "android": "EqualTheme.colors.background.raised"
  },
  {
-  "key": "Color/bg/elevated",
+  "token": "color.bg.elevated",
   "ios": "DSColors.background.elevated",
   "android": null
  },
  {
-  "key": "Color/bg/fill",
+  "token": "color.bg.fill",
   "ios": "DSColors.background.fill",
   "android": null
  },
  {
-  "key": "Color/bg/split",
+  "token": "color.bg.split",
   "ios": "DSColors.background.split",
   "android": null
  },
  {
-  "key": "Color/bg/nav-bottom",
+  "token": "color.bg.nav-bottom",
   "ios": "DSColors.background.navBottom",
   "android": "EqualTheme.colors.background.navBottom"
  },
  {
-  "key": "Color/bg/overlay",
+  "token": "color.bg.overlay",
   "ios": "DSColors.background.overlay",
   "android": "EqualTheme.colors.background.overlay"
  },
  {
-  "key": "Color/bg/scrim",
+  "token": "color.bg.scrim",
   "ios": "DSColors.background.scrim",
   "android": "EqualTheme.colors.background.scrim"
  },
  {
-  "key": "Color/bg/glass",
+  "token": "color.bg.glass",
   "ios": "DSColors.background.glass",
   "android": "EqualTheme.colors.background.glass"
  },
  {
-  "key": "Color/bg/glass-soft",
+  "token": "color.bg.glass-soft",
   "ios": "DSColors.background.glassSoft",
   "android": "EqualTheme.colors.background.glassSoft"
  },
  {
-  "key": "Color/text/primary",
+  "token": "color.text.primary",
   "ios": "DSColors.text.primary",
   "android": "EqualTheme.colors.text.primary"
  },
  {
-  "key": "Color/text/secondary",
+  "token": "color.text.secondary",
   "ios": "DSColors.text.secondary",
   "android": "EqualTheme.colors.text.secondary"
  },
  {
-  "key": "Color/text/placeholder",
+  "token": "color.text.placeholder",
   "ios": "DSColors.text.placeholder",
   "android": "EqualTheme.colors.text.placeholder"
  },
  {
-  "key": "Color/text/action",
+  "token": "color.text.action",
   "ios": "DSColors.text.action",
   "android": "EqualTheme.colors.text.action"
  },
  {
-  "key": "Color/text/action-disabled",
+  "token": "color.text.action-disabled",
   "ios": "DSColors.text.actionDisabled",
   "android": "EqualTheme.colors.text.actionDisabled"
  },
  {
-  "key": "Color/text/on-action",
+  "token": "color.text.on-action",
   "ios": "DSColors.text.onAction",
   "android": "EqualTheme.colors.text.onAction"
  },
  {
-  "key": "Color/text/on-action-disabled",
+  "token": "color.text.on-action-disabled",
   "ios": "DSColors.text.onActionDisabled",
   "android": "EqualTheme.colors.text.onActionDisabled"
  },
  {
-  "key": "Color/text/on-action-secondary",
+  "token": "color.text.on-action-secondary",
   "ios": "DSColors.text.onActionSecondary",
   "android": null
  },
  {
-  "key": "Color/text/on-danger",
+  "token": "color.text.on-danger",
   "ios": "DSColors.text.onDanger",
   "android": "EqualTheme.colors.text.onDanger"
  },
  {
-  "key": "Color/text/on-secondary",
+  "token": "color.text.on-secondary",
   "ios": "DSColors.text.onSecondary",
   "android": "EqualTheme.colors.text.onSecondary"
  },
  {
-  "key": "Color/text/on-overlay",
+  "token": "color.text.on-overlay",
   "ios": "DSColors.text.onOverlay",
   "android": "EqualTheme.colors.text.onOverlay"
  },
  {
-  "key": "Color/text/action-on-dark",
+  "token": "color.text.action-on-dark",
   "ios": "DSColors.text.actionOnDark",
   "android": null
  },
  {
-  "key": "Color/button/primary",
+  "token": "color.button.primary",
   "ios": "DSColors.button.primary",
   "android": "EqualTheme.colors.button.primary"
  },
  {
-  "key": "Color/button/secondary",
+  "token": "color.button.secondary",
   "ios": "DSColors.button.secondary",
   "android": "EqualTheme.colors.button.secondary"
  },
  {
-  "key": "Color/button/danger",
+  "token": "color.button.danger",
   "ios": "DSColors.button.danger",
   "android": "EqualTheme.colors.button.danger"
  },
  {
-  "key": "Color/button/disabled",
+  "token": "color.button.disabled",
   "ios": "DSColors.button.disabled",
   "android": "EqualTheme.colors.button.disabled"
  },
  {
-  "key": "Color/button/primary-on-dark",
+  "token": "color.button.primary-on-dark",
   "ios": "DSColors.button.primaryOnDark",
   "android": null
  },
  {
-  "key": "Color/stroke/subtle",
+  "token": "color.stroke.subtle",
   "ios": "DSColors.stroke.subtle",
   "android": "EqualTheme.colors.stroke.subtle"
  },
  {
-  "key": "Color/stroke/medium",
+  "token": "color.stroke.medium",
   "ios": "DSColors.stroke.medium",
   "android": "EqualTheme.colors.stroke.medium"
  },
  {
-  "key": "Color/stroke/strong",
+  "token": "color.stroke.strong",
   "ios": "DSColors.stroke.strong",
   "android": "EqualTheme.colors.stroke.strong"
  },
  {
-  "key": "Color/fill/subtle",
+  "token": "color.fill.subtle",
   "ios": "DSColors.fill.subtle",
   "android": "EqualTheme.colors.fill.subtle"
  },
  {
-  "key": "Color/fill/medium",
+  "token": "color.fill.medium",
   "ios": "DSColors.fill.medium",
   "android": "EqualTheme.colors.fill.medium"
  },
  {
-  "key": "Color/fill/strong",
+  "token": "color.fill.strong",
   "ios": "DSColors.fill.strong",
   "android": "EqualTheme.colors.fill.strong"
  },
  {
-  "key": "Color/fill/brand-subtle",
+  "token": "color.fill.brand-subtle",
   "ios": "DSColors.fill.brandSubtle",
   "android": "EqualTheme.colors.fill.brandSubtle"
  },
  {
-  "key": "Color/fill/brand-medium",
+  "token": "color.fill.brand-medium",
   "ios": "DSColors.fill.brandMedium",
   "android": "EqualTheme.colors.fill.brandMedium"
  },
  {
-  "key": "Color/fill/brand-tint",
+  "token": "color.fill.brand-tint",
   "ios": "DSColors.fill.brandTint",
   "android": "EqualTheme.colors.fill.brandTint"
  },
  {
-  "key": "Color/fill/control",
+  "token": "color.fill.control",
   "ios": "DSColors.fill.control",
   "android": "EqualTheme.colors.fill.control"
  },
  {
-  "key": "Color/fill/danger-subtle",
+  "token": "color.fill.danger-subtle",
   "ios": "DSColors.fill.dangerSubtle",
   "android": "EqualTheme.colors.fill.dangerSubtle"
  },
  {
-  "key": "Color/feedback/error",
+  "token": "color.feedback.error",
   "ios": "DSColors.feedback.error",
   "android": "EqualTheme.colors.feedback.error"
  },
  {
-  "key": "Color/feedback/warning",
+  "token": "color.feedback.warning",
   "ios": "DSColors.feedback.warning",
   "android": "EqualTheme.colors.feedback.warning"
  },
  {
-  "key": "Color/feedback/success",
+  "token": "color.feedback.success",
   "ios": "DSColors.feedback.success",
   "android": "EqualTheme.colors.feedback.success"
  },
  {
-  "key": "Color/action/stroke/unread",
+  "token": "color.action.stroke.unread",
   "ios": "DSColors.action.stroke.unread",
   "android": null
  },
  {
-  "key": "Color/action/fill/unread",
+  "token": "color.action.fill.unread",
   "ios": "DSColors.action.fill.unread",
   "android": null
  },
  {
-  "key": "Color/action/bottom",
+  "token": "color.action.bottom",
   "ios": "DSColors.action.bottom",
   "android": "EqualTheme.colors.component.actionBottom"
  },
  {
-  "key": "Color/state/chat-pressed",
+  "token": "color.state.chat-pressed",
   "ios": "DSColors.state.chatPressed",
   "android": "EqualTheme.colors.component.pressed"
  },
  {
-  "key": "Color/brand/green",
+  "token": "color.brand.green",
   "ios": "DSColors.brand.green",
   "android": "EqualTheme.colors.brand.green"
  },
  {
-  "key": "Color/brand/lime",
+  "token": "color.brand.lime",
   "ios": "DSColors.brand.lime",
   "android": "EqualTheme.colors.brand.lime"
  },
  {
-  "key": "Color/brand/green-bright",
+  "token": "color.brand.green-bright",
   "ios": "DSColors.brand.greenBright",
   "android": null
  },
  {
-  "key": "Color/brand/white",
+  "token": "color.brand.white",
   "ios": "DSColors.brand.white",
   "android": "EqualTheme.colors.brand.white"
  },
  {
-  "key": "Color/brand/black",
+  "token": "color.brand.black",
   "ios": "DSColors.brand.black",
   "android": "EqualTheme.colors.brand.black"
  },
  {
-  "key": "Color/component/glass-button/default",
+  "token": "color.component.glass-button.default",
   "ios": "DSColors.component.glassButton.default",
   "android": null
  },
  {
-  "key": "Color/component/glass-button/destructive",
+  "token": "color.component.glass-button.destructive",
   "ios": "DSColors.component.glassButton.destructive",
   "android": null
  },
  {
-  "key": "Color/component/chat-bubble/user-bg",
+  "token": "color.component.chat-bubble.user-bg",
   "ios": "DSColors.component.chatBubble.userBackground",
   "android": "EqualTheme.colors.component.chatBubbleUser"
  },
  {
-  "key": "Color/component/chat-bubble/user-title",
+  "token": "color.component.chat-bubble.user-title",
   "ios": "DSColors.component.chatBubble.userTitle",
   "android": "EqualTheme.colors.component.chatBubbleUserTitle"
  },
  {
-  "key": "Color/component/chat-bubble/user-bg-own",
+  "token": "color.component.chat-bubble.user-bg-own",
   "ios": "DSColors.component.chatBubble.userBackgroundOwn",
   "android": null
  },
  {
-  "key": "Color/component/chat-bubble/other-bg",
+  "token": "color.component.chat-bubble.other-bg",
   "ios": "DSColors.component.chatBubble.otherBackground",
   "android": null
  },
  {
-  "key": "Color/component/chat-bubble/user-tile",
+  "token": "color.component.chat-bubble.user-tile",
   "ios": "DSColors.component.chatBubble.userTile",
   "android": null
  },
  {
-  "key": "Color/component/action-card/highlight",
+  "token": "color.component.action-card.highlight",
   "ios": "DSColors.component.actionCard.highlight",
   "android": "EqualTheme.colors.component.actionCardHighlight"
  },
  {
-  "key": "Color/component/toast/background",
+  "token": "color.component.toast.background",
   "ios": "DSColors.component.toast.background",
   "android": "EqualTheme.colors.component.toastBackground"
  },
  {
-  "key": "Color/component/toast/content",
+  "token": "color.component.toast.content",
   "ios": "DSColors.component.toast.content",
   "android": "EqualTheme.colors.component.toastContent"
  },
  {
-  "key": "Color/component/toggle/track",
+  "token": "color.component.toggle.track",
   "ios": "DSColors.component.toggle.track",
   "android": "EqualTheme.colors.component.toggleTrack"
  },
  {
-  "key": "Color/component/toggle/thumb-off",
+  "token": "color.component.toggle.thumb-off",
   "ios": "DSColors.component.toggle.thumbOff",
   "android": "EqualTheme.colors.component.toggleThumbOff"
  },
  {
-  "key": "Color/component/toggle/glyph-on",
+  "token": "color.component.toggle.glyph-on",
   "ios": "DSColors.component.toggle.glyphOn",
   "android": null
  },
  {
-  "key": "Color/component/toggle/glyph-off",
+  "token": "color.component.toggle.glyph-off",
   "ios": "DSColors.component.toggle.glyphOff",
   "android": null
  },
  {
-  "key": "Color/component/selection/edge",
+  "token": "color.component.selection.edge",
   "ios": "DSColors.component.selection.edge",
   "android": "EqualTheme.colors.component.selectionEdge"
  },
  {
-  "key": "Color/component/field/edge",
+  "token": "color.component.field.edge",
   "ios": "DSColors.component.field.edge",
   "android": "EqualTheme.colors.component.fieldEdge"
  },
  {
-  "key": "Color/component/skeleton/fill",
+  "token": "color.component.skeleton.fill",
   "ios": "DSColors.component.skeleton.fill",
   "android": "EqualTheme.colors.component.skeleton"
  },
  {
-  "key": "Color/component/suggestion-pill/fill",
+  "token": "color.component.suggestion-pill.fill",
   "ios": "DSColors.component.suggestionPill.fill",
   "android": null
  },
  {
-  "key": "Color/component/suggestion-pill/label",
+  "token": "color.component.suggestion-pill.label",
   "ios": "DSColors.component.suggestionPill.label",
   "android": null
  },
  {
-  "key": "Color/component/media/content",
+  "token": "color.component.media.content",
   "ios": "DSColors.component.media.content",
   "android": null
  },
  {
-  "key": "Color/component/media/ground",
+  "token": "color.component.media.ground",
   "ios": "DSColors.component.media.ground",
   "android": null
  },
  {
-  "key": "Color/component/call/ground-top",
+  "token": "color.component.call.ground-top",
   "ios": "DSColors.component.call.groundTop",
   "android": null
  },
  {
-  "key": "Color/component/call/ground-bottom",
+  "token": "color.component.call.ground-bottom",
   "ios": "DSColors.component.call.groundBottom",
   "android": null
  },
  {
-  "key": "Color/component/call/tile",
+  "token": "color.component.call.tile",
   "ios": "DSColors.component.call.tile",
   "android": null
  },
  {
-  "key": "Color/component/call/equal-ground-top",
+  "token": "color.component.call.equal-ground-top",
   "ios": "DSColors.component.call.equalGroundTop",
   "android": null
  },
  {
-  "key": "Color/component/call/equal-ground-bottom",
+  "token": "color.component.call.equal-ground-bottom",
   "ios": "DSColors.component.call.equalGroundBottom",
   "android": null
  },
  {
-  "key": "Color/component/attach/blue",
+  "token": "color.component.attach.blue",
   "ios": "DSColors.component.attach.blue",
   "android": null
  },
  {
-  "key": "Color/component/attach/green",
+  "token": "color.component.attach.green",
   "ios": "DSColors.component.attach.green",
   "android": null
  },
  {
-  "key": "Color/component/attach/yellow",
+  "token": "color.component.attach.yellow",
   "ios": "DSColors.component.attach.yellow",
   "android": null
  },
  {
-  "key": "Color/component/attach/red",
+  "token": "color.component.attach.red",
   "ios": "DSColors.component.attach.red",
   "android": null
  },
  {
-  "key": "Color/component/attach/teal",
+  "token": "color.component.attach.teal",
   "ios": "DSColors.component.attach.teal",
   "android": null
  },
  {
-  "key": "Color/component/ai-gradient/violet",
+  "token": "color.component.ai-gradient.violet",
   "ios": "DSColors.component.aiGradient.violet",
   "android": null
  },
  {
-  "key": "Color/component/ai-gradient/blue",
+  "token": "color.component.ai-gradient.blue",
   "ios": "DSColors.component.aiGradient.blue",
   "android": null
  },
  {
-  "key": "Color/component/ai-gradient/teal",
+  "token": "color.component.ai-gradient.teal",
   "ios": "DSColors.component.aiGradient.teal",
   "android": null
  },
  {
-  "key": "Color/component/plan-card/tint",
+  "token": "color.component.plan-card.tint",
   "ios": "DSColors.component.planCard.tint",
   "android": null
  },
  {
-  "key": "Color/component/plan-card/gold",
+  "token": "color.component.plan-card.gold",
   "ios": "DSColors.component.planCard.gold",
   "android": null
  },
  {
-  "key": "Color/component/plan-card/gold-text",
+  "token": "color.component.plan-card.gold-text",
   "ios": "DSColors.component.planCard.goldText",
   "android": null
  },
  {
-  "key": "Color/component/plan-card/edge",
+  "token": "color.component.plan-card.edge",
   "ios": "DSColors.component.planCard.edge",
   "android": null
  },
  {
-  "key": "Color/component/plan-card/gold-deep",
+  "token": "color.component.plan-card.gold-deep",
   "ios": "DSColors.component.planCard.goldDeep",
   "android": null
  },
  {
-  "key": "Color/component/plan-card/gold-pale",
+  "token": "color.component.plan-card.gold-pale",
   "ios": "DSColors.component.planCard.goldPale",
   "android": null
  },
  {
-  "key": "Color/component/plan-card/sheen",
+  "token": "color.component.plan-card.sheen",
   "ios": "DSColors.component.planCard.sheen",
   "android": null
  },
  {
-  "key": "Color/component/ambient/wash",
+  "token": "color.component.ambient.wash",
   "ios": "DSColors.component.ambient.wash",
   "android": null
  },
  {
-  "key": "Color/component/ambient/glow",
+  "token": "color.component.ambient.glow",
   "ios": "DSColors.component.ambient.glow",
   "android": null
  },
  {
-  "key": "Color/component/ambient/glow-cool",
+  "token": "color.component.ambient.glow-cool",
   "ios": "DSColors.component.ambient.glowCool",
   "android": null
  },
  {
-  "key": "Color/component/weather/sky-day",
+  "token": "color.component.weather.sky-day",
   "ios": "DSColors.component.weather.skyDay",
   "android": null
  },
  {
-  "key": "Color/component/weather/sky-golden",
+  "token": "color.component.weather.sky-golden",
   "ios": "DSColors.component.weather.skyGolden",
   "android": null
  },
  {
-  "key": "Color/component/weather/sky-overcast",
+  "token": "color.component.weather.sky-overcast",
   "ios": "DSColors.component.weather.skyOvercast",
   "android": null
  },
  {
-  "key": "Color/component/weather/sky-rain",
+  "token": "color.component.weather.sky-rain",
   "ios": "DSColors.component.weather.skyRain",
   "android": null
  },
  {
-  "key": "Color/component/weather/sky-night",
+  "token": "color.component.weather.sky-night",
   "ios": "DSColors.component.weather.skyNight",
   "android": null
  },
  {
-  "key": "Color/component/weather/sun",
+  "token": "color.component.weather.sun",
   "ios": "DSColors.component.weather.sun",
   "android": null
  },
  {
-  "key": "Color/component/weather/sun-golden",
+  "token": "color.component.weather.sun-golden",
   "ios": "DSColors.component.weather.sunGolden",
   "android": null
  },
  {
-  "key": "Color/component/weather/moon",
+  "token": "color.component.weather.moon",
   "ios": "DSColors.component.weather.moon",
   "android": null
  },
  {
-  "key": "Color/component/weather/cloud",
+  "token": "color.component.weather.cloud",
   "ios": "DSColors.component.weather.cloud",
   "android": null
  },
  {
-  "key": "Color/component/weather/cloud-rain",
+  "token": "color.component.weather.cloud-rain",
   "ios": "DSColors.component.weather.cloudRain",
   "android": null
  },
  {
-  "key": "Color/component/weather/rain",
+  "token": "color.component.weather.rain",
   "ios": "DSColors.component.weather.rain",
   "android": null
  },
  {
-  "key": "Color/component/weather/star",
+  "token": "color.component.weather.star",
   "ios": "DSColors.component.weather.star",
   "android": null
  },
  {
-  "key": "Color/component/noticed-card/bloom-cyan",
+  "token": "color.component.noticed-card.bloom-cyan",
   "ios": "DSColors.component.noticedCard.hues[1].large",
   "android": null
  },
  {
-  "key": "Color/component/noticed-card/bloom-indigo",
+  "token": "color.component.noticed-card.bloom-indigo",
   "ios": "DSColors.component.noticedCard.hues[1].trailing",
   "android": null
  },
  {
-  "key": "Color/component/noticed-card/bloom-sky",
+  "token": "color.component.noticed-card.bloom-sky",
   "ios": "DSColors.component.noticedCard.hues[1].leading",
   "android": null
  },
  {
-  "key": "Color/component/noticed-card/bloom-pink",
+  "token": "color.component.noticed-card.bloom-pink",
   "ios": "DSColors.component.noticedCard.hues[2].large",
   "android": null
  },
  {
-  "key": "Color/component/noticed-card/bloom-red",
+  "token": "color.component.noticed-card.bloom-red",
   "ios": "DSColors.component.noticedCard.hues[2].trailing",
   "android": null
  },
  {
-  "key": "Color/component/noticed-card/bloom-purple",
+  "token": "color.component.noticed-card.bloom-purple",
   "ios": "DSColors.component.noticedCard.hues[2].leading",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/green/ground",
+  "token": "color.component.avatar-tone.green.ground",
   "ios": "DSColors.component.AvatarTone.green.ground",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/green/ink",
+  "token": "color.component.avatar-tone.green.ink",
   "ios": "DSColors.component.AvatarTone.green.ink",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/blue/ground",
+  "token": "color.component.avatar-tone.blue.ground",
   "ios": "DSColors.component.AvatarTone.blue.ground",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/blue/ink",
+  "token": "color.component.avatar-tone.blue.ink",
   "ios": "DSColors.component.AvatarTone.blue.ink",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/purple/ground",
+  "token": "color.component.avatar-tone.purple.ground",
   "ios": "DSColors.component.AvatarTone.purple.ground",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/purple/ink",
+  "token": "color.component.avatar-tone.purple.ink",
   "ios": "DSColors.component.AvatarTone.purple.ink",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/orange/ground",
+  "token": "color.component.avatar-tone.orange.ground",
   "ios": "DSColors.component.AvatarTone.orange.ground",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/orange/ink",
+  "token": "color.component.avatar-tone.orange.ink",
   "ios": "DSColors.component.AvatarTone.orange.ink",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/teal/ground",
+  "token": "color.component.avatar-tone.teal.ground",
   "ios": "DSColors.component.AvatarTone.teal.ground",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/teal/ink",
+  "token": "color.component.avatar-tone.teal.ink",
   "ios": "DSColors.component.AvatarTone.teal.ink",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/pink/ground",
+  "token": "color.component.avatar-tone.pink.ground",
   "ios": "DSColors.component.AvatarTone.pink.ground",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/pink/ink",
+  "token": "color.component.avatar-tone.pink.ink",
   "ios": "DSColors.component.AvatarTone.pink.ink",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/red/ground",
+  "token": "color.component.avatar-tone.red.ground",
   "ios": "DSColors.component.AvatarTone.red.ground",
   "android": null
  },
  {
-  "key": "Color/component/avatar-tone/red/ink",
+  "token": "color.component.avatar-tone.red.ink",
   "ios": "DSColors.component.AvatarTone.red.ink",
   "android": null
  },
  {
-  "key": "Spacing/scale/xxs",
+  "token": "spacing.scale.xxs",
   "ios": "DSSpacing.xxs",
   "android": "EqualTheme.spacing.x0_5"
  },
  {
-  "key": "Spacing/scale/xs",
+  "token": "spacing.scale.xs",
   "ios": "DSSpacing.xs",
   "android": "EqualTheme.spacing.x1"
  },
  {
-  "key": "Spacing/scale/small",
+  "token": "spacing.scale.small",
   "ios": "DSSpacing.small",
   "android": "EqualTheme.spacing.x2"
  },
  {
-  "key": "Spacing/scale/compact",
+  "token": "spacing.scale.compact",
   "ios": "DSSpacing.compact",
   "android": "EqualTheme.spacing.x3"
  },
  {
-  "key": "Spacing/scale/medium",
+  "token": "spacing.scale.medium",
   "ios": "DSSpacing.medium",
   "android": "EqualTheme.spacing.x4"
  },
  {
-  "key": "Spacing/scale/comfortable",
+  "token": "spacing.scale.comfortable",
   "ios": "DSSpacing.comfortable",
   "android": "EqualTheme.spacing.x5"
  },
  {
-  "key": "Spacing/scale/large",
+  "token": "spacing.scale.large",
   "ios": "DSSpacing.large",
   "android": "EqualTheme.spacing.x6"
  },
  {
-  "key": "Spacing/scale/xl",
+  "token": "spacing.scale.xl",
   "ios": "DSSpacing.xl",
   "android": "EqualTheme.spacing.x8"
  },
  {
-  "key": "Spacing/scale/section",
+  "token": "spacing.scale.section",
   "ios": "DSSpacing.section",
   "android": "EqualTheme.spacing.x10"
  },
  {
-  "key": "Spacing/scale/xxl",
+  "token": "spacing.scale.xxl",
   "ios": "DSSpacing.xxl",
   "android": "EqualTheme.spacing.x12"
  },
  {
-  "key": "Spacing/scale/xxxl",
+  "token": "spacing.scale.xxxl",
   "ios": "DSSpacing.xxxl",
   "android": "EqualTheme.spacing.x16"
  },
  {
-  "key": "Spacing/scale/hero",
+  "token": "spacing.scale.hero",
   "ios": "DSSpacing.hero",
   "android": "EqualTheme.spacing.x24"
  },
  {
-  "key": "Spacing/optical/6",
+  "token": "spacing.optical.6",
   "ios": "DSSpacing.optical6",
   "android": null
  },
  {
-  "key": "Spacing/optical/10",
+  "token": "spacing.optical.10",
   "ios": "DSSpacing.optical10",
   "android": null
  },
  {
-  "key": "Spacing/optical/14",
+  "token": "spacing.optical.14",
   "ios": "DSSpacing.optical14",
   "android": null
  },
  {
-  "key": "Spacing/optical/28",
+  "token": "spacing.optical.28",
   "ios": "DSSpacing.optical28",
   "android": null
  },
  {
-  "key": "Spacing/layout/screen-margin",
+  "token": "spacing.layout.screen-margin",
   "ios": "DSLayout.screenMargin",
   "android": "EqualTheme.layout.screenMargin"
  },
  {
-  "key": "Spacing/layout/section-spacing",
+  "token": "spacing.layout.section-spacing",
   "ios": "DSLayout.sectionSpacing",
   "android": "EqualTheme.layout.sectionSpacing"
  },
  {
-  "key": "Spacing/layout/section-header-gap",
+  "token": "spacing.layout.section-header-gap",
   "ios": "DSLayout.sectionHeaderGap",
   "android": "EqualTheme.layout.sectionHeaderGap"
  },
  {
-  "key": "Spacing/layout/card-spacing",
+  "token": "spacing.layout.card-spacing",
   "ios": "DSLayout.cardSpacing",
   "android": "EqualTheme.layout.cardSpacing"
  },
  {
-  "key": "Spacing/layout/card-padding",
+  "token": "spacing.layout.card-padding",
   "ios": "DSLayout.cardPadding",
   "android": "EqualTheme.layout.cardPadding"
  },
  {
-  "key": "Spacing/layout/row-padding",
+  "token": "spacing.layout.row-padding",
   "ios": "DSLayout.rowPadding",
   "android": "EqualTheme.layout.rowPadding"
  },
  {
-  "key": "Spacing/layout/row-gap",
+  "token": "spacing.layout.row-gap",
   "ios": "DSLayout.rowGap",
   "android": "EqualTheme.layout.rowGap"
  },
  {
-  "key": "Spacing/layout/row-text-gap",
+  "token": "spacing.layout.row-text-gap",
   "ios": "DSLayout.rowTextGap",
   "android": "EqualTheme.layout.rowTextGap"
  },
  {
-  "key": "Spacing/layout/title-gap",
+  "token": "spacing.layout.title-gap",
   "ios": "DSLayout.titleGap",
   "android": "EqualTheme.layout.titleGap"
  },
  {
-  "key": "Spacing/layout/sheet-margin",
+  "token": "spacing.layout.sheet-margin",
   "ios": "DSLayout.sheetMargin",
   "android": "EqualTheme.layout.sheetMargin"
  },
  {
-  "key": "Spacing/layout/sheet-bottom-inset",
+  "token": "spacing.layout.sheet-bottom-inset",
   "ios": "AdaptiveSheetMetrics.bottomInset",
   "android": "EqualTheme.layout.sheetBottomInset"
  },
  {
-  "key": "Spacing/layout/button-padding",
+  "token": "spacing.layout.button-padding",
   "ios": "DSSpacing.buttonPadding",
   "android": null
  },
  {
-  "key": "Spacing/layout/pill-padding",
+  "token": "spacing.layout.pill-padding",
   "ios": "DSLayout.pillPadding",
   "android": null
  },
  {
-  "key": "Spacing/layout/bubble-padding-v",
+  "token": "spacing.layout.bubble-padding-v",
   "ios": "DSLayout.bubblePaddingVertical",
   "android": null
  },
  {
-  "key": "Spacing/layout/bubble-padding-h",
+  "token": "spacing.layout.bubble-padding-h",
   "ios": "DSLayout.bubblePaddingHorizontal",
   "android": null
  },
  {
-  "key": "Spacing/layout/bubble-run-gap",
+  "token": "spacing.layout.bubble-run-gap",
   "ios": "DSLayout.bubbleRunGap",
   "android": null
  },
  {
-  "key": "Spacing/layout/bubble-turn-gap",
+  "token": "spacing.layout.bubble-turn-gap",
   "ios": "DSLayout.bubbleTurnGap",
   "android": null
  },
  {
-  "key": "Radius/scale/none",
+  "token": "radius.scale.none",
   "ios": "DSRadius.none",
   "android": "EqualTheme.radius.none"
  },
  {
-  "key": "Radius/scale/xs",
+  "token": "radius.scale.xs",
   "ios": "DSRadius.xs",
   "android": "EqualTheme.radius.extraSmall"
  },
  {
-  "key": "Radius/scale/s",
+  "token": "radius.scale.s",
   "ios": "DSRadius.s",
   "android": "EqualTheme.radius.small"
  },
  {
-  "key": "Radius/scale/m",
+  "token": "radius.scale.m",
   "ios": "DSRadius.m",
   "android": "EqualTheme.radius.large"
  },
  {
-  "key": "Radius/scale/l",
+  "token": "radius.scale.l",
   "ios": "DSRadius.l",
   "android": "EqualTheme.radius.largeIncreased"
  },
  {
-  "key": "Radius/scale/xl",
+  "token": "radius.scale.xl",
   "ios": "DSRadius.xl",
   "android": "EqualTheme.radius.extraLarge"
  },
  {
-  "key": "Radius/scale/full",
+  "token": "radius.scale.full",
   "ios": "DSRadius.full",
   "android": "EqualTheme.shapes.full"
  },
  {
-  "key": "Radius/layout/card",
+  "token": "radius.layout.card",
   "ios": "DSLayout.cardRadius",
   "android": "EqualTheme.layout.cardRadius"
  },
  {
-  "key": "Radius/layout/tile",
+  "token": "radius.layout.tile",
   "ios": "DSLayout.tileRadius",
   "android": "EqualTheme.layout.tileRadius"
  },
  {
-  "key": "Radius/layout/sheet",
+  "token": "radius.layout.sheet",
   "ios": "DSLayout.sheetRadius",
   "android": "EqualTheme.layout.sheetRadius"
  },
  {
-  "key": "Radius/layout/inner",
+  "token": "radius.layout.inner",
   "ios": "DSLayout.innerRadius",
   "android": null
  },
  {
-  "key": "Radius/layout/tag",
+  "token": "radius.layout.tag",
   "ios": "DSLayout.tagRadius",
   "android": null
  },
  {
-  "key": "Radius/layout/bubble-own",
+  "token": "radius.layout.bubble-own",
   "ios": "DSLayout.bubbleRadiusOwn",
   "android": null
  },
  {
-  "key": "Radius/layout/bubble-tail",
+  "token": "radius.layout.bubble-tail",
   "ios": "DSLayout.bubbleTailRadius",
   "android": null
  },
  {
-  "key": "Size/icon/xs",
+  "token": "size.icon.xs",
   "ios": "DSSize.icon.xs",
   "android": "EqualTheme.sizes.iconXSmall"
  },
  {
-  "key": "Size/icon/small",
+  "token": "size.icon.small",
   "ios": "DSSize.icon.small",
   "android": "EqualTheme.sizes.iconSmall"
  },
  {
-  "key": "Size/icon/medium",
+  "token": "size.icon.medium",
   "ios": "DSSize.icon.medium",
   "android": "EqualTheme.sizes.iconMedium"
  },
  {
-  "key": "Size/icon/large",
+  "token": "size.icon.large",
   "ios": "DSSize.icon.large",
   "android": "EqualTheme.sizes.icon"
  },
  {
-  "key": "Size/icon/xl",
+  "token": "size.icon.xl",
   "ios": "DSSize.icon.xl",
   "android": "EqualTheme.sizes.iconLarge"
  },
  {
-  "key": "Size/icon/xxl",
+  "token": "size.icon.xxl",
   "ios": "DSSize.icon.xxl",
   "android": "EqualTheme.sizes.iconXLarge"
  },
  {
-  "key": "Size/control/height-small",
+  "token": "size.control.height-small",
   "ios": "DSSize.control.heightSmall",
   "android": "EqualTheme.sizes.controlSmall"
  },
  {
-  "key": "Size/control/height-medium",
+  "token": "size.control.height-medium",
   "ios": "DSSize.control.heightMedium",
   "android": "EqualTheme.sizes.control"
  },
  {
-  "key": "Size/control/height-regular",
+  "token": "size.control.height-regular",
   "ios": "DSSize.control.heightRegular",
   "android": null
  },
  {
-  "key": "Size/control/height-large",
+  "token": "size.control.height-large",
   "ios": "DSSize.control.heightLarge",
   "android": "EqualTheme.sizes.controlLarge"
  },
  {
-  "key": "Size/control/min-tap-target",
+  "token": "size.control.min-tap-target",
   "ios": "DSSize.control.minimumTapTarget",
   "android": "EqualTheme.sizes.minTouchTarget"
  },
  {
-  "key": "Size/avatar/xxs",
+  "token": "size.avatar.xxs",
   "ios": "DSSize.avatar.xxs",
   "android": null
  },
  {
-  "key": "Size/avatar/xs",
+  "token": "size.avatar.xs",
   "ios": "DSSize.avatar.xs",
   "android": null
  },
  {
-  "key": "Size/avatar/small",
+  "token": "size.avatar.small",
   "ios": "DSSize.avatar.small",
   "android": "EqualTheme.sizes.avatarSmall"
  },
  {
-  "key": "Size/avatar/medium",
+  "token": "size.avatar.medium",
   "ios": "DSSize.avatar.medium",
   "android": "EqualTheme.sizes.avatar"
  },
  {
-  "key": "Size/avatar/list",
+  "token": "size.avatar.list",
   "ios": "DSLayout.listAvatar",
   "android": null
  },
  {
-  "key": "Size/avatar/chat-list-compact",
+  "token": "size.avatar.chat-list-compact",
   "ios": "DSLayout.chatListAvatarCompact",
   "android": null
  },
  {
-  "key": "Size/avatar/chat-list",
+  "token": "size.avatar.chat-list",
   "ios": "DSLayout.chatListAvatar",
   "android": null
  },
  {
-  "key": "Size/avatar/large",
+  "token": "size.avatar.large",
   "ios": "DSSize.avatar.large",
   "android": "EqualTheme.sizes.avatarLarge"
  },
  {
-  "key": "Size/avatar/profile",
+  "token": "size.avatar.profile",
   "ios": "DSLayout.profileAvatar",
   "android": null
  },
  {
-  "key": "Size/avatar/xl",
+  "token": "size.avatar.xl",
   "ios": "DSSize.avatar.xl",
   "android": "EqualTheme.sizes.avatarXLarge"
  },
  {
-  "key": "Size/layout/row-icon",
+  "token": "size.layout.row-icon",
   "ios": "DSLayout.rowIcon",
   "android": "EqualTheme.layout.rowIcon"
  },
  {
-  "key": "Size/layout/row-avatar",
+  "token": "size.layout.row-avatar",
   "ios": "DSLayout.rowAvatar",
   "android": "EqualTheme.layout.rowAvatar"
  },
  {
-  "key": "Size/layout/pill-height",
+  "token": "size.layout.pill-height",
   "ios": "DSLayout.pillHeight",
   "android": null
  },
  {
-  "key": "Size/illustration/small",
+  "token": "size.illustration.small",
   "ios": "DSSize.illustration.small",
   "android": null
  },
  {
-  "key": "Size/illustration/medium",
+  "token": "size.illustration.medium",
   "ios": "DSSize.illustration.medium",
   "android": null
  },
  {
-  "key": "Size/illustration/large",
+  "token": "size.illustration.large",
   "ios": "DSSize.illustration.large",
   "android": null
  },
  {
-  "key": "Size/illustration/xl",
+  "token": "size.illustration.xl",
   "ios": "DSSize.illustration.xl",
   "android": null
  },
  {
-  "key": "Size/illustration/xxl",
+  "token": "size.illustration.xxl",
   "ios": "DSSize.illustration.xxl",
   "android": null
  },
  {
-  "key": "Size/illustration/hero",
+  "token": "size.illustration.hero",
   "ios": "DSSize.illustration.hero",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/stroke/hairline",
+  "token": "stroke.hairline",
   "ios": "DSStroke.hairline",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/stroke/thin",
+  "token": "stroke.thin",
   "ios": "DSStroke.thin",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/stroke/medium",
+  "token": "stroke.medium",
   "ios": "DSStroke.medium",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/stroke/thick",
+  "token": "stroke.thick",
   "ios": "DSStroke.thick",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/stroke/heavy",
+  "token": "stroke.heavy",
   "ios": "DSStroke.heavy",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/stroke/divider",
+  "token": "stroke.divider",
   "ios": "DSStroke.divider",
   "android": "EqualTheme.stroke.divider"
  },
  {
-  "key": "Stroke & Opacity/stroke/border",
+  "token": "stroke.border",
   "ios": "DSStroke.border",
   "android": "EqualTheme.stroke.border"
  },
  {
-  "key": "Stroke & Opacity/stroke/selection",
+  "token": "stroke.selection",
   "ios": "DSStroke.selection",
   "android": "EqualTheme.stroke.selection"
  },
  {
-  "key": "Stroke & Opacity/stroke/focus",
+  "token": "stroke.focus",
   "ios": "DSStroke.focus",
   "android": "EqualTheme.stroke.focus"
  },
  {
-  "key": "Stroke & Opacity/stroke/quote-rule",
+  "token": "stroke.quote-rule",
   "ios": "DSLayout.quoteRule",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/opacity/hidden",
+  "token": "opacity.hidden",
   "ios": "DSOpacity.hidden",
   "android": "EqualOpacity.HIDDEN"
  },
  {
-  "key": "Stroke & Opacity/opacity/hit-target",
+  "token": "opacity.hit-target",
   "ios": "DSOpacity.hitTarget",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/opacity/faint",
+  "token": "opacity.faint",
   "ios": "DSOpacity.faint",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/opacity/subtle",
+  "token": "opacity.subtle",
   "ios": "DSOpacity.subtle",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/opacity/soft",
+  "token": "opacity.soft",
   "ios": "DSOpacity.soft",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/opacity/light",
+  "token": "opacity.light",
   "ios": "DSOpacity.light",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/opacity/medium",
+  "token": "opacity.medium",
   "ios": "DSOpacity.medium",
   "android": null
  },
  {
-  "key": "Stroke & Opacity/opacity/disabled",
+  "token": "opacity.disabled",
   "ios": "DSOpacity.disabled",
   "android": "EqualOpacity.DISABLED"
  },
  {
-  "key": "Stroke & Opacity/opacity/muted",
+  "token": "opacity.muted",
   "ios": "DSOpacity.muted",
   "android": "EqualOpacity.MUTED"
  },
  {
-  "key": "Stroke & Opacity/opacity/pressed",
+  "token": "opacity.pressed",
   "ios": "DSOpacity.pressed",
   "android": "EqualOpacity.PRESSED"
  },
  {
-  "key": "Stroke & Opacity/opacity/full",
+  "token": "opacity.full",
   "ios": "DSOpacity.full",
   "android": "EqualOpacity.FULL"
  },
  {
-  "key": "Motion/duration/instant",
+  "token": "motion.duration.instant",
   "ios": "DSMotion.duration.instant",
   "android": "EqualMotion.Duration.INSTANT"
  },
  {
-  "key": "Motion/duration/fast",
+  "token": "motion.duration.fast",
   "ios": "DSMotion.duration.fast",
   "android": "EqualMotion.Duration.SHORT"
  },
  {
-  "key": "Motion/duration/quick",
+  "token": "motion.duration.quick",
   "ios": "DSMotion.duration.quick",
   "android": "EqualMotion.Duration.QUICK"
  },
  {
-  "key": "Motion/duration/standard",
+  "token": "motion.duration.standard",
   "ios": "DSMotion.duration.standard",
   "android": "EqualMotion.Duration.STANDARD"
  },
  {
-  "key": "Motion/duration/moderate",
+  "token": "motion.duration.moderate",
   "ios": "DSMotion.duration.moderate",
   "android": "EqualMotion.Duration.MEDIUM"
  },
  {
-  "key": "Motion/duration/slow",
+  "token": "motion.duration.slow",
   "ios": "DSMotion.duration.slow",
   "android": "EqualMotion.Duration.SLOW"
  },
  {
-  "key": "Motion/duration/deliberate",
+  "token": "motion.duration.deliberate",
   "ios": "DSMotion.duration.deliberate",
   "android": "EqualMotion.Duration.DELIBERATE"
  },
  {
-  "key": "Motion/duration/long",
+  "token": "motion.duration.long",
   "ios": "DSMotion.duration.long",
   "android": "EqualMotion.Duration.LONG"
  },
  {
-  "key": "Motion/duration/loop",
+  "token": "motion.duration.loop",
   "ios": "DSMotion.duration.loop",
   "android": null
  },
  {
-  "key": "Motion/duration/loop-slow",
+  "token": "motion.duration.loop-slow",
   "ios": "DSMotion.duration.loopSlow",
   "android": null
  },
  {
-  "key": "Motion/spring/default-response",
+  "token": "motion.spring.default-response",
   "ios": "DSMotion.spring",
   "android": null
  },
  {
-  "key": "Motion/spring/snappy-response",
+  "token": "motion.spring.snappy-response",
   "ios": "DSMotion.springSnappy",
   "android": null
  },
  {
-  "key": "Motion/spring/bouncy-response",
+  "token": "motion.spring.bouncy-response",
   "ios": "DSMotion.springBouncy",
   "android": null
  },
  {
-  "key": "Motion/spring/lively-response",
+  "token": "motion.spring.lively-response",
   "ios": "DSMotion.springLively",
   "android": null
  },
  {
-  "key": "Motion/spring/gentle-response",
+  "token": "motion.spring.gentle-response",
   "ios": "DSMotion.springGentle",
   "android": null
  },
  {
-  "key": "Motion/messages/think",
+  "token": "motion.messages.think",
   "ios": "DSMotion.Messages.think",
   "android": null
  },
  {
-  "key": "Motion/messages/swirl",
+  "token": "motion.messages.swirl",
   "ios": "DSMotion.Messages.swirl",
   "android": null
  },
  {
-  "key": "Motion/messages/dissolve",
+  "token": "motion.messages.dissolve",
   "ios": "DSMotion.Messages.dissolve",
   "android": null
  },
  {
-  "key": "Motion/messages/burst",
+  "token": "motion.messages.burst",
   "ios": "DSMotion.Messages.burst",
   "android": null
  },
  {
-  "key": "Motion/messages/glow",
+  "token": "motion.messages.glow",
   "ios": "DSMotion.Messages.glow",
   "android": null
  },
  {
-  "key": "Motion/messages/confetti",
+  "token": "motion.messages.confetti",
   "ios": "DSMotion.Messages.confetti",
   "android": null
  },
  {
-  "key": "Motion/messages/pop-delay",
+  "token": "motion.messages.pop-delay",
   "ios": "DSMotion.Messages.popDelay",
   "android": null
  },
  {
-  "key": "Typography/family/base",
+  "token": "typography.family.base",
   "ios": "DSFont.default",
   "android": null
  },
  {
-  "key": "Typography/ios/size/large-title",
+  "token": "typography.ios.size.large-title",
   "ios": "DSTextStyle.largeTitle",
   "android": null
  },
  {
-  "key": "Typography/ios/size/title1",
+  "token": "typography.ios.size.title1",
   "ios": "DSTextStyle.title1",
   "android": null
  },
  {
-  "key": "Typography/ios/size/title2",
+  "token": "typography.ios.size.title2",
   "ios": "DSTextStyle.title2",
   "android": null
  },
  {
-  "key": "Typography/ios/size/title3",
+  "token": "typography.ios.size.title3",
   "ios": "DSTextStyle.title3",
   "android": null
  },
  {
-  "key": "Typography/ios/size/headline",
+  "token": "typography.ios.size.headline",
   "ios": "DSTextStyle.headline",
   "android": null
  },
  {
-  "key": "Typography/ios/size/body",
+  "token": "typography.ios.size.body",
   "ios": "DSTextStyle.body",
   "android": null
  },
  {
-  "key": "Typography/ios/size/callout",
+  "token": "typography.ios.size.callout",
   "ios": "DSTextStyle.callout",
   "android": null
  },
  {
-  "key": "Typography/ios/size/subhead",
+  "token": "typography.ios.size.subhead",
   "ios": "DSTextStyle.subhead",
   "android": null
  },
  {
-  "key": "Typography/ios/size/footnote",
+  "token": "typography.ios.size.footnote",
   "ios": "DSTextStyle.footnote",
   "android": null
  },
  {
-  "key": "Typography/ios/size/caption1",
+  "token": "typography.ios.size.caption1",
   "ios": "DSTextStyle.caption1",
   "android": null
  },
  {
-  "key": "Typography/ios/size/caption2",
+  "token": "typography.ios.size.caption2",
   "ios": "DSTextStyle.caption2",
   "android": null
  },
  {
-  "key": "Typography/ios/line-height/large-title",
+  "token": "typography.ios.line-height.large-title",
   "ios": null,
   "android": null
  },
  {
-  "key": "Typography/ios/line-height/title1",
+  "token": "typography.ios.line-height.title1",
   "ios": null,
   "android": null
  },
  {
-  "key": "Typography/ios/line-height/title2",
+  "token": "typography.ios.line-height.title2",
   "ios": null,
   "android": null
  },
  {
-  "key": "Typography/ios/line-height/title3",
+  "token": "typography.ios.line-height.title3",
   "ios": null,
   "android": null
  },
  {
-  "key": "Typography/ios/line-height/headline",
+  "token": "typography.ios.line-height.headline",
   "ios": null,
   "android": null
  },
  {
-  "key": "Typography/ios/line-height/body",
+  "token": "typography.ios.line-height.body",
   "ios": null,
   "android": null
  },
  {
-  "key": "Typography/ios/line-height/callout",
+  "token": "typography.ios.line-height.callout",
   "ios": null,
   "android": null
  },
  {
-  "key": "Typography/ios/line-height/subhead",
+  "token": "typography.ios.line-height.subhead",
   "ios": null,
   "android": null
  },
  {
-  "key": "Typography/ios/line-height/footnote",
+  "token": "typography.ios.line-height.footnote",
   "ios": null,
   "android": null
  },
  {
-  "key": "Typography/ios/line-height/caption1",
+  "token": "typography.ios.line-height.caption1",
   "ios": null,
   "android": null
  },
  {
-  "key": "Typography/ios/line-height/caption2",
+  "token": "typography.ios.line-height.caption2",
   "ios": null,
   "android": null
  },
  {
-  "key": "Typography/tracking/latin-percent",
+  "token": "typography.tracking.latin-percent",
   "ios": "DSPrimitive.TypeScale.trackingRatio",
   "android": null
  },
  {
-  "key": "Platform/min-tap-target",
+  "token": "platform.min-tap-target",
   "ios": null,
   "android": null
  },
  {
-  "key": "Platform/status-bar/height",
+  "token": "platform.status-bar.height",
   "ios": null,
   "android": null
  },
  {
-  "key": "Platform/top-bar/height",
+  "token": "platform.top-bar.height",
   "ios": null,
   "android": null
  },
  {
-  "key": "Platform/tab-bar/height",
+  "token": "platform.tab-bar.height",
   "ios": null,
   "android": null
  },
  {
-  "key": "Platform/home-indicator/height",
+  "token": "platform.home-indicator.height",
   "ios": null,
   "android": null
  },
  {
-  "key": "Platform/grabber/width",
+  "token": "platform.grabber.width",
   "ios": null,
   "android": null
  },
  {
-  "key": "Platform/grabber/height",
+  "token": "platform.grabber.height",
   "ios": null,
   "android": null
  },
  {
-  "key": "Platform/switch/width",
+  "token": "platform.switch.width",
   "ios": null,
   "android": null
  },
  {
-  "key": "Platform/switch/height",
+  "token": "platform.switch.height",
   "ios": null,
   "android": null
  },
  {
-  "key": "Platform/screen/width",
+  "token": "platform.screen.width",
   "ios": null,
   "android": null
  },
  {
-  "key": "Platform/screen/height",
+  "token": "platform.screen.height",
   "ios": null,
   "android": null
  },
  {
-  "key": "Color/component/badge/action-fill",
+  "token": "color.component.badge.action-fill",
   "ios": "EqualBadge.Tone.action.fill",
   "android": null
  },
  {
-  "key": "Color/component/badge/action-label",
+  "token": "color.component.badge.action-label",
   "ios": "EqualBadge.Tone.action.label",
   "android": null
  },
  {
-  "key": "Product/component/button/pressed-opacity",
+  "token": "brand.component.button.pressed-opacity",
   "ios": "button.pressedOpacity",
   "android": null
  },
  {
-  "key": "Product/component/button/pressed-overlay",
+  "token": "brand.component.button.pressed-overlay",
   "ios": "button.pressedOverlay",
   "android": null
  },
  {
-  "key": "Product/component/button/loading-shows-label",
+  "token": "brand.component.button.loading-shows-label",
   "ios": "button.loadingShowsLabel",
   "android": null
  },
  {
-  "key": "Typography/android/size/display-large",
+  "token": "typography.android.size.display-large",
   "ios": null,
   "android": "EqualTypeScale.DisplayLarge"
  },
  {
-  "key": "Typography/android/line-height/display-large",
+  "token": "typography.android.line-height.display-large",
   "ios": null,
   "android": "EqualTypeScale.DisplayLarge"
  },
  {
-  "key": "Typography/android/size/display-medium",
+  "token": "typography.android.size.display-medium",
   "ios": null,
   "android": "EqualTypeScale.DisplayMedium"
  },
  {
-  "key": "Typography/android/line-height/display-medium",
+  "token": "typography.android.line-height.display-medium",
   "ios": null,
   "android": "EqualTypeScale.DisplayMedium"
  },
  {
-  "key": "Typography/android/size/display-small",
+  "token": "typography.android.size.display-small",
   "ios": null,
   "android": "EqualTypeScale.DisplaySmall"
  },
  {
-  "key": "Typography/android/line-height/display-small",
+  "token": "typography.android.line-height.display-small",
   "ios": null,
   "android": "EqualTypeScale.DisplaySmall"
  },
  {
-  "key": "Typography/android/size/headline-large",
+  "token": "typography.android.size.headline-large",
   "ios": null,
   "android": "EqualTypeScale.HeadlineLarge"
  },
  {
-  "key": "Typography/android/line-height/headline-large",
+  "token": "typography.android.line-height.headline-large",
   "ios": null,
   "android": "EqualTypeScale.HeadlineLarge"
  },
  {
-  "key": "Typography/android/size/headline-medium",
+  "token": "typography.android.size.headline-medium",
   "ios": null,
   "android": "EqualTypeScale.HeadlineMedium"
  },
  {
-  "key": "Typography/android/line-height/headline-medium",
+  "token": "typography.android.line-height.headline-medium",
   "ios": null,
   "android": "EqualTypeScale.HeadlineMedium"
  },
  {
-  "key": "Typography/android/size/headline-small",
+  "token": "typography.android.size.headline-small",
   "ios": null,
   "android": "EqualTypeScale.HeadlineSmall"
  },
  {
-  "key": "Typography/android/line-height/headline-small",
+  "token": "typography.android.line-height.headline-small",
   "ios": null,
   "android": "EqualTypeScale.HeadlineSmall"
  },
  {
-  "key": "Typography/android/size/title-large",
+  "token": "typography.android.size.title-large",
   "ios": null,
   "android": "EqualTypeScale.TitleLarge"
  },
  {
-  "key": "Typography/android/line-height/title-large",
+  "token": "typography.android.line-height.title-large",
   "ios": null,
   "android": "EqualTypeScale.TitleLarge"
  },
  {
-  "key": "Typography/android/size/title-medium",
+  "token": "typography.android.size.title-medium",
   "ios": null,
   "android": "EqualTypeScale.TitleMedium"
  },
  {
-  "key": "Typography/android/line-height/title-medium",
+  "token": "typography.android.line-height.title-medium",
   "ios": null,
   "android": "EqualTypeScale.TitleMedium"
  },
  {
-  "key": "Typography/android/size/title-small",
+  "token": "typography.android.size.title-small",
   "ios": null,
   "android": "EqualTypeScale.TitleSmall"
  },
  {
-  "key": "Typography/android/line-height/title-small",
+  "token": "typography.android.line-height.title-small",
   "ios": null,
   "android": "EqualTypeScale.TitleSmall"
  },
  {
-  "key": "Typography/android/size/body-large",
+  "token": "typography.android.size.body-large",
   "ios": null,
   "android": "EqualTypeScale.BodyLarge"
  },
  {
-  "key": "Typography/android/line-height/body-large",
+  "token": "typography.android.line-height.body-large",
   "ios": null,
   "android": "EqualTypeScale.BodyLarge"
  },
  {
-  "key": "Typography/android/size/body-medium",
+  "token": "typography.android.size.body-medium",
   "ios": null,
   "android": "EqualTypeScale.BodyMedium"
  },
  {
-  "key": "Typography/android/line-height/body-medium",
+  "token": "typography.android.line-height.body-medium",
   "ios": null,
   "android": "EqualTypeScale.BodyMedium"
  },
  {
-  "key": "Typography/android/size/body-small",
+  "token": "typography.android.size.body-small",
   "ios": null,
   "android": "EqualTypeScale.BodySmall"
  },
  {
-  "key": "Typography/android/line-height/body-small",
+  "token": "typography.android.line-height.body-small",
   "ios": null,
   "android": "EqualTypeScale.BodySmall"
  },
  {
-  "key": "Typography/android/size/label-large",
+  "token": "typography.android.size.label-large",
   "ios": null,
   "android": "EqualTypeScale.LabelLarge"
  },
  {
-  "key": "Typography/android/line-height/label-large",
+  "token": "typography.android.line-height.label-large",
   "ios": null,
   "android": "EqualTypeScale.LabelLarge"
  },
  {
-  "key": "Typography/android/size/label-medium",
+  "token": "typography.android.size.label-medium",
   "ios": null,
   "android": "EqualTypeScale.LabelMedium"
  },
  {
-  "key": "Typography/android/line-height/label-medium",
+  "token": "typography.android.line-height.label-medium",
   "ios": null,
   "android": "EqualTypeScale.LabelMedium"
  },
  {
-  "key": "Typography/android/size/label-small",
+  "token": "typography.android.size.label-small",
   "ios": null,
   "android": "EqualTypeScale.LabelSmall"
  },
  {
-  "key": "Typography/android/line-height/label-small",
+  "token": "typography.android.line-height.label-small",
   "ios": null,
   "android": "EqualTypeScale.LabelSmall"
  },
  {
-  "key": "Platform/type/hero/size",
+  "token": "platform.type.hero.size",
   "ios": ".dsText(role: .hero)",
   "android": "EqualTheme.typography.hero"
  },
  {
-  "key": "Platform/type/hero/line-height",
+  "token": "platform.type.hero.line-height",
   "ios": ".dsText(role: .hero)",
   "android": "EqualTheme.typography.hero"
  },
  {
-  "key": "Platform/type/hero/weight",
+  "token": "platform.type.hero.weight",
   "ios": ".dsText(role: .hero)",
   "android": "EqualTheme.typography.hero"
  },
  {
-  "key": "Platform/type/screenTitle/size",
+  "token": "platform.type.screenTitle.size",
   "ios": ".dsText(role: .screenTitle)",
   "android": "EqualTheme.typography.screenTitle"
  },
  {
-  "key": "Platform/type/screenTitle/line-height",
+  "token": "platform.type.screenTitle.line-height",
   "ios": ".dsText(role: .screenTitle)",
   "android": "EqualTheme.typography.screenTitle"
  },
  {
-  "key": "Platform/type/screenTitle/weight",
+  "token": "platform.type.screenTitle.weight",
   "ios": ".dsText(role: .screenTitle)",
   "android": "EqualTheme.typography.screenTitle"
  },
  {
-  "key": "Platform/type/appBarTitle/size",
+  "token": "platform.type.appBarTitle.size",
   "ios": null,
   "android": "EqualTheme.typography.appBarTitle"
  },
  {
-  "key": "Platform/type/appBarTitle/line-height",
+  "token": "platform.type.appBarTitle.line-height",
   "ios": null,
   "android": "EqualTheme.typography.appBarTitle"
  },
  {
-  "key": "Platform/type/appBarTitle/weight",
+  "token": "platform.type.appBarTitle.weight",
   "ios": null,
   "android": "EqualTheme.typography.appBarTitle"
  },
  {
-  "key": "Platform/type/sheetTitle/size",
+  "token": "platform.type.sheetTitle.size",
   "ios": ".dsText(role: .sheetTitle)",
   "android": "EqualTheme.typography.sheetTitle"
  },
  {
-  "key": "Platform/type/sheetTitle/line-height",
+  "token": "platform.type.sheetTitle.line-height",
   "ios": ".dsText(role: .sheetTitle)",
   "android": "EqualTheme.typography.sheetTitle"
  },
  {
-  "key": "Platform/type/sheetTitle/weight",
+  "token": "platform.type.sheetTitle.weight",
   "ios": ".dsText(role: .sheetTitle)",
   "android": "EqualTheme.typography.sheetTitle"
  },
  {
-  "key": "Platform/type/cardTitle/size",
+  "token": "platform.type.cardTitle.size",
   "ios": ".dsText(role: .cardTitle)",
   "android": "EqualTheme.typography.cardTitle"
  },
  {
-  "key": "Platform/type/cardTitle/line-height",
+  "token": "platform.type.cardTitle.line-height",
   "ios": ".dsText(role: .cardTitle)",
   "android": "EqualTheme.typography.cardTitle"
  },
  {
-  "key": "Platform/type/cardTitle/weight",
+  "token": "platform.type.cardTitle.weight",
   "ios": ".dsText(role: .cardTitle)",
   "android": "EqualTheme.typography.cardTitle"
  },
  {
-  "key": "Platform/type/listTitle/size",
+  "token": "platform.type.listTitle.size",
   "ios": ".dsText(role: .listTitle)",
   "android": null
  },
  {
-  "key": "Platform/type/listTitle/line-height",
+  "token": "platform.type.listTitle.line-height",
   "ios": ".dsText(role: .listTitle)",
   "android": null
  },
  {
-  "key": "Platform/type/listTitle/weight",
+  "token": "platform.type.listTitle.weight",
   "ios": ".dsText(role: .listTitle)",
   "android": null
  },
  {
-  "key": "Platform/type/rowTitle/size",
+  "token": "platform.type.rowTitle.size",
   "ios": ".dsText(role: .rowTitle)",
   "android": "EqualTheme.typography.rowTitle"
  },
  {
-  "key": "Platform/type/rowTitle/line-height",
+  "token": "platform.type.rowTitle.line-height",
   "ios": ".dsText(role: .rowTitle)",
   "android": "EqualTheme.typography.rowTitle"
  },
  {
-  "key": "Platform/type/rowTitle/weight",
+  "token": "platform.type.rowTitle.weight",
   "ios": ".dsText(role: .rowTitle)",
   "android": "EqualTheme.typography.rowTitle"
  },
  {
-  "key": "Platform/type/rowBody/size",
+  "token": "platform.type.rowBody.size",
   "ios": ".dsText(role: .rowBody)",
   "android": null
  },
  {
-  "key": "Platform/type/rowBody/line-height",
+  "token": "platform.type.rowBody.line-height",
   "ios": ".dsText(role: .rowBody)",
   "android": null
  },
  {
-  "key": "Platform/type/rowBody/weight",
+  "token": "platform.type.rowBody.weight",
   "ios": ".dsText(role: .rowBody)",
   "android": null
  },
  {
-  "key": "Platform/type/rowDetail/size",
+  "token": "platform.type.rowDetail.size",
   "ios": ".dsText(role: .rowDetail)",
   "android": "EqualTheme.typography.rowDetail"
  },
  {
-  "key": "Platform/type/rowDetail/line-height",
+  "token": "platform.type.rowDetail.line-height",
   "ios": ".dsText(role: .rowDetail)",
   "android": "EqualTheme.typography.rowDetail"
  },
  {
-  "key": "Platform/type/rowDetail/weight",
+  "token": "platform.type.rowDetail.weight",
   "ios": ".dsText(role: .rowDetail)",
   "android": "EqualTheme.typography.rowDetail"
  },
  {
-  "key": "Platform/type/body/size",
+  "token": "platform.type.body.size",
   "ios": ".dsText(role: .body)",
   "android": "EqualTheme.typography.body"
  },
  {
-  "key": "Platform/type/body/line-height",
+  "token": "platform.type.body.line-height",
   "ios": ".dsText(role: .body)",
   "android": "EqualTheme.typography.body"
  },
  {
-  "key": "Platform/type/body/weight",
+  "token": "platform.type.body.weight",
   "ios": ".dsText(role: .body)",
   "android": "EqualTheme.typography.body"
  },
  {
-  "key": "Platform/type/input/size",
+  "token": "platform.type.input.size",
   "ios": ".dsText(role: .input)",
   "android": "EqualTheme.typography.input"
  },
  {
-  "key": "Platform/type/input/line-height",
+  "token": "platform.type.input.line-height",
   "ios": ".dsText(role: .input)",
   "android": "EqualTheme.typography.input"
  },
  {
-  "key": "Platform/type/input/weight",
+  "token": "platform.type.input.weight",
   "ios": ".dsText(role: .input)",
   "android": "EqualTheme.typography.input"
  },
  {
-  "key": "Platform/type/description/size",
+  "token": "platform.type.description.size",
   "ios": ".dsText(role: .description)",
   "android": "EqualTheme.typography.description"
  },
  {
-  "key": "Platform/type/description/line-height",
+  "token": "platform.type.description.line-height",
   "ios": ".dsText(role: .description)",
   "android": "EqualTheme.typography.description"
  },
  {
-  "key": "Platform/type/description/weight",
+  "token": "platform.type.description.weight",
   "ios": ".dsText(role: .description)",
   "android": "EqualTheme.typography.description"
  },
  {
-  "key": "Platform/type/button/size",
+  "token": "platform.type.button.size",
   "ios": ".dsText(role: .button)",
   "android": "EqualTheme.typography.button"
  },
  {
-  "key": "Platform/type/button/line-height",
+  "token": "platform.type.button.line-height",
   "ios": ".dsText(role: .button)",
   "android": "EqualTheme.typography.button"
  },
  {
-  "key": "Platform/type/button/weight",
+  "token": "platform.type.button.weight",
   "ios": ".dsText(role: .button)",
   "android": "EqualTheme.typography.button"
  },
  {
-  "key": "Platform/type/sectionHeader/size",
+  "token": "platform.type.sectionHeader.size",
   "ios": ".dsText(role: .sectionHeader)",
   "android": "EqualTheme.typography.sectionHeader"
  },
  {
-  "key": "Platform/type/sectionHeader/line-height",
+  "token": "platform.type.sectionHeader.line-height",
   "ios": ".dsText(role: .sectionHeader)",
   "android": "EqualTheme.typography.sectionHeader"
  },
  {
-  "key": "Platform/type/sectionHeader/weight",
+  "token": "platform.type.sectionHeader.weight",
   "ios": ".dsText(role: .sectionHeader)",
   "android": "EqualTheme.typography.sectionHeader"
  },
  {
-  "key": "Platform/type/chip/size",
+  "token": "platform.type.chip.size",
   "ios": ".dsText(role: .chip)",
   "android": "EqualTheme.typography.chip"
  },
  {
-  "key": "Platform/type/chip/line-height",
+  "token": "platform.type.chip.line-height",
   "ios": ".dsText(role: .chip)",
   "android": "EqualTheme.typography.chip"
  },
  {
-  "key": "Platform/type/chip/weight",
+  "token": "platform.type.chip.weight",
   "ios": ".dsText(role: .chip)",
   "android": "EqualTheme.typography.chip"
  },
  {
-  "key": "Platform/type/helper/size",
+  "token": "platform.type.helper.size",
   "ios": ".dsText(role: .helper)",
   "android": "EqualTheme.typography.helper"
  },
  {
-  "key": "Platform/type/helper/line-height",
+  "token": "platform.type.helper.line-height",
   "ios": ".dsText(role: .helper)",
   "android": "EqualTheme.typography.helper"
  },
  {
-  "key": "Platform/type/helper/weight",
+  "token": "platform.type.helper.weight",
   "ios": ".dsText(role: .helper)",
   "android": "EqualTheme.typography.helper"
  },
  {
-  "key": "Platform/type/status/size",
+  "token": "platform.type.status.size",
   "ios": ".dsText(role: .status)",
   "android": null
  },
  {
-  "key": "Platform/type/status/line-height",
+  "token": "platform.type.status.line-height",
   "ios": ".dsText(role: .status)",
   "android": null
  },
  {
-  "key": "Platform/type/status/weight",
+  "token": "platform.type.status.weight",
   "ios": ".dsText(role: .status)",
   "android": null
  },
  {
-  "key": "Platform/type/caption/size",
+  "token": "platform.type.caption.size",
   "ios": ".dsText(role: .caption)",
   "android": "EqualTheme.typography.caption"
  },
  {
-  "key": "Platform/type/caption/line-height",
+  "token": "platform.type.caption.line-height",
   "ios": ".dsText(role: .caption)",
   "android": "EqualTheme.typography.caption"
  },
  {
-  "key": "Platform/type/caption/weight",
+  "token": "platform.type.caption.weight",
   "ios": ".dsText(role: .caption)",
   "android": "EqualTheme.typography.caption"
  },
  {
-  "key": "Platform/type/label/size",
+  "token": "platform.type.label.size",
   "ios": ".dsText(role: .label)",
   "android": null
  },
  {
-  "key": "Platform/type/label/line-height",
+  "token": "platform.type.label.line-height",
   "ios": ".dsText(role: .label)",
   "android": null
  },
  {
-  "key": "Platform/type/label/weight",
+  "token": "platform.type.label.weight",
   "ios": ".dsText(role: .label)",
   "android": null
  },
  {
-  "key": "Platform/type/micro/size",
+  "token": "platform.type.micro.size",
   "ios": ".dsText(role: .micro)",
   "android": "EqualTheme.typography.micro"
  },
  {
-  "key": "Platform/type/micro/line-height",
+  "token": "platform.type.micro.line-height",
   "ios": ".dsText(role: .micro)",
   "android": "EqualTheme.typography.micro"
  },
  {
-  "key": "Platform/type/micro/weight",
+  "token": "platform.type.micro.weight",
   "ios": ".dsText(role: .micro)",
   "android": "EqualTheme.typography.micro"
  },
  {
-  "key": "Product/component/button/label-style-regular",
+  "token": "brand.component.button.label-style-regular",
   "ios": "PrimaryButtonStyle.regular / EqualType.button",
   "android": null
  },
  {
-  "key": "Product/component/button/label-style-large",
+  "token": "brand.component.button.label-style-large",
   "ios": "PrimaryButtonStyle.large / EqualType.buttonLarge",
   "android": null
  },
  {
-  "key": "Product/component/button/label-size-regular",
+  "token": "brand.component.button.label-size-regular",
   "ios": "callout 16 / button 15",
   "android": null
  },
  {
-  "key": "Product/component/button/padding-h-mini",
+  "token": "brand.component.button.padding-h-mini",
   "ios": null,
   "android": null
  },
  {
-  "key": "Product/component/button/padding-h-small",
+  "token": "brand.component.button.padding-h-small",
   "ios": "2 × 12 / cardPadding",
   "android": null
  },
  {
-  "key": "Product/component/button/padding-h-regular",
+  "token": "brand.component.button.padding-h-regular",
   "ios": "2 × 14 / Space.xl",
   "android": null
  },
  {
-  "key": "Product/component/button/padding-h-large",
+  "token": "brand.component.button.padding-h-large",
   "ios": "2 × 16 / Space.xxl",
   "android": null
  },
  {
-  "key": "Color/text/muted",
+  "token": "color.text.muted",
   "ios": "DSColors.text.muted",
   "android": "EqualTheme.colors.text.muted"
  },
  {
-  "key": "Product/action/light-15",
+  "token": "brand.action.light-15",
   "ios": null,
   "android": null
  },
  {
-  "key": "Product/action/dark-15",
+  "token": "brand.action.dark-15",
   "ios": null,
   "android": null
  },
  {
-  "key": "Color/button/primary-tint",
+  "token": "color.button.primary-tint",
   "ios": "DSColors.button.primaryTint",
   "android": "EqualTheme.colors.button.primaryTint"
  },
  {
-  "key": "Color/component/media/scrim",
+  "token": "color.component.media.scrim",
   "ios": "DSColors.component.media.scrim",
   "android": "EqualTheme.colors.component.media.scrim"
  },
  {
-  "key": "Color/component/message-card/tile",
+  "token": "color.component.message-card.tile",
   "ios": "DSColors.component.messageCard.tile",
   "android": "EqualTheme.colors.component.messageCard.tile"
  },
  {
-  "key": "Color/stroke/error-muted",
+  "token": "color.stroke.error-muted",
   "ios": "DSColors.stroke.errorMuted",
   "android": "EqualTheme.colors.stroke.errorMuted"
  },
  {
-  "key": "Color/component/toast/error",
+  "token": "color.component.toast.error",
   "ios": "DSColors.error",
   "android": "EqualTheme.colors.component.toast.error"
  },
  {
-  "key": "Color/component/sheet/opaque",
+  "token": "color.component.sheet.opaque",
   "ios": "DSSheetSurface.opaque",
   "android": "EqualTheme.colors.component.sheet.opaque"
  },
  {
-  "key": "Color/component/sheet/plain",
+  "token": "color.component.sheet.plain",
   "ios": "DSColors.background.sheet",
   "android": "EqualTheme.colors.background.sheet"
  },
  {
-  "key": "Color/component/sheet-action/secondary",
+  "token": "color.component.sheet-action.secondary",
   "ios": "DSColors.pureColor",
   "android": "EqualTheme.colors.component.sheetAction.secondary"
  },
  {
-  "key": "Color/component/sheet-action/destructive",
+  "token": "color.component.sheet-action.destructive",
   "ios": "Color(hex: 0xC50000)",
   "android": "EqualTheme.colors.component.sheetAction.destructive"
  },
  {
-  "key": "Color/component/sheet-action/on-destructive",
+  "token": "color.component.sheet-action.on-destructive",
   "ios": "Color.white",
   "android": "EqualTheme.colors.component.sheetAction.onDestructive"
  },
  {
-  "key": "Product/action/light-12",
+  "token": "brand.action.light-12",
   "ios": null,
   "android": null
  },
  {
-  "key": "Product/action/dark-12",
+  "token": "brand.action.dark-12",
   "ios": null,
   "android": null
  },
  {
-  "key": "Color/component/sheet-action/outlined-tint",
+  "token": "color.component.sheet-action.outlined-tint",
   "ios": "tokens.colors.primary.opacity(0.12)",
   "android": "EqualTheme.colors.component.sheetAction.outlinedTint"
  },
  {
-  "key": "Color/component/sheet-action/danger",
+  "token": "color.component.sheet-action.danger",
   "ios": "DSColors.error",
   "android": "EqualTheme.colors.component.sheetAction.danger"
  },
  {
-  "key": "Color/component/sheet-action/danger-tint",
+  "token": "color.component.sheet-action.danger-tint",
   "ios": "DSColors.error.opacity(0.12)",
   "android": "EqualTheme.colors.component.sheetAction.dangerTint"
  },
  {
-  "key": "Color/component/timeline/surface",
+  "token": "color.component.timeline.surface",
   "ios": "ChatRowPalette.threadSurface",
   "android": null
  },
  {
-  "key": "Color/component/timeline/bubble-own",
+  "token": "color.component.timeline.bubble-own",
   "ios": "ChatRowPalette.bubbleOwn",
   "android": null
  },
  {
-  "key": "Color/component/timeline/bubble-other",
+  "token": "color.component.timeline.bubble-other",
   "ios": "ChatRowPalette.bubbleOther",
   "android": null
  },
  {
-  "key": "Color/component/timeline/sender-assistant",
+  "token": "color.component.timeline.sender-assistant",
   "ios": "ChatRowPalette.senderAssistant",
   "android": null
  },
  {
-  "key": "Color/component/timeline/sender-user",
+  "token": "color.component.timeline.sender-user",
   "ios": "ChatRowPalette.senderUser",
   "android": null
  },
  {
-  "key": "Color/component/timeline/sender-caller",
+  "token": "color.component.timeline.sender-caller",
   "ios": "ChatRowPalette.senderCaller",
   "android": null
  },
  {
-  "key": "Color/component/timeline/message",
+  "token": "color.component.timeline.message",
   "ios": "ChatRowPalette.message",
   "android": null
  },
  {
-  "key": "Color/component/timeline/timestamp",
+  "token": "color.component.timeline.timestamp",
   "ios": "ChatRowPalette.timestamp",
   "android": null
  },
  {
-  "key": "Color/component/timeline/detail",
+  "token": "color.component.timeline.detail",
   "ios": "ChatRowPalette.detailPrimary",
   "android": null
  },
  {
-  "key": "Color/component/timeline/detail-secondary",
+  "token": "color.component.timeline.detail-secondary",
   "ios": "ChatRowPalette.detailSecondary",
   "android": null
  },
  {
-  "key": "Color/component/timeline/date-pill",
+  "token": "color.component.timeline.date-pill",
   "ios": "ChatRowPalette.pillBackground · 92%",
   "android": null
  },
  {
-  "key": "Color/component/timeline/pill",
+  "token": "color.component.timeline.pill",
   "ios": "ChatRowPalette.pillBackground",
   "android": null
  },
  {
-  "key": "Color/component/timeline/pill-text",
+  "token": "color.component.timeline.pill-text",
   "ios": "ChatRowPalette.pillDayText",
   "android": null
  },
  {
-  "key": "Color/component/timeline/tag-border",
+  "token": "color.component.timeline.tag-border",
   "ios": "ChatRowPalette.tagBorder",
   "android": null
  },
  {
-  "key": "Color/component/timeline/notice",
+  "token": "color.component.timeline.notice",
   "ios": "ChatRowPalette.noticeBackground",
   "android": null
  },
  {
-  "key": "Color/component/timeline/notice-text",
+  "token": "color.component.timeline.notice-text",
   "ios": "ChatRowPalette.noticeText",
   "android": null
  },
  {
-  "key": "Color/component/timeline/card",
+  "token": "color.component.timeline.card",
   "ios": "ChatRowPalette.cardBackground",
   "android": null
  },
  {
-  "key": "Color/component/timeline/icon-well",
+  "token": "color.component.timeline.icon-well",
   "ios": "ChatRowPalette.cardIconBackground",
   "android": null
  },
  {
-  "key": "Color/component/timeline/divider",
+  "token": "color.component.timeline.divider",
   "ios": "ChatRowPalette.cardDivider",
   "android": null
  },
  {
-  "key": "Color/component/timeline/action",
+  "token": "color.component.timeline.action",
   "ios": "ChatRowPalette.cardAction",
   "android": null
  },
  {
-  "key": "Color/component/timeline/action-disabled",
+  "token": "color.component.timeline.action-disabled",
   "ios": "ChatRowPalette.cardActionDisabled",
   "android": null
  },
  {
-  "key": "Color/component/timeline/waveform-track",
+  "token": "color.component.timeline.waveform-track",
   "ios": "ChatRowPalette.waveformTrack",
   "android": null
  },
  {
-  "key": "Color/component/timeline/audio-surface",
+  "token": "color.component.timeline.audio-surface",
   "ios": "ChatRowPalette.audioSurface",
   "android": null
  },
  {
-  "key": "Color/component/timeline/icon-missed",
+  "token": "color.component.timeline.icon-missed",
   "ios": "ChatRowPalette.cardIconNotAnswered",
   "android": null
  },
  {
-  "key": "Color/component/timeline/icon-muted",
+  "token": "color.component.timeline.icon-muted",
   "ios": "ChatCallRowView · muted tint",
   "android": null
  },
  {
-  "key": "Color/component/timeline/well-muted",
+  "token": "color.component.timeline.well-muted",
   "ios": "ChatCallRowView · muted well",
   "android": null
  },
  {
-  "key": "Color/component/timeline/well-patched",
+  "token": "color.component.timeline.well-patched",
   "ios": "ChatCallRowView · patched well",
   "android": null
  },
  {
-  "key": "Color/component/timeline/star-off",
+  "token": "color.component.timeline.star-off",
   "ios": "RatingView · unselected",
   "android": null
  },
  {
-  "key": "Color/component/timeline/thumb",
+  "token": "color.component.timeline.thumb",
   "ios": "SettingsPalette · thumbs fill",
   "android": null
  },
  {
-  "key": "Color/component/timeline/thumb-ring",
+  "token": "color.component.timeline.thumb-ring",
   "ios": "SettingsPalette · thumbs ring",
   "android": null
  },
  {
-  "key": "Color/component/timeline/thumb-ink",
+  "token": "color.component.timeline.thumb-ink",
   "ios": "SettingsPalette · thumbs idle ink",
   "android": null
  },
  {
-  "key": "Color/component/timeline/thumb-ink-selected",
+  "token": "color.component.timeline.thumb-ink-selected",
   "ios": "SettingsPalette · thumbs selected ink",
   "android": null
  },
  {
-  "key": "Color/component/timeline/action-card",
+  "token": "color.component.timeline.action-card",
   "ios": "ChatRowPalette.actionCardSurface",
   "android": null
  },
  {
-  "key": "Color/component/timeline/action-card-box",
+  "token": "color.component.timeline.action-card-box",
   "ios": "ChatRowPalette.actionCardBox",
   "android": null
  },
  {
-  "key": "Color/component/timeline/action-card-title",
+  "token": "color.component.timeline.action-card-title",
   "ios": "ChatRowPalette.actionCardTitle",
   "android": null
  },
  {
-  "key": "Color/component/timeline/action-card-detail",
+  "token": "color.component.timeline.action-card-detail",
   "ios": "ChatRowPalette.actionCardDetail",
   "android": null
  },
  {
-  "key": "Color/component/timeline/disclaimer",
+  "token": "color.component.timeline.disclaimer",
   "ios": "ConversationTimelineView · disclaimer",
   "android": null
  },
  {
-  "key": "Color/component/timeline/disclaimer-text",
+  "token": "color.component.timeline.disclaimer-text",
   "ios": "ConversationTimelineView · disclaimer text",
   "android": null
  },
  {
-  "key": "Color/component/timeline/disclaimer-rule",
+  "token": "color.component.timeline.disclaimer-rule",
   "ios": "ConversationTimelineView · disclaimer rule",
   "android": null
  },
  {
-  "key": "Color/component/timeline/avatar-ground",
+  "token": "color.component.timeline.avatar-ground",
   "ios": "ChatTimelineRowView · Color.gray 15%",
   "android": null
  },
  {
-  "key": "Color/component/timeline/mark-dot",
+  "token": "color.component.timeline.mark-dot",
   "ios": "EqualLogoMark · dots",
   "android": null
  },
  {
-  "key": "Color/component/chat-bubble/user-fill",
+  "token": "color.component.chat-bubble.user-fill",
   "ios": "DSColors.component.chatBubble.userFill",
   "android": null
  },
  {
-  "key": "Color/component/answer/yes-fill",
+  "token": "color.component.answer.yes-fill",
   "ios": "DSColors.component.answer.yesFill",
   "android": null
  },
  {
-  "key": "Color/component/answer/yes-text",
+  "token": "color.component.answer.yes-text",
   "ios": "DSColors.component.answer.yesText",
   "android": null
  },
  {
-  "key": "Color/component/answer/other-fill",
+  "token": "color.component.answer.other-fill",
   "ios": "DSColors.component.answer.otherFill",
   "android": null
  },
  {
-  "key": "Color/component/answer/other-text",
+  "token": "color.component.answer.other-text",
   "ios": "DSColors.component.answer.otherText",
   "android": null
  },
  {
-  "key": "Radius/layout/pill",
+  "token": "radius.layout.pill",
   "ios": "DSLayout.pillRadius",
   "android": null
  },
  {
-  "key": "Size/layout/recap-width",
+  "token": "size.layout.recap-width",
   "ios": "DSLayout.recapWidth",
   "android": null
  },
  {
-  "key": "Size/layout/recap-height",
+  "token": "size.layout.recap-height",
   "ios": "DSLayout.recapHeight",
   "android": null
  },
  {
-  "key": "Size/layout/food-tile-height",
+  "token": "size.layout.food-tile-height",
   "ios": "DSLayout.foodTileHeight",
   "android": null
  }

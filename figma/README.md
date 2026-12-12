@@ -42,3 +42,13 @@ The three files from `export.js` must come from the same run. `ingest.py` refuse
 5. `python3 scripts/ingest.py all`, then `python3 scripts/check_sync.py`.
 
 Steps 2 and 3 use macOS `sips`.
+
+## Has Figma changed since the export?
+
+Run `fingerprint.js` in the Figma file, save what it returns, and:
+
+```bash
+python3 scripts/check_sync.py --live fingerprint.json
+```
+
+It lists every variable that was changed, added or deleted since the export.

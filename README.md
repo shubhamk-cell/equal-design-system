@@ -1,48 +1,127 @@
-# Equal design system
+# Equal Design System
 
-The single source of truth for the Equal design system, as files. It holds every token, component, icon and illustration of the unified Figma file in forms that code and people can read, for both products (Equal AI and Equal Messages) and both platforms (iOS and Android).
+The design system behind the Equal apps: Equal AI and Equal Messages, on iOS and Android.
 
-Everything under `tokens/`, `dist/`, `components/`, `assets/` and `figma/snapshot/` comes from one export of the Figma file. None of it is written by hand. `scripts/check_sync.py` proves that on every push.
+This repository is the source of truth for code. It holds the design tokens in the W3C Design Tokens format, ready-made files for iOS, Android and the web, the specification of every component, and the icon and illustration libraries. All of it is generated from the Equal design system Figma file and verified against it on every push.
 
-- **What every field means:** [SCHEMA.md](SCHEMA.md).
-- **What the export contains, platform coverage, and open questions in the Figma file:** [AUDIT.md](AUDIT.md) (generated).
-- **How to export from Figma:** [figma/README.md](figma/README.md).
+- **Website (visual reference):** https://equal-design-system.vercel.app
+- **Figma file:** https://www.figma.com/design/dgdJ6OjhdqxKsrFwo4qgby/
+- **Token format:** [TOKENS.md](TOKENS.md)
+- **How to change something:** [CONTRIBUTING.md](CONTRIBUTING.md)
+- **What the current export contains:** [STATUS.md](STATUS.md)
+- **Release notes:** [CHANGELOG.md](CHANGELOG.md)
 
-## What is here
+## Principles
+
+1. **One system.** Equal AI is the core. Equal Messages uses the same tokens and components and changes a small set of values, its brand.
+2. **One name per token.** `color.bg.surface` is called that in Figma, in this repository and, written in each language's style, in Swift, Android and CSS.
+3. **Same on iOS and Android.** Colour, spacing, radius, size, borders, opacity and motion are identical on both platforms. Only what each platform has its own convention for differs: the type scale, the minimum tap target and system bar sizes.
+4. **Roles, not raw values.** Screens use semantic tokens (`color.text.primary`), never palette colours or numbers.
+5. **Figma decides, this repository records.** A value changes here only through a new export from Figma.
+
+## Use the tokens
+
+Pick the folder for your platform and brand. Every file is generated; do not edit it.
+
+### iOS
+
+`dist/ios/EqualAI/EqualTokens.swift` or `dist/ios/Messages/EqualTokens.swift`. Add the file to your target.
+
+```swift
+Text("Call screening is on")
+    .foregroundColor(EqualTokens.Color.textPrimary)
+    .padding(EqualTokens.Spacing.scaleMedium)
+    .background(EqualTokens.Color.bgSurface)
+```
+
+Colours follow light and dark appearance on their own. Lengths are points; durations are seconds.
+
+### Android
+
+`dist/android/equal-ai/res/` or `dist/android/messages/res/`. Copy `values/equal_tokens.xml` and `values-night/equal_tokens.xml` into your module's `res` folder.
+
+```xml
+<TextView
+    android:textColor="@color/eq_color_text_primary"
+    android:padding="@dimen/eq_spacing_scale_medium"
+    android:background="@color/eq_color_bg_surface" />
+```
+
+Lengths are dp, text sizes sp, durations milliseconds. Dark values are in `values-night`.
+
+### Web
+
+`dist/css/tokens.css`.
+
+```html
+<html data-brand="messages" data-theme="dark">
+```
+
+```css
+.card { background: var(--eq-color-bg-surface); padding: var(--eq-spacing-scale-medium); }
+```
+
+### Anything else
+
+- `dist/json/<brand>.<theme>.<platform>.json`: every token with its final value for one combination.
+- `dist/tokens.json`: every token with all of its values, names and Figma details in one file.
+- `tokens/`: the source token files, for any tool that reads the W3C format.
+
+## What is in the repository
 
 | Path | What it holds |
 |---|---|
-| `tokens/tokens.json` | Every Figma variable: its values per mode, its unit, its resolved value in all 8 combinations of product, theme and platform, and its code name on iOS and on Android. Also every text style and effect style. |
-| `dist/ios/`, `dist/android/` | One flat file per product and theme for each platform, with that platform's names and units. |
-| `dist/tokens.css` | CSS custom properties, switched with `data-product`, `data-theme` and `data-platform`. |
-| `dist/platform-names.json` | The iOS and Android name of each token. |
-| `dist/platform-coverage.json` | What each platform has named and what it has not. |
-| `components/components.json` | Every page of the Figma file: its documentation sections and each component's description, properties, variants and bindings. |
-| `assets/icons/` | Every icon as SVG, with an index and a map of which names are drawn for both platforms. |
-| `assets/illustrations/` | Every illustration as SVG, with an index. |
+| `tokens/` | The design tokens, in the [W3C Design Tokens format](https://www.designtokens.org/TR/2025.10/format/). `core/` is shared by everything, `brand/` holds what Equal AI and Messages set differently, `theme/` holds light and dark colours, `platform/` holds the iOS and Android type scale and system sizes. `equal.resolver.json` says how they combine. |
+| `dist/` | Files built from the tokens for each platform. |
+| `components/` | Every component of the Figma file: description, properties, variants and the tokens it uses, and every documentation section. |
+| `assets/icons/`, `assets/illustrations/` | Every icon and illustration as SVG, each with an index. |
 | `assets/figma/` | An image of every documentation section of the Figma file. |
-| `figma/snapshot/` | The raw export the rest is generated from. |
-| `figma/scripts/` | The scripts that export from Figma. |
-| `build/messages-ios/` | A dated copy of what the Messages iOS build ships, for comparison. Not generated from Figma. |
-| `scripts/` | `ingest.py` generates, `check_sync.py` verifies, `build_site.py` builds the website. Python 3.9 or later, standard library only. |
-| `site/` | The website's page, styles and script. |
-| `MANIFEST.json` | A hash of every generated file. |
+| `apps/` | What the apps ship today, for comparison. Not generated from Figma. |
+| `figma/` | The raw export everything is generated from, and the scripts that take it. |
+| `scripts/` | `ingest.py` generates, `check_sync.py` verifies, `build_site.py` builds the website. Python 3.9 or later, no dependencies. |
+| `site/` | The website's source. |
 
-## Rules of this repository
+## Token names
 
-1. **Figma decides, this repository records.** A value changes here only through a new export.
-2. **A token is referred to by its key**, `Collection/name` (for example `Spacing/scale/xs`). A bare Figma name is not unique.
-3. **Every number has a unit, every colour has an exact alpha, every token has a resolved value in every context.** Nothing is left to be inferred.
-4. **Both platforms are always stated.** A token carries its iOS name and its Android name; where one is missing it is `null`, with what Figma says about it. Values that differ between iOS and Android are resolved separately.
-5. **Generated files are never edited.** `MANIFEST.json` and the checks catch it.
+A token's name is its group and its path, joined with dots.
 
-## iOS and Android
+| Group | What it is | Example |
+|---|---|---|
+| `color` | Semantic colours, light and dark. The ones to use. | `color.text.primary` |
+| `spacing`, `radius`, `size`, `stroke`, `opacity` | Layout and shape | `spacing.scale.medium` |
+| `motion` | Durations and springs | `motion.duration.fast` |
+| `typography` | Font family, tracking and each platform's type scale | `typography.family.base` |
+| `text` | Text styles (a role such as body or button) | `text.role.button` |
+| `elevation` | Shadows | `elevation.level2` |
+| `platform` | Values that follow iOS or Android conventions | `platform.min-tap-target` |
+| `brand` | What Equal AI and Messages set differently | `brand.action.light` |
+| `palette` | Raw colours behind the semantic ones. Not for direct use. | `palette.grey.14` |
 
-- Lengths are points on iOS and dp on Android; text sizes are points on iOS and sp on Android. One value is the same physical size on both.
-- `dist/ios/` and `dist/android/` hold the resolved values each platform should show, with that platform's names and units.
-- Text styles state what they render as in the iOS platform mode and in the Android platform mode.
-- The Equal AI icon set is drawn once per platform; `assets/icons/platform-map.json` pairs them by name.
-- `AUDIT.md` shows how many tokens each platform has named. A token without an Android name still has an Android value: the Android app has not built a constant for it yet.
+The same name in each language:
+
+| Token | Swift | Android | CSS |
+|---|---|---|---|
+| `color.bg.surface` | `EqualTokens.Color.bgSurface` | `@color/eq_color_bg_surface` | `var(--eq-color-bg-surface)` |
+| `spacing.scale.medium` | `EqualTokens.Spacing.scaleMedium` | `@dimen/eq_spacing_scale_medium` | `var(--eq-spacing-scale-medium)` |
+
+## Verified, not typed
+
+```bash
+python3 scripts/check_sync.py
+```
+
+| Check | What it proves |
+|---|---|
+| generated | Every generated file is byte for byte what the export produces. |
+| figma | The export resolves every variable, in every brand, theme and platform, exactly as Figma itself does. |
+| tokens | The token files are valid, and read on their own through the resolver they give Figma's values. |
+| references | Everything a component or style points at exists, and every name is unique. |
+| outputs | The Swift files compile, the Android resources are well-formed, and each output holds every token. |
+| assets | Every image, icon and illustration listed exists at its stated size, and nothing else is in `assets/`. |
+| manifest | `MANIFEST.json` holds the current hash of every generated file. |
+| apps | The colours the Messages iOS app ships equal the token values. |
+
+The checks run on every push. `STATUS.md` shows what the current export contains.
 
 ## The website
 
@@ -54,46 +133,10 @@ python3 scripts/build_site.py
 python3 -m http.server 4173 --directory _site
 ```
 
-Then open `http://localhost:4173`. The site is a visual reference built from these files; it adds nothing of its own. `scripts/deploy_vercel.sh` publishes it.
+The site is a visual reference built from this repository. It adds nothing of its own. `sh scripts/deploy_vercel.sh` publishes it.
 
-## The checks
+## Not covered
 
-```bash
-python3 scripts/check_sync.py
-```
-
-| Check | What it proves |
-|---|---|
-| generated | Every generated file is byte for byte what `ingest.py` makes from the export. |
-| resolver | Every value resolved here, for every variable in every context, equals what Figma's own resolver returned in the same export. |
-| schema | The token and component files follow `SCHEMA.md`: required fields, units, complete contexts, unique keys, ids and CSS names. |
-| references | Every alias, token, text style, effect style and component that something points at exists. |
-| assets | Every documentation image, icon and illustration listed exists, at its stated size, and no other file is in `assets/`. |
-| manifest | `MANIFEST.json` lists every generated file with its current hash. |
-| build | Every colour of the Messages iOS build equals the Figma value in the Messages product mode, in light and dark. |
-
-One more check compares the snapshot with Figma as it is now:
-
-```bash
-python3 scripts/check_sync.py --live fingerprint.json
-```
-
-`fingerprint.json` is what `figma/scripts/fingerprint.js` returns when run in the Figma file. The check lists every variable that changed, was added or was deleted since the export.
-
-## After a change in Figma
-
-1. Run the fingerprint and the `--live` check to see what changed.
-2. Export again and decode into `figma/snapshot/` (see `figma/README.md`). Retake the screenshot of any documentation page that changed.
-3. `python3 scripts/ingest.py all`, then `python3 scripts/check_sync.py`.
-4. Commit. The diff of `tokens/tokens.json` is the change log.
-5. Apply the changed tokens to the apps and refresh `build/messages-ios/`.
-
-## After a change in an app's design system
-
-Make the same change in the Figma file in the same round of work, then export as above. The build check fails until Figma and the build agree.
-
-## What is not checked
-
-- A component's layout is not compared with any app's code. The repository records what Figma says about each component.
-- The build check covers the colours of the Messages iOS build. Other token types, the Equal AI builds and the Android builds are not compared.
-- Documentation images are checked for presence and size, not content: after a visual change in Figma, the page's screenshot has to be retaken.
+- A component's layout is not compared with any app's code.
+- The apps check covers the colours of the Messages iOS app only.
+- Documentation images are checked for presence and size, not content.

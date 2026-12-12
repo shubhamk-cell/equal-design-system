@@ -1,11 +1,11 @@
-/* Equal design system site. Everything shown comes from data/*.js, which scripts/build_site.py writes from the repository's files. */
+/* Equal Design System site. Everything shown comes from data/*.js, which scripts/build_site.py writes from the repository's files. */
 (function () {
   'use strict';
   var T = window.DS_TOKENS, C = window.DS_COMPONENTS, ICONS = window.DS_ICONS || [], ILLS = window.DS_ILLUSTRATIONS || [],
-    GUIDES = window.DS_GUIDES || [], PREVIEWS = window.DS_PREVIEWS || [], META = window.DS_META;
+    G = window.DS_GUIDES, PREVIEWS = window.DS_PREVIEWS || [], META = window.DS_META;
   var root = document.documentElement, main = document.getElementById('main'), nav = document.getElementById('nav');
 
-  // ---- small helpers ------------------------------------------------------------------------------------------
+  // ---- helpers ------------------------------------------------------------------------------------------------
   function h(tag, attrs) {
     var el = document.createElement(tag), i, k;
     attrs = attrs || {};
@@ -28,153 +28,163 @@
     get: function (k, d) { try { return localStorage.getItem('eqds.' + k) || d; } catch (e) { return d; } },
     set: function (k, v) { try { localStorage.setItem('eqds.' + k, v); } catch (e) { /* private mode */ } }
   };
-  var state = { product: store.get('product', 'core'), target: null };
+  var state = { brand: store.get('brand', 'equal-ai'), target: null, tokenQuery: '', tokenGroup: '', tokenOpen: null };
+  if (state.brand !== 'equal-ai' && state.brand !== 'messages') state.brand = 'equal-ai';
+  var BRAND = { 'equal-ai': 'Equal AI', 'messages': 'Messages' };
   var FIGMA = 'https://www.figma.com/design/' + META.figma.file + '/';
-  var EXPORTED = META.figma.exportedAt.slice(0, 16).replace('T', ' ') + ' UTC';
+  var EXPORTED = META.figma.exportedAt.slice(0, 10);
   function figmaLink(id, label) {
     return h('a', { class: 'ext', href: FIGMA + '?node-id=' + String(id).replace(':', '-'), target: '_blank', rel: 'noopener' }, (label || 'Open in Figma') + ' ↗');
   }
-  function copy(text, btn) {
-    var done = function (ok) { var old = btn.textContent; btn.textContent = ok ? 'Copied' : 'Copy failed'; setTimeout(function () { btn.textContent = old; }, 1400); };
-    try { navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); }); } catch (e) { done(false); }
+  function copyBtn(text) {
+    return h('button', { class: 'copy', type: 'button', onclick: function (e) {
+      e.stopPropagation();
+      var b = e.currentTarget, done = function (ok) { b.textContent = ok ? 'Copied' : 'Failed'; setTimeout(function () { b.textContent = 'Copy'; }, 1400); };
+      try { navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); }); } catch (err) { done(false); }
+    } }, 'Copy');
   }
+  function code(text) { return h('span', { class: 'codeline' }, h('code', {}, text), copyBtn(text)); }
   function jump(id) { var el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  function title(s) { return s.charAt(0).toUpperCase() + s.slice(1).replace(/-/g, ' '); }
 
   // ---- tokens -------------------------------------------------------------------------------------------------
-  var byKey = {};
-  T.tokens.forEach(function (t) { byKey[t.key] = t; });
-  var UNIT = { 'length': ['pt', 'dp'], 'text-length': ['pt', 'sp'], 'percent': ['%', '%'], 'milliseconds': ['ms', 'ms'], 'seconds': ['s', 's'], 'percent-of-font-size': ['% of size', '% of size'] };
-  function resolved(t, theme, platform) { return t.resolved[state.product + '.' + (theme || 'light') + '.' + (platform || 'ios')]; }
-  function cssColor(c) {
+  var byName = {};
+  T.tokens.forEach(function (t) { byName[t.name] = t; });
+  function val(t, theme, platform, brand) { return t.resolved[(brand || state.brand) + '.' + (theme || 'light') + '.' + (platform || 'ios')]; }
+  function css(c) {
     if (!c || !c.hex) return 'transparent';
     if (c.alpha === 1) return c.hex;
     return 'rgba(' + parseInt(c.hex.slice(1, 3), 16) + ',' + parseInt(c.hex.slice(3, 5), 16) + ',' + parseInt(c.hex.slice(5, 7), 16) + ',' + c.alpha + ')';
   }
-  function colorLabel(c) { return c.alpha === 1 ? c.hex : c.hex + ' at ' + Math.round(c.alpha * 10000) / 100 + '%'; }
-  function show(t, v) { return t.type === 'color' ? colorLabel(v) : String(v); }
-  function unitLabel(t) {
-    if (!t.unit) return '';
-    var u = UNIT[t.unit];
-    return u[0] === u[1] ? u[0] : u[0] + ' on iOS, ' + u[1] + ' on Android';
+  var WEIGHT = { 100: 'Thin', 200: 'ExtraLight', 300: 'Light', 400: 'Regular', 500: 'Medium', 600: 'SemiBold', 700: 'Bold', 800: 'ExtraBold', 900: 'Black' };
+  function pct(n) { return Math.round(n * 10000) / 100 + '%'; }
+  function fmt(t, v, platform) {
+    switch (t.type) {
+      case 'color': return v.alpha === 1 ? v.hex : v.hex + ' at ' + pct(v.alpha);
+      case 'dimension': return v.value + (t.units ? ' ' + (platform ? t.units[platform] : (t.units.ios + ' · ' + t.units.android)) : '');
+      case 'duration': return v.value + ' ' + v.unit;
+      case 'number': return t.shownAsPercent ? pct(v) : (t.name.indexOf('typography.tracking.') === 0 ? v + '% of the font size' : String(v));
+      case 'fontWeight': return v + ' ' + (WEIGHT[v] || '');
+      case 'boolean': return v ? 'Yes' : 'No';
+      default: return String(v);
+    }
   }
-  var TOKEN_ROUTE = { 'Color': 'color', 'Spacing': 'spacing-and-layout', 'Radius': 'radius-stroke-and-size', 'Size': 'radius-stroke-and-size', 'Motion': 'elevation-opacity-and-motion',
-    'Typography': 'typography', 'Platform': 'platform-ios-and-android', 'Product': 'product-layer', 'Primitives': 'primitives' };
-  function tokenRoute(t) {
-    if (t.collection === 'Stroke & Opacity') return t.name.indexOf('stroke/') === 0 ? 'radius-stroke-and-size' : 'elevation-opacity-and-motion';
-    return TOKEN_ROUTE[t.collection];
-  }
-  function tagEl(text) { return h('span', { class: 'tag' + (/messages/i.test(text) ? ' msg' : '') }, text); }
-  function swatch(label, c) {
-    return h('span', { class: 'sw' }, h('em', {}, label), h('i', {}, h('b', { style: 'background:' + cssColor(c) })), colorLabel(c));
-  }
-  function visual(t, n) {
-    if (t.collection === 'Spacing') return h('span', { class: 'bar', style: 'width:' + Math.min(n, 200) + 'px' });
-    if (t.collection === 'Radius') return h('span', { class: 'box', style: 'border-radius:' + Math.min(n, 20) + 'px' });
-    if (t.collection === 'Size') return h('span', { class: 'dot', style: 'width:' + Math.min(n, 56) + 'px;height:' + Math.min(n, 56) + 'px' });
-    if (t.unit === 'length' && t.figmaScopes.indexOf('STROKE_FLOAT') >= 0) return h('span', { class: 'line', style: 'height:' + Math.max(n, 0.5) + 'px' });
-    if (t.unit === 'percent') return h('span', { class: 'op', style: 'opacity:' + n / 100 });
+  function chip(c, dark) { return h('span', { class: 'chipc ' + (dark ? 'd' : 'l'), title: fmt({ type: 'color' }, c) }, h('i', { style: 'background:' + css(c) })); }
+  function preview(t) {
+    var v = val(t);
+    if (t.type === 'color') return t.variesBy.indexOf('theme') >= 0 ? [chip(val(t, 'light')), chip(val(t, 'dark'), true)] : chip(v);
+    if (t.type === 'dimension') {
+      var n = v.value, g = t.name.split('.')[0];
+      if (g === 'spacing' || t.name.indexOf('padding') >= 0) return h('span', { class: 'bar', style: 'width:' + Math.min(n, 100) + 'px' });
+      if (g === 'radius') return h('span', { class: 'shape', style: 'border-radius:' + Math.min(n, 18) + 'px' });
+      if (g === 'stroke') return h('span', { class: 'rule', style: 'height:' + Math.max(n, 0.5) + 'px' });
+      if (g === 'size') return h('span', { class: 'dot', style: 'width:' + Math.min(n, 36) + 'px;height:' + Math.min(n, 36) + 'px' });
+    }
+    if (t.type === 'number' && t.shownAsPercent) return h('span', { class: 'opq', style: 'opacity:' + v });
     return null;
   }
-  function valueCell(t) {
-    if (t.type === 'color') return h('div', { class: 'swatches' }, swatch('Light', resolved(t, 'light')), swatch('Dark', resolved(t, 'dark')));
-    var ios = resolved(t, 'light', 'ios'), android = resolved(t, 'light', 'android');
-    if (t.variesBy.indexOf('platform') >= 0) {
-      var u = t.unit ? UNIT[t.unit] : ['', ''];
-      return h('div', { class: 'plat' }, h('em', {}, 'iOS'), h('span', { class: 'num' }, String(ios), h('span', { class: 'unit' }, u[0])),
-        h('em', {}, 'Android'), h('span', { class: 'num' }, String(android), h('span', { class: 'unit' }, u[1])));
+  function valueText(t) {
+    var el = h('div', { class: 'tok-val' });
+    if (t.variesBy.indexOf('platform') >= 0) add(el, ['iOS ' + fmt(t, val(t, 'light', 'ios'), 'ios'), h('small', {}, 'Android ' + fmt(t, val(t, 'light', 'android'), 'android'))]);
+    else if (t.variesBy.indexOf('theme') >= 0) add(el, [fmt(t, val(t, 'light')), h('small', {}, 'Dark ' + fmt(t, val(t, 'dark')))]);
+    else add(el, fmt(t, val(t)));
+    return el;
+  }
+  function androidRef(t) {
+    var kind = { color: 'color', dimension: 'dimen', number: 'dimen', fontWeight: 'integer', fontFamily: 'string', boolean: 'bool' }[t.type] || (val(t).unit === 'ms' ? 'integer' : 'dimen');
+    return '@' + kind + '/' + t.names.android;
+  }
+  function tokenChip(name) {
+    var t = byName[name];
+    if (!t) return h('span', { class: 'chip' }, name);
+    return h('button', { class: 'chip', type: 'button', onclick: function (e) { e.stopPropagation(); goToken(name); } },
+      t.type === 'color' ? h('i', { style: 'background:' + css(val(t)) }) : null, name);
+  }
+  var MODE = { 'Equal AI (core)': 'Equal AI', 'Messages (extension)': 'Messages', 'Value': '' };
+  function detail(t) {
+    var box = h('div', { class: 'tok-detail' });
+    function sec(label) { var s = h('div', {}, h('h4', {}, label)); box.appendChild(s); return s; }
+    var palette = t.name.indexOf('palette.') === 0;
+    // values in every combination that matters
+    var axes = [['brand', ['equal-ai', 'messages'], BRAND], ['theme', ['light', 'dark'], { light: 'Light', dark: 'Dark' }], ['platform', ['ios', 'android'], { ios: 'iOS', android: 'Android' }]]
+      .filter(function (a) { return t.variesBy.indexOf(a[0]) >= 0; });
+    var dl = h('dl', { class: 'kv' });
+    if (!axes.length) add(dl, [h('dt', {}, 'Everywhere'), h('dd', {}, fmt(t, val(t)))]);
+    else {
+      var combos = [{}];
+      axes.forEach(function (a) { var next = []; combos.forEach(function (c) { a[1].forEach(function (o) { var n = {}; for (var k in c) n[k] = c[k]; n[a[0]] = o; next.push(n); }); }); combos = next; });
+      combos.forEach(function (c) {
+        var label = axes.map(function (a) { return a[2][c[a[0]]]; }).join(' · ');
+        add(dl, [h('dt', {}, label), h('dd', {}, fmt(t, val(t, c.theme, c.platform, c.brand), c.platform))]);
+      });
     }
-    var box = h('div', { class: 'num' });
-    if (t.type === 'number') add(box, [visual(t, Number(ios)), String(ios), h('span', { class: 'unit' }, unitLabel(t))]);
-    else add(box, String(ios));
+    add(sec('Value'), dl);
+    var aliases = Object.keys(t.values).filter(function (m) { return typeof t.values[m] === 'string' && t.values[m].charAt(0) === '{'; });
+    if (aliases.length) {
+      var al = h('dl', { class: 'kv' });
+      aliases.forEach(function (m) { add(al, [h('dt', {}, (MODE[m] != null ? MODE[m] : m) || 'Always'), h('dd', {}, tokenChip(t.values[m].slice(1, -1)))]); });
+      add(sec('Points to'), al);
+    }
+    if (t.spring) add(sec('Spring'), h('span', {}, 'Response ' + fmt(t, val(t)) + ', damping ' + t.spring.dampingFraction));
+    if (t.easing) add(sec('Easing'), h('code', {}, 'cubic-bezier(' + t.easing.join(', ') + ')'));
+    if (palette) add(sec('Use'), h('span', { class: 'sub' }, 'A raw palette colour. Screens and components use the semantic colour that points to it.'));
+    else {
+      var use = h('dl', { class: 'kv' });
+      add(use, [h('dt', {}, 'iOS'), h('dd', {}, code(t.names.swift)), h('dt', {}, 'Android'), h('dd', {}, code(androidRef(t))), h('dt', {}, 'Web'), h('dd', {}, code('var(' + t.names.css + ')'))]);
+      add(sec('Use it in code'), use);
+      var apps = h('dl', { class: 'kv' });
+      [['ios', 'iOS apps'], ['android', 'Android app']].forEach(function (p) {
+        add(apps, [h('dt', {}, p[1]), h('dd', {}, t.appCode[p[0]] ? h('code', {}, t.appCode[p[0]]) : 'No constant yet' + (t.appCodeNote[p[0]] ? ' (' + t.appCodeNote[p[0]] + ')' : ''))]);
+      });
+      add(sec('In today’s app code'), apps);
+    }
+    if (t.usedCount) {
+      add(sec('Used by'), h('div', { class: 'chips' }, t.usedBy.map(function (u) { return h('button', { class: 'chip', type: 'button', onclick: function () { go(u[0], 'c-' + u[1]); } }, u[2]); }),
+        t.usedCount > t.usedBy.length ? h('span', { class: 'count' }, '+' + (t.usedCount - t.usedBy.length) + ' more') : null));
+    }
+    add(sec('In Figma'), h('span', {}, h('code', {}, t.figma.name), ' in the ' + t.figma.collection + ' collection'));
     return box;
   }
-  function nameCell(t) {
-    function one(label, p) {
-      return [h('em', {}, label), p.name ? h('code', {}, p.name) : h('span', { class: 'none' }, p.note || (t.collection === 'Primitives' ? 'not used in code' : 'no name in Figma'))];
+  function tokenRow(t, open) {
+    var badges = [];
+    if (t.deprecated) badges.push(h('span', { class: 'badge' }, 'Retired'));
+    if (t.origin === 'messages') badges.push(h('span', { class: 'badge msg' }, 'Messages only'));
+    else if (t.variesBy.indexOf('brand') >= 0) badges.push(h('span', { class: 'badge' }, 'Differs by brand'));
+    var row = h('div', { class: 'tok', id: 't-' + t.figma.id });
+    var btn = h('button', { class: 'tok-main', type: 'button', 'aria-expanded': 'false' },
+      h('div', { class: 'tok-prev' }, preview(t)),
+      h('div', {}, h('span', { class: 'tok-name' }, t.name), badges.length ? h('span', { class: 'tok-badges' }, badges) : null, t.description ? h('span', { class: 'tok-desc' }, t.description) : null),
+      valueText(t));
+    function toggle() {
+      var isOpen = btn.getAttribute('aria-expanded') === 'true';
+      if (isOpen) { row.lastChild.remove(); btn.setAttribute('aria-expanded', 'false'); }
+      else { row.appendChild(detail(t)); btn.setAttribute('aria-expanded', 'true'); }
     }
-    return h('div', { class: 'plat' }, one('iOS', t.platforms.ios), one('Android', t.platforms.android));
+    btn.addEventListener('click', toggle);
+    row.appendChild(btn);
+    if (open) toggle();
+    return row;
   }
-  function refChip(key) {
-    var t = byKey[key];
-    if (!t) return h('span', { class: 'chip' }, key);
-    var dot = t.type === 'color' ? h('i', { style: 'background:' + cssColor(resolved(t)) }) : null;
-    return h('button', { class: 'chip', type: 'button', title: t.key, onclick: function (e) { e.stopPropagation(); go(tokenRoute(t), 't-' + t.id); } }, dot, t.name);
+  function tokenList(tokens, openName) { return h('div', { class: 'tokens' }, tokens.map(function (t) { return tokenRow(t, t.name === openName); })); }
+  function section(label, tokens, sub) {
+    if (!tokens.length) return null;
+    return h('div', { class: 'block' }, h('h2', {}, label), sub ? h('p', { class: 'sub' }, sub) : null, tokenList(tokens));
   }
-  function detailRow(t, cols) {
-    var dl = h('dl');
-    function row(k, v) { if (v == null || v === '' || (Array.isArray(v) && !v.length)) return; add(dl, [h('dt', {}, k), h('dd', {}, v)]); }
-    row('Key in this repository', h('code', {}, t.key));
-    Object.keys(t.values).forEach(function (mode) {
-      var v = t.values[mode];
-      row('In Figma · ' + mode, v && v.alias ? [document.createTextNode('alias of '), refChip(v.alias)] : show(t, v));
+  function fold(label, tokens, open) {
+    if (!tokens.length) return null;
+    return h('details', { class: 'fold', open: open }, h('summary', {}, label, h('small', {}, String(tokens.length))), tokenList(tokens));
+  }
+  function group(prefix, depth) {
+    var out = [], idx = {};
+    T.tokens.forEach(function (t) {
+      if (t.name.indexOf(prefix + '.') !== 0) return;
+      var key = t.name.split('.')[depth];
+      if (!(key in idx)) { idx[key] = out.length; out.push([key, []]); }
+      out[idx[key]][1].push(t);
     });
-    row('Unit', t.unit ? t.unit + ' (' + unitLabel(t) + ')' : null);
-    if (t.variesBy.length) {
-      row('Changes with', t.variesBy.join(', '));
-      row('Resolved', h('div', { class: 'ctx' }, T.contexts.map(function (c) { return h('div', {}, h('em', {}, c.replace(/\./g, ' · ')), show(t, t.resolved[c])); })));
-    } else {
-      row('Resolved', show(t, t.resolved[T.contexts[0]]) + ' in every product, theme and platform');
-    }
-    if (t.parameters) row('Parameters', JSON.stringify(t.parameters));
-    row('iOS', t.platforms.ios.name ? h('code', {}, t.platforms.ios.name) : (t.platforms.ios.note || 'no name in Figma'));
-    row('Android', t.platforms.android.name ? h('code', {}, t.platforms.android.name) : (t.platforms.android.note || 'no name in Figma'));
-    row('CSS (this repository)', h('code', {}, 'var(' + t.cssName + ')'));
-    row('Origin', t.origin || 'not tagged in Figma');
-    row('Figma scopes', t.figmaScopes.length ? t.figmaScopes.join(', ') : 'none');
-    row('Figma variable', [h('code', {}, t.id), t.hiddenFromPublishing ? ' (hidden from publishing)' : '']);
-    row('Description in Figma', t.figmaDescription);
-    if (t.usedBy) {
-      row('Used by', h('div', { class: 'chips' }, t.usedBy.map(function (u) {
-        return h('button', { class: 'chip', type: 'button', onclick: function () { go(u[0], 'c-' + u[1]); } }, u[2]);
-      }), t.usedCount > t.usedBy.length ? h('span', { class: 'count' }, '+' + (t.usedCount - t.usedBy.length) + ' more') : null));
-    }
-    return h('tr', { class: 'detail' }, h('td', { colspan: cols }, dl));
+    return out;
   }
-  function tokenTable(tokens) {
-    var body = h('tbody');
-    tokens.forEach(function (t) {
-      var tr = h('tr', { class: 'row', id: 't-' + t.id, tabindex: '0', 'aria-expanded': 'false' },
-        h('td', {}, h('div', { class: 'tname' }, t.name), t.tags.length ? h('div', { class: 'tags' }, t.tags.map(tagEl)) : null),
-        h('td', {}, valueCell(t)), h('td', {}, nameCell(t)), h('td', { class: 'tdesc' }, t.summary));
-      function toggle() {
-        var open = tr.getAttribute('aria-expanded') === 'true';
-        if (open) { tr.nextSibling.remove(); tr.setAttribute('aria-expanded', 'false'); }
-        else { tr.after(detailRow(t, 4)); tr.setAttribute('aria-expanded', 'true'); }
-      }
-      tr.addEventListener('click', toggle);
-      tr.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
-      body.appendChild(tr);
-    });
-    return h('div', { class: 'tokens' }, h('div', { class: 'scroll' }, h('table', {},
-      h('thead', {}, h('tr', {}, h('th', {}, 'Token'), h('th', {}, 'Value in ' + (state.product === 'messages' ? 'Messages' : 'Equal AI')), h('th', {}, 'Name in code'), h('th', {}, 'Used for'))), body)));
-  }
-  function groupName(t) {
-    var p = t.name.split('/');
-    if (p[0] === 'component' && p.length > 2) return 'component / ' + p[1];
-    return p.length > 1 ? p[0] : 'other';
-  }
-  function tokenBlocks(tokens, title, sub) {
-    var groups = [], idx = {};
-    tokens.forEach(function (t) { var g = groupName(t); if (!(g in idx)) { idx[g] = groups.length; groups.push([g, []]); } groups[idx[g]][1].push(t); });
-    var input = h('input', { type: 'search', placeholder: 'Filter these tokens', 'aria-label': 'Filter ' + title });
-    var count = h('span', { class: 'count' }), list = h('div', { class: 'block' });
-    function draw() {
-      var q = input.value.trim().toLowerCase(), shown = 0;
-      list.textContent = '';
-      groups.forEach(function (g) {
-        var rows = g[1].filter(function (t) { return !q || (t.key + ' ' + (t.platforms.ios.name || '') + ' ' + (t.platforms.android.name || '') + ' ' + t.figmaDescription).toLowerCase().indexOf(q) >= 0; });
-        if (!rows.length) return;
-        shown += rows.length;
-        add(list, [h('h3', {}, g[0]), tokenTable(rows)]);
-      });
-      count.textContent = shown + ' of ' + tokens.length;
-      if (!shown) list.appendChild(h('p', { class: 'sub' }, 'No token matches. Clear the filter to see all ' + tokens.length + '.'));
-    }
-    input.addEventListener('input', draw);
-    draw();
-    return h('div', { class: 'block' }, h('h2', {}, title), sub ? h('p', { class: 'sub' }, sub) : null, h('div', { class: 'toolbar' }, input, count), list);
-  }
-  function col(name, filter) { return T.tokens.filter(function (t) { return t.collection === name && (!filter || filter(t)); }); }
+  function inGroup(prefix) { return T.tokens.filter(function (t) { return t.name.indexOf(prefix + '.') === 0; }); }
 
   // ---- pages from the Figma file ------------------------------------------------------------------------------
   var pageBySlug = {};
@@ -187,137 +197,121 @@
   function sectionBlock(s) {
     var alt = s.title + (s.lead.length ? '. ' + s.lead.join(' ') : '');
     return h('section', { class: 'fsec', id: 's-' + s.id },
-      h('header', {}, h('h3', {}, s.title), s.tag ? tagEl(s.tag) : null, figmaLink(s.id)),
+      h('header', {}, h('h3', {}, s.title), figmaLink(s.id)),
       h('button', { class: 'shot', type: 'button', 'aria-label': 'Open full size: ' + s.title, onclick: function () { openImage(s.image.file, alt); } },
-        h('img', { src: s.image.file, width: s.image.width, height: s.image.height, alt: alt, loading: 'lazy' })),
-      s.usesRemovedComponents.length ? h('p', { class: 'count' }, 'This section shows instances whose main component is no longer on any page in Figma (' + s.usesRemovedComponents.join(', ') + ').') : null);
+        h('img', { src: s.image.file, width: s.image.width, height: s.image.height, alt: alt, loading: 'lazy' })));
   }
-  function propsTable(props) {
-    return h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Property'), h('th', {}, 'Type'), h('th', {}, 'Default'), h('th', {}, 'Options'))),
-      h('tbody', {}, Object.keys(props).map(function (k) {
-        var p = props[k];
-        return h('tr', {}, h('td', {}, h('code', {}, k)), h('td', {}, p.type), h('td', {}, String(p['default'])), h('td', {}, (p.options || []).join(' · ')));
-      }))));
+  function figmaDocs(slug, heading) {
+    var p = pageBySlug[slug];
+    if (!p || !p.sections.length) return null;
+    return h('div', { class: 'block' }, h('h2', {}, heading || 'Guidelines'),
+      h('p', { class: 'sub' }, 'From the Figma file. Select an image to see it at full size.'), p.sections.map(sectionBlock));
   }
   function componentBlock(c) {
     var groups = {};
-    c.tokens.forEach(function (key) { var g = key.split('/')[0]; (groups[g] = groups[g] || []).push(key); });
+    c.tokens.forEach(function (n) { var g = n.split('.')[0]; (groups[g] = groups[g] || []).push(n); });
+    var props = Object.keys(c.properties), long = c.description.length > 360;
+    var first = long ? c.description.slice(0, c.description.indexOf('. ', 120) + 1 || 360) : c.description;
     return h('article', { class: 'comp card', id: 'c-' + c.id },
-      h('header', {}, h('h3', {}, c.name), h('span', { class: 'tag' }, c.type === 'component-set' ? (c.variants.length + ' variants') : 'component'),
-        c.pinnedModes.map(tagEl), figmaLink(c.id)),
-      c.description ? h('p', { class: 'desc' }, c.description) : null,
-      Object.keys(c.properties).length ? [h('h4', {}, 'Properties'), propsTable(c.properties)] : null,
-      c.variants.length ? h('details', {}, h('summary', {}, 'All ' + c.variants.length + ' variants'),
-        h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Variant'), h('th', {}, 'Size'), h('th', {}, 'Figma'))),
-          h('tbody', {}, c.variants.map(function (v) { return h('tr', {}, h('td', {}, v.name), h('td', {}, v.width + ' × ' + v.height), h('td', {}, figmaLink(v.id, v.id))); }))))) : null,
-      Object.keys(groups).length ? [h('h4', {}, 'Tokens it is bound to'), Object.keys(groups).map(function (g) {
-        return h('div', { class: 'chips', style: 'align-items:center' }, h('span', { class: 'count', style: 'min-width:92px' }, g), groups[g].map(refChip));
-      })] : null,
-      c.textStyles.length ? [h('h4', {}, 'Text styles'), h('div', { class: 'chips' }, c.textStyles.map(function (s) { return h('button', { class: 'chip', type: 'button', onclick: function () { go('typography', 'ts-' + styleId(s)); } }, s); }))] : null,
-      c.effectStyles.length ? [h('h4', {}, 'Effect styles'), h('div', { class: 'chips' }, c.effectStyles.map(function (s) { return h('span', { class: 'chip' }, s); }))] : null);
+      h('header', {}, h('h3', {}, c.name), c.variants.length ? h('span', { class: 'badge' }, c.variants.length + ' variants') : null,
+        c.brands.map(function (b) { return h('span', { class: 'badge' + (b === 'messages' ? ' msg' : '') }, BRAND[b] || b); }), figmaLink(c.id)),
+      c.description ? h('p', { class: 'desc' }, first) : null,
+      long ? h('details', { class: 'more' }, h('summary', {}, 'Full specification'), h('p', { class: 'desc', style: 'margin-top:8px' }, c.description)) : null,
+      props.length ? [h('h4', {}, 'Properties'), h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Property'), h('th', {}, 'Type'), h('th', {}, 'Default'), h('th', {}, 'Options'))),
+        h('tbody', {}, props.map(function (k) { var p = c.properties[k]; return h('tr', {}, h('td', {}, h('code', {}, k)), h('td', {}, p.type), h('td', {}, String(p['default'])), h('td', {}, (p.options || []).join(' · '))); }))))] : null,
+      Object.keys(groups).length ? [h('h4', {}, 'Tokens'), h('div', { class: 'chips' }, c.tokens.map(tokenChip))] : null,
+      c.textStyles.length ? [h('h4', {}, 'Text styles'), h('div', { class: 'chips' }, c.textStyles.map(function (s) { return h('button', { class: 'chip', type: 'button', onclick: function () { go('typography', 'ts-' + s); } }, s); }))] : null,
+      c.elevation.length ? [h('h4', {}, 'Elevation'), h('div', { class: 'chips' }, c.elevation.map(function (s) { return h('span', { class: 'chip' }, s); }))] : null);
   }
-  function styleId(name) { return name.toLowerCase().replace(/[^a-z0-9]+/g, '-'); }
-  function pageHead(group, title, lead, figmaId) {
-    return h('header', {}, h('p', { class: 'eyebrow' }, group), h('h1', {}, title), lead ? h('p', { class: 'lead' }, lead) : null,
-      figmaId ? h('div', { class: 'head-row' }, figmaLink(figmaId, 'Open this page in Figma')) : null);
+  function head(eyebrow, name, lead, figmaId) {
+    return h('header', {}, h('p', { class: 'eyebrow' }, eyebrow), h('h1', {}, name), lead ? h('p', { class: 'lead' }, lead) : null,
+      figmaId ? h('div', { class: 'head-row' }, figmaLink(figmaId, 'Open in Figma')) : null);
   }
-  function figmaPage(p, native) {
-    var page = h('div', { class: 'page' });
-    page.appendChild(pageHead(p.group, p.name, p.intro.length ? p.intro[p.intro.length - 1] : '', p.id));
-    var toc = h('div', { class: 'toc' });
-    p.sections.forEach(function (s) { toc.appendChild(h('button', { class: 'chip', type: 'button', onclick: function () { jump('s-' + s.id); } }, s.title)); });
-    p.components.forEach(function (c) { toc.appendChild(h('button', { class: 'chip', type: 'button', onclick: function () { jump('c-' + c.id); } }, c.name)); });
-    if (toc.children.length > 2) page.appendChild(toc);
-    add(page, native || []);
-    if (p.sections.length) {
-      page.appendChild(h('div', { class: 'block' }, h('h2', {}, native && native.length ? 'As documented in Figma' : 'Documentation'),
-        h('p', { class: 'sub' }, 'Images of the Figma file, taken ' + META.assets.documentationImages.takenFromFigmaOn + '. Select one to see it at full size.'), p.sections.map(sectionBlock)));
-    }
-    if (p.components.length) {
-      page.appendChild(h('div', { class: 'block' }, h('h2', {}, 'Component reference'),
-        h('p', { class: 'sub' }, 'Read from each component in the Figma file: its description, properties, variants and the variables and styles it is bound to.'), p.components.map(componentBlock)));
-    }
+  function intro(slug) { var p = pageBySlug[slug]; return p && p.intro.length ? p.intro[p.intro.length - 1] : ''; }
+  function componentPage(p) {
+    var page = h('div', { class: 'page' }, head('Components', p.name, intro(p.slug), p.id));
+    if (p.components.length > 1) page.appendChild(h('div', { class: 'toc' }, p.components.map(function (c) { return h('button', { class: 'chip', type: 'button', onclick: function () { jump('c-' + c.id); } }, c.name); })));
+    if (p.sections.length) page.appendChild(h('div', { class: 'block' }, h('h2', {}, 'Design'), h('p', { class: 'sub' }, 'From the Figma file. Select an image to see it at full size.'), p.sections.map(sectionBlock)));
+    if (p.components.length) page.appendChild(h('div', { class: 'block' }, h('h2', {}, 'Specification'), h('p', { class: 'sub' }, 'Each component’s properties and the tokens it is built from.'), p.components.map(componentBlock)));
     return page;
   }
+  function docPage(slug, eyebrow, name) {
+    var p = pageBySlug[slug];
+    return h('div', { class: 'page' }, head(eyebrow, name || p.name, intro(slug), p.id), p.sections.map(sectionBlock));
+  }
 
-  // ---- foundations with live tables ----------------------------------------------------------------------------
-  function specimen(s, plat, sample) {
-    var m = s.inPlatformMode[plat], lh = m.lineHeight.unit === 'pixels' ? m.lineHeight.value + 'px' : (m.lineHeight.unit === 'percent' ? m.lineHeight.value + '%' : 'normal');
-    var ls = s.letterSpacing.unit === 'percent' ? (s.letterSpacing.value / 100) + 'em' : s.letterSpacing.value + 'px';
-    var style = 'font-family:"' + m.fontFamily + '",var(--font);font-size:' + m.fontSize + 'px;line-height:' + lh + ';font-weight:' + m.fontWeight + ';letter-spacing:' + ls +
-      (m.italic ? ';font-style:italic' : '') + (s.textCase === 'upper' ? ';text-transform:uppercase' : '');
-    var unit = plat === 'ios' ? 'pt' : 'sp';
-    return h('div', {}, h('em', {}, plat === 'ios' ? 'iOS' : 'Android'), h('div', { class: 'sample', style: style }, sample),
-      h('small', { class: 'count' }, m.fontFamily + ' ' + m.fontStyle + ' (' + m.fontWeight + ') · ' + m.fontSize + ' ' + unit + ' / ' + (m.lineHeight.unit === 'pixels' ? m.lineHeight.value + ' ' + unit : m.lineHeight.unit) +
-        ' · tracking ' + s.letterSpacing.value + (s.letterSpacing.unit === 'percent' ? '%' : ' px')));
+  // ---- foundations --------------------------------------------------------------------------------------------
+  var COLOR_GROUPS = [['bg', 'Backgrounds'], ['text', 'Text'], ['button', 'Buttons'], ['action', 'Actions'], ['stroke', 'Borders'], ['fill', 'Fills'], ['feedback', 'Feedback'], ['state', 'States'], ['brand', 'Brand']];
+  function colorPage() {
+    var page = h('div', { class: 'page' }, head('Foundations', 'Colour', intro('color'), pageBySlug.color.id),
+      h('p', { class: 'sub' }, 'Showing ' + BRAND[state.brand] + '. Each colour has a light and a dark value; select one for its details. Use the switch in the top bar for the other brand.'));
+    COLOR_GROUPS.forEach(function (g) { add(page, section(g[1], inGroup('color.' + g[0]))); });
+    var comp = group('color.component', 2);
+    page.appendChild(h('div', { class: 'block' }, h('h2', {}, 'Component colours'), h('p', { class: 'sub' }, 'Colours that belong to one component. Use them only inside that component.'),
+      comp.map(function (g) { return fold(title(g[0]), g[1]); })));
+    page.appendChild(h('div', { class: 'block' }, h('h2', {}, 'Palette'), h('p', { class: 'sub' }, 'The raw colours behind the semantic ones. Not for direct use: a screen picks a semantic colour above.'),
+      group('palette', 1).map(function (g) { return fold(title(g[0]), g[1]); })));
+    add(page, figmaDocs('color'));
+    return page;
   }
-  function typeBlocks() {
-    var groups = {}, order = [];
-    T.textStyles.forEach(function (s) { var g = s.name.split('/')[0]; if (!groups[g]) { groups[g] = []; order.push(g); } groups[g].push(s); });
-    order.sort(function (a, b) { return (a === 'Role' ? 0 : 1) - (b === 'Role' ? 0 : 1); });
-    return order.map(function (g) {
-      return h('div', { class: 'block' }, h('h2', {}, g === 'Role' ? 'Text roles' : g),
-        h('p', { class: 'sub' }, g === 'Role' ? 'A screen picks a role. Each role is shown as Figma renders it in the iOS platform mode and in the Android platform mode.'
-          : 'A platform scale, shown as Figma renders it in each platform mode.'),
-        h('div', { class: 'card' }, groups[g].map(function (s) {
-          var sample = g === 'Role' ? 'Call screening is on' : 'The quick brown fox';
-          return h('div', { class: 'spec', id: 'ts-' + styleId(s.name) }, h('div', {}, h('div', { class: 'tname' }, s.name.split('/').slice(1).join('/')), s.tags.length ? h('div', { class: 'tags' }, s.tags.map(tagEl)) : null),
-            h('div', { class: 'pair' }, specimen(s, 'ios', sample), specimen(s, 'android', sample)),
-            s.summary ? h('small', { style: 'white-space:pre-line' }, s.summary) : null);
-        })));
-    });
+  function specimen(s, plat) {
+    var m = s.platforms[plat];
+    var ls = m.letterSpacing.unit === 'percent' ? (m.letterSpacing.value / 100) + 'em' : m.letterSpacing.value + 'px';
+    return 'font-family:"' + m.fontFamily + '",var(--font);font-size:' + m.fontSize + 'px;line-height:' + m.lineHeight + 'px;font-weight:' + m.fontWeight + ';letter-spacing:' + ls + (m.italic ? ';font-style:italic' : '');
   }
-  function effectBlock() {
-    return h('div', { class: 'block' }, h('h2', {}, 'Elevation styles'), h('p', { class: 'sub' }, 'The ' + T.effectStyles.length + ' effect styles in the Figma file, drawn with their own values (points on iOS; Android uses the elevation named in each description).'),
-      h('div', { class: 'grid' }, T.effectStyles.map(function (s) {
-        var css = s.effects.filter(function (e) { return e.visible; }).map(function (e) { return (e.type === 'inner-shadow' ? 'inset ' : '') + e.offsetX + 'px ' + e.offsetY + 'px ' + e.blur + 'px ' + e.spread + 'px ' + cssColor(e.color); }).join(', ');
-        return h('div', { class: 'card', style: 'padding:12px' }, h('div', { class: 'shadow-wrap' }, h('div', { class: 'shadow-tile', style: 'box-shadow:' + css }, s.name.split('/').pop())),
-          h('div', { class: 'tcode', style: 'margin-top:10px' }, s.effects.map(function (e) { return e.type + ' · x ' + e.offsetX + ' · y ' + e.offsetY + ' · blur ' + e.blur + ' · spread ' + e.spread + ' · ' + (e.color ? colorLabel(e.color) : ''); }).join(' / ')),
-          s.summary ? h('p', { class: 'sub', style: 'margin:8px 0 0;font-size:13px' }, s.summary) : null);
+  function typeLine(m, unit) { return m.fontSize + '/' + m.lineHeight + ' ' + unit + ' · ' + (WEIGHT[m.fontWeight] || m.fontWeight) + (m.italic ? ' Italic' : ''); }
+  function textRow(s, sample) {
+    var i = s.platforms.ios, a = s.platforms.android, same = JSON.stringify(i) === JSON.stringify(a);
+    return h('div', { class: 'spec', id: 'ts-' + s.name },
+      h('div', {}, h('span', { class: 'tok-name' }, s.name), s.origin === 'messages' ? h('span', { class: 'tok-badges' }, h('span', { class: 'badge msg' }, 'Messages only')) : null),
+      h('div', { class: 'sample', style: specimen(s, 'ios') }, sample),
+      h('div', { class: 'meta' }, same ? h('span', {}, h('b', {}, 'iOS and Android '), typeLine(i, 'pt · sp')) : [h('span', {}, h('b', {}, 'iOS '), typeLine(i, 'pt')), h('span', {}, h('b', {}, 'Android '), typeLine(a, 'sp'))],
+        i.letterSpacing.value ? h('span', {}, 'Tracking ' + i.letterSpacing.value + (i.letterSpacing.unit === 'percent' ? '%' : ' px')) : null),
+      s.description ? h('span', { class: 'tok-desc' }, s.description.split('\n')[0]) : null,
+      h('details', { class: 'more' }, h('summary', {}, 'Code'), h('dl', { class: 'kv', style: 'margin-top:8px' },
+        h('dt', {}, 'iOS'), h('dd', {}, code('EqualTokens.Text.' + swiftMember(s.name))),
+        h('dt', {}, 'Built from'), h('dd', {}, h('div', { class: 'chips' }, Object.keys(s.boundTo).map(function (k) { return tokenChip(s.boundTo[k]); }))),
+        h('dt', {}, 'Figma style'), h('dd', {}, h('code', {}, s.figma.name)))));
+  }
+  function swiftMember(name) {
+    var w = [];
+    name.split('.').slice(1).forEach(function (p) { p.replace(/([a-z0-9])([A-Z])/g, '$1 $2').split(/[^A-Za-z0-9]+/).forEach(function (x) { if (x) w.push(x); }); });
+    return w.map(function (x, i) { return i ? x.charAt(0).toUpperCase() + x.slice(1) : x.charAt(0).toLowerCase() + x.slice(1); }).join('');
+  }
+  function typographyPage() {
+    function styles(prefix) { return T.textStyles.filter(function (s) { return s.name.indexOf(prefix) === 0; }); }
+    function list(prefix, sample) { return h('div', { class: 'tokens' }, styles(prefix).map(function (s) { return textRow(s, sample); })); }
+    return h('div', { class: 'page' }, head('Foundations', 'Typography', intro('typography'), pageBySlug.typography.id),
+      h('div', { class: 'block' }, h('h2', {}, 'Text roles'),
+        h('p', { class: 'sub' }, 'A screen picks a role, never a size. Roles are the same on both platforms; their sizes follow each platform’s own type scale, so the iOS and Android values can differ. Samples are drawn at the iOS size.'),
+        list('text.role.', 'Call screening is on')),
+      section('Typeface and tracking', T.tokens.filter(function (t) { return t.name.indexOf('typography.family.') === 0 || t.name.indexOf('typography.tracking.') === 0; })),
+      h('div', { class: 'block' }, h('h2', {}, 'Platform type scales'), h('p', { class: 'sub' }, 'The scales the roles are built from: Apple’s text styles on iOS, the Material 3 scale on Android.'),
+        h('details', { class: 'fold' }, h('summary', {}, 'iOS scale', h('small', {}, String(styles('text.scale-ios.').length))), list('text.scale-ios.', 'The quick brown fox')),
+        h('details', { class: 'fold' }, h('summary', {}, 'Android scale', h('small', {}, String(styles('text.scale-android.').length))), list('text.scale-android.', 'The quick brown fox')),
+        fold('Scale tokens', T.tokens.filter(function (t) { return t.name.indexOf('typography.ios.') === 0 || t.name.indexOf('typography.android.') === 0; })),
+        fold('Role tokens (size, line height, weight)', inGroup('platform.type'))),
+      figmaDocs('typography'));
+  }
+  function simpleFoundation(slug, name, groups) {
+    var page = h('div', { class: 'page' }, head('Foundations', name, intro(slug), pageBySlug[slug].id));
+    groups.forEach(function (g) { add(page, g); });
+    add(page, figmaDocs(slug));
+    return page;
+  }
+  function grouped(prefix, labels, sub) {
+    return group(prefix, 1).map(function (g) { return section(labels[g[0]] || title(prefix + ' ' + g[0]), g[1], sub && sub[g[0]]); });
+  }
+  function elevationBlock() {
+    return h('div', { class: 'block' }, h('h2', {}, 'Elevation'), h('p', { class: 'sub' }, 'Shadows for things that float. A card on the page has no shadow: it has an edge.'),
+      h('div', { class: 'grid' }, T.elevation.map(function (e) {
+        var shadow = e.layers.map(function (l) { return (l.inset ? 'inset ' : '') + l.offsetX.value + 'px ' + l.offsetY.value + 'px ' + l.blur.value + 'px ' + l.spread.value + 'px ' + css(l.color); }).join(', ');
+        return h('div', { class: 'card', style: 'padding:12px' }, h('div', { class: 'shadow-wrap' }, h('div', { class: 'shadow-tile', style: 'box-shadow:' + shadow }, e.name.split('.').pop())),
+          h('div', { class: 'tok-name', style: 'margin-top:10px' }, e.name),
+          h('div', { class: 'tok-desc' }, e.layers.map(function (l) { return 'x ' + l.offsetX.value + ', y ' + l.offsetY.value + ', blur ' + l.blur.value + ', ' + fmt({ type: 'color' }, l.color); }).join(' / ')),
+          e.description ? h('div', { class: 'tok-desc' }, e.description) : null);
       })));
   }
-  function coverageBlock() {
-    function pct(a, b) { return b ? Math.round(a / b * 100) : 0; }
-    function list(title, keys) {
-      if (!keys.length) return null;
-      return h('details', {}, h('summary', {}, title + ' (' + keys.length + ')'), h('div', { class: 'chips', style: 'margin-top:8px' }, keys.map(refChip)));
-    }
-    return h('div', { class: 'block' }, h('h2', {}, 'Coverage on each platform'),
-      h('p', { class: 'sub' }, 'A token is named on a platform when its Figma variable carries that platform’s code name. Every token has a value on both platforms whether or not it is named; an unnamed token is one that platform’s app has not built yet.'),
-      h('div', { class: 'card' }, h('div', { class: 'scroll' }, h('table', {},
-        h('thead', {}, h('tr', {}, h('th', {}, 'Collection'), h('th', {}, 'Tokens'), h('th', {}, 'Named on iOS'), h('th', {}, 'Named on Android'), h('th', {}, 'Value differs by platform'))),
-        h('tbody', {}, META.coverage.map(function (c) {
-          function cell(n) { return h('td', {}, h('div', { class: 'num' }, String(n), h('span', { class: 'unit' }, pct(n, c.tokens) + '%')), h('div', { class: 'meter' }, h('i', { style: 'width:' + pct(n, c.tokens) + '%' }))); }
-          return h('tr', {}, h('td', {}, h('strong', {}, c.collection)), h('td', {}, String(c.tokens)), cell(c.iosNamed), cell(c.androidNamed), h('td', {}, String(c.differsByPlatform)));
-        }))))),
-      META.coverage.map(function (c) {
-        if (!c.noAndroidName.length && !c.noIosName.length) return null;
-        return h('div', { class: 'card' }, h('h3', {}, c.collection), list('No Android name', c.noAndroidName), list('No iOS name', c.noIosName));
-      }));
-  }
-  function unitsBlock() {
-    var rows = [['length', 'points (pt)', 'density-independent pixels (dp)', 'Spacing, radius, size, stroke width'], ['text-length', 'points (pt)', 'scale-independent pixels (sp)', 'Font size and line height'],
-      ['percent', '0–100', '0–100', 'Opacity. Code on both platforms uses 0–1: divide by 100.'], ['milliseconds', 'ms', 'ms', 'Durations'], ['seconds', 's', 's', 'Spring response'],
-      ['percent-of-font-size', '% of the font size', '% of the font size', 'Letter spacing (tracking)']];
-    return h('div', { class: 'block' }, h('h2', {}, 'Units on each platform'), h('p', { class: 'sub' }, 'Every number token states its unit. One value means the same physical size on both platforms.'),
-      h('div', { class: 'card' }, h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Unit'), h('th', {}, 'On iOS'), h('th', {}, 'On Android'), h('th', {}, 'Used for'))),
-        h('tbody', {}, rows.map(function (r) { return h('tr', {}, h('td', {}, h('code', {}, r[0])), h('td', {}, r[1]), h('td', {}, r[2]), h('td', {}, r[3])); }))))));
-  }
-  var NATIVE = {
-    'color': function () { return [tokenBlocks(col('Color'), 'Colour tokens', 'Light and dark values for the product chosen in the top bar, with the name on each platform. Select a row for its Figma alias, every resolved value and the components that use it.')]; },
-    'typography': function () { return typeBlocks().concat([tokenBlocks(col('Typography'), 'Typography variables', 'Families, sizes, line heights and weights behind the text styles.')]); },
-    'spacing-and-layout': function () { return [tokenBlocks(col('Spacing'), 'Spacing tokens')]; },
-    'radius-stroke-and-size': function () {
-      return [tokenBlocks(col('Radius'), 'Radius tokens'), tokenBlocks(col('Stroke & Opacity', function (t) { return t.name.indexOf('stroke/') === 0; }), 'Stroke widths'), tokenBlocks(col('Size'), 'Size tokens')];
-    },
-    'elevation-opacity-and-motion': function () {
-      return [effectBlock(), tokenBlocks(col('Stroke & Opacity', function (t) { return t.name.indexOf('stroke/') !== 0; }), 'Opacity tokens'), tokenBlocks(col('Motion'), 'Motion tokens')];
-    },
-    'platform-ios-and-android': function () {
-      return [unitsBlock(), coverageBlock(),
-        tokenBlocks(col('Platform'), 'Platform tokens', 'The variables whose value is set per platform. Each row shows the iOS and the Android value side by side.')];
-    }
-  };
 
   // ---- icons and illustrations ---------------------------------------------------------------------------------
   var FAMILY = { messages: 'Messages', ios: 'Equal AI · iOS', android: 'Equal AI · Android' };
@@ -325,176 +319,258 @@
   META.iconPlatformMap.forEach(function (e) { pairByName[e.name] = e; });
   function iconsBlock() {
     var fam = store.get('iconFamily', 'messages');
-    var seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Icon family' });
+    var seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Icon set' });
     var input = h('input', { type: 'search', placeholder: 'Find an icon', 'aria-label': 'Find an icon', value: state.iconQuery || '' });
-    var count = h('span', { class: 'count' }), grid = h('div', { class: 'icons' }), detail = h('div', { class: 'card icon-detail' });
+    var count = h('span', { class: 'count' }), grid = h('div', { class: 'icons' }), det = h('div', { class: 'card icon-detail' });
     function showIcon(ic) {
       var pair = ic.family !== 'messages' ? pairByName[ic.name] : null, other = ic.family === 'ios' ? 'android' : 'ios';
-      detail.textContent = '';
-      add(detail, [h('div', { class: 'big', html: ic.svg }), h('div', { class: 'info' }, h('strong', {}, ic.name), h('span', { class: 'tcode' }, ic.figmaName + ' · ' + ic.size + ' px'), h('span', { class: 'tcode' }, ic.file),
-        pair ? h('span', { class: 'count' }, pair[other] ? 'Also drawn for ' + (other === 'ios' ? 'iOS' : 'Android') + ': ' + pair[other] : 'Not drawn for ' + (other === 'ios' ? 'iOS' : 'Android') + ' in Figma') : null),
-        h('button', { class: 'btn primary', type: 'button', onclick: function (e) { copy(ic.svg, e.currentTarget); } }, 'Copy SVG'),
-        h('button', { class: 'btn', type: 'button', onclick: function (e) { copy(ic.figmaName, e.currentTarget); } }, 'Copy name'), figmaLink(ic.id)]);
+      det.textContent = '';
+      add(det, [h('div', { class: 'big', html: ic.svg }), h('div', { class: 'info' }, h('strong', {}, ic.name), h('span', { class: 'tok-desc' }, ic.size + ' px · ' + ic.file),
+        pair ? h('span', { class: 'tok-desc' }, pair[other] ? 'Also drawn for ' + (other === 'ios' ? 'iOS' : 'Android') : 'Not drawn for ' + (other === 'ios' ? 'iOS' : 'Android') + ' yet') : null),
+        h('button', { class: 'btn primary', type: 'button', onclick: function (e) { var b = e.currentTarget; try { navigator.clipboard.writeText(ic.svg).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy SVG'; }, 1400); }); } catch (err) { b.textContent = 'Copy failed'; } } }, 'Copy SVG'),
+        figmaLink(ic.id)]);
     }
     function draw() {
       var s = input.value.trim().toLowerCase();
       var list = ICONS.filter(function (i) { return i.family === fam && (!s || i.name.toLowerCase().indexOf(s) >= 0); });
       grid.textContent = '';
       list.forEach(function (ic) {
-        grid.appendChild(h('button', { type: 'button', class: ic.svg.indexOf('currentColor') < 0 ? 'multi' : '', title: ic.figmaName, onclick: function () { showIcon(ic); } }, h('span', { html: ic.svg, style: 'display:contents' }), h('span', {}, ic.name)));
+        grid.appendChild(h('button', { type: 'button', class: ic.svg.indexOf('currentColor') < 0 ? 'multi' : '', title: ic.name, onclick: function () { showIcon(ic); det.scrollIntoView({ block: 'nearest' }); } }, h('span', { html: ic.svg, style: 'display:contents' }), h('span', {}, ic.name)));
       });
       count.textContent = list.length + ' icons';
       Array.prototype.forEach.call(seg.children, function (b) { b.setAttribute('aria-pressed', b.dataset.v === fam ? 'true' : 'false'); });
-      if (list.length) showIcon(list[0]); else detail.textContent = 'No icon matches. Clear the search to see the whole family.';
+      if (list.length) showIcon(list[0]); else det.textContent = 'No icon matches. Clear the search to see the whole set.';
     }
-    Object.keys(FAMILY).forEach(function (k) {
-      seg.appendChild(h('button', { type: 'button', 'data-v': k, onclick: function () { fam = k; store.set('iconFamily', k); draw(); } }, FAMILY[k] + ' ' + ICONS.filter(function (i) { return i.family === k; }).length));
-    });
+    Object.keys(FAMILY).forEach(function (k) { seg.appendChild(h('button', { type: 'button', 'data-v': k, onclick: function () { fam = k; store.set('iconFamily', k); draw(); } }, FAMILY[k])); });
     input.addEventListener('input', function () { state.iconQuery = input.value; draw(); });
     draw();
-    var both = META.iconPlatformMap.filter(function (e) { return e.ios && e.android; }).length;
     return h('div', { class: 'block' }, h('h2', {}, 'Icon library'),
-      h('p', { class: 'sub' }, 'Every icon component in the Figma file, exported as SVG on ' + META.assets.vectors.takenFromFigmaOn + '. The Equal AI set is drawn once per platform under one name: ' + both + ' names exist for both iOS and Android, ' +
-        (META.iconPlatformMap.length - both) + ' for one only (assets/icons/platform-map.json).'),
-      h('div', { class: 'toolbar' }, seg, input, count), detail, grid);
+      h('p', { class: 'sub' }, 'Each platform draws icons its own way, so the Equal AI set exists once for iOS and once for Android under the same names. Messages has its own set.'),
+      h('div', { class: 'toolbar' }, seg, input, count), det, grid);
   }
   function illustrationsBlock() {
-    return h('div', { class: 'block' }, h('h2', {}, 'Illustration library'), h('p', { class: 'sub' }, ILLS.length + ' illustrations, exported from Figma on ' + META.assets.vectors.takenFromFigmaOn + '. The files are in assets/illustrations in the repository.'),
+    return h('div', { class: 'block' }, h('h2', {}, 'Illustration library'), h('p', { class: 'sub' }, ILLS.length + ' illustrations. The same files serve both platforms.'),
       h('div', { class: 'ills' }, ILLS.map(function (i) {
-        return h('figure', {}, h('button', { class: 'art' + (/dark/i.test(i.variant || '') ? ' dark' : ''), type: 'button', style: 'border:0;cursor:zoom-in', 'aria-label': 'Open ' + i.name, onclick: function () { openImage(i.file, i.name); } },
+        return h('figure', {}, h('button', { class: 'art' + (/dark/i.test(i.variant || '') ? ' dark' : ''), type: 'button', 'aria-label': 'Open ' + i.name, onclick: function () { openImage(i.file, i.name); } },
           h('img', { src: i.file, alt: i.name, loading: 'lazy' })),
-          h('figcaption', {}, i.name, h('small', {}, (i.variant ? i.variant + ' · ' : '') + i.width + ' × ' + i.height)));
+          h('figcaption', {}, i.name, h('small', {}, (i.variant ? i.variant.replace('Theme=', '') + ' · ' : '') + i.width + ' × ' + i.height)));
       })));
   }
-  NATIVE.iconography = function () { return [iconsBlock()]; };
-  NATIVE.illustrations = function () { return [illustrationsBlock()]; };
 
-  // ---- pages that are not a Figma page -------------------------------------------------------------------------
-  function allChecksOk() { return META.checks.every(function (c) { return c.ok; }); }
+  // ---- get started --------------------------------------------------------------------------------------------
+  function allOk() { return META.checks.every(function (c) { return c.ok; }); }
   function overview() {
-    var gs = pageBySlug['getting-started'], cover = pageBySlug.cover.sections[0], n = META.counts;
-    var tiles = [[n.tokens, 'variables', 'color'], [n.textStyles, 'text styles', 'typography'], [n.components, 'components', 'buttons'], [n.icons, 'icons', 'iconography'], [n.illustrations, 'illustrations', 'illustrations']];
-    var groups = [['Foundations', 'Colour, type, spacing, radius, size, stroke, opacity, elevation and motion, with light and dark values, units, and the name and value on iOS and on Android.', 'color'],
-      ['iOS and Android', 'Units on each platform, how many tokens each platform has named, and the values that differ between them.', 'platform-ios-and-android'],
-      ['Components', 'Every component page of the Figma file: documentation, properties, variants and the tokens each one is bound to.', 'buttons'],
-      ['File formats', 'The exact meaning of every field in the repository’s files.', 'guide-schema'],
-      ['Audit', 'What the export contains and the questions the Figma file itself leaves open.', 'guide-audit'],
-      ['Figma sync', 'What this site was generated from and the checks that compare Figma, the repository and the app build.', 'sync']];
+    var cover = pageBySlug.cover.sections[0], n = META.counts;
+    var cards = [['color', 'Colour', 'Semantic colours for light and dark, and the palette behind them.'], ['typography', 'Typography', 'Text roles and each platform’s type scale.'],
+      ['spacing-and-layout', 'Spacing', 'The spacing scale and layout roles.'], ['radius-stroke-and-size', 'Shape & size', 'Radius, borders and sizes.'],
+      ['elevation-opacity-and-motion', 'Elevation & motion', 'Shadows, opacity, durations and springs.'], ['iconography', 'Icons', n.icons + ' icons, as SVG.'],
+      ['illustrations', 'Illustrations', n.illustrations + ' illustrations.'], ['buttons', 'Components', n.components + ' components with their variants and tokens.']];
     return h('div', { class: 'page' },
-      h('header', {}, h('p', { class: 'eyebrow' }, 'Equal'), h('h1', {}, 'Equal design system'),
-        h('p', { class: 'lead' }, gs.intro[gs.intro.length - 1]),
-        h('div', { class: 'head-row' }, h('span', { class: 'pill ' + (allChecksOk() ? 'ok' : 'bad') }, allChecksOk() ? 'Matches the Figma export of ' + EXPORTED : 'A sync check is failing'),
-          h('a', { class: 'ext', href: FIGMA, target: '_blank', rel: 'noopener' }, 'Open the Figma file ↗'))),
-      h('p', { class: 'sub', style: 'margin:0;max-width:72ch;color:var(--ink-2)' }, 'This site is a visual reference. The source of truth is the repository it is built from: the site shows those files and adds nothing of its own.'),
-      h('div', { class: 'grid' }, tiles.map(function (t) { return h('a', { class: 'tile', href: '#' + t[2] }, h('b', {}, String(t[0])), h('span', {}, t[1])); })),
+      h('header', {}, h('p', { class: 'eyebrow' }, 'Equal'), h('h1', {}, 'Equal Design System'),
+        h('p', { class: 'lead' }, 'One design system for Equal AI and Equal Messages, on iOS and Android. This site is the visual reference; the tokens and specifications live in the repository and in Figma.'),
+        h('div', { class: 'head-row' }, h('span', { class: 'pill ' + (allOk() ? 'ok' : 'bad') }, allOk() ? 'In sync with Figma · ' + EXPORTED : 'Out of sync with Figma'), h('span', { class: 'pill' }, 'Version ' + META.version),
+          h('a', { class: 'ext', href: FIGMA, target: '_blank', rel: 'noopener' }, 'Figma ↗'), h('a', { class: 'ext', href: META.repo, target: '_blank', rel: 'noopener' }, 'GitHub ↗'))),
+      h('div', { class: 'grid', style: 'grid-template-columns:repeat(auto-fill,minmax(220px,1fr))' }, cards.map(function (c) { return h('a', { class: 'tile', href: '#' + c[0] }, h('strong', {}, c[1]), h('span', {}, c[2])); })),
+      h('div', { class: 'block' }, h('h2', {}, 'How it is organised'),
+        h('div', { class: 'grid', style: 'grid-template-columns:repeat(auto-fill,minmax(260px,1fr))' },
+          h('a', { class: 'tile', href: '#brands' }, h('strong', {}, 'Two brands, one system'), h('span', {}, 'Equal AI is the core. Messages uses the same tokens and changes ' + n.byBrand + ' of ' + n.semantic + ' values.')),
+          h('a', { class: 'tile', href: '#platform-ios-and-android' }, h('strong', {}, 'The same on iOS and Android'), h('span', {}, 'Every token has one name and one value on both platforms. Only ' + n.byPlatform + ' follow a platform’s own conventions, such as the type scale.')),
+          h('a', { class: 'tile', href: '#using-tokens' }, h('strong', {}, 'Use the tokens'), h('span', {}, 'Ready-made files for Swift, Android and CSS, generated from Figma.')))),
       h('button', { class: 'shot', type: 'button', 'aria-label': 'Open the cover at full size', onclick: function () { openImage(cover.image.file, 'Cover of the Figma file'); } },
-        h('img', { src: cover.image.file, alt: 'Cover of the Equal design system Figma file', width: cover.image.width, height: cover.image.height })),
-      h('div', { class: 'block' }, h('h2', {}, 'Where things are'),
-        h('div', { class: 'grid', style: 'grid-template-columns:repeat(auto-fill,minmax(250px,1fr))' }, groups.map(function (g) { return h('a', { class: 'tile', href: '#' + g[2] }, h('strong', {}, g[0]), h('span', {}, g[1])); }))),
-      h('div', { class: 'block' }, h('h2', {}, 'Two products, two platforms'),
-        h('p', { class: 'sub' }, 'Equal AI is the core; Equal Messages reads the same tokens and re-values a few through the Product layer. The switch in the top bar shows either product’s values. iOS and Android are always shown together: of ' +
-          n.semantic + ' tokens, ' + n.iosNamed + ' carry an iOS name, ' + n.androidNamed + ' an Android name, and ' + n.differsByPlatform + ' have a different value on each platform.')),
-      h('div', { class: 'block' }, h('h2', {}, 'In the repository'),
-        h('div', { class: 'card' }, h('div', { class: 'scroll' }, h('table', {}, h('tbody', {},
-          [['tokens/tokens.json', 'Every variable: its values in Figma, its unit, its resolved value in all 8 combinations of product, theme and platform, and its name on each platform.'],
-            ['dist/ios, dist/android', 'One flat file per product and theme for each platform, with that platform’s names and units.'],
-            ['dist/tokens.css', 'CSS custom properties, switched with data-product, data-theme and data-platform.'],
-            ['dist/platform-names.json, dist/platform-coverage.json', 'The iOS and Android name of each token, and what each platform has not named yet.'],
-            ['components/components.json', 'Each page’s documentation sections and each component’s properties, variants and bindings.'],
-            ['assets/', 'Icons, illustrations and documentation images, each listed in an index.'],
-            ['SCHEMA.md, AUDIT.md, MANIFEST.json', 'The file formats, the open questions in the Figma file, and a hash of every generated file.']].map(function (r) { return h('tr', {}, h('td', {}, h('code', {}, r[0])), h('td', {}, r[1])); })))))));
+        h('img', { src: cover.image.file, alt: 'Cover of the Equal design system Figma file', width: cover.image.width, height: cover.image.height })));
   }
-  function syncPage() {
-    var f = META.fingerprint, pass = META.checks.filter(function (c) { return c.ok; }).length;
-    return h('div', { class: 'page' },
-      pageHead('Sync', 'Figma sync', 'The repository is generated from one export of the Figma file, and this site is built from the repository. Nothing in either is typed by hand, so they can only differ from Figma when Figma has changed since the export.'),
-      h('div', { class: 'grid' },
-        h('div', { class: 'tile' }, h('strong', {}, EXPORTED), h('span', {}, 'variables, styles, components and Figma’s resolved values exported together')),
-        h('div', { class: 'tile' }, h('strong', {}, META.assets.vectors.takenFromFigmaOn), h('span', {}, 'icons, illustrations and documentation images taken')),
-        h('div', { class: 'tile' }, h('b', {}, String(f.variables + f.primitives)), h('span', {}, 'variables fingerprinted (primitives hash ' + f.primHash + ')')),
-        h('div', { class: 'tile' }, h('b', {}, pass + ' of ' + META.checks.length), h('span', {}, 'checks passing in this build'))),
-      h('div', { class: 'block' }, h('h2', {}, 'Checks'), h('p', { class: 'sub' }, 'Run by scripts/check_sync.py on every build of this site and on every push to the repository.'),
+  function usingTokens() {
+    var ex = byName['color.bg.surface'], sp = byName['spacing.scale.medium'], tx = byName['color.text.primary'];
+    function pre(text) { return h('pre', { class: 'code' }, h('code', {}, text)); }
+    return h('div', { class: 'page' }, head('Get started', 'Use the tokens', 'Tokens are the named values of the design system. Each has one name; every platform writes that name in its own style. The files below are generated from Figma, so they never drift.'),
+      h('div', { class: 'block' }, h('h2', {}, 'One name, written each platform’s way'),
+        h('div', { class: 'card' }, h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Token'), h('th', {}, 'iOS (Swift)'), h('th', {}, 'Android'), h('th', {}, 'Web (CSS)'))),
+          h('tbody', {}, [ex, tx, sp].map(function (t) { return h('tr', {}, h('td', {}, h('code', {}, t.name)), h('td', {}, h('code', {}, t.names.swift)), h('td', {}, h('code', {}, androidRef(t))), h('td', {}, h('code', {}, 'var(' + t.names.css + ')'))); })))))),
+      h('div', { class: 'block' }, h('h2', {}, 'iOS'), h('p', { class: 'sub' }, 'Add dist/ios/EqualAI/EqualTokens.swift or dist/ios/Messages/EqualTokens.swift to your target. Colours follow light and dark on their own. Lengths are points.'),
+        pre('Text("Call screening is on")\n    .foregroundColor(' + tx.names.swift + ')\n    .padding(' + sp.names.swift + ')\n    .background(' + ex.names.swift + ')')),
+      h('div', { class: 'block' }, h('h2', {}, 'Android'), h('p', { class: 'sub' }, 'Copy dist/android/equal-ai/res (or messages/res) into your module. Dark values are in values-night. Lengths are dp, text sizes sp.'),
+        pre('<TextView\n    android:textColor="' + androidRef(tx) + '"\n    android:padding="' + androidRef(sp) + '"\n    android:background="' + androidRef(ex) + '" />')),
+      h('div', { class: 'block' }, h('h2', {}, 'Web'), h('p', { class: 'sub' }, 'Load dist/css/tokens.css. Set the brand and theme on any element.'),
+        pre('<html data-brand="messages" data-theme="dark">\n\n.card {\n  background: var(' + ex.names.css + ');\n  padding: var(' + sp.names.css + ');\n}')),
+      h('div', { class: 'block' }, h('h2', {}, 'Rules'),
+        h('ol', { class: 'steps' }, h('li', {}, 'Use a semantic token such as ', h('code', {}, 'color.text.primary'), '. Never a palette colour or a raw number.'),
+          h('li', {}, 'A component colour (', h('code', {}, 'color.component.…'), ') belongs to that component only.'),
+          h('li', {}, 'If no token fits, add one in Figma. It reaches every platform through the next export.'))),
+      h('div', { class: 'block' }, h('h2', {}, 'Other formats'), h('p', { class: 'sub' }, 'dist/json holds every token’s final value for each brand, theme and platform. tokens/ holds the source files in the W3C Design Tokens format, for any tool that reads it.'),
+        h('div', { class: 'head-row', style: 'margin-top:0' }, h('a', { class: 'ext', href: '#token-format' }, 'Token format'), h('a', { class: 'ext', href: META.repo, target: '_blank', rel: 'noopener' }, 'Repository ↗'))));
+  }
+  function cmpSide(t, brand, platform) {
+    var el = h('div', { class: 'side' });
+    if (t.type === 'color') {
+      var l = val(t, 'light', platform, brand), d = val(t, 'dark', platform, brand);
+      if (t.variesBy.indexOf('theme') >= 0) add(el, [chip(l), chip(d, true), h('span', {}, fmt(t, l), h('small', {}, 'Dark ' + fmt(t, d)))]);
+      else add(el, [chip(l), h('span', {}, fmt(t, l))]);
+    } else add(el, fmt(t, val(t, 'light', platform, brand), platform));
+    return el;
+  }
+  function cmpList(tokens, a, b, side) {
+    return h('div', { class: 'tokens' }, h('div', { class: 'cmp head' }, h('span', {}, 'Token'), h('span', {}, a[1]), h('span', {}, b[1])),
+      tokens.map(function (t) {
+        return h('div', { class: 'cmp' }, h('div', {}, h('button', { class: 'chip', type: 'button', onclick: function () { goToken(t.name); } }, t.name), t.description ? h('span', { class: 'tok-desc' }, t.description) : null),
+          side(t, a[0]), side(t, b[0]));
+      }));
+  }
+  function brandsPage() {
+    var differ = T.tokens.filter(function (t) { return t.variesBy.indexOf('brand') >= 0 && t.name.indexOf('brand.') !== 0; });
+    var source = inGroup('brand'), n = META.counts;
+    function side(t, brand) { return cmpSide(t, brand, 'ios'); }
+    return h('div', { class: 'page' }, head('Get started', 'Brands', 'Equal AI is the core of the system. Equal Messages is built from the same tokens and components. It changes a small set of values, mainly the action green, and adds tokens for what only a messenger needs.'),
+      h('div', { class: 'grid' }, h('div', { class: 'tile' }, h('b', {}, String(n.semantic - n.byBrand)), h('span', {}, 'tokens with the same value in both brands')),
+        h('div', { class: 'tile' }, h('b', {}, String(n.byBrand)), h('span', {}, 'tokens Messages gives a different value')),
+        h('a', { class: 'tile', href: '#tokens', onclick: function () { state.tokenQuery = ''; state.tokenGroup = 'messages-only'; } }, h('b', {}, String(n.messagesOnly)), h('span', {}, 'tokens that exist only for Messages'))),
+      h('div', { class: 'block' }, h('h2', {}, 'What Messages changes'), h('p', { class: 'sub' }, 'These tokens have the same name and role in both apps, with a different value.'),
+        cmpList(differ, ['equal-ai', 'Equal AI'], ['messages', 'Messages'], side)),
+      h('div', { class: 'block' }, h('h2', {}, 'Where the difference is set'), h('p', { class: 'sub' }, 'The brand set holds the values each app chooses. The tokens above point to these, so changing one here changes the whole app.'),
+        h('details', { class: 'fold' }, h('summary', {}, 'Brand settings', h('small', {}, String(source.length))), cmpList(source, ['equal-ai', 'Equal AI'], ['messages', 'Messages'], side))));
+  }
+  function platformsPage() {
+    var differ = T.tokens.filter(function (t) { return t.variesBy.indexOf('platform') >= 0; }), n = META.counts;
+    var shared = inGroup('platform').filter(function (t) { return t.variesBy.indexOf('platform') < 0; });
+    function side(t, platform) { return cmpSide(t, state.brand, platform); }
+    return h('div', { class: 'page' }, head('Get started', 'iOS & Android', intro('platform-ios-and-android'), pageBySlug['platform-ios-and-android'].id),
+      h('div', { class: 'grid' }, h('div', { class: 'tile' }, h('b', {}, String(n.semantic - n.byPlatform)), h('span', {}, 'tokens identical on iOS and Android')),
+        h('div', { class: 'tile' }, h('b', {}, String(n.byPlatform)), h('span', {}, 'tokens that follow each platform’s conventions'))),
+      h('div', { class: 'block' }, h('h2', {}, 'What is shared'),
+        h('p', { class: 'sub' }, 'Colour, spacing, radius, size, borders, opacity, elevation and motion are the same on both platforms: one name, one value. A length of 16 is 16 pt on iOS and 16 dp on Android, the same physical size.')),
+      h('div', { class: 'block' }, h('h2', {}, 'What differs'),
+        h('p', { class: 'sub' }, 'Only what each platform has its own convention for: the type scale behind each text role (Apple’s text styles, Material 3), the minimum tap target and system bar sizes. Icons are also drawn per platform.'),
+        cmpList(differ, ['ios', 'iOS'], ['android', 'Android'], side)),
+      shared.length ? h('div', { class: 'block' }, h('h2', {}, 'Platform tokens with the same value on both'), h('details', { class: 'fold' }, h('summary', {}, 'Show', h('small', {}, String(shared.length))), tokenList(shared))) : null,
+      h('div', { class: 'block' }, h('h2', {}, 'Units'),
+        h('div', { class: 'card' }, h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Kind'), h('th', {}, 'iOS'), h('th', {}, 'Android'), h('th', {}, 'Web'))),
+          h('tbody', {}, [['Lengths', 'pt', 'dp', 'px'], ['Text size and line height', 'pt', 'sp', 'px'], ['Durations', 'seconds', 'milliseconds', 'ms'], ['Opacity', '0 to 1', '0 to 1', '0 to 1']].map(function (r) {
+            return h('tr', {}, r.map(function (c) { return h('td', {}, c); })); })))))),
+      figmaDocs('platform-ios-and-android'));
+  }
+
+  // ---- resources ----------------------------------------------------------------------------------------------
+  var GROUPS = [['', 'All groups'], ['color', 'Colour'], ['spacing', 'Spacing'], ['radius', 'Radius'], ['size', 'Size'], ['stroke', 'Stroke'], ['opacity', 'Opacity'], ['motion', 'Motion'],
+    ['typography', 'Typography'], ['platform', 'Platform'], ['brand', 'Brand'], ['palette', 'Palette'], ['messages-only', 'Only in Messages'], ['by-brand', 'Differs by brand'], ['by-platform', 'Differs by platform']];
+  function allTokens() {
+    var input = h('input', { type: 'search', placeholder: 'Filter by name, value or app constant', 'aria-label': 'Filter tokens', value: state.tokenQuery });
+    var sel = h('select', { 'aria-label': 'Group', id: 'token-group' }, GROUPS.map(function (g) { return h('option', { value: g[0], selected: g[0] === state.tokenGroup }, g[1]); }));
+    var count = h('span', { class: 'count' }), holder = h('div', { class: 'block' }), limit = 60;
+    function draw() {
+      var q = input.value.trim().toLowerCase(), g = sel.value;
+      state.tokenQuery = input.value; state.tokenGroup = g;
+      var list = T.tokens.filter(function (t) {
+        if (g === 'messages-only') { if (t.origin !== 'messages' || t.name.indexOf('palette.') === 0) return false; }
+        else if (g === 'by-brand') { if (t.variesBy.indexOf('brand') < 0) return false; }
+        else if (g === 'by-platform') { if (t.variesBy.indexOf('platform') < 0) return false; }
+        else if (g && t.name.indexOf(g + '.') !== 0) return false;
+        if (!q) return true;
+        var hay = (t.name + ' ' + t.description + ' ' + (t.appCode.ios || '') + ' ' + (t.appCode.android || '') + ' ' + t.names.swift + ' ' + t.names.android + ' ' + t.names.css + ' ' + fmt(t, val(t)) + ' ' + t.figma.name).toLowerCase();
+        return q.split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; });
+      });
+      holder.textContent = '';
+      count.textContent = list.length + ' of ' + T.tokens.length;
+      if (!list.length) { holder.appendChild(h('p', { class: 'sub' }, 'No token matches. Clear the filter to see every token.')); return; }
+      holder.appendChild(tokenList(list.slice(0, limit), state.tokenOpen));
+      if (list.length > limit) holder.appendChild(h('button', { class: 'btn', type: 'button', style: 'align-self:flex-start', onclick: function () { limit += 120; draw(); } }, 'Show more (' + (list.length - limit) + ' left)'));
+    }
+    input.addEventListener('input', function () { limit = 60; state.tokenOpen = null; draw(); });
+    sel.addEventListener('change', function () { limit = 60; draw(); });
+    draw();
+    state.tokenOpen = null;
+    return h('div', { class: 'page' }, head('Resources', 'All tokens', 'Every token of the design system in one list. Select a token for its values, its name in code and where it is used.'),
+      h('div', { class: 'toolbar' }, input, sel, count), holder);
+  }
+  function goToken(name) { state.tokenQuery = name; state.tokenGroup = ''; state.tokenOpen = name; go('tokens'); }
+  function statusPage() {
+    var n = META.counts, pass = META.checks.filter(function (c) { return c.ok; }).length;
+    return h('div', { class: 'page' }, head('Resources', 'Status', 'The repository is generated from an export of the Figma file and this site is built from the repository. Nothing in either is typed by hand, so they can only differ from Figma when Figma has changed since the export.'),
+      h('div', { class: 'grid' }, h('div', { class: 'tile' }, h('strong', {}, EXPORTED), h('span', {}, 'last export from Figma')),
+        h('div', { class: 'tile' }, h('strong', {}, pass + ' of ' + META.checks.length + ' checks pass'), h('span', {}, 'run on every build and every push')),
+        h('div', { class: 'tile' }, h('strong', {}, 'Version ' + META.version), h('span', {}, 'site built ' + META.built))),
+      h('div', { class: 'block' }, h('h2', {}, 'Checks'),
         h('div', { class: 'card' }, META.checks.map(function (c) {
           return h('div', { class: 'check' }, h('div', { class: 'line1' }, h('span', { class: 'pill ' + (c.ok ? 'ok' : 'bad') }, c.ok ? 'Pass' : 'Fail'), h('strong', {}, c.title)),
             h('span', { class: 'count' }, c.detail), c.items.length ? h('ul', {}, c.items.map(function (i) { return h('li', {}, i); })) : null);
         }))),
-      h('div', { class: 'block' }, h('h2', {}, 'What is paired with what'),
-        h('div', { class: 'card' }, h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Place'), h('th', {}, 'Holds'), h('th', {}, 'Kept in step by'))), h('tbody', {},
-          [['Figma file', 'Where design decisions are made: variables, styles, components, icons, illustrations, documentation.', 'figma/scripts/export.js exports it in one run.'],
-            ['Repository', 'The export and everything generated from it. The source of truth that code reads.', 'scripts/ingest.py generates; scripts/check_sync.py verifies.'],
-            ['This site', 'A view of the repository.', 'scripts/build_site.py.'],
-            ['Messages iOS build', 'The Swift tokens the app ships; a dated copy of its colours is in build/messages-ios.', 'The build check compares each colour with Figma’s Messages mode.']].map(function (r) { return h('tr', {}, h('td', {}, h('strong', {}, r[0])), h('td', {}, r[1]), h('td', {}, r[2])); })))))),
-      h('div', { class: 'block' }, h('h2', {}, 'After a change in Figma'),
-        h('ol', { class: 'steps' },
-          h('li', {}, 'Run figma/scripts/fingerprint.js in the Figma file. ', h('code', {}, 'python3 scripts/check_sync.py --live fingerprint.json'), ' lists each variable that changed, was added or was deleted.'),
-          h('li', {}, 'Run figma/scripts/export.js, decode its three images with ', h('code', {}, 'scripts/decode_channel.py'), ' into figma/snapshot, and retake the screenshots of any documentation page that changed.'),
-          h('li', {}, h('code', {}, 'python3 scripts/ingest.py all'), ', then ', h('code', {}, 'python3 scripts/check_sync.py'), '. Commit: the diff is the change log.'),
-          h('li', {}, 'Apply the changed tokens to the apps, and refresh build/messages-ios so the build check passes.'))),
-      h('div', { class: 'block' }, h('h2', {}, 'Variable collections'),
-        h('div', { class: 'card' }, h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Collection'), h('th', {}, 'Variables'), h('th', {}, 'Modes'), h('th', {}, 'Default mode'))),
-          h('tbody', {}, META.collections.map(function (c) { return h('tr', {}, h('td', {}, c.name), h('td', {}, String(c.count)), h('td', {}, c.modes.join(' · ')), h('td', {}, c.defaultMode)); })))))));
+      h('div', { class: 'block' }, h('h2', {}, 'In today’s apps'),
+        h('p', { class: 'sub' }, 'The tokens are the same for both platforms. Of ' + n.semantic + ' tokens, the iOS apps have a constant for ' + n.inIosApps + ' and the Android app for ' + n.inAndroidApp +
+          ' so far. A token without a constant still has its value; that app has not built it yet. Each token’s page shows its constant.')),
+      h('div', { class: 'prose', html: G.status }));
   }
-  function guidePage(g) {
-    return h('div', { class: 'page' }, pageHead('Guides', g.title, null, null), h('p', { class: 'count' }, 'This is ' + g.source + ' in the repository.'), h('div', { class: 'prose', html: g.html }));
-  }
-  function previewsPage() {
-    var chips = h('div', { class: 'toc' }), holder = h('div', { class: 'block' });
-    function showPreview(p) {
-      state.preview = p.name;
-      holder.textContent = '';
-      add(holder, [h('h2', {}, p.name.replace(/([a-z])([A-Z])/g, '$1 $2')), p.subtitle ? h('p', { class: 'sub' }, p.subtitle) : null,
-        h('iframe', { class: 'preview-frame', src: p.file, title: p.name + ' preview', style: 'height:' + Math.min(p.height + 24, 2400) + 'px', loading: 'lazy' }),
-        p.notes ? h('div', { class: 'prose', html: p.notes }) : null]);
-      Array.prototype.forEach.call(chips.children, function (b) { b.style.borderColor = b.textContent === p.name ? 'var(--accent)' : ''; });
-    }
-    PREVIEWS.forEach(function (p) { chips.appendChild(h('button', { class: 'chip', type: 'button', onclick: function () { showPreview(p); } }, p.name)); });
-    var page = h('div', { class: 'page' }, pageHead('Components', 'Messages iOS build previews', 'Components of the Messages iOS app redrawn in HTML from its Swift code, in light and dark. These show the iOS build, not Figma; there is no Android build of Messages yet.'), chips, holder);
-    showPreview(PREVIEWS.filter(function (p) { return p.name === state.preview; })[0] || PREVIEWS[0]);
+  function guidePage(g) { return h('div', { class: 'page' }, head(g.group, g.title), h('div', { class: 'prose', html: g.html })); }
+  function messagesGuides() {
+    var tabs = h('div', { class: 'tabs' }), holder = h('div', { class: 'prose' });
+    function show(g) { state.guide = g.title; holder.innerHTML = g.html; Array.prototype.forEach.call(tabs.children, function (b) { b.style.borderColor = b.textContent === g.title ? 'var(--accent)' : ''; }); }
+    G.messagesApp.forEach(function (g) { tabs.appendChild(h('button', { class: 'chip', type: 'button', onclick: function () { show(g); } }, g.title)); });
+    var page = h('div', { class: 'page' }, head('Resources', 'Messages app guides', 'The written rules of the Equal Messages iOS app’s design system, as its code implements them today.'), tabs, holder);
+    show(G.messagesApp.filter(function (g) { return g.title === state.guide; })[0] || G.messagesApp[0]);
     return page;
   }
-  function simpleTokenPage(title, lead, tokens, heading) {
-    return h('div', { class: 'page' }, pageHead('Foundations', title, lead, null), tokenBlocks(tokens, heading));
+  function previewsPage() {
+    var tabs = h('div', { class: 'tabs' }), holder = h('div', { class: 'block' });
+    function show(p) {
+      state.preview = p.name; holder.textContent = '';
+      add(holder, [h('h2', {}, p.name.replace(/([a-z])([A-Z])/g, '$1 $2')), p.subtitle ? h('p', { class: 'sub' }, p.subtitle) : null,
+        h('iframe', { class: 'preview-frame', src: p.file, title: p.name + ' preview', style: 'height:' + Math.min(p.height + 24, 2400) + 'px', loading: 'lazy' }), p.notes ? h('div', { class: 'prose', html: p.notes }) : null]);
+      Array.prototype.forEach.call(tabs.children, function (b) { b.style.borderColor = b.textContent === p.name ? 'var(--accent)' : ''; });
+    }
+    PREVIEWS.forEach(function (p) { tabs.appendChild(h('button', { class: 'chip', type: 'button', onclick: function () { show(p); } }, p.name)); });
+    var page = h('div', { class: 'page' }, head('Resources', 'Messages app previews', 'Components of the Messages iOS app redrawn from its Swift code, in light and dark. They show the app as built; the component pages show the design.'), tabs, holder);
+    show(PREVIEWS.filter(function (p) { return p.name === state.preview; })[0] || PREVIEWS[0]);
+    return page;
   }
 
-  // ---- routes and the section list -----------------------------------------------------------------------------
+  // ---- routes -------------------------------------------------------------------------------------------------
   var routes = {}, navModel = [];
-  function route(group, slug, label, render, badge) {
-    routes[slug] = { render: render };
-    var g = navModel.filter(function (x) { return x[0] === group; })[0];
-    if (!g) { g = [group, []]; navModel.push(g); }
-    g[1].push([slug, label, badge]);
+  function route(groupName, slug, label, render) {
+    routes[slug] = render;
+    var g = navModel.filter(function (x) { return x[0] === groupName; })[0];
+    if (!g) { g = [groupName, []]; navModel.push(g); }
+    g[1].push([slug, label]);
   }
-  route('Start', 'overview', 'Overview', overview);
-  C.pages.forEach(function (p) {
-    if (p.slug === 'cover') return;
-    route(p.group, p.slug, p.name, function () { return figmaPage(p, NATIVE[p.slug] ? NATIVE[p.slug]() : null); }, p.components.length || p.assetCount || '');
-    if (p.slug === 'platform-ios-and-android') {
-      route('Foundations', 'product-layer', 'Product layer', function () {
-        return simpleTokenPage('Product layer', 'The few values Messages changes from the core. Semantic tokens alias these, so one switch re-values the whole product.', col('Product'), 'Product tokens');
-      }, col('Product').length);
-      route('Foundations', 'primitives', 'Primitives', function () {
-        return simpleTokenPage('Primitives', 'Raw values. Components never bind to these; they exist so semantic tokens have something to point at.', col('Primitives'), 'Primitive values');
-      }, col('Primitives').length);
-    }
+  route('Get started', 'overview', 'Overview', overview);
+  route('Get started', 'using-tokens', 'Use the tokens', usingTokens);
+  route('Get started', 'brands', 'Brands', brandsPage);
+  route('Get started', 'platform-ios-and-android', 'iOS & Android', platformsPage);
+  route('Get started', 'getting-started', 'Principles', function () { return docPage('getting-started', 'Get started', 'Principles'); });
+  route('Foundations', 'color', 'Colour', colorPage);
+  route('Foundations', 'typography', 'Typography', typographyPage);
+  route('Foundations', 'spacing-and-layout', 'Spacing', function () {
+    return simpleFoundation('spacing-and-layout', 'Spacing', grouped('spacing', { scale: 'Spacing scale', optical: 'Optical adjustments', layout: 'Layout roles' },
+      { scale: 'The steps every gap and padding is picked from.', layout: 'Named uses of the scale. Prefer these where one fits.' }));
   });
-  if (PREVIEWS.length) route('Components', 'build-previews', 'Messages iOS build previews', previewsPage, PREVIEWS.length);
-  GUIDES.forEach(function (g) { route('Guides', g.slug, g.title, function () { return guidePage(g); }); });
-  route('Sync', 'sync', 'Figma sync', syncPage);
+  route('Foundations', 'radius-stroke-and-size', 'Shape & size', function () {
+    return simpleFoundation('radius-stroke-and-size', 'Shape & size', grouped('radius', { scale: 'Radius scale', layout: 'Radius roles' }).concat([section('Borders', inGroup('stroke'))])
+      .concat(grouped('size', { icon: 'Icon sizes', control: 'Control heights', avatar: 'Avatar sizes', layout: 'Layout sizes', illustration: 'Illustration sizes' })));
+  });
+  route('Foundations', 'elevation-opacity-and-motion', 'Elevation & motion', function () {
+    return simpleFoundation('elevation-opacity-and-motion', 'Elevation & motion', [elevationBlock(), section('Opacity', inGroup('opacity'))]
+      .concat(grouped('motion', { duration: 'Durations', spring: 'Springs', messages: 'Messages animations' })));
+  });
+  route('Foundations', 'iconography', 'Icons', function () { return simpleFoundation('iconography', 'Icons', [iconsBlock()]); });
+  route('Foundations', 'illustrations', 'Illustrations', function () { return simpleFoundation('illustrations', 'Illustrations', [illustrationsBlock()]); });
+  C.pages.forEach(function (p) { if (p.group === 'Components') route('Components', p.slug, p.name, function () { return componentPage(p); }); });
+  route('Resources', 'tokens', 'All tokens', allTokens);
+  [['surfaces-and-layering', 'Surfaces & layering'], ['core-to-messages-changelog', 'What Messages changes'], ['token-usage-map', 'Token usage map']].forEach(function (x) {
+    if (pageBySlug[x[0]]) route('Resources', x[0], x[1], function () { return docPage(x[0], 'Resources', x[1]); });
+  });
+  route('Resources', 'messages-app-guides', 'Messages app guides', messagesGuides);
+  if (PREVIEWS.length) route('Resources', 'messages-app-previews', 'Messages app previews', previewsPage);
+  G.pages.forEach(function (g) { route('Resources', g.slug, g.title, function () { return guidePage(g); }); });
+  route('Resources', 'status', 'Status', statusPage);
 
   function drawNav(current) {
     nav.textContent = '';
     navModel.forEach(function (g) {
       nav.appendChild(h('h2', {}, g[0]));
-      g[1].forEach(function (r) {
-        nav.appendChild(h('a', { href: '#' + r[0], 'aria-current': r[0] === current ? 'page' : null }, h('span', {}, r[1]), r[2] ? h('small', {}, String(r[2])) : null));
-      });
+      g[1].forEach(function (r) { nav.appendChild(h('a', { href: '#' + r[0], 'aria-current': r[0] === current ? 'page' : null }, r[1])); });
     });
   }
   function currentRoute() { var s = (location.hash || '').replace(/^#/, ''); return routes[s] ? s : 'overview'; }
   function render() {
     var slug = currentRoute();
     main.textContent = '';
-    main.appendChild(routes[slug].render());
+    main.appendChild(routes[slug]());
     drawNav(slug);
     document.body.classList.remove('nav-open');
     var target = state.target;
@@ -502,11 +578,13 @@
     if (target) {
       var el = document.getElementById(target);
       if (el) {
+        var d = el.closest('details'); if (d) d.open = true;
         el.scrollIntoView({ block: 'center' });
-        if (el.classList.contains('row')) { el.classList.add('flash'); if (el.getAttribute('aria-expanded') !== 'true') el.click(); }
+        el.classList.add('flash');
         return;
       }
     }
+    if (slug === 'tokens' && state.tokenQuery) { var first = main.querySelector('.tok'); if (first) first.classList.add('flash'); }
     window.scrollTo(0, 0);
   }
   function go(slug, target) {
@@ -515,13 +593,13 @@
   }
   window.addEventListener('hashchange', render);
 
-  // ---- switches -------------------------------------------------------------------------------------------------
+  // ---- switches -----------------------------------------------------------------------------------------------
   (function () {
-    var seg = document.getElementById('seg-product');
-    function paint() { Array.prototype.forEach.call(seg.children, function (b) { b.setAttribute('aria-pressed', b.dataset.v === state.product ? 'true' : 'false'); }); }
+    var seg = document.getElementById('seg-brand');
+    function paint() { Array.prototype.forEach.call(seg.children, function (b) { b.setAttribute('aria-pressed', b.dataset.v === state.brand ? 'true' : 'false'); }); }
     seg.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
-      state.product = b.dataset.v; store.set('product', b.dataset.v); paint();
+      state.brand = b.dataset.v; store.set('brand', b.dataset.v); paint();
       var y = window.scrollY; render(); window.scrollTo(0, y);
     });
     paint();
@@ -538,21 +616,19 @@
   document.getElementById('lightbox-close').addEventListener('click', closeImage);
   document.getElementById('lightbox').addEventListener('click', function (e) { if (e.target.id === 'lightbox' || e.target.classList.contains('lightbox-scroll')) closeImage(); });
 
-  // ---- search ---------------------------------------------------------------------------------------------------
+  // ---- search -------------------------------------------------------------------------------------------------
   var index = null;
   function buildIndex() {
     index = [];
-    T.tokens.forEach(function (t) { index.push({ kind: 'Token', text: t.name, extra: t.key + ' ' + (t.platforms.ios.name || '') + ' ' + (t.platforms.android.name || '') + ' ' + t.cssName, where: t.collection, slug: tokenRoute(t), target: 't-' + t.id }); });
-    T.textStyles.forEach(function (s) { index.push({ kind: 'Text style', text: s.name, extra: '', where: 'Typography', slug: 'typography', target: 'ts-' + styleId(s.name) }); });
+    navModel.forEach(function (g) { g[1].forEach(function (r) { index.push({ kind: 'Page', text: r[1], extra: '', where: g[0], slug: r[0] }); }); });
     C.pages.forEach(function (p) {
-      if (p.slug === 'cover') return;
-      index.push({ kind: 'Page', text: p.name, extra: '', where: p.group, slug: p.slug });
       p.components.forEach(function (c) { index.push({ kind: 'Component', text: c.name, extra: '', where: p.name, slug: p.slug, target: 'c-' + c.id }); });
-      p.sections.forEach(function (s) { index.push({ kind: 'Section', text: s.title, extra: s.lead.join(' '), where: p.name, slug: p.slug, target: 's-' + s.id }); });
+      if (routes[p.slug]) p.sections.forEach(function (s) { index.push({ kind: 'Section', text: s.title, extra: s.lead.join(' '), where: p.name, slug: p.slug, target: 's-' + s.id }); });
     });
+    T.tokens.forEach(function (t) { index.push({ kind: 'Token', text: t.name, extra: (t.appCode.ios || '') + ' ' + (t.appCode.android || '') + ' ' + t.names.swift + ' ' + t.names.android + ' ' + t.figma.name, where: '', token: t.name }); });
+    T.textStyles.forEach(function (s) { index.push({ kind: 'Text style', text: s.name, extra: s.figma.name, where: 'Typography', slug: 'typography', target: 'ts-' + s.name }); });
     ICONS.forEach(function (i) { index.push({ kind: 'Icon', text: i.name, extra: i.figmaName, where: FAMILY[i.family], slug: 'iconography', icon: i }); });
-    ILLS.forEach(function (i) { index.push({ kind: 'Illustration', text: i.name, extra: '', where: 'Illustrations', slug: 'illustrations' }); });
-    GUIDES.forEach(function (g) { index.push({ kind: 'Guide', text: g.title, extra: '', where: 'Guides', slug: g.slug }); });
+    ILLS.forEach(function (i) { index.push({ kind: 'Illustration', text: i.name, extra: '', where: '', slug: 'illustrations' }); });
   }
   var qEl = document.getElementById('q'), resEl = document.getElementById('results');
   function search() {
@@ -562,11 +638,11 @@
     var words = q.split(/\s+/), hits = [];
     for (var i = 0; i < index.length && hits.length < 400; i++) {
       var it = index[i], name = it.text.toLowerCase(), all = name + ' ' + it.extra.toLowerCase();
-      if (words.every(function (w) { return all.indexOf(w) >= 0; })) hits.push([name === q ? 0 : name.indexOf(q) === 0 ? 1 : name.indexOf(q) > 0 ? 2 : 3, it]);
+      if (words.every(function (w) { return all.indexOf(w) >= 0; })) hits.push([(it.kind === 'Page' || it.kind === 'Component' ? 0 : 2) + (name === q ? 0 : name.indexOf(q) === 0 ? 1 : name.indexOf(q) > 0 ? 2 : 3), it]);
     }
     hits.sort(function (a, b) { return a[0] - b[0] || a[1].text.length - b[1].text.length; });
     resEl.textContent = '';
-    if (!hits.length) resEl.appendChild(h('div', { class: 'none' }, 'Nothing matches “' + qEl.value.trim() + '”. Try a token path such as bg/surface, a code name, a component or an icon.'));
+    if (!hits.length) resEl.appendChild(h('div', { class: 'none' }, 'Nothing matches “' + qEl.value.trim() + '”. Try a token such as color.bg.surface, a component or an icon.'));
     hits.slice(0, 40).forEach(function (x, n) {
       var it = x[1];
       resEl.appendChild(h('button', { type: 'button', class: n === 0 ? 'on' : '', onclick: function () { pick(it); } }, h('span', { class: 'kind' }, it.kind), h('span', { class: 'what' }, it.text), h('span', { class: 'where' }, it.where)));
@@ -575,6 +651,7 @@
   }
   function pick(it) {
     resEl.hidden = true; qEl.value = '';
+    if (it.token) return goToken(it.token);
     if (it.icon) { store.set('iconFamily', it.icon.family); state.iconQuery = it.icon.name; }
     go(it.slug, it.target);
   }

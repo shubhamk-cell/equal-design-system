@@ -1,0 +1,536 @@
+{
+ "brand": {
+  "action": {
+   "light": {
+    "$type": "color",
+    "$value": "{palette.green.deep}",
+    "$description": "The action green in light mode. Core: brand green #00B140 (2.9:1 as text). Messages: #007A2C (5.5:1).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:150",
+      "figmaName": "action/light",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "dark": {
+    "$type": "color",
+    "$value": "{palette.green.bright}",
+    "$description": "The action colour in dark mode. Core: lime #BAFF29. Messages: #1FD661 — no lime in Messages.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:151",
+      "figmaName": "action/dark",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "light-08": {
+    "$type": "color",
+    "$value": "{palette.alpha.deep.08}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:152",
+      "figmaName": "action/light-08",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "dark-08": {
+    "$type": "color",
+    "$value": "{palette.alpha.bright.08}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:155",
+      "figmaName": "action/dark-08",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "light-16": {
+    "$type": "color",
+    "$value": "{palette.alpha.deep.16}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:158",
+      "figmaName": "action/light-16",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "dark-16": {
+    "$type": "color",
+    "$value": "{palette.alpha.bright.16}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:161",
+      "figmaName": "action/dark-16",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "light-36": {
+    "$type": "color",
+    "$value": "{palette.alpha.deep.36}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:164",
+      "figmaName": "action/light-36",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "dark-36": {
+    "$type": "color",
+    "$value": "{palette.alpha.bright.36}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:167",
+      "figmaName": "action/dark-36",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "light-15": {
+    "$type": "color",
+    "$value": "{palette.green.deep-a15}",
+    "$description": "Action colour (light) at 15% — tint behind a bordered/tinted button.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:7",
+      "figmaName": "action/light-15",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "dark-15": {
+    "$type": "color",
+    "$value": "{palette.green.bright-a15}",
+    "$description": "Action colour (dark) at 15% — tint behind a bordered/tinted button.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:10",
+      "figmaName": "action/dark-15",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "light-12": {
+    "$type": "color",
+    "$value": "{palette.green.deep-a12}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "143:13",
+      "figmaName": "action/light-12",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "dark-12": {
+    "$type": "color",
+    "$value": "{palette.green.bright-a12}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "143:16",
+      "figmaName": "action/dark-12",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   }
+  },
+  "unread-fill": {
+   "light": {
+    "$type": "color",
+    "$value": "{palette.alpha.deep.08}",
+    "$description": "Core: lime 8% in both modes. Messages: action green 8%.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:170",
+      "figmaName": "unread-fill/light",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "dark": {
+    "$type": "color",
+    "$value": "{palette.alpha.bright.08}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:171",
+      "figmaName": "unread-fill/dark",
+      "collection": "Product",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   }
+  },
+  "component": {
+   "button": {
+    "pressed-opacity": {
+     "$type": "number",
+     "$value": 1,
+     "$description": "Equal AI dims a pressed button to 80% (and scales .95). Messages keeps 100% and lays the pressed overlay on top (scale .97). iOS: DSOpacity.pressed / EqualPalette.pressed",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "21:2",
+       "figmaName": "component/button/pressed-opacity",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": "button.pressedOpacity",
+        "android": null
+       },
+       "figmaUnit": "percent"
+      }
+     }
+    },
+    "pressed-overlay": {
+     "$type": "number",
+     "$value": 1,
+     "$description": "Pressed overlay (fill/subtle) visibility. 0 in Equal AI.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "21:3",
+       "figmaName": "component/button/pressed-overlay",
+       "collection": "Product",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "button.pressedOverlay",
+        "android": null
+       },
+       "figmaUnit": "percent"
+      }
+     }
+    },
+    "loading-shows-label": {
+     "$type": "boolean",
+     "$value": false,
+     "$description": "Equal AI: spinner before the label. Messages: spinner replaces the label.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "21:4",
+       "figmaName": "component/button/loading-shows-label",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": "button.loadingShowsLabel",
+        "android": null
+       }
+      }
+     }
+    },
+    "label-style-regular": {
+     "$type": "fontWeight",
+     "$value": 600,
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "116:442",
+       "figmaName": "component/button/label-style-regular",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": "PrimaryButtonStyle.regular / EqualType.button",
+        "android": null
+       }
+      }
+     }
+    },
+    "label-style-large": {
+     "$type": "fontWeight",
+     "$value": 600,
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "116:443",
+       "figmaName": "component/button/label-style-large",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": "PrimaryButtonStyle.large / EqualType.buttonLarge",
+        "android": null
+       }
+      }
+     }
+    },
+    "label-size-regular": {
+     "$type": "dimension",
+     "$value": {
+      "value": 15,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "116:444",
+       "figmaName": "component/button/label-size-regular",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": "callout 16 / button 15",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "padding-h-mini": {
+     "$type": "dimension",
+     "$value": {
+      "value": 20,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "116:445",
+       "figmaName": "component/button/padding-h-mini",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "dp"
+       }
+      }
+     }
+    },
+    "padding-h-small": {
+     "$type": "dimension",
+     "$value": {
+      "value": 16,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "116:446",
+       "figmaName": "component/button/padding-h-small",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": "2 × 12 / cardPadding",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "dp"
+       }
+      }
+     }
+    },
+    "padding-h-regular": {
+     "$type": "dimension",
+     "$value": {
+      "value": 20,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "116:447",
+       "figmaName": "component/button/padding-h-regular",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": "2 × 14 / Space.xl",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "dp"
+       }
+      }
+     }
+    },
+    "padding-h-large": {
+     "$type": "dimension",
+     "$value": {
+      "value": 24,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "116:448",
+       "figmaName": "component/button/padding-h-large",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": "2 × 16 / Space.xxl",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "dp"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

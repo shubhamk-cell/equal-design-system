@@ -1,0 +1,4127 @@
+{
+ "platform": {
+  "min-tap-target": {
+   "$type": "dimension",
+   "$value": {
+    "value": 44,
+    "unit": "px"
+   },
+   "$description": "OS guideline for reference only (Apple 44pt, Material 48dp). Equal uses control/min-tap-target (44) on both platforms.",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:154",
+     "figmaName": "min-tap-target",
+     "collection": "Platform",
+     "origin": "platform",
+     "tags": [
+      "Platform"
+     ],
+     "appCode": {
+      "ios": null,
+      "android": null
+     },
+     "units": {
+      "ios": "pt",
+      "android": "dp"
+     }
+    }
+   }
+  },
+  "status-bar": {
+   "height": {
+    "$type": "dimension",
+    "$value": {
+     "value": 54,
+     "unit": "px"
+    },
+    "$description": "Status bar the OS draws. Native on each platform: iOS 54, Android 24.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:155",
+      "figmaName": "status-bar/height",
+      "collection": "Platform",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "top-bar": {
+   "height": {
+    "$type": "dimension",
+    "$value": {
+     "value": 44,
+     "unit": "px"
+    },
+    "$description": "Top bar height. Android follows iOS: 44 on both. Android today: Material TopAppBar 64 → change.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:156",
+      "figmaName": "top-bar/height",
+      "collection": "Platform",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "tab-bar": {
+   "height": {
+    "$type": "dimension",
+    "$value": {
+     "value": 49,
+     "unit": "px"
+    },
+    "$description": "Tab bar height, above the home or gesture bar. Android follows iOS: 49 on both. Android today: a custom 75 floating pill with a 67 Equal orb → change.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:157",
+      "figmaName": "tab-bar/height",
+      "collection": "Platform",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "home-indicator": {
+   "height": {
+    "$type": "dimension",
+    "$value": {
+     "value": 34,
+     "unit": "px"
+    },
+    "$description": "Home indicator (iOS) or gesture bar (Android) the OS draws. Native on each platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:158",
+      "figmaName": "home-indicator/height",
+      "collection": "Platform",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "grabber": {
+   "width": {
+    "$type": "dimension",
+    "$value": {
+     "value": 36,
+     "unit": "px"
+    },
+    "$description": "Sheet grabber width. Android follows iOS: 36 on both. Android today: ModalBottomSheet drag handle 32 → change.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:159",
+      "figmaName": "grabber/width",
+      "collection": "Platform",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "height": {
+    "$type": "dimension",
+    "$value": {
+     "value": 5,
+     "unit": "px"
+    },
+    "$description": "Sheet grabber height. Android follows iOS: 5 on both. Android today: 4 → change.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:160",
+      "figmaName": "grabber/height",
+      "collection": "Platform",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "switch": {
+   "width": {
+    "$type": "dimension",
+    "$value": {
+     "value": 51,
+     "unit": "px"
+    },
+    "$description": "Native-size switch width (Messages). Android follows iOS: 51 on both. Android today: Material Switch 52 → change. Equal AI uses the DS toggle (56 × 36) on both.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:161",
+      "figmaName": "switch/width",
+      "collection": "Platform",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "height": {
+    "$type": "dimension",
+    "$value": {
+     "value": 31,
+     "unit": "px"
+    },
+    "$description": "Native-size switch height. Android follows iOS: 31 on both. Android today: 32 → change.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:162",
+      "figmaName": "switch/height",
+      "collection": "Platform",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "screen": {
+   "width": {
+    "$type": "dimension",
+    "$value": {
+     "value": 393,
+     "unit": "px"
+    },
+    "$description": "Reference frame width: iPhone 15/16 · Pixel 8.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:163",
+      "figmaName": "screen/width",
+      "collection": "Platform",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "height": {
+    "$type": "dimension",
+    "$value": {
+     "value": 852,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:164",
+      "figmaName": "screen/height",
+      "collection": "Platform",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "type": {
+   "hero": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.large-title}",
+     "$description": "Hero statement on a celebration or empty screen.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:39",
+       "figmaName": "type/hero/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .hero)",
+        "android": "EqualTheme.typography.hero"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.large-title}",
+     "$description": "Hero statement on a celebration or empty screen.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:40",
+       "figmaName": "type/hero/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .hero)",
+        "android": "EqualTheme.typography.hero"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 700,
+     "$description": "Hero statement on a celebration or empty screen.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:41",
+       "figmaName": "type/hero/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .hero)",
+        "android": "EqualTheme.typography.hero"
+       }
+      }
+     }
+    }
+   },
+   "screenTitle": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.title1}",
+     "$description": "Headline of a full screen or flow step.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:42",
+       "figmaName": "type/screenTitle/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .screenTitle)",
+        "android": "EqualTheme.typography.screenTitle"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.title1}",
+     "$description": "Headline of a full screen or flow step.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:43",
+       "figmaName": "type/screenTitle/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .screenTitle)",
+        "android": "EqualTheme.typography.screenTitle"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 700,
+     "$description": "Headline of a full screen or flow step.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:44",
+       "figmaName": "type/screenTitle/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .screenTitle)",
+        "android": "EqualTheme.typography.screenTitle"
+       }
+      }
+     }
+    }
+   },
+   "appBarTitle": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.body}",
+     "$description": "Title in the Material top app bar. iOS has no role: the system navigation bar draws the title (Apple inline title 17/22 shown for reference).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:45",
+       "figmaName": "type/appBarTitle/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android only"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTheme.typography.appBarTitle"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.body}",
+     "$description": "Title in the Material top app bar. iOS has no role: the system navigation bar draws the title (Apple inline title 17/22 shown for reference).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:46",
+       "figmaName": "type/appBarTitle/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android only"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTheme.typography.appBarTitle"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 600,
+     "$description": "Title in the Material top app bar. iOS has no role: the system navigation bar draws the title (Apple inline title 17/22 shown for reference).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:47",
+       "figmaName": "type/appBarTitle/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android only"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTheme.typography.appBarTitle"
+       }
+      }
+     }
+    }
+   },
+   "sheetTitle": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.title2}",
+     "$description": "Title of a sheet or dialog; empty and error states.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:49",
+       "figmaName": "type/sheetTitle/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .sheetTitle)",
+        "android": "EqualTheme.typography.sheetTitle"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.title2}",
+     "$description": "Title of a sheet or dialog; empty and error states.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:50",
+       "figmaName": "type/sheetTitle/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .sheetTitle)",
+        "android": "EqualTheme.typography.sheetTitle"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 700,
+     "$description": "Title of a sheet or dialog; empty and error states.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:51",
+       "figmaName": "type/sheetTitle/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .sheetTitle)",
+        "android": "EqualTheme.typography.sheetTitle"
+       }
+      }
+     }
+    }
+   },
+   "cardTitle": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.title3}",
+     "$description": "Title of a card or content section.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:52",
+       "figmaName": "type/cardTitle/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .cardTitle)",
+        "android": "EqualTheme.typography.cardTitle"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.title3}",
+     "$description": "Title of a card or content section.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:53",
+       "figmaName": "type/cardTitle/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .cardTitle)",
+        "android": "EqualTheme.typography.cardTitle"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 600,
+     "$description": "Title of a card or content section.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:54",
+       "figmaName": "type/cardTitle/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .cardTitle)",
+        "android": "EqualTheme.typography.cardTitle"
+       }
+      }
+     }
+    }
+   },
+   "listTitle": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.callout}",
+     "$description": "Chat list and contact names. Android value proposed.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:55",
+       "figmaName": "type/listTitle/size",
+       "collection": "Platform",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .listTitle)",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.callout}",
+     "$description": "Chat list and contact names. Android value proposed.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:56",
+       "figmaName": "type/listTitle/line-height",
+       "collection": "Platform",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .listTitle)",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 600,
+     "$description": "Chat list and contact names. Android value proposed.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:57",
+       "figmaName": "type/listTitle/weight",
+       "collection": "Platform",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .listTitle)",
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "rowTitle": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.subhead}",
+     "$description": "Main line of a list, toggle or option row.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:58",
+       "figmaName": "type/rowTitle/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .rowTitle)",
+        "android": "EqualTheme.typography.rowTitle"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.subhead}",
+     "$description": "Main line of a list, toggle or option row.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:59",
+       "figmaName": "type/rowTitle/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .rowTitle)",
+        "android": "EqualTheme.typography.rowTitle"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 600,
+     "$description": "Main line of a list, toggle or option row.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:60",
+       "figmaName": "type/rowTitle/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .rowTitle)",
+        "android": "EqualTheme.typography.rowTitle"
+       }
+      }
+     }
+    }
+   },
+   "rowBody": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.subhead}",
+     "$description": "Chat row previews and list rows that read as text. Android value proposed.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:61",
+       "figmaName": "type/rowBody/size",
+       "collection": "Platform",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .rowBody)",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.subhead}",
+     "$description": "Chat row previews and list rows that read as text. Android value proposed.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:62",
+       "figmaName": "type/rowBody/line-height",
+       "collection": "Platform",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .rowBody)",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 400,
+     "$description": "Chat row previews and list rows that read as text. Android value proposed.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:63",
+       "figmaName": "type/rowBody/weight",
+       "collection": "Platform",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .rowBody)",
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "rowDetail": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.caption1}",
+     "$description": "Supporting line under a row title. Platform-native: 12 on iOS, 14 on Android.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:64",
+       "figmaName": "type/rowDetail/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .rowDetail)",
+        "android": "EqualTheme.typography.rowDetail"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.caption1}",
+     "$description": "Supporting line under a row title. Platform-native: 12 on iOS, 14 on Android.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:65",
+       "figmaName": "type/rowDetail/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .rowDetail)",
+        "android": "EqualTheme.typography.rowDetail"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 400,
+     "$description": "Supporting line under a row title. Platform-native: 12 on iOS, 14 on Android.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:66",
+       "figmaName": "type/rowDetail/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .rowDetail)",
+        "android": "EqualTheme.typography.rowDetail"
+       }
+      }
+     }
+    }
+   },
+   "body": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.body}",
+     "$description": "Reading text: messages, transcripts, long copy.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:67",
+       "figmaName": "type/body/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .body)",
+        "android": "EqualTheme.typography.body"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.body}",
+     "$description": "Reading text: messages, transcripts, long copy.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:68",
+       "figmaName": "type/body/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .body)",
+        "android": "EqualTheme.typography.body"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 400,
+     "$description": "Reading text: messages, transcripts, long copy.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:69",
+       "figmaName": "type/body/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .body)",
+        "android": "EqualTheme.typography.body"
+       }
+      }
+     }
+    }
+   },
+   "input": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.body}",
+     "$description": "Text a person types into a field.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:70",
+       "figmaName": "type/input/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .input)",
+        "android": "EqualTheme.typography.input"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.body}",
+     "$description": "Text a person types into a field.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:71",
+       "figmaName": "type/input/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .input)",
+        "android": "EqualTheme.typography.input"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 400,
+     "$description": "Text a person types into a field.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:72",
+       "figmaName": "type/input/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .input)",
+        "android": "EqualTheme.typography.input"
+       }
+      }
+     }
+    }
+   },
+   "description": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.callout}",
+     "$description": "Paragraph that explains a sheet, page or card. Platform-native: 16 on iOS, 14 on Android.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:73",
+       "figmaName": "type/description/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .description)",
+        "android": "EqualTheme.typography.description"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.callout}",
+     "$description": "Paragraph that explains a sheet, page or card. Platform-native: 16 on iOS, 14 on Android.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:74",
+       "figmaName": "type/description/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .description)",
+        "android": "EqualTheme.typography.description"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 400,
+     "$description": "Paragraph that explains a sheet, page or card. Platform-native: 16 on iOS, 14 on Android.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:75",
+       "figmaName": "type/description/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .description)",
+        "android": "EqualTheme.typography.description"
+       }
+      }
+     }
+    }
+   },
+   "button": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.callout}",
+     "$description": "Button label when a button can't use a DS button style.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:76",
+       "figmaName": "type/button/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .button)",
+        "android": "EqualTheme.typography.button"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.callout}",
+     "$description": "Button label when a button can't use a DS button style.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:77",
+       "figmaName": "type/button/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .button)",
+        "android": "EqualTheme.typography.button"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 600,
+     "$description": "Button label when a button can't use a DS button style.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:78",
+       "figmaName": "type/button/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .button)",
+        "android": "EqualTheme.typography.button"
+       }
+      }
+     }
+    }
+   },
+   "sectionHeader": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.subhead}",
+     "$description": "Label above a group of rows, uppercased (iOS uppercases itself; Android writes capitals into the string).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:79",
+       "figmaName": "type/sectionHeader/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .sectionHeader)",
+        "android": "EqualTheme.typography.sectionHeader"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.subhead}",
+     "$description": "Label above a group of rows, uppercased (iOS uppercases itself; Android writes capitals into the string).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:80",
+       "figmaName": "type/sectionHeader/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .sectionHeader)",
+        "android": "EqualTheme.typography.sectionHeader"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 600,
+     "$description": "Label above a group of rows, uppercased (iOS uppercases itself; Android writes capitals into the string).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:81",
+       "figmaName": "type/sectionHeader/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .sectionHeader)",
+        "android": "EqualTheme.typography.sectionHeader"
+       }
+      }
+     }
+    }
+   },
+   "chip": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.subhead}",
+     "$description": "Chip and pill labels; selection shows through fill, not weight.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:82",
+       "figmaName": "type/chip/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .chip)",
+        "android": "EqualTheme.typography.chip"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.subhead}",
+     "$description": "Chip and pill labels; selection shows through fill, not weight.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:83",
+       "figmaName": "type/chip/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .chip)",
+        "android": "EqualTheme.typography.chip"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 400,
+     "$description": "Chip and pill labels; selection shows through fill, not weight.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:84",
+       "figmaName": "type/chip/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .chip)",
+        "android": "EqualTheme.typography.chip"
+       }
+      }
+     }
+    }
+   },
+   "helper": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.footnote}",
+     "$description": "Helper under a field, legal lines, toasts and snackbars.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:85",
+       "figmaName": "type/helper/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .helper)",
+        "android": "EqualTheme.typography.helper"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.footnote}",
+     "$description": "Helper under a field, legal lines, toasts and snackbars.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:86",
+       "figmaName": "type/helper/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .helper)",
+        "android": "EqualTheme.typography.helper"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 400,
+     "$description": "Helper under a field, legal lines, toasts and snackbars.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:87",
+       "figmaName": "type/helper/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .helper)",
+        "android": "EqualTheme.typography.helper"
+       }
+      }
+     }
+    }
+   },
+   "status": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.footnote}",
+     "$description": "Running time and status in rows. Android value proposed.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:88",
+       "figmaName": "type/status/size",
+       "collection": "Platform",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .status)",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.footnote}",
+     "$description": "Running time and status in rows. Android value proposed.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:89",
+       "figmaName": "type/status/line-height",
+       "collection": "Platform",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .status)",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 600,
+     "$description": "Running time and status in rows. Android value proposed.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:90",
+       "figmaName": "type/status/weight",
+       "collection": "Platform",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .status)",
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "caption": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.caption1}",
+     "$description": "Metadata, timestamps, badges.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:91",
+       "figmaName": "type/caption/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .caption)",
+        "android": "EqualTheme.typography.caption"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.caption1}",
+     "$description": "Metadata, timestamps, badges.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:92",
+       "figmaName": "type/caption/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .caption)",
+        "android": "EqualTheme.typography.caption"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 400,
+     "$description": "Metadata, timestamps, badges.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:93",
+       "figmaName": "type/caption/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .caption)",
+        "android": "EqualTheme.typography.caption"
+       }
+      }
+     }
+    }
+   },
+   "label": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.caption1}",
+     "$description": "Small bold label in content: a sender, a bubble heading. Android has no label role (gap): LabelMedium proposed.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:94",
+       "figmaName": "type/label/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "iOS only"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .label)",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.caption1}",
+     "$description": "Small bold label in content: a sender, a bubble heading. Android has no label role (gap): LabelMedium proposed.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:95",
+       "figmaName": "type/label/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "iOS only"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .label)",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 600,
+     "$description": "Small bold label in content: a sender, a bubble heading. Android has no label role (gap): LabelMedium proposed.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:96",
+       "figmaName": "type/label/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "iOS only"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .label)",
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "micro": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.ios.size.caption2}",
+     "$description": "Tab labels, counters, tiny tags. Platform-native: Regular on iOS, SemiBold on Android.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:97",
+       "figmaName": "type/micro/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .micro)",
+        "android": "EqualTheme.typography.micro"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.ios.line-height.caption2}",
+     "$description": "Tab labels, counters, tiny tags. Platform-native: Regular on iOS, SemiBold on Android.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:98",
+       "figmaName": "type/micro/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .micro)",
+        "android": "EqualTheme.typography.micro"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 400,
+     "$description": "Tab labels, counters, tiny tags. Platform-native: Regular on iOS, SemiBold on Android.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:99",
+       "figmaName": "type/micro/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": ".dsText(role: .micro)",
+        "android": "EqualTheme.typography.micro"
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "text": {
+  "scale-ios": {
+   "large-title": {
+    "regular": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 34,
+       "unit": "px"
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+       "value": -0.884,
+       "unit": "px"
+      },
+      "lineHeight": 1.205882
+     },
+     "$description": "34/41, -2.6% tracking (0 for Indic). iOS: DSTextStyle.largeTitle · Dynamic Type anchor .largeTitle. iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Large Title/Regular",
+       "figmaId": "S:325c5962aba8894687e04ba0fe8a4fe11e70bd2f,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 41,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.large-title",
+        "lineHeight": "typography.ios.line-height.large-title"
+       }
+      }
+     }
+    },
+    "emphasized": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 34,
+       "unit": "px"
+      },
+      "fontWeight": 700,
+      "letterSpacing": {
+       "value": -0.884,
+       "unit": "px"
+      },
+      "lineHeight": 1.205882
+     },
+     "$description": "34/41 Bold. iOS: .dsText(DSTextStyle.largeTitle, emphasized: true). iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Large Title/Emphasized",
+       "figmaId": "S:31231b245b0f4cc09728a4926bd306a48dffa9e7,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 41,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.large-title",
+        "lineHeight": "typography.ios.line-height.large-title"
+       }
+      }
+     }
+    }
+   },
+   "title-1": {
+    "regular": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 28,
+       "unit": "px"
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+       "value": -0.728,
+       "unit": "px"
+      },
+      "lineHeight": 1.214286
+     },
+     "$description": "28/34, -2.6% tracking (0 for Indic). iOS: DSTextStyle.title1 · Dynamic Type anchor .title1. iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Title 1/Regular",
+       "figmaId": "S:acc7006b18a1ed9c7e2c1a02756a929991031bd1,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 34,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.title1",
+        "lineHeight": "typography.ios.line-height.title1"
+       }
+      }
+     }
+    },
+    "emphasized": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 28,
+       "unit": "px"
+      },
+      "fontWeight": 700,
+      "letterSpacing": {
+       "value": -0.728,
+       "unit": "px"
+      },
+      "lineHeight": 1.214286
+     },
+     "$description": "28/34 Bold. iOS: .dsText(DSTextStyle.title1, emphasized: true). iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Title 1/Emphasized",
+       "figmaId": "S:23f0dea315076abcf02936f2133255eb9b50437a,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 34,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.title1",
+        "lineHeight": "typography.ios.line-height.title1"
+       }
+      }
+     }
+    }
+   },
+   "title-2": {
+    "regular": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 22,
+       "unit": "px"
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+       "value": -0.572,
+       "unit": "px"
+      },
+      "lineHeight": 1.272727
+     },
+     "$description": "22/28, -2.6% tracking (0 for Indic). iOS: DSTextStyle.title2 · Dynamic Type anchor .title2. iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Title 2/Regular",
+       "figmaId": "S:932f2ab3d96bdc71cf5ddd5cef12717cb5d45f84,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 28,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.title2",
+        "lineHeight": "typography.ios.line-height.title2"
+       }
+      }
+     }
+    },
+    "emphasized": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 22,
+       "unit": "px"
+      },
+      "fontWeight": 700,
+      "letterSpacing": {
+       "value": -0.572,
+       "unit": "px"
+      },
+      "lineHeight": 1.272727
+     },
+     "$description": "22/28 Bold. iOS: .dsText(DSTextStyle.title2, emphasized: true). iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Title 2/Emphasized",
+       "figmaId": "S:fac2f5289b08bede8a7eaf9cc30154bf5f90f251,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 28,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.title2",
+        "lineHeight": "typography.ios.line-height.title2"
+       }
+      }
+     }
+    }
+   },
+   "title-3": {
+    "regular": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 20,
+       "unit": "px"
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+       "value": -0.52,
+       "unit": "px"
+      },
+      "lineHeight": 1.25
+     },
+     "$description": "20/25, -2.6% tracking (0 for Indic). iOS: DSTextStyle.title3 · Dynamic Type anchor .title3. iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Title 3/Regular",
+       "figmaId": "S:3e1cab41cd94b01886771bc96a2ba6f1612b6544,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 25,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.title3",
+        "lineHeight": "typography.ios.line-height.title3"
+       }
+      }
+     }
+    },
+    "emphasized": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 20,
+       "unit": "px"
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+       "value": -0.52,
+       "unit": "px"
+      },
+      "lineHeight": 1.25
+     },
+     "$description": "20/25 SemiBold. iOS: .dsText(DSTextStyle.title3, emphasized: true). iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Title 3/Emphasized",
+       "figmaId": "S:fe0026ac7cc60b2e85d115eeb5f7170dc71f4847,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 25,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.title3",
+        "lineHeight": "typography.ios.line-height.title3"
+       }
+      }
+     }
+    }
+   },
+   "headline": {
+    "regular": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 18,
+       "unit": "px"
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+       "value": -0.468,
+       "unit": "px"
+      },
+      "lineHeight": 1.222222
+     },
+     "$description": "18/22, -2.6% tracking (0 for Indic). iOS: DSTextStyle.headline · Dynamic Type anchor .headline. iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Headline/Regular",
+       "figmaId": "S:853c61255b417cee5ebd9056995ae6df42b686da,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 22,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.headline",
+        "lineHeight": "typography.ios.line-height.headline"
+       }
+      }
+     }
+    },
+    "emphasized": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 18,
+       "unit": "px"
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+       "value": -0.468,
+       "unit": "px"
+      },
+      "lineHeight": 1.222222
+     },
+     "$description": "18/22 SemiBold. iOS: .dsText(DSTextStyle.headline, emphasized: true). iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Headline/Emphasized",
+       "figmaId": "S:7acfec7f6e406b07231c5778ebfb9f9209eee7d5,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 22,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.headline",
+        "lineHeight": "typography.ios.line-height.headline"
+       }
+      }
+     }
+    }
+   },
+   "body": {
+    "regular": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 17,
+       "unit": "px"
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+       "value": -0.442,
+       "unit": "px"
+      },
+      "lineHeight": 1.294118
+     },
+     "$description": "17/22, -2.6% tracking (0 for Indic). iOS: DSTextStyle.body · Dynamic Type anchor .body. iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Body/Regular",
+       "figmaId": "S:9a4a6100f7d04c268125e97f8f7ee3fcf35e30f7,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 22,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.body",
+        "lineHeight": "typography.ios.line-height.body"
+       }
+      }
+     }
+    },
+    "emphasized": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 17,
+       "unit": "px"
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+       "value": -0.442,
+       "unit": "px"
+      },
+      "lineHeight": 1.294118
+     },
+     "$description": "17/22 SemiBold. iOS: .dsText(DSTextStyle.body, emphasized: true). iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Body/Emphasized",
+       "figmaId": "S:5702abe6fbe9892e8d85ae15a38d0dfb0dd3dad5,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 22,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.body",
+        "lineHeight": "typography.ios.line-height.body"
+       }
+      }
+     }
+    }
+   },
+   "callout": {
+    "regular": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 16,
+       "unit": "px"
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+       "value": -0.416,
+       "unit": "px"
+      },
+      "lineHeight": 1.3125
+     },
+     "$description": "16/21, -2.6% tracking (0 for Indic). iOS: DSTextStyle.callout · Dynamic Type anchor .callout. iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Callout/Regular",
+       "figmaId": "S:af65844d2c414e53fa11a218fd5fef95a07ff254,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 21,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.callout",
+        "lineHeight": "typography.ios.line-height.callout"
+       }
+      }
+     }
+    },
+    "emphasized": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 16,
+       "unit": "px"
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+       "value": -0.416,
+       "unit": "px"
+      },
+      "lineHeight": 1.3125
+     },
+     "$description": "16/21 SemiBold. iOS: .dsText(DSTextStyle.callout, emphasized: true). iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Callout/Emphasized",
+       "figmaId": "S:6067eeeccc048102930bcec1a5ac655407cae21d,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 21,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.callout",
+        "lineHeight": "typography.ios.line-height.callout"
+       }
+      }
+     }
+    },
+    "medium": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 16,
+       "unit": "px"
+      },
+      "fontWeight": 500,
+      "letterSpacing": {
+       "value": -0.416,
+       "unit": "px"
+      },
+      "lineHeight": 1.3125
+     },
+     "$description": "Callout 16, medium. Equal AI timeline footer CTAs (Call back, Share, Share Feedback).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Callout/Medium",
+       "figmaId": "S:f111fb93aeb89b9d4c82543c71f3b81e2c9f209d,",
+       "origin": null,
+       "tags": [],
+       "lineHeightPx": 21,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {}
+      }
+     }
+    }
+   },
+   "subhead": {
+    "regular": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 15,
+       "unit": "px"
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+       "value": -0.39,
+       "unit": "px"
+      },
+      "lineHeight": 1.333333
+     },
+     "$description": "15/20, -2.6% tracking (0 for Indic). iOS: DSTextStyle.subhead · Dynamic Type anchor .subhead. iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Subhead/Regular",
+       "figmaId": "S:a52737b0f09af9cbbe09f9feca5342118a8fa616,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 20,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.subhead",
+        "lineHeight": "typography.ios.line-height.subhead"
+       }
+      }
+     }
+    },
+    "emphasized": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 15,
+       "unit": "px"
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+       "value": -0.39,
+       "unit": "px"
+      },
+      "lineHeight": 1.333333
+     },
+     "$description": "15/20 SemiBold. iOS: .dsText(DSTextStyle.subhead, emphasized: true). iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Subhead/Emphasized",
+       "figmaId": "S:f3a450a8b7bb06eba3a637d83edb13ac9c11b120,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 20,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.subhead",
+        "lineHeight": "typography.ios.line-height.subhead"
+       }
+      }
+     }
+    },
+    "italic": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 15,
+       "unit": "px"
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+       "value": -0.39,
+       "unit": "px"
+      },
+      "lineHeight": 1.333333
+     },
+     "$description": "Subheadline 15, italic. Timeline disclaimer, send notes.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Subhead/Italic",
+       "figmaId": "S:8976ae2c6609d8d718a8ae2cfb57b97825ff2bba,",
+       "origin": null,
+       "tags": [],
+       "lineHeightPx": 20,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": true,
+       "boundTo": {}
+      }
+     }
+    }
+   },
+   "footnote": {
+    "regular": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 13,
+       "unit": "px"
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+       "value": -0.338,
+       "unit": "px"
+      },
+      "lineHeight": 1.384615
+     },
+     "$description": "13/18, -2.6% tracking (0 for Indic). iOS: DSTextStyle.footnote · Dynamic Type anchor .footnote. iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Footnote/Regular",
+       "figmaId": "S:98bcccfe0fa4277f60e9bb9e1c8fbf7348c32133,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 18,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.footnote",
+        "lineHeight": "typography.ios.line-height.footnote"
+       }
+      }
+     }
+    },
+    "emphasized": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 13,
+       "unit": "px"
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+       "value": -0.338,
+       "unit": "px"
+      },
+      "lineHeight": 1.384615
+     },
+     "$description": "13/18 SemiBold. iOS: .dsText(DSTextStyle.footnote, emphasized: true). iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Footnote/Emphasized",
+       "figmaId": "S:87e1bdd14d3bdafad91efab7b45466359d7edb8b,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 18,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.footnote",
+        "lineHeight": "typography.ios.line-height.footnote"
+       }
+      }
+     }
+    }
+   },
+   "caption-1": {
+    "regular": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 12,
+       "unit": "px"
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+       "value": -0.312,
+       "unit": "px"
+      },
+      "lineHeight": 1.333333
+     },
+     "$description": "12/16, -2.6% tracking (0 for Indic). iOS: DSTextStyle.caption1 · Dynamic Type anchor .caption1. iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Caption 1/Regular",
+       "figmaId": "S:6a28c09577deb418937cc8ecc255c799b2bd1d43,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 16,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.caption1",
+        "lineHeight": "typography.ios.line-height.caption1"
+       }
+      }
+     }
+    },
+    "emphasized": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 12,
+       "unit": "px"
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+       "value": -0.312,
+       "unit": "px"
+      },
+      "lineHeight": 1.333333
+     },
+     "$description": "12/16 SemiBold. iOS: .dsText(DSTextStyle.caption1, emphasized: true). iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Caption 1/Emphasized",
+       "figmaId": "S:8b48c74671a8ede9275d7c81f5a58018aa800781,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 16,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.caption1",
+        "lineHeight": "typography.ios.line-height.caption1"
+       }
+      }
+     }
+    },
+    "medium": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 12,
+       "unit": "px"
+      },
+      "fontWeight": 500,
+      "letterSpacing": {
+       "value": -0.312,
+       "unit": "px"
+      },
+      "lineHeight": 1.333333
+     },
+     "$description": "Caption 12, medium. Player rate pill (1x).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Caption 1/Medium",
+       "figmaId": "S:0463415d4d7761be78beab00f917ddd4b6bce368,",
+       "origin": null,
+       "tags": [],
+       "lineHeightPx": 16,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {}
+      }
+     }
+    }
+   },
+   "caption-2": {
+    "regular": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 11,
+       "unit": "px"
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+       "value": -0.286,
+       "unit": "px"
+      },
+      "lineHeight": 1.181818
+     },
+     "$description": "11/13, -2.6% tracking (0 for Indic). iOS: DSTextStyle.caption2 · Dynamic Type anchor .caption2. iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Caption 2/Regular",
+       "figmaId": "S:821fca54e198b830693323ddefa86f2182b622e2,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 13,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.caption2",
+        "lineHeight": "typography.ios.line-height.caption2"
+       }
+      }
+     }
+    },
+    "emphasized": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 11,
+       "unit": "px"
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+       "value": -0.286,
+       "unit": "px"
+      },
+      "lineHeight": 1.181818
+     },
+     "$description": "11/13 SemiBold. iOS: .dsText(DSTextStyle.caption2, emphasized: true). iOS only: Android uses the Material 3 scale (Scale · Android/*).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Caption 2/Emphasized",
+       "figmaId": "S:a994ed7a94ada11720edfefec48040790a58e9f5,",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "lineHeightPx": 13,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {
+        "fontFamily": "typography.family.base",
+        "fontSize": "typography.ios.size.caption2",
+        "lineHeight": "typography.ios.line-height.caption2"
+       }
+      }
+     }
+    },
+    "medium": {
+     "$type": "typography",
+     "$value": {
+      "fontFamily": "DM Sans",
+      "fontSize": {
+       "value": 11,
+       "unit": "px"
+      },
+      "fontWeight": 500,
+      "letterSpacing": {
+       "value": -0.286,
+       "unit": "px"
+      },
+      "lineHeight": 1.181818
+     },
+     "$description": "Caption 2 11, medium. Player times, outline tag.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaStyle": "Scale · iOS/Caption 2/Medium",
+       "figmaId": "S:1bfc561a38275c229d8ebfb048e318d9a2f86d1f,",
+       "origin": null,
+       "tags": [],
+       "lineHeightPx": 13,
+       "letterSpacing": {
+        "unit": "percent",
+        "value": -2.6
+       },
+       "italic": false,
+       "boundTo": {}
+      }
+     }
+    }
+   }
+  },
+  "role": {
+   "hero": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 34,
+      "unit": "px"
+     },
+     "fontWeight": 700,
+     "letterSpacing": {
+      "value": -0.884,
+      "unit": "px"
+     },
+     "lineHeight": 1.205882
+    },
+    "$description": "Hero statement on a celebration or empty screen.\niOS: .dsText(role: .hero) — largeTitle 34/41 Bold\nAndroid: EqualTheme.typography.hero — HeadlineLarge 32/40sp Bold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/hero",
+      "figmaId": "S:e9f5bc40045a14e4b5e5c262627779751d290568,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 41,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.hero.size",
+       "fontStyle": "platform.type.hero.weight",
+       "lineHeight": "platform.type.hero.line-height"
+      }
+     }
+    }
+   },
+   "screenTitle": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 28,
+      "unit": "px"
+     },
+     "fontWeight": 700,
+     "letterSpacing": {
+      "value": -0.728,
+      "unit": "px"
+     },
+     "lineHeight": 1.214286
+    },
+    "$description": "Headline of a full screen or flow step.\niOS: .dsText(role: .screenTitle) — title1 28/34 Bold\nAndroid: EqualTheme.typography.screenTitle — HeadlineMedium 28/36sp Bold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/screenTitle",
+      "figmaId": "S:3a1340ee279bf9adb5f547a01e7fc8c4e9902683,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 34,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.screenTitle.size",
+       "fontStyle": "platform.type.screenTitle.weight",
+       "lineHeight": "platform.type.screenTitle.line-height"
+      }
+     }
+    }
+   },
+   "sheetTitle": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 22,
+      "unit": "px"
+     },
+     "fontWeight": 700,
+     "letterSpacing": {
+      "value": -0.572,
+      "unit": "px"
+     },
+     "lineHeight": 1.272727
+    },
+    "$description": "Title of a sheet or dialog; empty and error states.\niOS: .dsText(role: .sheetTitle) — title2 22/28 Bold\nAndroid: EqualTheme.typography.sheetTitle — HeadlineSmall 24/32sp Bold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/sheetTitle",
+      "figmaId": "S:723f2270a39df3e0d9526011a1ebe6d0da8f6f12,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 28,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.sheetTitle.size",
+       "fontStyle": "platform.type.sheetTitle.weight",
+       "lineHeight": "platform.type.sheetTitle.line-height"
+      }
+     }
+    }
+   },
+   "cardTitle": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 20,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.52,
+      "unit": "px"
+     },
+     "lineHeight": 1.25
+    },
+    "$description": "Title of a card or content section.\niOS: .dsText(role: .cardTitle) — title3 20/25 SemiBold\nAndroid: EqualTheme.typography.cardTitle — TitleLarge 22/28sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/cardTitle",
+      "figmaId": "S:985136fd8d9892afa665280a7a009aab4432eb23,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 25,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.cardTitle.size",
+       "fontStyle": "platform.type.cardTitle.weight",
+       "lineHeight": "platform.type.cardTitle.line-height"
+      }
+     }
+    }
+   },
+   "listTitle": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 16,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.416,
+      "unit": "px"
+     },
+     "lineHeight": 1.3125
+    },
+    "$description": "Chat list and contact names. Android value proposed.\niOS: .dsText(role: .listTitle) — callout 16/21 SemiBold\nAndroid: EqualTheme.typography.listTitle (proposed) — TitleMedium 16/24sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/listTitle",
+      "figmaId": "S:2aba7d624a34841e5292e787e73d712f2e698640,",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "lineHeightPx": 21,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.listTitle.size",
+       "fontStyle": "platform.type.listTitle.weight",
+       "lineHeight": "platform.type.listTitle.line-height"
+      }
+     }
+    }
+   },
+   "body": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 17,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.442,
+      "unit": "px"
+     },
+     "lineHeight": 1.294118
+    },
+    "$description": "Reading text: messages, transcripts, long copy.\niOS: .dsText(role: .body) — body 17/22 Regular\nAndroid: EqualTheme.typography.body — BodyLarge 16/24sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/body",
+      "figmaId": "S:a856b0de2eeed02e8d0949cb9cb07a2f09b1e7b8,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 22,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.body.size",
+       "fontStyle": "platform.type.body.weight",
+       "lineHeight": "platform.type.body.line-height"
+      }
+     }
+    }
+   },
+   "input": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 17,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.442,
+      "unit": "px"
+     },
+     "lineHeight": 1.294118
+    },
+    "$description": "Text a person types into a field.\niOS: .dsText(role: .input) — body 17/22 Regular\nAndroid: EqualTheme.typography.input — BodyLarge 16/24sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/input",
+      "figmaId": "S:86c24257f6173e5cfcd0176a4d125c052ba82a32,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 22,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.input.size",
+       "fontStyle": "platform.type.input.weight",
+       "lineHeight": "platform.type.input.line-height"
+      }
+     }
+    }
+   },
+   "description": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 16,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.416,
+      "unit": "px"
+     },
+     "lineHeight": 1.3125
+    },
+    "$description": "Paragraph that explains a sheet, page or card. Platform-native: 16 on iOS, 14 on Android.\niOS: .dsText(role: .description) — callout 16/21 Regular\nAndroid: EqualTheme.typography.description — BodyMedium 14/20sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/description",
+      "figmaId": "S:dd2d446528932264e937d5f770dc54b742a4f4bd,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 21,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.description.size",
+       "fontStyle": "platform.type.description.weight",
+       "lineHeight": "platform.type.description.line-height"
+      }
+     }
+    }
+   },
+   "button": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 16,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.416,
+      "unit": "px"
+     },
+     "lineHeight": 1.3125
+    },
+    "$description": "Button label when a button can't use a DS button style.\niOS: .dsText(role: .button) — callout 16/21 SemiBold\nAndroid: EqualTheme.typography.button — LabelLarge 14/20sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/button",
+      "figmaId": "S:25c8e028f02e2976dbbf03ff218765f33f1e4d9c,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 21,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.button.size",
+       "fontStyle": "platform.type.button.weight",
+       "lineHeight": "platform.type.button.line-height"
+      }
+     }
+    }
+   },
+   "rowTitle": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 15,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.39,
+      "unit": "px"
+     },
+     "lineHeight": 1.333333
+    },
+    "$description": "Main line of a list, toggle or option row.\niOS: .dsText(role: .rowTitle) — subhead 15/20 SemiBold\nAndroid: EqualTheme.typography.rowTitle — TitleMedium 16/24sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/rowTitle",
+      "figmaId": "S:cf1472babab05a90bc62efaec0e077e32736ff19,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 20,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.rowTitle.size",
+       "fontStyle": "platform.type.rowTitle.weight",
+       "lineHeight": "platform.type.rowTitle.line-height"
+      }
+     }
+    }
+   },
+   "rowBody": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 15,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.39,
+      "unit": "px"
+     },
+     "lineHeight": 1.333333
+    },
+    "$description": "Chat row previews and list rows that read as text. Android value proposed.\niOS: .dsText(role: .rowBody) — subhead 15/20 Regular\nAndroid: EqualTheme.typography.rowBody (proposed) — BodyMedium 14/20sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/rowBody",
+      "figmaId": "S:3a33c5b7bdf86aeda5fb34f6d633519d06a3decb,",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "lineHeightPx": 20,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.rowBody.size",
+       "fontStyle": "platform.type.rowBody.weight",
+       "lineHeight": "platform.type.rowBody.line-height"
+      }
+     }
+    }
+   },
+   "sectionHeader": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 15,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.39,
+      "unit": "px"
+     },
+     "lineHeight": 1.333333
+    },
+    "$description": "Label above a group of rows, uppercased (iOS uppercases itself; Android writes capitals into the string).\niOS: .dsText(role: .sectionHeader) — subhead 15/20 SemiBold\nAndroid: EqualTheme.typography.sectionHeader — TitleSmall 14/20sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/sectionHeader",
+      "figmaId": "S:85ffe9db72a16d75605f73fbcee54628ec165a2a,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 20,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.sectionHeader.size",
+       "fontStyle": "platform.type.sectionHeader.weight",
+       "lineHeight": "platform.type.sectionHeader.line-height"
+      }
+     }
+    }
+   },
+   "chip": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 15,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.39,
+      "unit": "px"
+     },
+     "lineHeight": 1.333333
+    },
+    "$description": "Chip and pill labels; selection shows through fill, not weight.\niOS: .dsText(role: .chip) — subhead 15/20 Regular\nAndroid: EqualTheme.typography.chip — LabelLarge 14/20sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/chip",
+      "figmaId": "S:36e7526ed7502f90471d6f98bfb274daf95e5280,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 20,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.chip.size",
+       "fontStyle": "platform.type.chip.weight",
+       "lineHeight": "platform.type.chip.line-height"
+      }
+     }
+    }
+   },
+   "helper": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 13,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.338,
+      "unit": "px"
+     },
+     "lineHeight": 1.384615
+    },
+    "$description": "Helper under a field, legal lines, toasts and snackbars.\niOS: .dsText(role: .helper) — footnote 13/18 Regular\nAndroid: EqualTheme.typography.helper — BodySmall 12/16sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/helper",
+      "figmaId": "S:4b95101e50e0a22e842558b4a1941fa9a29e97a2,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 18,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.helper.size",
+       "fontStyle": "platform.type.helper.weight",
+       "lineHeight": "platform.type.helper.line-height"
+      }
+     }
+    }
+   },
+   "status": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 13,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.338,
+      "unit": "px"
+     },
+     "lineHeight": 1.384615
+    },
+    "$description": "Running time and status in rows. Android value proposed.\niOS: .dsText(role: .status) — footnote 13/18 SemiBold\nAndroid: EqualTheme.typography.status (proposed) — LabelMedium 12/16sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/status",
+      "figmaId": "S:7fe63aab643eef777ee1e954b3122daa19bea9e2,",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "lineHeightPx": 18,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.status.size",
+       "fontStyle": "platform.type.status.weight",
+       "lineHeight": "platform.type.status.line-height"
+      }
+     }
+    }
+   },
+   "rowDetail": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 12,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.312,
+      "unit": "px"
+     },
+     "lineHeight": 1.333333
+    },
+    "$description": "Supporting line under a row title. Platform-native: 12 on iOS, 14 on Android.\niOS: .dsText(role: .rowDetail) — caption1 12/16 Regular\nAndroid: EqualTheme.typography.rowDetail — BodyMedium 14/20sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/rowDetail",
+      "figmaId": "S:75a5dfac8fd75e99d8bf6dfaba2cbe5c18857530,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 16,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.rowDetail.size",
+       "fontStyle": "platform.type.rowDetail.weight",
+       "lineHeight": "platform.type.rowDetail.line-height"
+      }
+     }
+    }
+   },
+   "caption": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 12,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.312,
+      "unit": "px"
+     },
+     "lineHeight": 1.333333
+    },
+    "$description": "Metadata, timestamps, badges.\niOS: .dsText(role: .caption) — caption1 12/16 Regular\nAndroid: EqualTheme.typography.caption — BodySmall 12/16sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/caption",
+      "figmaId": "S:907e1c9abe14a1062749484630a06cbd2cdb4264,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 16,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.caption.size",
+       "fontStyle": "platform.type.caption.weight",
+       "lineHeight": "platform.type.caption.line-height"
+      }
+     }
+    }
+   },
+   "label": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 12,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.312,
+      "unit": "px"
+     },
+     "lineHeight": 1.333333
+    },
+    "$description": "Small bold label in content: a sender, a bubble heading. Android has no label role (gap): LabelMedium proposed.\niOS: .dsText(role: .label) — caption1 12/16 SemiBold\nAndroid: EqualTheme.typography.label (proposed) — LabelMedium 12/16sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/label",
+      "figmaId": "S:1d7c577bb4c32e413cedefc4aa491872c76c20ec,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "iOS only"
+      ],
+      "lineHeightPx": 16,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.label.size",
+       "fontStyle": "platform.type.label.weight",
+       "lineHeight": "platform.type.label.line-height"
+      }
+     }
+    }
+   },
+   "micro": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 11,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.286,
+      "unit": "px"
+     },
+     "lineHeight": 1.181818
+    },
+    "$description": "Tab labels, counters, tiny tags. Platform-native: Regular on iOS, SemiBold on Android.\niOS: .dsText(role: .micro) — caption2 11/13 Regular\nAndroid: EqualTheme.typography.micro — LabelSmall 11/16sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/micro",
+      "figmaId": "S:7019650bcb84fe718d13df64c138c593007670bf,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "lineHeightPx": 13,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.micro.size",
+       "fontStyle": "platform.type.micro.weight",
+       "lineHeight": "platform.type.micro.line-height"
+      }
+     }
+    }
+   },
+   "appBarTitle": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 17,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.442,
+      "unit": "px"
+     },
+     "lineHeight": 1.294118
+    },
+    "$description": "Title in the Material top app bar. iOS has no role: the system navigation bar draws the title (Apple inline title 17/22 shown for reference).\niOS: — (system navigation bar) — n/a\nAndroid: EqualTheme.typography.appBarTitle — TitleLarge 22/28sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/appBarTitle",
+      "figmaId": "S:33b7ab70bf474a2b3f2d77bb41217178d6a75647,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android only"
+      ],
+      "lineHeightPx": 22,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.appBarTitle.size",
+       "fontStyle": "platform.type.appBarTitle.weight",
+       "lineHeight": "platform.type.appBarTitle.line-height"
+      }
+     }
+    }
+   },
+   "cardLabel": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 12,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": 0.5,
+      "unit": "px"
+     },
+     "lineHeight": 1.333333
+    },
+    "$description": "Caption 12 semibold, +0.5 tracking, uppercase copy. Card section labels: SUMMARY.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Role/cardLabel",
+      "figmaId": "S:cc0e09218df344e7e44179799f33984986a85e09,",
+      "origin": null,
+      "tags": [],
+      "lineHeightPx": 16,
+      "letterSpacing": {
+       "unit": "px",
+       "value": 0.5
+      },
+      "italic": false,
+      "boundTo": {}
+     }
+    }
+   }
+  },
+  "scale-android": {
+   "displayLarge": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 57,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -1.482,
+      "unit": "px"
+     },
+     "lineHeight": 1.122807
+    },
+    "$description": "Material 3 DisplayLarge: 57/64sp Regular, DM Sans, −2.6%. EqualTypeScale.DisplayLarge (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/DisplayLarge",
+      "figmaId": "S:9c16b927cc9df5228ae7debf6d89a572f3070e7e,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 64,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.display-large",
+       "lineHeight": "typography.android.line-height.display-large"
+      }
+     }
+    }
+   },
+   "displayMedium": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 45,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -1.17,
+      "unit": "px"
+     },
+     "lineHeight": 1.155556
+    },
+    "$description": "Material 3 DisplayMedium: 45/52sp Regular, DM Sans, −2.6%. EqualTypeScale.DisplayMedium (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/DisplayMedium",
+      "figmaId": "S:64985bd896f3160ffc416844c08213087d7ec9b1,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 52,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.display-medium",
+       "lineHeight": "typography.android.line-height.display-medium"
+      }
+     }
+    }
+   },
+   "displaySmall": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 36,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.936,
+      "unit": "px"
+     },
+     "lineHeight": 1.222222
+    },
+    "$description": "Material 3 DisplaySmall: 36/44sp Regular, DM Sans, −2.6%. EqualTypeScale.DisplaySmall (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/DisplaySmall",
+      "figmaId": "S:488d4f420276d7841dd93a52cab0de2895c4ce0d,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 44,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.display-small",
+       "lineHeight": "typography.android.line-height.display-small"
+      }
+     }
+    }
+   },
+   "headlineLarge": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 32,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.832,
+      "unit": "px"
+     },
+     "lineHeight": 1.25
+    },
+    "$description": "Material 3 HeadlineLarge: 32/40sp Regular, DM Sans, −2.6%. EqualTypeScale.HeadlineLarge (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/HeadlineLarge",
+      "figmaId": "S:b9a7d05ced0ffa03e66d66a7675ae0c38319abeb,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 40,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.headline-large",
+       "lineHeight": "typography.android.line-height.headline-large"
+      }
+     }
+    }
+   },
+   "headlineMedium": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 28,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.728,
+      "unit": "px"
+     },
+     "lineHeight": 1.285714
+    },
+    "$description": "Material 3 HeadlineMedium: 28/36sp Regular, DM Sans, −2.6%. EqualTypeScale.HeadlineMedium (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/HeadlineMedium",
+      "figmaId": "S:f7455954b81e125d8ae567c6c4da14080c8c3016,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 36,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.headline-medium",
+       "lineHeight": "typography.android.line-height.headline-medium"
+      }
+     }
+    }
+   },
+   "headlineSmall": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 24,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.624,
+      "unit": "px"
+     },
+     "lineHeight": 1.333333
+    },
+    "$description": "Material 3 HeadlineSmall: 24/32sp Regular, DM Sans, −2.6%. EqualTypeScale.HeadlineSmall (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/HeadlineSmall",
+      "figmaId": "S:115ae4a6b76d8cdd9182266c35b464557b936e72,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 32,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.headline-small",
+       "lineHeight": "typography.android.line-height.headline-small"
+      }
+     }
+    }
+   },
+   "titleLarge": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 22,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.572,
+      "unit": "px"
+     },
+     "lineHeight": 1.272727
+    },
+    "$description": "Material 3 TitleLarge: 22/28sp Regular, DM Sans, −2.6%. EqualTypeScale.TitleLarge (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/TitleLarge",
+      "figmaId": "S:b8bbc34b999e35d76037af95319c840c2a6acdd4,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 28,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.title-large",
+       "lineHeight": "typography.android.line-height.title-large"
+      }
+     }
+    }
+   },
+   "titleMedium": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 16,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.416,
+      "unit": "px"
+     },
+     "lineHeight": 1.5
+    },
+    "$description": "Material 3 TitleMedium: 16/24sp SemiBold, DM Sans, −2.6%. EqualTypeScale.TitleMedium (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/TitleMedium",
+      "figmaId": "S:43563be90c1ca94f97cbb83bb9ce8310307685c6,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 24,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.title-medium",
+       "lineHeight": "typography.android.line-height.title-medium"
+      }
+     }
+    }
+   },
+   "titleSmall": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 14,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.364,
+      "unit": "px"
+     },
+     "lineHeight": 1.428571
+    },
+    "$description": "Material 3 TitleSmall: 14/20sp SemiBold, DM Sans, −2.6%. EqualTypeScale.TitleSmall (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/TitleSmall",
+      "figmaId": "S:1c08cef5e7b32c3287091bd59eb0bbad745c1320,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 20,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.title-small",
+       "lineHeight": "typography.android.line-height.title-small"
+      }
+     }
+    }
+   },
+   "bodyLarge": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 16,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.416,
+      "unit": "px"
+     },
+     "lineHeight": 1.5
+    },
+    "$description": "Material 3 BodyLarge: 16/24sp Regular, DM Sans, −2.6%. EqualTypeScale.BodyLarge (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/BodyLarge",
+      "figmaId": "S:8d6708dad2cb2d345d86edd0c5140320068f5216,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 24,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.body-large",
+       "lineHeight": "typography.android.line-height.body-large"
+      }
+     }
+    }
+   },
+   "bodyMedium": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 14,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.364,
+      "unit": "px"
+     },
+     "lineHeight": 1.428571
+    },
+    "$description": "Material 3 BodyMedium: 14/20sp Regular, DM Sans, −2.6%. EqualTypeScale.BodyMedium (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/BodyMedium",
+      "figmaId": "S:7c3b1448179cdcbf282a2be2651278f66bfbbfd5,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 20,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.body-medium",
+       "lineHeight": "typography.android.line-height.body-medium"
+      }
+     }
+    }
+   },
+   "bodySmall": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 12,
+      "unit": "px"
+     },
+     "fontWeight": 400,
+     "letterSpacing": {
+      "value": -0.312,
+      "unit": "px"
+     },
+     "lineHeight": 1.333333
+    },
+    "$description": "Material 3 BodySmall: 12/16sp Regular, DM Sans, −2.6%. EqualTypeScale.BodySmall (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/BodySmall",
+      "figmaId": "S:a028857db888f85ba76ed07b0f87dab036995536,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 16,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.body-small",
+       "lineHeight": "typography.android.line-height.body-small"
+      }
+     }
+    }
+   },
+   "labelLarge": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 14,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.364,
+      "unit": "px"
+     },
+     "lineHeight": 1.428571
+    },
+    "$description": "Material 3 LabelLarge: 14/20sp SemiBold, DM Sans, −2.6%. EqualTypeScale.LabelLarge (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/LabelLarge",
+      "figmaId": "S:7084c3014ceb370dbc1d9cf87b65a1f1d49db1ee,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 20,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.label-large",
+       "lineHeight": "typography.android.line-height.label-large"
+      }
+     }
+    }
+   },
+   "labelMedium": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 12,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.312,
+      "unit": "px"
+     },
+     "lineHeight": 1.333333
+    },
+    "$description": "Material 3 LabelMedium: 12/16sp SemiBold, DM Sans, −2.6%. EqualTypeScale.LabelMedium (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/LabelMedium",
+      "figmaId": "S:1084006b9b4a65c0ef2803f0df45d4dc8921b0ea,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 16,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.label-medium",
+       "lineHeight": "typography.android.line-height.label-medium"
+      }
+     }
+    }
+   },
+   "labelSmall": {
+    "$type": "typography",
+    "$value": {
+     "fontFamily": "DM Sans",
+     "fontSize": {
+      "value": 11,
+      "unit": "px"
+     },
+     "fontWeight": 600,
+     "letterSpacing": {
+      "value": -0.286,
+      "unit": "px"
+     },
+     "lineHeight": 1.454545
+    },
+    "$description": "Material 3 LabelSmall: 11/16sp SemiBold, DM Sans, −2.6%. EqualTypeScale.LabelSmall (internal; fills MaterialTheme.typography so stock M3 components render DM Sans). Line height centred, no trim. Screens use a Role/* style, never this.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaStyle": "Scale · Android/LabelSmall",
+      "figmaId": "S:5483041342cfd5fab6ad2e9c76f3e8b0c993c976,",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Android"
+      ],
+      "lineHeightPx": 16,
+      "letterSpacing": {
+       "unit": "percent",
+       "value": -2.6
+      },
+      "italic": false,
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "typography.android.size.label-small",
+       "lineHeight": "typography.android.line-height.label-small"
+      }
+     }
+    }
+   }
+  }
+ }
+}

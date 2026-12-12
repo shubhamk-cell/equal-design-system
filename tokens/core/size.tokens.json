@@ -1,0 +1,943 @@
+{
+ "size": {
+  "icon": {
+   "xs": {
+    "$type": "dimension",
+    "$value": {
+     "value": 12,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:53",
+      "figmaName": "icon/xs",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.icon.xs",
+       "android": "EqualTheme.sizes.iconXSmall"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "small": {
+    "$type": "dimension",
+    "$value": {
+     "value": 16,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:54",
+      "figmaName": "icon/small",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.icon.small",
+       "android": "EqualTheme.sizes.iconSmall"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "medium": {
+    "$type": "dimension",
+    "$value": {
+     "value": 20,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:55",
+      "figmaName": "icon/medium",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.icon.medium",
+       "android": "EqualTheme.sizes.iconMedium"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "large": {
+    "$type": "dimension",
+    "$value": {
+     "value": 24,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:56",
+      "figmaName": "icon/large",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.icon.large",
+       "android": "EqualTheme.sizes.icon"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "xl": {
+    "$type": "dimension",
+    "$value": {
+     "value": 32,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:57",
+      "figmaName": "icon/xl",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.icon.xl",
+       "android": "EqualTheme.sizes.iconLarge"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "xxl": {
+    "$type": "dimension",
+    "$value": {
+     "value": 48,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:58",
+      "figmaName": "icon/xxl",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.icon.xxl",
+       "android": "EqualTheme.sizes.iconXLarge"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "control": {
+   "height-small": {
+    "$type": "dimension",
+    "$value": {
+     "value": 32,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:59",
+      "figmaName": "control/height-small",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.control.heightSmall",
+       "android": "EqualTheme.sizes.controlSmall"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "height-medium": {
+    "$type": "dimension",
+    "$value": {
+     "value": 44,
+     "unit": "px"
+    },
+    "$description": "Android code today: EqualTheme.sizes.control is 40dp today → change to 44",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:60",
+      "figmaName": "control/height-medium",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.control.heightMedium",
+       "android": "EqualTheme.sizes.control"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "height-regular": {
+    "$type": "dimension",
+    "$value": {
+     "value": 48,
+     "unit": "px"
+    },
+    "$description": "Regular buttons, search, list touch area.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:61",
+      "figmaName": "control/height-regular",
+      "collection": "Size",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSSize.control.heightRegular",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "height-large": {
+    "$type": "dimension",
+    "$value": {
+     "value": 56,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:62",
+      "figmaName": "control/height-large",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.control.heightLarge",
+       "android": "EqualTheme.sizes.controlLarge"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "min-tap-target": {
+    "$type": "dimension",
+    "$value": {
+     "value": 44,
+     "unit": "px"
+    },
+    "$description": "iOS 44 · Android 48 (see Platform). · Android code today: EqualTheme.sizes.minTouchTarget is 48dp today → change to 44 (follows iOS by decision)",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:63",
+      "figmaName": "control/min-tap-target",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.control.minimumTapTarget",
+       "android": "EqualTheme.sizes.minTouchTarget"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "avatar": {
+   "xxs": {
+    "$type": "dimension",
+    "$value": {
+     "value": 20,
+     "unit": "px"
+    },
+    "$description": "Equal's mark beside its messages.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:64",
+      "figmaName": "avatar/xxs",
+      "collection": "Size",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSSize.avatar.xxs",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "xs": {
+    "$type": "dimension",
+    "$value": {
+     "value": 24,
+     "unit": "px"
+    },
+    "$description": "Faces in a line.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:65",
+      "figmaName": "avatar/xs",
+      "collection": "Size",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSSize.avatar.xs",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "small": {
+    "$type": "dimension",
+    "$value": {
+     "value": 32,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:66",
+      "figmaName": "avatar/small",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.avatar.small",
+       "android": "EqualTheme.sizes.avatarSmall"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "medium": {
+    "$type": "dimension",
+    "$value": {
+     "value": 40,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:67",
+      "figmaName": "avatar/medium",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.avatar.medium",
+       "android": "EqualTheme.sizes.avatar"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "list": {
+    "$type": "dimension",
+    "$value": {
+     "value": 52,
+     "unit": "px"
+    },
+    "$description": "Android code today: Android has no list avatar; its chat list uses rowAvatar 40 today → add EqualTheme.layout.listAvatar = 52",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:68",
+      "figmaName": "avatar/list",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSLayout.listAvatar",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "chat-list-compact": {
+    "$type": "dimension",
+    "$value": {
+     "value": 50,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:69",
+      "figmaName": "avatar/chat-list-compact",
+      "collection": "Size",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.chatListAvatarCompact",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "chat-list": {
+    "$type": "dimension",
+    "$value": {
+     "value": 60,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:70",
+      "figmaName": "avatar/chat-list",
+      "collection": "Size",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.chatListAvatar",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "large": {
+    "$type": "dimension",
+    "$value": {
+     "value": 64,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:71",
+      "figmaName": "avatar/large",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.avatar.large",
+       "android": "EqualTheme.sizes.avatarLarge"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "profile": {
+    "$type": "dimension",
+    "$value": {
+     "value": 80,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:72",
+      "figmaName": "avatar/profile",
+      "collection": "Size",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.profileAvatar",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "xl": {
+    "$type": "dimension",
+    "$value": {
+     "value": 96,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:73",
+      "figmaName": "avatar/xl",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSize.avatar.xl",
+       "android": "EqualTheme.sizes.avatarXLarge"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "layout": {
+   "row-icon": {
+    "$type": "dimension",
+    "$value": "{size.icon.large}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:74",
+      "figmaName": "layout/row-icon",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.rowIcon",
+       "android": "EqualTheme.layout.rowIcon"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "row-avatar": {
+    "$type": "dimension",
+    "$value": "{size.avatar.medium}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:75",
+      "figmaName": "layout/row-avatar",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.rowAvatar",
+       "android": "EqualTheme.layout.rowAvatar"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "pill-height": {
+    "$type": "dimension",
+    "$value": {
+     "value": 36,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:76",
+      "figmaName": "layout/pill-height",
+      "collection": "Size",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.pillHeight",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "recap-width": {
+    "$type": "dimension",
+    "$value": {
+     "value": 280,
+     "unit": "px"
+    },
+    "$description": "A \"Your life, recapped\" moment on the profile.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "195:828",
+      "figmaName": "layout/recap-width",
+      "collection": "Size",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.recapWidth",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "recap-height": {
+    "$type": "dimension",
+    "$value": {
+     "value": 200,
+     "unit": "px"
+    },
+    "$description": "A \"Your life, recapped\" moment on the profile.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "195:829",
+      "figmaName": "layout/recap-height",
+      "collection": "Size",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.recapHeight",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "food-tile-height": {
+    "$type": "dimension",
+    "$value": {
+     "value": 120,
+     "unit": "px"
+    },
+    "$description": "A \"Food you love\" photo tile, two to a row.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "195:830",
+      "figmaName": "layout/food-tile-height",
+      "collection": "Size",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.foodTileHeight",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "illustration": {
+   "small": {
+    "$type": "dimension",
+    "$value": {
+     "value": 64,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:77",
+      "figmaName": "illustration/small",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSSize.illustration.small",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "medium": {
+    "$type": "dimension",
+    "$value": {
+     "value": 96,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:78",
+      "figmaName": "illustration/medium",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSSize.illustration.medium",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "large": {
+    "$type": "dimension",
+    "$value": {
+     "value": 120,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:79",
+      "figmaName": "illustration/large",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSSize.illustration.large",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "xl": {
+    "$type": "dimension",
+    "$value": {
+     "value": 160,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:80",
+      "figmaName": "illustration/xl",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSSize.illustration.xl",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "xxl": {
+    "$type": "dimension",
+    "$value": {
+     "value": 200,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:81",
+      "figmaName": "illustration/xxl",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSSize.illustration.xxl",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "hero": {
+    "$type": "dimension",
+    "$value": {
+     "value": 280,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:82",
+      "figmaName": "illustration/hero",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSSize.illustration.hero",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  }
+ }
+}

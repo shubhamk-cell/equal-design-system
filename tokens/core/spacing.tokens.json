@@ -1,0 +1,873 @@
+{
+ "spacing": {
+  "scale": {
+   "xxs": {
+    "$type": "dimension",
+    "$value": {
+     "value": 2,
+     "unit": "px"
+    },
+    "$description": "Optical nudge only.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:3",
+      "figmaName": "scale/xxs",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.xxs",
+       "android": "EqualTheme.spacing.x0_5"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "xs": {
+    "$type": "dimension",
+    "$value": {
+     "value": 4,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:4",
+      "figmaName": "scale/xs",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.xs",
+       "android": "EqualTheme.spacing.x1"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "small": {
+    "$type": "dimension",
+    "$value": {
+     "value": 8,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:5",
+      "figmaName": "scale/small",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.small",
+       "android": "EqualTheme.spacing.x2"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "compact": {
+    "$type": "dimension",
+    "$value": {
+     "value": 12,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:6",
+      "figmaName": "scale/compact",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.compact",
+       "android": "EqualTheme.spacing.x3"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "medium": {
+    "$type": "dimension",
+    "$value": {
+     "value": 16,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:7",
+      "figmaName": "scale/medium",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.medium",
+       "android": "EqualTheme.spacing.x4"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "comfortable": {
+    "$type": "dimension",
+    "$value": {
+     "value": 20,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:8",
+      "figmaName": "scale/comfortable",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.comfortable",
+       "android": "EqualTheme.spacing.x5"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "large": {
+    "$type": "dimension",
+    "$value": {
+     "value": 24,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:9",
+      "figmaName": "scale/large",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.large",
+       "android": "EqualTheme.spacing.x6"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "xl": {
+    "$type": "dimension",
+    "$value": {
+     "value": 32,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:10",
+      "figmaName": "scale/xl",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.xl",
+       "android": "EqualTheme.spacing.x8"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "section": {
+    "$type": "dimension",
+    "$value": {
+     "value": 40,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:11",
+      "figmaName": "scale/section",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.section",
+       "android": "EqualTheme.spacing.x10"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "xxl": {
+    "$type": "dimension",
+    "$value": {
+     "value": 48,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:12",
+      "figmaName": "scale/xxl",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.xxl",
+       "android": "EqualTheme.spacing.x12"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "xxxl": {
+    "$type": "dimension",
+    "$value": {
+     "value": 64,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:13",
+      "figmaName": "scale/xxxl",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.xxxl",
+       "android": "EqualTheme.spacing.x16"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "hero": {
+    "$type": "dimension",
+    "$value": {
+     "value": 96,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:14",
+      "figmaName": "scale/hero",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "Proposed"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.hero",
+       "android": "EqualTheme.spacing.x24"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "optical": {
+   "6": {
+    "$type": "dimension",
+    "$value": {
+     "value": 6,
+     "unit": "px"
+    },
+    "$description": "xs + xxs: icon beside label, chip inner gap.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:15",
+      "figmaName": "optical/6",
+      "collection": "Spacing",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.optical6",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "10": {
+    "$type": "dimension",
+    "$value": {
+     "value": 10,
+     "unit": "px"
+    },
+    "$description": "small + xxs: field inner gap, stacked pills.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:16",
+      "figmaName": "optical/10",
+      "collection": "Spacing",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.optical10",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "14": {
+    "$type": "dimension",
+    "$value": {
+     "value": 14,
+     "unit": "px"
+    },
+    "$description": "compact + xxs: tile insets.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:17",
+      "figmaName": "optical/14",
+      "collection": "Spacing",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.optical14",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "28": {
+    "$type": "dimension",
+    "$value": {
+     "value": 28,
+     "unit": "px"
+    },
+    "$description": "large + xs: sheet headers.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:18",
+      "figmaName": "optical/28",
+      "collection": "Spacing",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.optical28",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "layout": {
+   "screen-margin": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.medium}",
+    "$description": "Side margin of every screen (16).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:19",
+      "figmaName": "layout/screen-margin",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.screenMargin",
+       "android": "EqualTheme.layout.screenMargin"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "section-spacing": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.xl}",
+    "$description": "Between sections (32).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:20",
+      "figmaName": "layout/section-spacing",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.sectionSpacing",
+       "android": "EqualTheme.layout.sectionSpacing"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "section-header-gap": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.compact}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:21",
+      "figmaName": "layout/section-header-gap",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.sectionHeaderGap",
+       "android": "EqualTheme.layout.sectionHeaderGap"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "card-spacing": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.compact}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:22",
+      "figmaName": "layout/card-spacing",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.cardSpacing",
+       "android": "EqualTheme.layout.cardSpacing"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "card-padding": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.medium}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:23",
+      "figmaName": "layout/card-padding",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.cardPadding",
+       "android": "EqualTheme.layout.cardPadding"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "row-padding": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.compact}",
+    "$description": "Above/below row content.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:24",
+      "figmaName": "layout/row-padding",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.rowPadding",
+       "android": "EqualTheme.layout.rowPadding"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "row-gap": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.compact}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:25",
+      "figmaName": "layout/row-gap",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.rowGap",
+       "android": "EqualTheme.layout.rowGap"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "row-text-gap": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.xs}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:26",
+      "figmaName": "layout/row-text-gap",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.rowTextGap",
+       "android": "EqualTheme.layout.rowTextGap"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "title-gap": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.small}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:27",
+      "figmaName": "layout/title-gap",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.titleGap",
+       "android": "EqualTheme.layout.titleGap"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "sheet-margin": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.large}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:28",
+      "figmaName": "layout/sheet-margin",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.sheetMargin",
+       "android": "EqualTheme.layout.sheetMargin"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "sheet-bottom-inset": {
+    "$type": "dimension",
+    "$value": {
+     "value": 8,
+     "unit": "px"
+    },
+    "$description": "Android code today: EqualTheme.layout.sheetBottomInset is 16dp today → change to 8 (above the gesture-bar inset)",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:29",
+      "figmaName": "layout/sheet-bottom-inset",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "AdaptiveSheetMetrics.bottomInset",
+       "android": "EqualTheme.layout.sheetBottomInset"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "button-padding": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.medium}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:30",
+      "figmaName": "layout/button-padding",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSSpacing.buttonPadding",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "no Android token"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "pill-padding": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.medium}",
+    "$description": "Inside pills and capsule buttons.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:31",
+      "figmaName": "layout/pill-padding",
+      "collection": "Spacing",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.pillPadding",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "bubble-padding-v": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.small}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:32",
+      "figmaName": "layout/bubble-padding-v",
+      "collection": "Spacing",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.bubblePaddingVertical",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "bubble-padding-h": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.compact}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:33",
+      "figmaName": "layout/bubble-padding-h",
+      "collection": "Spacing",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.bubblePaddingHorizontal",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "bubble-run-gap": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.xxs}",
+    "$description": "Between bubbles of one sender.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:34",
+      "figmaName": "layout/bubble-run-gap",
+      "collection": "Spacing",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.bubbleRunGap",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "bubble-turn-gap": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.medium}",
+    "$description": "When the sender changes.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:35",
+      "figmaName": "layout/bubble-turn-gap",
+      "collection": "Spacing",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.bubbleTurnGap",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  }
+ }
+}

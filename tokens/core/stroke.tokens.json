@@ -1,0 +1,273 @@
+{
+ "stroke": {
+  "hairline": {
+   "$type": "dimension",
+   "$value": {
+    "value": 0.5,
+    "unit": "px"
+   },
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:84",
+     "figmaName": "stroke/hairline",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSStroke.hairline",
+      "android": null
+     },
+     "appCodeNote": {
+      "android": "no Android token"
+     },
+     "units": {
+      "ios": "pt",
+      "android": "dp"
+     }
+    }
+   }
+  },
+  "thin": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1,
+    "unit": "px"
+   },
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:85",
+     "figmaName": "stroke/thin",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSStroke.thin",
+      "android": null
+     },
+     "appCodeNote": {
+      "android": "no Android token"
+     },
+     "units": {
+      "ios": "pt",
+      "android": "dp"
+     }
+    }
+   }
+  },
+  "medium": {
+   "$type": "dimension",
+   "$value": {
+    "value": 1.5,
+    "unit": "px"
+   },
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:86",
+     "figmaName": "stroke/medium",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSStroke.medium",
+      "android": null
+     },
+     "appCodeNote": {
+      "android": "no Android token"
+     },
+     "units": {
+      "ios": "pt",
+      "android": "dp"
+     }
+    }
+   }
+  },
+  "thick": {
+   "$type": "dimension",
+   "$value": {
+    "value": 2,
+    "unit": "px"
+   },
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:87",
+     "figmaName": "stroke/thick",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSStroke.thick",
+      "android": null
+     },
+     "appCodeNote": {
+      "android": "no Android token"
+     },
+     "units": {
+      "ios": "pt",
+      "android": "dp"
+     }
+    }
+   }
+  },
+  "heavy": {
+   "$type": "dimension",
+   "$value": {
+    "value": 3,
+    "unit": "px"
+   },
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:88",
+     "figmaName": "stroke/heavy",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core",
+      "Proposed"
+     ],
+     "appCode": {
+      "ios": "DSStroke.heavy",
+      "android": null
+     },
+     "appCodeNote": {
+      "android": "no Android token"
+     },
+     "units": {
+      "ios": "pt",
+      "android": "dp"
+     }
+    }
+   }
+  },
+  "divider": {
+   "$type": "dimension",
+   "$value": {
+    "value": 0.5,
+    "unit": "px"
+   },
+   "$description": "Messages draws it in whole pixels: DSStroke.divider(scale:) → 2px @3x, 1px @2x. · Android code today: EqualTheme.stroke.divider is 1dp today → change to 0.5",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:89",
+     "figmaName": "stroke/divider",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSStroke.divider",
+      "android": "EqualTheme.stroke.divider"
+     },
+     "units": {
+      "ios": "pt",
+      "android": "dp"
+     }
+    }
+   }
+  },
+  "border": {
+   "$type": "dimension",
+   "$value": "{stroke.thin}",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:90",
+     "figmaName": "stroke/border",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSStroke.border",
+      "android": "EqualTheme.stroke.border"
+     },
+     "units": {
+      "ios": "pt",
+      "android": "dp"
+     }
+    }
+   }
+  },
+  "selection": {
+   "$type": "dimension",
+   "$value": "{stroke.medium}",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:91",
+     "figmaName": "stroke/selection",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSStroke.selection",
+      "android": "EqualTheme.stroke.selection"
+     },
+     "units": {
+      "ios": "pt",
+      "android": "dp"
+     }
+    }
+   }
+  },
+  "focus": {
+   "$type": "dimension",
+   "$value": "{stroke.thick}",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:92",
+     "figmaName": "stroke/focus",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSStroke.focus",
+      "android": "EqualTheme.stroke.focus"
+     },
+     "units": {
+      "ios": "pt",
+      "android": "dp"
+     }
+    }
+   }
+  },
+  "quote-rule": {
+   "$type": "dimension",
+   "$value": "{stroke.heavy}",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:93",
+     "figmaName": "stroke/quote-rule",
+     "collection": "Stroke & Opacity",
+     "origin": "messages",
+     "tags": [
+      "Messages extension",
+      "NEW"
+     ],
+     "appCode": {
+      "ios": "DSLayout.quoteRule",
+      "android": null
+     },
+     "appCodeNote": {
+      "android": "not built yet (Messages extension)"
+     },
+     "units": {
+      "ios": "pt",
+      "android": "dp"
+     }
+    }
+   }
+  }
+ }
+}

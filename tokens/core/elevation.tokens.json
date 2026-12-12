@@ -1,0 +1,391 @@
+{
+ "elevation": {
+  "level1": {
+   "$type": "shadow",
+   "$value": {
+    "color": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0,
+      0
+     ],
+     "alpha": 0.08,
+     "hex": "#000000"
+    },
+    "offsetX": {
+     "value": 0,
+     "unit": "px"
+    },
+    "offsetY": {
+     "value": 2,
+     "unit": "px"
+    },
+    "blur": {
+     "value": 8,
+     "unit": "px"
+    },
+    "spread": {
+     "value": 0,
+     "unit": "px"
+    },
+    "inset": false
+   },
+   "$description": "DSElevation.level1 (= .card). SwiftUI radius 4 → Figma blur 8. Android ≈ 2dp. Cards are flat by rule (DSLayout.cardElevation = none).",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaStyle": "Elevation/level1",
+     "figmaId": "S:52868cd3498b34eefb1aaa0acd74f6d65c77884e,",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ]
+    }
+   }
+  },
+  "level2": {
+   "$type": "shadow",
+   "$value": {
+    "color": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0,
+      0
+     ],
+     "alpha": 0.16,
+     "hex": "#000000"
+    },
+    "offsetX": {
+     "value": 0,
+     "unit": "px"
+    },
+    "offsetY": {
+     "value": 4,
+     "unit": "px"
+    },
+    "blur": {
+     "value": 16,
+     "unit": "px"
+    },
+    "spread": {
+     "value": 0,
+     "unit": "px"
+    },
+    "inset": false
+   },
+   "$description": "DSElevation.level2 (= .toast, DSLayout.floatingElevation). Toasts, popovers, floating chrome. Android ≈ 6dp.",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaStyle": "Elevation/level2",
+     "figmaId": "S:a08b226e454fc0fb60224b6f21c3addcf894d282,",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ]
+    }
+   }
+  },
+  "level3": {
+   "$type": "shadow",
+   "$value": {
+    "color": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0,
+      0
+     ],
+     "alpha": 0.2,
+     "hex": "#000000"
+    },
+    "offsetX": {
+     "value": 0,
+     "unit": "px"
+    },
+    "offsetY": {
+     "value": 8,
+     "unit": "px"
+    },
+    "blur": {
+     "value": 32,
+     "unit": "px"
+    },
+    "spread": {
+     "value": 0,
+     "unit": "px"
+    },
+    "inset": false
+   },
+   "$description": "DSElevation.level3 (= .sheet). Android ≈ 12dp. Messages: Equal's glass panel.",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaStyle": "Elevation/level3",
+     "figmaId": "S:c21605a625646fae864f941716434415ea99f3ca,",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ]
+    }
+   }
+  },
+  "headline": {
+   "$type": "shadow",
+   "$value": {
+    "color": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0,
+      0
+     ],
+     "alpha": 0.2,
+     "hex": "#000000"
+    },
+    "offsetX": {
+     "value": 0,
+     "unit": "px"
+    },
+    "offsetY": {
+     "value": 15,
+     "unit": "px"
+    },
+    "blur": {
+     "value": 76,
+     "unit": "px"
+    },
+    "spread": {
+     "value": 0,
+     "unit": "px"
+    },
+    "inset": false
+   },
+   "$description": "Soft lift under a large heading on hero art.",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaStyle": "Elevation/headline",
+     "figmaId": "S:90898a0f02b2ff8a4713e96d7b6095518fb9f216,",
+     "origin": "equal-ai",
+     "tags": [
+      "Core",
+      "Proposed"
+     ]
+    }
+   }
+  },
+  "title": {
+   "$type": "shadow",
+   "$value": {
+    "color": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0,
+      0
+     ],
+     "alpha": 0.2,
+     "hex": "#000000"
+    },
+    "offsetX": {
+     "value": 0,
+     "unit": "px"
+    },
+    "offsetY": {
+     "value": 3,
+     "unit": "px"
+    },
+    "blur": {
+     "value": 16,
+     "unit": "px"
+    },
+    "spread": {
+     "value": 0,
+     "unit": "px"
+    },
+    "inset": false
+   },
+   "$description": "Lift under a row title on art.",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaStyle": "Elevation/title",
+     "figmaId": "S:96c86ff31c27301e9259483688ea5f681cd85953,",
+     "origin": "equal-ai",
+     "tags": [
+      "Core",
+      "Proposed"
+     ]
+    }
+   }
+  },
+  "thumb": {
+   "$type": "shadow",
+   "$value": {
+    "color": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0,
+      0
+     ],
+     "alpha": 0.05,
+     "hex": "#000000"
+    },
+    "offsetX": {
+     "value": 0,
+     "unit": "px"
+    },
+    "offsetY": {
+     "value": 1,
+     "unit": "px"
+    },
+    "blur": {
+     "value": 2,
+     "unit": "px"
+    },
+    "spread": {
+     "value": 0,
+     "unit": "px"
+    },
+    "inset": false
+   },
+   "$description": "Contact shadow under a switch thumb.",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaStyle": "Elevation/thumb",
+     "figmaId": "S:5833c07d1d12680d8966f3ea4fbd187c8cf5096a,",
+     "origin": "equal-ai",
+     "tags": [
+      "Core",
+      "Proposed"
+     ]
+    }
+   }
+  },
+  "glow-brand": {
+   "$type": "shadow",
+   "$value": {
+    "color": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0.69412,
+      0.25098
+     ],
+     "alpha": 0.3,
+     "hex": "#00b140"
+    },
+    "offsetX": {
+     "value": 0,
+     "unit": "px"
+    },
+    "offsetY": {
+     "value": 8,
+     "unit": "px"
+    },
+    "blur": {
+     "value": 24,
+     "unit": "px"
+    },
+    "spread": {
+     "value": 0,
+     "unit": "px"
+    },
+    "inset": false
+   },
+   "$description": "DSElevation.glow(color): colour at 30%, r12 y8. Shown with brand green.",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaStyle": "Elevation/glow-brand",
+     "figmaId": "S:68b0f979ce0ac055f57888447a1e94c7e007730b,",
+     "origin": "equal-ai",
+     "tags": [
+      "Core",
+      "Proposed"
+     ]
+    }
+   }
+  },
+  "toast": {
+   "$type": "shadow",
+   "$value": {
+    "color": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0,
+      0
+     ],
+     "alpha": 0.15,
+     "hex": "#000000"
+    },
+    "offsetX": {
+     "value": 0,
+     "unit": "px"
+    },
+    "offsetY": {
+     "value": 4,
+     "unit": "px"
+    },
+    "blur": {
+     "value": 8,
+     "unit": "px"
+    },
+    "spread": {
+     "value": 0,
+     "unit": "px"
+    },
+    "inset": false
+   },
+   "$description": "DSToast shadow: black 15%, y 4, blur 8.",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaStyle": "Elevation/toast",
+     "figmaId": "S:dd21514f7930fb74134139a81c5b42790c373980,",
+     "origin": null,
+     "tags": []
+    }
+   }
+  },
+  "chat-pill": {
+   "$type": "shadow",
+   "$value": {
+    "color": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0,
+      0
+     ],
+     "alpha": 0.08,
+     "hex": "#000000"
+    },
+    "offsetX": {
+     "value": 0,
+     "unit": "px"
+    },
+    "offsetY": {
+     "value": 1,
+     "unit": "px"
+    },
+    "blur": {
+     "value": 2,
+     "unit": "px"
+    },
+    "spread": {
+     "value": 0,
+     "unit": "px"
+    },
+    "inset": false
+   },
+   "$description": "Timeline day and call-marker pills: black 8%, y 1, blur 2.",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaStyle": "Elevation/chat-pill",
+     "figmaId": "S:ef52bae2df01f2c87f8e9c3d1fe3155887f1b72b,",
+     "origin": null,
+     "tags": []
+    }
+   }
+  }
+ }
+}

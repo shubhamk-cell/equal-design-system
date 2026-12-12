@@ -1,0 +1,4185 @@
+{
+ "color": {
+  "bg": {
+   "primary": {
+    "$type": "color",
+    "$value": "{palette.grey.14}",
+    "$description": "Every page/screen canvas.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:173",
+      "figmaName": "bg/primary",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.background.primary",
+       "android": "EqualTheme.colors.background.primary"
+      }
+     }
+    }
+   },
+   "surface": {
+    "$type": "color",
+    "$value": "{palette.base.white}",
+    "$description": "Cards on the page (with stroke/subtle edge).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:174",
+      "figmaName": "bg/surface",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.background.surface",
+       "android": "EqualTheme.colors.background.surface"
+      }
+     }
+    }
+   },
+   "sheet": {
+    "$type": "color",
+    "$value": "{palette.grey.14}",
+    "$description": "Every bottom sheet: #F7F7F7 / #1A1A1A, as both DS builds draw it (Equal AI with the DS applied, and Messages). Decided 11 Dec 2026. Layers on a sheet use bg/raised (#FFFFFF / #222222), always lighter than the sheet. develop without the DS still draws #1E1E1E.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:175",
+      "figmaName": "bg/sheet",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.background.sheet",
+       "android": "EqualTheme.colors.background.sheet"
+      }
+     }
+    }
+   },
+   "raised": {
+    "$type": "color",
+    "$value": "{palette.base.white}",
+    "$description": "First layer on a sheet or card: option cards, fields, composer. #FFFFFF on the #F7F7F7 sheet, #222222 on the #1A1A1A sheet.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:176",
+      "figmaName": "bg/raised",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.background.raised",
+       "android": "EqualTheme.colors.background.raised"
+      }
+     }
+    }
+   },
+   "elevated": {
+    "$type": "color",
+    "$value": "{palette.base.white}",
+    "$description": "Tiles, icon wells, pills, inner cards on any surface. Always lighter than parent.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:177",
+      "figmaName": "bg/elevated",
+      "collection": "Color",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSColors.background.elevated",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      }
+     }
+    }
+   },
+   "fill": {
+    "$type": "color",
+    "$value": "{palette.direct.action-bottom-light}",
+    "$description": "Solid neutral fill: skeletons, tracks, selected chips, not-ready buttons. Not a surface.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:178",
+      "figmaName": "bg/fill",
+      "collection": "Color",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSColors.background.fill",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      }
+     }
+    }
+   },
+   "split": {
+    "$type": "color",
+    "$value": "{palette.grey.13}",
+    "$description": "Band between the chat card and Equal's sheet.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:179",
+      "figmaName": "bg/split",
+      "collection": "Color",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSColors.background.split",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      }
+     }
+    }
+   },
+   "nav-bottom": {
+    "$type": "color",
+    "$value": "{palette.alpha.white.16}",
+    "$description": "Translucent bottom navigation.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:180",
+      "figmaName": "bg/nav-bottom",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.background.navBottom",
+       "android": "EqualTheme.colors.background.navBottom"
+      }
+     }
+    }
+   },
+   "overlay": {
+    "$type": "color",
+    "$value": "{palette.alpha.overlay-light.40}",
+    "$description": "Scrim behind modals and sheets.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:183",
+      "figmaName": "bg/overlay",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.background.overlay",
+       "android": "EqualTheme.colors.background.overlay"
+      }
+     }
+    }
+   },
+   "scrim": {
+    "$type": "color",
+    "$value": "{palette.alpha.overlay-light.85}",
+    "$description": "Darker coach-mark scrim.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:186",
+      "figmaName": "bg/scrim",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.background.scrim",
+       "android": "EqualTheme.colors.background.scrim"
+      }
+     }
+    }
+   },
+   "glass": {
+    "$type": "color",
+    "$value": "{palette.alpha.white.80}",
+    "$description": "Frosted card over art.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:188",
+      "figmaName": "bg/glass",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.background.glass",
+       "android": "EqualTheme.colors.background.glass"
+      }
+     }
+    }
+   },
+   "glass-soft": {
+    "$type": "color",
+    "$value": "{palette.alpha.white.60}",
+    "$description": "Quieter frosted panel.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:191",
+      "figmaName": "bg/glass-soft",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.background.glassSoft",
+       "android": "EqualTheme.colors.background.glassSoft"
+      }
+     }
+    }
+   }
+  },
+  "text": {
+   "primary": {
+    "$type": "color",
+    "$value": "{palette.grey.01}",
+    "$description": "Titles and body.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:194",
+      "figmaName": "text/primary",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.primary",
+       "android": "EqualTheme.colors.text.primary"
+      }
+     }
+    }
+   },
+   "secondary": {
+    "$type": "color",
+    "$value": "{palette.grey.05}",
+    "$description": "Supporting lines, details, timestamps.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:195",
+      "figmaName": "text/secondary",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.secondary",
+       "android": "EqualTheme.colors.text.secondary"
+      }
+     }
+    }
+   },
+   "placeholder": {
+    "$type": "color",
+    "$value": "{palette.grey.10}",
+    "$description": "Placeholders and disabled text only — never supporting copy.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:196",
+      "figmaName": "text/placeholder",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.placeholder",
+       "android": "EqualTheme.colors.text.placeholder"
+      }
+     }
+    }
+   },
+   "action": {
+    "$type": "color",
+    "$value": "{brand.action.light}",
+    "$description": "Tinted text and glyphs that act. Product-dependent: see Product collection.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:197",
+      "figmaName": "text/action",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.action",
+       "android": "EqualTheme.colors.text.action"
+      }
+     }
+    }
+   },
+   "action-disabled": {
+    "$type": "color",
+    "$value": "{palette.grey.12}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:198",
+      "figmaName": "text/action-disabled",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.actionDisabled",
+       "android": "EqualTheme.colors.text.actionDisabled"
+      }
+     }
+    }
+   },
+   "on-action": {
+    "$type": "color",
+    "$value": "{palette.base.white}",
+    "$description": "Labels on button/primary.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:199",
+      "figmaName": "text/on-action",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.onAction",
+       "android": "EqualTheme.colors.text.onAction"
+      }
+     }
+    }
+   },
+   "on-action-disabled": {
+    "$type": "color",
+    "$value": "{palette.grey.08}",
+    "$description": "Labels on button/disabled.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:200",
+      "figmaName": "text/on-action-disabled",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.onActionDisabled",
+       "android": "EqualTheme.colors.text.onActionDisabled"
+      }
+     }
+    }
+   },
+   "on-action-secondary": {
+    "$type": "color",
+    "$value": "{palette.alpha.white.80}",
+    "$description": "Time and ticks on a primary fill.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:201",
+      "figmaName": "text/on-action-secondary",
+      "collection": "Color",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.onActionSecondary",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      }
+     }
+    }
+   },
+   "on-danger": {
+    "$type": "color",
+    "$value": "{palette.base.white}",
+    "$description": "Labels on button/danger.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:203",
+      "figmaName": "text/on-danger",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.onDanger",
+       "android": "EqualTheme.colors.text.onDanger"
+      }
+     }
+    }
+   },
+   "on-secondary": {
+    "$type": "color",
+    "$value": "{palette.base.black}",
+    "$description": "Labels on button/secondary (lime/green).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:204",
+      "figmaName": "text/on-secondary",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.onSecondary",
+       "android": "EqualTheme.colors.text.onSecondary"
+      }
+     }
+    }
+   },
+   "on-overlay": {
+    "$type": "color",
+    "$value": "{palette.base.white}",
+    "$description": "Copy on scrims.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:205",
+      "figmaName": "text/on-overlay",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.onOverlay",
+       "android": "EqualTheme.colors.text.onOverlay"
+      }
+     }
+    }
+   },
+   "action-on-dark": {
+    "$type": "color",
+    "$value": "{palette.green.bright}",
+    "$description": "Tinted text on always-dark surfaces (call screen).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:206",
+      "figmaName": "text/action-on-dark",
+      "collection": "Color",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.actionOnDark",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      }
+     }
+    }
+   },
+   "muted": {
+    "$type": "color",
+    "$value": "{palette.core.on-button-disabled-light}",
+    "$description": "Equal AI onButtonDisabled: empty/error descriptions and muted SF glyphs (at 60%). Not text/on-action-disabled (#888888, a disabled button label).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "126:7",
+      "figmaName": "text/muted",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.text.muted",
+       "android": "EqualTheme.colors.text.muted"
+      }
+     }
+    }
+   }
+  },
+  "button": {
+   "primary": {
+    "$type": "color",
+    "$value": "{brand.action.light}",
+    "$description": "Primary CTA fill. Product-dependent.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:207",
+      "figmaName": "button/primary",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": "DSColors.button.primary",
+       "android": "EqualTheme.colors.button.primary"
+      }
+     }
+    }
+   },
+   "secondary": {
+    "$type": "color",
+    "$value": "{palette.brand.lime}",
+    "$description": "Lime CTA (Equal AI only — not used in Messages).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:208",
+      "figmaName": "button/secondary",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.button.secondary",
+       "android": "EqualTheme.colors.button.secondary"
+      }
+     }
+    }
+   },
+   "danger": {
+    "$type": "color",
+    "$value": "{palette.red.08}",
+    "$description": "Destructive fill.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:209",
+      "figmaName": "button/danger",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.button.danger",
+       "android": "EqualTheme.colors.button.danger"
+      }
+     }
+    }
+   },
+   "disabled": {
+    "$type": "color",
+    "$value": "{palette.grey.13}",
+    "$description": "Disabled filled button.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:210",
+      "figmaName": "button/disabled",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.button.disabled",
+       "android": "EqualTheme.colors.button.disabled"
+      }
+     }
+    }
+   },
+   "primary-on-dark": {
+    "$type": "color",
+    "$value": "{palette.green.deep}",
+    "$description": "Green fill keeping a white glyph in both modes (call answer).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:211",
+      "figmaName": "button/primary-on-dark",
+      "collection": "Color",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSColors.button.primaryOnDark",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      }
+     }
+    }
+   },
+   "primary-tint": {
+    "$type": "color",
+    "$value": "{brand.action.light-15}",
+    "$description": "Fill of a system .bordered button tinted button/primary (ListRowErrorView “Try again”). 15% of the action colour.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:11",
+      "figmaName": "button/primary-tint",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": "DSColors.button.primaryTint",
+       "android": "EqualTheme.colors.button.primaryTint"
+      }
+     }
+    }
+   }
+  },
+  "stroke": {
+   "subtle": {
+    "$type": "color",
+    "$value": "{palette.alpha.black.05}",
+    "$description": "Card edges.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:212",
+      "figmaName": "stroke/subtle",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.stroke.subtle",
+       "android": "EqualTheme.colors.stroke.subtle"
+      }
+     }
+    }
+   },
+   "medium": {
+    "$type": "color",
+    "$value": "{palette.alpha.black.08}",
+    "$description": "Fields, composers, outline buttons, dividers.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:214",
+      "figmaName": "stroke/medium",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.stroke.medium",
+       "android": "EqualTheme.colors.stroke.medium"
+      }
+     }
+    }
+   },
+   "strong": {
+    "$type": "color",
+    "$value": "{palette.alpha.black.32}",
+    "$description": "Figma “stroke/dark”, renamed.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:216",
+      "figmaName": "stroke/strong",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.stroke.strong",
+       "android": "EqualTheme.colors.stroke.strong"
+      }
+     }
+    }
+   },
+   "error-muted": {
+    "$type": "color",
+    "$value": "{palette.red.08-a60}",
+    "$description": "feedback/error at 60%: the edge of a text area that is over its limit.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:19",
+      "figmaName": "stroke/error-muted",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.stroke.errorMuted",
+       "android": "EqualTheme.colors.stroke.errorMuted"
+      }
+     }
+    }
+   }
+  },
+  "fill": {
+   "subtle": {
+    "$type": "color",
+    "$value": "{palette.alpha.black.05}",
+    "$description": "Pressed rows, inset areas.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:219",
+      "figmaName": "fill/subtle",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.fill.subtle",
+       "android": "EqualTheme.colors.fill.subtle"
+      }
+     }
+    }
+   },
+   "medium": {
+    "$type": "color",
+    "$value": "{palette.alpha.black.08}",
+    "$description": "Chips, tracks, wells.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:220",
+      "figmaName": "fill/medium",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.fill.medium",
+       "android": "EqualTheme.colors.fill.medium"
+      }
+     }
+    }
+   },
+   "strong": {
+    "$type": "color",
+    "$value": "{palette.alpha.black.20}",
+    "$description": "Dimmed handle, unselected dot.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:221",
+      "figmaName": "fill/strong",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.fill.strong",
+       "android": "EqualTheme.colors.fill.strong"
+      }
+     }
+    }
+   },
+   "brand-subtle": {
+    "$type": "color",
+    "$value": "{brand.action.light-08}",
+    "$description": "Selected option wash.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:224",
+      "figmaName": "fill/brand-subtle",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": "DSColors.fill.brandSubtle",
+       "android": "EqualTheme.colors.fill.brandSubtle"
+      }
+     }
+    }
+   },
+   "brand-medium": {
+    "$type": "color",
+    "$value": "{brand.action.light-16}",
+    "$description": "Active control / highlighted card wash.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:225",
+      "figmaName": "fill/brand-medium",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": "DSColors.fill.brandMedium",
+       "android": "EqualTheme.colors.fill.brandMedium"
+      }
+     }
+    }
+   },
+   "brand-tint": {
+    "$type": "color",
+    "$value": "{palette.direct.brand-tint-light}",
+    "$description": "Solid tint behind a brand icon.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:226",
+      "figmaName": "fill/brand-tint",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.fill.brandTint",
+       "android": "EqualTheme.colors.fill.brandTint"
+      }
+     }
+    }
+   },
+   "control": {
+    "$type": "color",
+    "$value": "{palette.direct.control-light}",
+    "$description": "Resting fill of a small neutral control.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:227",
+      "figmaName": "fill/control",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.fill.control",
+       "android": "EqualTheme.colors.fill.control"
+      }
+     }
+    }
+   },
+   "danger-subtle": {
+    "$type": "color",
+    "$value": "{palette.alpha.08.08}",
+    "$description": "Behind a destructive outline button.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:228",
+      "figmaName": "fill/danger-subtle",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.fill.dangerSubtle",
+       "android": "EqualTheme.colors.fill.dangerSubtle"
+      }
+     }
+    }
+   }
+  },
+  "feedback": {
+   "error": {
+    "$type": "color",
+    "$value": "{palette.red.08}",
+    "$description": "Errors; pair with text or icon.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:231",
+      "figmaName": "feedback/error",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.feedback.error",
+       "android": "EqualTheme.colors.feedback.error"
+      }
+     }
+    }
+   },
+   "warning": {
+    "$type": "color",
+    "$value": "{palette.direct.orange}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:232",
+      "figmaName": "feedback/warning",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.feedback.warning",
+       "android": "EqualTheme.colors.feedback.warning"
+      }
+     }
+    }
+   },
+   "success": {
+    "$type": "color",
+    "$value": "{brand.action.light}",
+    "$description": "Product-dependent.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:233",
+      "figmaName": "feedback/success",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "re-valued in Messages"
+      ],
+      "appCode": {
+       "ios": "DSColors.feedback.success",
+       "android": "EqualTheme.colors.feedback.success"
+      }
+     }
+    }
+   }
+  },
+  "action": {
+   "stroke": {
+    "unread": {
+     "$type": "color",
+     "$value": "{brand.action.light-36}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:234",
+       "figmaName": "action/stroke/unread",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": "DSColors.action.stroke.unread",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "no Android token"
+       }
+      }
+     }
+    }
+   },
+   "fill": {
+    "unread": {
+     "$type": "color",
+     "$value": "{brand.unread-fill.light}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:235",
+       "figmaName": "action/fill/unread",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": "DSColors.action.fill.unread",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "no Android token"
+       }
+      }
+     }
+    }
+   },
+   "bottom": {
+    "$type": "color",
+    "$value": "{palette.direct.action-bottom-light}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:236",
+      "figmaName": "action/bottom",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.action.bottom",
+       "android": "EqualTheme.colors.component.actionBottom"
+      }
+     }
+    }
+   }
+  },
+  "state": {
+   "chat-pressed": {
+    "$type": "color",
+    "$value": "{palette.alpha.black.03}",
+    "$description": "Provisional (D4).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:237",
+      "figmaName": "state/chat-pressed",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.state.chatPressed",
+       "android": "EqualTheme.colors.component.pressed"
+      }
+     }
+    }
+   }
+  },
+  "brand": {
+   "green": {
+    "$type": "color",
+    "$value": "{palette.brand.green}",
+    "$description": "Artwork, splash, logo only.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:239",
+      "figmaName": "brand/green",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.brand.green",
+       "android": "EqualTheme.colors.brand.green"
+      }
+     }
+    }
+   },
+   "lime": {
+    "$type": "color",
+    "$value": "{palette.brand.lime}",
+    "$description": "Artwork only. Not read by Messages.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:240",
+      "figmaName": "brand/lime",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.brand.lime",
+       "android": "EqualTheme.colors.brand.lime"
+      }
+     }
+    }
+   },
+   "green-bright": {
+    "$type": "color",
+    "$value": "{palette.green.bright}",
+    "$description": "Glows and brand moments on dark — Messages uses it where core has lime.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:241",
+      "figmaName": "brand/green-bright",
+      "collection": "Color",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSColors.brand.greenBright",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      }
+     }
+    }
+   },
+   "white": {
+    "$type": "color",
+    "$value": "{palette.base.white}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:242",
+      "figmaName": "brand/white",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.brand.white",
+       "android": "EqualTheme.colors.brand.white"
+      }
+     }
+    }
+   },
+   "black": {
+    "$type": "color",
+    "$value": "{palette.base.black}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:243",
+      "figmaName": "brand/black",
+      "collection": "Color",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSColors.brand.black",
+       "android": "EqualTheme.colors.brand.black"
+      }
+     }
+    }
+   }
+  },
+  "component": {
+   "glass-button": {
+    "default": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.30}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:244",
+       "figmaName": "component/glass-button/default",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.glassButton.default",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "no Android token"
+       }
+      }
+     }
+    },
+    "destructive": {
+     "$type": "color",
+     "$value": "{palette.alpha.glass-destructive.02}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:246",
+       "figmaName": "component/glass-button/destructive",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.glassButton.destructive",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "no Android token"
+       }
+      }
+     }
+    }
+   },
+   "chat-bubble": {
+    "user-bg": {
+     "$type": "color",
+     "$value": "{palette.direct.chat-bubble-user-bg-light}",
+     "$description": "Defined in core; no Equal AI screen uses it (Equal AI chat draws its own #EFFFF5). Messages uses component/chat-bubble/user-bg-own.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:249",
+       "figmaName": "component/chat-bubble/user-bg",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.chatBubble.userBackground",
+        "android": "EqualTheme.colors.component.chatBubbleUser"
+       }
+      }
+     }
+    },
+    "user-title": {
+     "$type": "color",
+     "$value": "{palette.direct.chat-bubble-user-title-light}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:250",
+       "figmaName": "component/chat-bubble/user-title",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.chatBubble.userTitle",
+        "android": "EqualTheme.colors.component.chatBubbleUserTitle"
+       }
+      }
+     }
+    },
+    "user-bg-own": {
+     "$type": "color",
+     "$value": "{palette.messages.bubble-own-light}",
+     "$description": "Your bubble in Messages: a warm oat (deep warm brown in dark). On it: text/primary 15:1, text/secondary 6.3:1, text/action 4.6:1 (light).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:251",
+       "figmaName": "component/chat-bubble/user-bg-own",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.chatBubble.userBackgroundOwn",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "other-bg": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$description": "Incoming bubble.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:252",
+       "figmaName": "component/chat-bubble/other-bg",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.chatBubble.otherBackground",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "user-tile": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.60}",
+     "$description": "Tile inside your own bubble: quoted replies, attachments, cards.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:253",
+       "figmaName": "component/chat-bubble/user-tile",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.chatBubble.userTile",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "user-fill": {
+     "$type": "color",
+     "$value": "{palette.alpha.black.08}",
+     "$description": "The filled part of something inside your own bubble (a poll option's share): a deeper tone of the bubble, never a second hue.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "187:8",
+       "figmaName": "component/chat-bubble/user-fill",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.chatBubble.userFill",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
+   },
+   "action-card": {
+    "highlight": {
+     "$type": "color",
+     "$value": "{palette.direct.action-card-highlight-light}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:255",
+       "figmaName": "component/action-card/highlight",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.actionCard.highlight",
+        "android": "EqualTheme.colors.component.actionCardHighlight"
+       }
+      }
+     }
+    }
+   },
+   "toast": {
+    "background": {
+     "$type": "color",
+     "$value": "{palette.direct.toast-light}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:256",
+       "figmaName": "component/toast/background",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.toast.background",
+        "android": "EqualTheme.colors.component.toastBackground"
+       }
+      }
+     }
+    },
+    "content": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:257",
+       "figmaName": "component/toast/content",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.toast.content",
+        "android": "EqualTheme.colors.component.toastContent"
+       }
+      }
+     }
+    },
+    "error": {
+     "$type": "color",
+     "$value": "{palette.red.10}",
+     "$description": "Error toast fill. Ships as DSColors.error = #FF0000 in both themes (not feedback/error). Flagged: pure red, off the feedback scale.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "138:5",
+       "figmaName": "component/toast/error",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.error",
+        "android": "EqualTheme.colors.component.toast.error"
+       }
+      }
+     }
+    }
+   },
+   "toggle": {
+    "track": {
+     "$type": "color",
+     "$value": "{palette.direct.toggle-track-light}",
+     "$description": "Off track.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:258",
+       "figmaName": "component/toggle/track",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.toggle.track",
+        "android": "EqualTheme.colors.component.toggleTrack"
+       }
+      }
+     }
+    },
+    "thumb-off": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:259",
+       "figmaName": "component/toggle/thumb-off",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.toggle.thumbOff",
+        "android": "EqualTheme.colors.component.toggleThumbOff"
+       }
+      }
+     }
+    },
+    "glyph-on": {
+     "$type": "color",
+     "$value": "{palette.direct.toggle-glyph-on}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:260",
+       "figmaName": "component/toggle/glyph-on",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.toggle.glyphOn",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "no Android token"
+       }
+      }
+     }
+    },
+    "glyph-off": {
+     "$type": "color",
+     "$value": "{palette.direct.toggle-glyph-off}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:261",
+       "figmaName": "component/toggle/glyph-off",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.toggle.glyphOff",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "no Android token"
+       }
+      }
+     }
+    }
+   },
+   "selection": {
+    "edge": {
+     "$type": "color",
+     "$value": "{palette.direct.checkbox-edge-light}",
+     "$description": "Checkbox / radio edge.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:262",
+       "figmaName": "component/selection/edge",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.selection.edge",
+        "android": "EqualTheme.colors.component.selectionEdge"
+       }
+      }
+     }
+    }
+   },
+   "field": {
+    "edge": {
+     "$type": "color",
+     "$value": "{palette.direct.field-edge-light}",
+     "$description": "Resting text-field edge (core).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:263",
+       "figmaName": "component/field/edge",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.field.edge",
+        "android": "EqualTheme.colors.component.fieldEdge"
+       }
+      }
+     }
+    }
+   },
+   "skeleton": {
+    "fill": {
+     "$type": "color",
+     "$value": "{palette.direct.skeleton-light}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:264",
+       "figmaName": "component/skeleton/fill",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.skeleton.fill",
+        "android": "EqualTheme.colors.component.skeleton"
+       }
+      }
+     }
+    }
+   },
+   "suggestion-pill": {
+    "fill": {
+     "$type": "color",
+     "$value": "{palette.messages.pill-fill-light}",
+     "$description": "Pills under a chat row.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:265",
+       "figmaName": "component/suggestion-pill/fill",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.suggestionPill.fill",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "label": {
+     "$type": "color",
+     "$value": "{palette.green.deep}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:266",
+       "figmaName": "component/suggestion-pill/label",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.suggestionPill.label",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
+   },
+   "media": {
+    "content": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$description": "Over photos, video, camera, calls.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:267",
+       "figmaName": "component/media/content",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.media.content",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "ground": {
+     "$type": "color",
+     "$value": "{palette.base.black}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:268",
+       "figmaName": "component/media/ground",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.media.ground",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "scrim": {
+     "$type": "color",
+     "$value": "{palette.base.black-a45}",
+     "$description": "Black 45% behind text and controls on a photo or video (time + ticks, play button, duration, chip). Same in both themes.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "135:13",
+       "figmaName": "component/media/scrim",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.media.scrim",
+        "android": "EqualTheme.colors.component.media.scrim"
+       }
+      }
+     }
+    }
+   },
+   "call": {
+    "ground-top": {
+     "$type": "color",
+     "$value": "{palette.messages.call-ground-top}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:269",
+       "figmaName": "component/call/ground-top",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.call.groundTop",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "ground-bottom": {
+     "$type": "color",
+     "$value": "{palette.messages.call-ground-bottom}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:270",
+       "figmaName": "component/call/ground-bottom",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.call.groundBottom",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "tile": {
+     "$type": "color",
+     "$value": "{palette.messages.call-tile}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:271",
+       "figmaName": "component/call/tile",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.call.tile",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "equal-ground-top": {
+     "$type": "color",
+     "$value": "{palette.messages.call-equal-top}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:272",
+       "figmaName": "component/call/equal-ground-top",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.call.equalGroundTop",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "equal-ground-bottom": {
+     "$type": "color",
+     "$value": "{palette.messages.call-equal-bottom}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:273",
+       "figmaName": "component/call/equal-ground-bottom",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.call.equalGroundBottom",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
+   },
+   "attach": {
+    "blue": {
+     "$type": "color",
+     "$value": "{palette.messages.attach-blue}",
+     "$description": "+ sheet icons only.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:274",
+       "figmaName": "component/attach/blue",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.attach.blue",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "green": {
+     "$type": "color",
+     "$value": "{palette.messages.attach-green}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:275",
+       "figmaName": "component/attach/green",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.attach.green",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "yellow": {
+     "$type": "color",
+     "$value": "{palette.messages.attach-yellow}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:276",
+       "figmaName": "component/attach/yellow",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.attach.yellow",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "red": {
+     "$type": "color",
+     "$value": "{palette.messages.attach-red}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:277",
+       "figmaName": "component/attach/red",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.attach.red",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "teal": {
+     "$type": "color",
+     "$value": "{palette.messages.attach-teal}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:278",
+       "figmaName": "component/attach/teal",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.attach.teal",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
+   },
+   "ai-gradient": {
+    "violet": {
+     "$type": "color",
+     "$value": "{palette.messages.ai-violet-light}",
+     "$description": "AI gradient stop 1.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:279",
+       "figmaName": "component/ai-gradient/violet",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.aiGradient.violet",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "blue": {
+     "$type": "color",
+     "$value": "{palette.messages.ai-blue-light}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:280",
+       "figmaName": "component/ai-gradient/blue",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.aiGradient.blue",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "teal": {
+     "$type": "color",
+     "$value": "{palette.messages.ai-teal-light}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:281",
+       "figmaName": "component/ai-gradient/teal",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.aiGradient.teal",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
+   },
+   "plan-card": {
+    "tint": {
+     "$type": "color",
+     "$value": "{palette.messages.plan-tint-light}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:282",
+       "figmaName": "component/plan-card/tint",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.planCard.tint",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "gold": {
+     "$type": "color",
+     "$value": "{palette.messages.plan-gold}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:283",
+       "figmaName": "component/plan-card/gold",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.planCard.gold",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "gold-text": {
+     "$type": "color",
+     "$value": "{palette.messages.plan-gold-text-light}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:284",
+       "figmaName": "component/plan-card/gold-text",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.planCard.goldText",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "edge": {
+     "$type": "color",
+     "$value": "{palette.alpha.plan-gold.40}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:285",
+       "figmaName": "component/plan-card/edge",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.planCard.edge",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "gold-deep": {
+     "$type": "color",
+     "$value": "{palette.messages.plan-gold-deep}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:288",
+       "figmaName": "component/plan-card/gold-deep",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.planCard.goldDeep",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "gold-pale": {
+     "$type": "color",
+     "$value": "{palette.messages.plan-gold-pale}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:289",
+       "figmaName": "component/plan-card/gold-pale",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.planCard.goldPale",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "sheen": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.80}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:290",
+       "figmaName": "component/plan-card/sheen",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.planCard.sheen",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
+   },
+   "ambient": {
+    "wash": {
+     "$type": "color",
+     "$value": "{palette.alpha.green.02}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:291",
+       "figmaName": "component/ambient/wash",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.ambient.wash",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "glow": {
+     "$type": "color",
+     "$value": "{palette.alpha.green.08}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:294",
+       "figmaName": "component/ambient/glow",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.ambient.glow",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "glow-cool": {
+     "$type": "color",
+     "$value": "{palette.alpha.ai-teal-light.04}",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:295",
+       "figmaName": "component/ambient/glow-cool",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.ambient.glowCool",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
+   },
+   "weather": {
+    "sky-day": {
+     "$type": "color",
+     "$value": "{palette.alpha.sky-day-light.40}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:298",
+       "figmaName": "component/weather/sky-day",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.weather.skyDay",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "sky-golden": {
+     "$type": "color",
+     "$value": "{palette.alpha.sky-golden-light.40}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:301",
+       "figmaName": "component/weather/sky-golden",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.weather.skyGolden",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "sky-overcast": {
+     "$type": "color",
+     "$value": "{palette.alpha.sky-overcast-light.40}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:304",
+       "figmaName": "component/weather/sky-overcast",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.weather.skyOvercast",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "sky-rain": {
+     "$type": "color",
+     "$value": "{palette.alpha.sky-rain-light.40}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:307",
+       "figmaName": "component/weather/sky-rain",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.weather.skyRain",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "sky-night": {
+     "$type": "color",
+     "$value": "{palette.alpha.sky-night-light.30}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:310",
+       "figmaName": "component/weather/sky-night",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.weather.skyNight",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "sun": {
+     "$type": "color",
+     "$value": "{palette.messages.sun-light}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:313",
+       "figmaName": "component/weather/sun",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.weather.sun",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "sun-golden": {
+     "$type": "color",
+     "$value": "{palette.messages.sun-golden-light}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:314",
+       "figmaName": "component/weather/sun-golden",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.weather.sunGolden",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "moon": {
+     "$type": "color",
+     "$value": "{palette.messages.moon}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:315",
+       "figmaName": "component/weather/moon",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.weather.moon",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "cloud": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.80}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:316",
+       "figmaName": "component/weather/cloud",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.weather.cloud",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "cloud-rain": {
+     "$type": "color",
+     "$value": "{palette.alpha.cloud-rain-light.30}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:317",
+       "figmaName": "component/weather/cloud-rain",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.weather.cloudRain",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "rain": {
+     "$type": "color",
+     "$value": "{palette.alpha.rain-light.30}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:320",
+       "figmaName": "component/weather/rain",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.weather.rain",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "star": {
+     "$type": "color",
+     "$value": "{palette.alpha.star-light.40}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:323",
+       "figmaName": "component/weather/star",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.weather.star",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
+   },
+   "noticed-card": {
+    "bloom-cyan": {
+     "$type": "color",
+     "$value": "{palette.messages.bloom-cyan}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:325",
+       "figmaName": "component/noticed-card/bloom-cyan",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.noticedCard.hues[1].large",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "bloom-indigo": {
+     "$type": "color",
+     "$value": "{palette.messages.bloom-indigo}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:326",
+       "figmaName": "component/noticed-card/bloom-indigo",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.noticedCard.hues[1].trailing",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "bloom-sky": {
+     "$type": "color",
+     "$value": "{palette.messages.bloom-sky}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:327",
+       "figmaName": "component/noticed-card/bloom-sky",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.noticedCard.hues[1].leading",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "bloom-pink": {
+     "$type": "color",
+     "$value": "{palette.messages.bloom-pink}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:328",
+       "figmaName": "component/noticed-card/bloom-pink",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.noticedCard.hues[2].large",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "bloom-red": {
+     "$type": "color",
+     "$value": "{palette.messages.bloom-red}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:329",
+       "figmaName": "component/noticed-card/bloom-red",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.noticedCard.hues[2].trailing",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "bloom-purple": {
+     "$type": "color",
+     "$value": "{palette.messages.bloom-purple}",
+     "$description": "Feature art.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:330",
+       "figmaName": "component/noticed-card/bloom-purple",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.noticedCard.hues[2].leading",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
+   },
+   "avatar-tone": {
+    "green": {
+     "ground": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-green-ground-light}",
+      "$description": "Face with no photo; hue picked from the name.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:331",
+        "figmaName": "component/avatar-tone/green/ground",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.green.ground",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     },
+     "ink": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-green-ink-light}",
+      "$description": "Initials on the tone ground.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:332",
+        "figmaName": "component/avatar-tone/green/ink",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.green.ink",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     }
+    },
+    "blue": {
+     "ground": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-blue-ground-light}",
+      "$description": "Face with no photo; hue picked from the name.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:333",
+        "figmaName": "component/avatar-tone/blue/ground",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.blue.ground",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     },
+     "ink": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-blue-ink-light}",
+      "$description": "Initials on the tone ground.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:334",
+        "figmaName": "component/avatar-tone/blue/ink",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.blue.ink",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     }
+    },
+    "purple": {
+     "ground": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-purple-ground-light}",
+      "$description": "Face with no photo; hue picked from the name.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:335",
+        "figmaName": "component/avatar-tone/purple/ground",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.purple.ground",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     },
+     "ink": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-purple-ink-light}",
+      "$description": "Initials on the tone ground.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:336",
+        "figmaName": "component/avatar-tone/purple/ink",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.purple.ink",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     }
+    },
+    "orange": {
+     "ground": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-orange-ground-light}",
+      "$description": "Face with no photo; hue picked from the name.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:337",
+        "figmaName": "component/avatar-tone/orange/ground",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.orange.ground",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     },
+     "ink": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-orange-ink-light}",
+      "$description": "Initials on the tone ground.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:338",
+        "figmaName": "component/avatar-tone/orange/ink",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.orange.ink",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     }
+    },
+    "teal": {
+     "ground": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-teal-ground-light}",
+      "$description": "Face with no photo; hue picked from the name.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:339",
+        "figmaName": "component/avatar-tone/teal/ground",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.teal.ground",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     },
+     "ink": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-teal-ink-light}",
+      "$description": "Initials on the tone ground.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:340",
+        "figmaName": "component/avatar-tone/teal/ink",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.teal.ink",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     }
+    },
+    "pink": {
+     "ground": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-pink-ground-light}",
+      "$description": "Face with no photo; hue picked from the name.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:341",
+        "figmaName": "component/avatar-tone/pink/ground",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.pink.ground",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     },
+     "ink": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-pink-ink-light}",
+      "$description": "Initials on the tone ground.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:342",
+        "figmaName": "component/avatar-tone/pink/ink",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.pink.ink",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     }
+    },
+    "red": {
+     "ground": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-red-ground-light}",
+      "$description": "Likely-spam caller only.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:343",
+        "figmaName": "component/avatar-tone/red/ground",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.red.ground",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     },
+     "ink": {
+      "$type": "color",
+      "$value": "{palette.messages.avatar-red-ink-light}",
+      "$description": "Initials on the tone ground.",
+      "$extensions": {
+       "in.equal.ds": {
+        "figmaId": "4:344",
+        "figmaName": "component/avatar-tone/red/ink",
+        "collection": "Color",
+        "origin": "messages",
+        "tags": [
+         "Messages extension",
+         "NEW"
+        ],
+        "appCode": {
+         "ios": "DSColors.component.AvatarTone.red.ink",
+         "android": null
+        },
+        "appCodeNote": {
+         "android": "not built yet (Messages extension)"
+        }
+       }
+      }
+     }
+    }
+   },
+   "badge": {
+    "action-fill": {
+     "$type": "color",
+     "$value": "{color.button.primary}",
+     "$description": "Unread count badge: solid action green in light, a green-tinted capsule in dark.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "9:2",
+       "figmaName": "component/badge/action-fill",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "EqualBadge.Tone.action.fill",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "action-label": {
+     "$type": "color",
+     "$value": "{color.text.on-action}",
+     "$description": "Digits on the action badge: white in light, green in dark.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "9:3",
+       "figmaName": "component/badge/action-label",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "EqualBadge.Tone.action.label",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
+   },
+   "message-card": {
+    "tile": {
+     "$type": "color",
+     "$value": "{palette.grey.01-a04}",
+     "$description": "Ink 4%: the faint box behind checklist ticks and the share block inside a Message card.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "135:16",
+       "figmaName": "component/message-card/tile",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.messageCard.tile",
+        "android": "EqualTheme.colors.component.messageCard.tile"
+       }
+      }
+     }
+    }
+   },
+   "sheet": {
+    "opaque": {
+     "$type": "color",
+     "$value": "{color.bg.sheet}",
+     "$description": "Equal AI DSSheetSurface.opaque, which is DSColors.background.sheet in the DS build: aliases bg/sheet (#F7F7F7 / #1A1A1A); radius 28. ChoiceSheet, Announcement, InfoSheet presenter.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "143:6",
+       "figmaName": "component/sheet/opaque",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSSheetSurface.opaque",
+        "android": "EqualTheme.colors.component.sheet.opaque"
+       }
+      }
+     }
+    },
+    "plain": {
+     "$type": "color",
+     "$value": "{color.bg.sheet}",
+     "$description": "Retired as its own colour: the sheets that drew tokens.colors.background on develop (#FFFFFF / #1E1E1E: permission, revoke consent, snooze error, post-call) use background.sheet in the DS build. Kept as an alias of bg/sheet so existing bindings follow it; use bg/sheet for new work.",
+     "$deprecated": true,
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "143:7",
+       "figmaName": "component/sheet/plain",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Retired"
+       ],
+       "appCode": {
+        "ios": "DSColors.background.sheet",
+        "android": "EqualTheme.colors.background.sheet"
+       }
+      }
+     }
+    }
+   },
+   "sheet-action": {
+    "secondary": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$description": "InfoSheet secondary button fill (pureColor).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "143:8",
+       "figmaName": "component/sheet-action/secondary",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.pureColor",
+        "android": "EqualTheme.colors.component.sheetAction.secondary"
+       }
+      }
+     }
+    },
+    "destructive": {
+     "$type": "color",
+     "$value": "{palette.red.08}",
+     "$description": "InfoSheet destructive fill: #C50000 in both themes.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "143:9",
+       "figmaName": "component/sheet-action/destructive",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "Color(hex: 0xC50000)",
+        "android": "EqualTheme.colors.component.sheetAction.destructive"
+       }
+      }
+     }
+    },
+    "on-destructive": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$description": "Label on the destructive sheet button: white in both themes.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "143:10",
+       "figmaName": "component/sheet-action/on-destructive",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "Color.white",
+        "android": "EqualTheme.colors.component.sheetAction.onDestructive"
+       }
+      }
+     }
+    },
+    "outlined-tint": {
+     "$type": "color",
+     "$value": "{brand.action.light-12}",
+     "$description": "InfoSheet .outlined(tint: primary) fill: action colour at 12%.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "143:17",
+       "figmaName": "component/sheet-action/outlined-tint",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": "tokens.colors.primary.opacity(0.12)",
+        "android": "EqualTheme.colors.component.sheetAction.outlinedTint"
+       }
+      }
+     }
+    },
+    "danger": {
+     "$type": "color",
+     "$value": "{palette.red.10}",
+     "$description": "InfoSheet .outlined(tint: error) edge and label: #FF0000 both themes.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "143:18",
+       "figmaName": "component/sheet-action/danger",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.error",
+        "android": "EqualTheme.colors.component.sheetAction.danger"
+       }
+      }
+     }
+    },
+    "danger-tint": {
+     "$type": "color",
+     "$value": "{palette.red.10-a12}",
+     "$description": "InfoSheet .outlined(tint: error) fill: #FF0000 at 12%.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "143:20",
+       "figmaName": "component/sheet-action/danger-tint",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSColors.error.opacity(0.12)",
+        "android": "EqualTheme.colors.component.sheetAction.dangerTint"
+       }
+      }
+     }
+    }
+   },
+   "timeline": {
+    "surface": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-surface-light}",
+     "$description": "Equal AI conversation timeline: the thread background, under the doodle tile.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:46",
+       "figmaName": "component/timeline/surface",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.threadSurface",
+        "android": null
+       }
+      }
+     }
+    },
+    "bubble-own": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-bubble-own-light}",
+     "$description": "During a call: Equal AI’s and your lines, on the trailing side.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:47",
+       "figmaName": "component/timeline/bubble-own",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.bubbleOwn",
+        "android": null
+       }
+      }
+     }
+    },
+    "bubble-other": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$description": "The caller’s lines, every post-call bubble and every card bubble.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:48",
+       "figmaName": "component/timeline/bubble-other",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.bubbleOther",
+        "android": null
+       }
+      }
+     }
+    },
+    "sender-assistant": {
+     "$type": "color",
+     "$value": "{palette.brand.green}",
+     "$description": "Sender label “Equal AI”.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:49",
+       "figmaName": "component/timeline/sender-assistant",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.senderAssistant",
+        "android": null
+       }
+      }
+     }
+    },
+    "sender-user": {
+     "$type": "color",
+     "$value": "{palette.direct.chat-bubble-user-title-light}",
+     "$description": "Sender label “You”.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:50",
+       "figmaName": "component/timeline/sender-user",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.senderUser",
+        "android": null
+       }
+      }
+     }
+    },
+    "sender-caller": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-sender-caller-light}",
+     "$description": "Sender label: the caller’s name.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:51",
+       "figmaName": "component/timeline/sender-caller",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.senderCaller",
+        "android": null
+       }
+      }
+     }
+    },
+    "message": {
+     "$type": "color",
+     "$value": "{palette.base.black}",
+     "$description": "Bubble text.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:52",
+       "figmaName": "component/timeline/message",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.message",
+        "android": null
+       }
+      }
+     }
+    },
+    "timestamp": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-timestamp-light}",
+     "$description": "Times inside bubbles and cards (caption2).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:53",
+       "figmaName": "component/timeline/timestamp",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.timestamp",
+        "android": null
+       }
+      }
+     }
+    },
+    "detail": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-detail-light}",
+     "$description": "Call card title and subtitle, intent text, the summary player’s play glyph.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:54",
+       "figmaName": "component/timeline/detail",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.detailPrimary",
+        "android": null
+       }
+      }
+     }
+    },
+    "detail-secondary": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-detail-secondary-light}",
+     "$description": "LIKELY CALLS FOR, SUMMARY, player times, rate pill, outline tag, call-marker pill text (pillMarkerText).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:55",
+       "figmaName": "component/timeline/detail-secondary",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.detailSecondary",
+        "android": null
+       }
+      }
+     }
+    },
+    "date-pill": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-date-pill-light}",
+     "$description": "Day and call-marker pills (pillBackground at 92%). Alpha is in the token.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:56",
+       "figmaName": "component/timeline/date-pill",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.pillBackground · 92%",
+        "android": null
+       }
+      }
+     }
+    },
+    "pill": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$description": "Opaque pill: the player’s rate pill.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:57",
+       "figmaName": "component/timeline/pill",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.pillBackground",
+        "android": null
+       }
+      }
+     }
+    },
+    "pill-text": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-pill-text-light}",
+     "$description": "Day pill label (Today, Yesterday, Monday, Jan 15).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:58",
+       "figmaName": "component/timeline/pill-text",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.pillDayText",
+        "android": null
+       }
+      }
+     }
+    },
+    "tag-border": {
+     "$type": "color",
+     "$value": "{palette.grey.13}",
+     "$description": "Outline tag edge (“Outgoing call”).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:59",
+       "figmaName": "component/timeline/tag-border",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.tagBorder",
+        "android": null
+       }
+      }
+     }
+    },
+    "notice": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-bubble-own-light}",
+     "$description": "Phase notice band.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:60",
+       "figmaName": "component/timeline/notice",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.noticeBackground",
+        "android": null
+       }
+      }
+     }
+    },
+    "notice-text": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-notice-text-light}",
+     "$description": "Phase notice text.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:61",
+       "figmaName": "component/timeline/notice-text",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.noticeText",
+        "android": null
+       }
+      }
+     }
+    },
+    "card": {
+     "$type": "color",
+     "$value": "{palette.grey.14}",
+     "$description": "The call card’s inner box.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:62",
+       "figmaName": "component/timeline/card",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.cardBackground",
+        "android": null
+       }
+      }
+     }
+    },
+    "icon-well": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$description": "The 42 circle behind a call card glyph.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:63",
+       "figmaName": "component/timeline/icon-well",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.cardIconBackground",
+        "android": null
+       }
+      }
+     }
+    },
+    "divider": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-divider-light}",
+     "$description": "1 pt rule above card footers.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:64",
+       "figmaName": "component/timeline/divider",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.cardDivider",
+        "android": null
+       }
+      }
+     }
+    },
+    "action": {
+     "$type": "color",
+     "$value": "{palette.brand.green}",
+     "$description": "Footer CTAs (Call back, Share, Share Feedback), played waveform, selected stars.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:65",
+       "figmaName": "component/timeline/action",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.cardAction",
+        "android": null
+       }
+      }
+     }
+    },
+    "action-disabled": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-timestamp-dark}",
+     "$description": "A footer CTA that can’t be used yet.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:66",
+       "figmaName": "component/timeline/action-disabled",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.cardActionDisabled",
+        "android": null
+       }
+      }
+     }
+    },
+    "waveform-track": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-waveform-track-light}",
+     "$description": "Unplayed waveform bars.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:67",
+       "figmaName": "component/timeline/waveform-track",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.waveformTrack",
+        "android": null
+       }
+      }
+     }
+    },
+    "audio-surface": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-detail-dark}",
+     "$description": "Summary player surface.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:68",
+       "figmaName": "component/timeline/audio-surface",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.audioSurface",
+        "android": null
+       }
+      }
+     }
+    },
+    "icon-missed": {
+     "$type": "color",
+     "$value": "{palette.red.08}",
+     "$description": "Missed / not-connected call glyph.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:69",
+       "figmaName": "component/timeline/icon-missed",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.cardIconNotAnswered",
+        "android": null
+       }
+      }
+     }
+    },
+    "icon-muted": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-muted-light}",
+     "$description": "Muted call glyph.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:70",
+       "figmaName": "component/timeline/icon-muted",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatCallRowView · muted tint",
+        "android": null
+       }
+      }
+     }
+    },
+    "well-muted": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-muted-well-light}",
+     "$description": "Muted call glyph well.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:71",
+       "figmaName": "component/timeline/well-muted",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatCallRowView · muted well",
+        "android": null
+       }
+      }
+     }
+    },
+    "well-patched": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-patched-well-light}",
+     "$description": "Forwarded / joined call glyph well.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:72",
+       "figmaName": "component/timeline/well-patched",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatCallRowView · patched well",
+        "android": null
+       }
+      }
+     }
+    },
+    "star-off": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-star-off-light}",
+     "$description": "Unpicked star.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:73",
+       "figmaName": "component/timeline/star-off",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "RatingView · unselected",
+        "android": null
+       }
+      }
+     }
+    },
+    "thumb": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$description": "Feedback thumbs circle.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:74",
+       "figmaName": "component/timeline/thumb",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "SettingsPalette · thumbs fill",
+        "android": null
+       }
+      }
+     }
+    },
+    "thumb-ring": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-ring-light}",
+     "$description": "Feedback thumbs 1 pt ring. Alpha is in the token.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:75",
+       "figmaName": "component/timeline/thumb-ring",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "SettingsPalette · thumbs ring",
+        "android": null
+       }
+      }
+     }
+    },
+    "thumb-ink": {
+     "$type": "color",
+     "$value": "{palette.grey.05}",
+     "$description": "Thumb glyph, not chosen.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:76",
+       "figmaName": "component/timeline/thumb-ink",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "SettingsPalette · thumbs idle ink",
+        "android": null
+       }
+      }
+     }
+    },
+    "thumb-ink-selected": {
+     "$type": "color",
+     "$value": "{palette.grey.01}",
+     "$description": "Thumb glyph, chosen (filled glyph).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:77",
+       "figmaName": "component/timeline/thumb-ink-selected",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "SettingsPalette · thumbs selected ink",
+        "android": null
+       }
+      }
+     }
+    },
+    "action-card": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$description": "Action card bubble.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:78",
+       "figmaName": "component/timeline/action-card",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.actionCardSurface",
+        "android": null
+       }
+      }
+     }
+    },
+    "action-card-box": {
+     "$type": "color",
+     "$value": "{palette.grey.14}",
+     "$description": "Action card inner box.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:79",
+       "figmaName": "component/timeline/action-card-box",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.actionCardBox",
+        "android": null
+       }
+      }
+     }
+    },
+    "action-card-title": {
+     "$type": "color",
+     "$value": "{palette.grey.01}",
+     "$description": "Action card title.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:80",
+       "figmaName": "component/timeline/action-card-title",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.actionCardTitle",
+        "android": null
+       }
+      }
+     }
+    },
+    "action-card-detail": {
+     "$type": "color",
+     "$value": "{palette.grey.05}",
+     "$description": "Action card detail lines.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:81",
+       "figmaName": "component/timeline/action-card-detail",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatRowPalette.actionCardDetail",
+        "android": null
+       }
+      }
+     }
+    },
+    "disclaimer": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-disclaimer-light}",
+     "$description": "“Your AI can make mistakes too!” banner.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:82",
+       "figmaName": "component/timeline/disclaimer",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ConversationTimelineView · disclaimer",
+        "android": null
+       }
+      }
+     }
+    },
+    "disclaimer-text": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-detail-secondary-light}",
+     "$description": "Disclaimer text (italic).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:83",
+       "figmaName": "component/timeline/disclaimer-text",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ConversationTimelineView · disclaimer text",
+        "android": null
+       }
+      }
+     }
+    },
+    "disclaimer-rule": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-rule-light}",
+     "$description": "Disclaimer bottom hairline.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:84",
+       "figmaName": "component/timeline/disclaimer-rule",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ConversationTimelineView · disclaimer rule",
+        "android": null
+       }
+      }
+     }
+    },
+    "avatar-ground": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-avatar-ground}",
+     "$description": "Circle behind a 24 caller / assistant avatar. Alpha is in the token.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:85",
+       "figmaName": "component/timeline/avatar-ground",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "ChatTimelineRowView · Color.gray 15%",
+        "android": null
+       }
+      }
+     }
+    },
+    "mark-dot": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$description": "The Equal mark’s six dots.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "166:86",
+       "figmaName": "component/timeline/mark-dot",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "EqualLogoMark · dots",
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "answer": {
+    "yes-fill": {
+     "$type": "color",
+     "$value": "{color.button.primary}",
+     "$description": "A chosen Yes on a Who's coming card. Same as button/primary.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "187:9",
+       "figmaName": "component/answer/yes-fill",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.answer.yesFill",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "yes-text": {
+     "$type": "color",
+     "$value": "{color.text.on-action}",
+     "$description": "The label on a chosen Yes.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "187:10",
+       "figmaName": "component/answer/yes-text",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.answer.yesText",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "other-fill": {
+     "$type": "color",
+     "$value": "{color.text.primary}",
+     "$description": "A chosen Maybe or No: the ink, never green.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "187:11",
+       "figmaName": "component/answer/other-fill",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.answer.otherFill",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "other-text": {
+     "$type": "color",
+     "$value": "{color.bg.surface}",
+     "$description": "The label on a chosen Maybe or No.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "187:12",
+       "figmaName": "component/answer/other-text",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.answer.otherText",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

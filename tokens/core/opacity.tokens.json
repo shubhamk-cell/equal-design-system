@@ -1,0 +1,250 @@
+{
+ "opacity": {
+  "hidden": {
+   "$type": "number",
+   "$value": 0,
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:94",
+     "figmaName": "opacity/hidden",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSOpacity.hidden",
+      "android": "EqualOpacity.HIDDEN"
+     },
+     "figmaUnit": "percent"
+    }
+   }
+  },
+  "hit-target": {
+   "$type": "number",
+   "$value": 0.01,
+   "$description": "0.01 in code; keeps a view hit-testable.",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:95",
+     "figmaName": "opacity/hit-target",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core",
+      "Proposed"
+     ],
+     "appCode": {
+      "ios": "DSOpacity.hitTarget",
+      "android": null
+     },
+     "appCodeNote": {
+      "android": "no Android token"
+     },
+     "figmaUnit": "percent"
+    }
+   }
+  },
+  "faint": {
+   "$type": "number",
+   "$value": 0.05,
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:96",
+     "figmaName": "opacity/faint",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core",
+      "Proposed"
+     ],
+     "appCode": {
+      "ios": "DSOpacity.faint",
+      "android": null
+     },
+     "appCodeNote": {
+      "android": "no Android token"
+     },
+     "figmaUnit": "percent"
+    }
+   }
+  },
+  "subtle": {
+   "$type": "number",
+   "$value": 0.08,
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:97",
+     "figmaName": "opacity/subtle",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core",
+      "Proposed"
+     ],
+     "appCode": {
+      "ios": "DSOpacity.subtle",
+      "android": null
+     },
+     "appCodeNote": {
+      "android": "no Android token"
+     },
+     "figmaUnit": "percent"
+    }
+   }
+  },
+  "soft": {
+   "$type": "number",
+   "$value": 0.16,
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:98",
+     "figmaName": "opacity/soft",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core",
+      "Proposed"
+     ],
+     "appCode": {
+      "ios": "DSOpacity.soft",
+      "android": null
+     },
+     "appCodeNote": {
+      "android": "no Android token"
+     },
+     "figmaUnit": "percent"
+    }
+   }
+  },
+  "light": {
+   "$type": "number",
+   "$value": 0.2,
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:99",
+     "figmaName": "opacity/light",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core",
+      "Proposed"
+     ],
+     "appCode": {
+      "ios": "DSOpacity.light",
+      "android": null
+     },
+     "appCodeNote": {
+      "android": "no Android token"
+     },
+     "figmaUnit": "percent"
+    }
+   }
+  },
+  "medium": {
+   "$type": "number",
+   "$value": 0.3,
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:100",
+     "figmaName": "opacity/medium",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core",
+      "Proposed"
+     ],
+     "appCode": {
+      "ios": "DSOpacity.medium",
+      "android": null
+     },
+     "appCodeNote": {
+      "android": "no Android token"
+     },
+     "figmaUnit": "percent"
+    }
+   }
+  },
+  "disabled": {
+   "$type": "number",
+   "$value": 0.4,
+   "$description": "Android code today: EqualOpacity.DISABLED is 0.38 today → change to 0.4",
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:101",
+     "figmaName": "opacity/disabled",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSOpacity.disabled",
+      "android": "EqualOpacity.DISABLED"
+     },
+     "figmaUnit": "percent"
+    }
+   }
+  },
+  "muted": {
+   "$type": "number",
+   "$value": 0.6,
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:102",
+     "figmaName": "opacity/muted",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSOpacity.muted",
+      "android": "EqualOpacity.MUTED"
+     },
+     "figmaUnit": "percent"
+    }
+   }
+  },
+  "pressed": {
+   "$type": "number",
+   "$value": 0.8,
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:103",
+     "figmaName": "opacity/pressed",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSOpacity.pressed",
+      "android": "EqualOpacity.PRESSED"
+     },
+     "figmaUnit": "percent"
+    }
+   }
+  },
+  "full": {
+   "$type": "number",
+   "$value": 1,
+   "$extensions": {
+    "in.equal.ds": {
+     "figmaId": "5:104",
+     "figmaName": "opacity/full",
+     "collection": "Stroke & Opacity",
+     "origin": "equal-ai",
+     "tags": [
+      "Core"
+     ],
+     "appCode": {
+      "ios": "DSOpacity.full",
+      "android": "EqualOpacity.FULL"
+     },
+     "figmaUnit": "percent"
+    }
+   }
+  }
+ }
+}

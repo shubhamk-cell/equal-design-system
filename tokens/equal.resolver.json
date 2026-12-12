@@ -1,0 +1,103 @@
+{
+ "name": "Equal design system",
+ "version": "2025.10",
+ "description": "How the token sets combine. Pick one brand, one theme and one platform; the core sets are always included.",
+ "sets": {
+  "core": {
+   "description": "Values that are the same for every brand, theme and platform.",
+   "sources": [
+    {
+     "$ref": "core/elevation.tokens.json"
+    },
+    {
+     "$ref": "core/motion.tokens.json"
+    },
+    {
+     "$ref": "core/opacity.tokens.json"
+    },
+    {
+     "$ref": "core/palette.tokens.json"
+    },
+    {
+     "$ref": "core/radius.tokens.json"
+    },
+    {
+     "$ref": "core/size.tokens.json"
+    },
+    {
+     "$ref": "core/spacing.tokens.json"
+    },
+    {
+     "$ref": "core/stroke.tokens.json"
+    },
+    {
+     "$ref": "core/typography.tokens.json"
+    }
+   ]
+  }
+ },
+ "modifiers": {
+  "brand": {
+   "description": "Which app. Equal AI is the core; Messages re-values a few tokens.",
+   "contexts": {
+    "equal-ai": [
+     {
+      "$ref": "brand/equal-ai.tokens.json"
+     }
+    ],
+    "messages": [
+     {
+      "$ref": "brand/messages.tokens.json"
+     }
+    ]
+   },
+   "default": "equal-ai"
+  },
+  "theme": {
+   "description": "Light or dark appearance.",
+   "contexts": {
+    "light": [
+     {
+      "$ref": "theme/light.tokens.json"
+     }
+    ],
+    "dark": [
+     {
+      "$ref": "theme/dark.tokens.json"
+     }
+    ]
+   },
+   "default": "light"
+  },
+  "platform": {
+   "description": "The values that follow each platform's own conventions: the type scale, tap target and system bars.",
+   "contexts": {
+    "ios": [
+     {
+      "$ref": "platform/ios.tokens.json"
+     }
+    ],
+    "android": [
+     {
+      "$ref": "platform/android.tokens.json"
+     }
+    ]
+   },
+   "default": "ios"
+  }
+ },
+ "resolutionOrder": [
+  {
+   "$ref": "#/sets/core"
+  },
+  {
+   "$ref": "#/modifiers/brand"
+  },
+  {
+   "$ref": "#/modifiers/theme"
+  },
+  {
+   "$ref": "#/modifiers/platform"
+  }
+ ]
+}

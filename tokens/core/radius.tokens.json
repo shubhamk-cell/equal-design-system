@@ -1,0 +1,404 @@
+{
+ "radius": {
+  "scale": {
+   "none": {
+    "$type": "dimension",
+    "$value": {
+     "value": 0,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:37",
+      "figmaName": "scale/none",
+      "collection": "Radius",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSRadius.none",
+       "android": "EqualTheme.radius.none"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "xs": {
+    "$type": "dimension",
+    "$value": {
+     "value": 4,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:38",
+      "figmaName": "scale/xs",
+      "collection": "Radius",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSRadius.xs",
+       "android": "EqualTheme.radius.extraSmall"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "s": {
+    "$type": "dimension",
+    "$value": {
+     "value": 8,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:39",
+      "figmaName": "scale/s",
+      "collection": "Radius",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSRadius.s",
+       "android": "EqualTheme.radius.small"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "m": {
+    "$type": "dimension",
+    "$value": {
+     "value": 16,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:40",
+      "figmaName": "scale/m",
+      "collection": "Radius",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSRadius.m",
+       "android": "EqualTheme.radius.large"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "l": {
+    "$type": "dimension",
+    "$value": {
+     "value": 20,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:41",
+      "figmaName": "scale/l",
+      "collection": "Radius",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSRadius.l",
+       "android": "EqualTheme.radius.largeIncreased"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "xl": {
+    "$type": "dimension",
+    "$value": {
+     "value": 28,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:42",
+      "figmaName": "scale/xl",
+      "collection": "Radius",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSRadius.xl",
+       "android": "EqualTheme.radius.extraLarge"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "full": {
+    "$type": "dimension",
+    "$value": {
+     "value": 9999,
+     "unit": "px"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:43",
+      "figmaName": "scale/full",
+      "collection": "Radius",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSRadius.full",
+       "android": "EqualTheme.shapes.full"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "layout": {
+   "card": {
+    "$type": "dimension",
+    "$value": "{radius.scale.m}",
+    "$description": "Cards, grouped lists.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:44",
+      "figmaName": "layout/card",
+      "collection": "Radius",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.cardRadius",
+       "android": "EqualTheme.layout.cardRadius"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "tile": {
+    "$type": "dimension",
+    "$value": "{radius.scale.l}",
+    "$description": "Option tiles, selectable cards.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:45",
+      "figmaName": "layout/tile",
+      "collection": "Radius",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.tileRadius",
+       "android": "EqualTheme.layout.tileRadius"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "sheet": {
+    "$type": "dimension",
+    "$value": "{radius.scale.xl}",
+    "$description": "Sheets and dialogs.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:46",
+      "figmaName": "layout/sheet",
+      "collection": "Radius",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSLayout.sheetRadius",
+       "android": "EqualTheme.layout.sheetRadius"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "inner": {
+    "$type": "dimension",
+    "$value": "{radius.scale.s}",
+    "$description": "Tile/field inside a card (concentric in 16).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:47",
+      "figmaName": "layout/inner",
+      "collection": "Radius",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.innerRadius",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "tag": {
+    "$type": "dimension",
+    "$value": "{radius.scale.s}",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:48",
+      "figmaName": "layout/tag",
+      "collection": "Radius",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.tagRadius",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "bubble-own": {
+    "$type": "dimension",
+    "$value": "{radius.scale.l}",
+    "$description": "Message bubble corners, all four 20; the first of a run squares its top corner on the sender side (layout/bubble-tail).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:50",
+      "figmaName": "layout/bubble-own",
+      "collection": "Radius",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.bubbleRadiusOwn",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "bubble-tail": {
+    "$type": "dimension",
+    "$value": "{radius.scale.none}",
+    "$description": "Square top corner on the sender side of a run's first bubble.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:51",
+      "figmaName": "layout/bubble-tail",
+      "collection": "Radius",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.bubbleTailRadius",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "pill": {
+    "$type": "dimension",
+    "$value": {
+     "value": 12,
+     "unit": "px"
+    },
+    "$description": "The corner of a chat row's action pill: a squircle (corner smoothing on), between layout/tag (8) and layout/card (16).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "189:149",
+      "figmaName": "layout/pill",
+      "collection": "Radius",
+      "origin": "messages",
+      "tags": [
+       "Messages extension",
+       "NEW"
+      ],
+      "appCode": {
+       "ios": "DSLayout.pillRadius",
+       "android": null
+      },
+      "appCodeNote": {
+       "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  }
+ }
+}

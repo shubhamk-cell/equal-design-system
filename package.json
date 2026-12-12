@@ -1,0 +1,18 @@
+{
+  "name": "equal-design-system",
+  "version": "1.0.0",
+  "description": "Equal design system: design tokens, component specifications and assets for Equal AI and Equal Messages on iOS, Android and the web.",
+  "private": true,
+  "files": ["tokens", "dist", "components", "assets/icons", "assets/illustrations", "TOKENS.md", "STATUS.md", "CHANGELOG.md"],
+  "exports": {
+    "./tokens.css": "./dist/css/tokens.css",
+    "./tokens.json": "./dist/tokens.json",
+    "./json/*": "./dist/json/*.json",
+    "./tokens/*": "./tokens/*"
+  },
+  "scripts": {
+    "generate": "python3 scripts/ingest.py all",
+    "check": "python3 scripts/check_sync.py",
+    "site": "python3 scripts/build_site.py"
+  }
+}

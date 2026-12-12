@@ -1,0 +1,7489 @@
+{
+ "palette": {
+  "brand": {
+   "green": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0.69412,
+      0.25098
+     ],
+     "alpha": 1,
+     "hex": "#00b140"
+    },
+    "$description": "#00B140",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:3",
+      "figmaName": "brand/green",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "lime": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.72941,
+      1,
+      0.16078
+     ],
+     "alpha": 1,
+     "hex": "#baff29"
+    },
+    "$description": "#BAFF29",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:4",
+      "figmaName": "brand/lime",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "green-a15": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0.69412,
+      0.25098
+     ],
+     "alpha": 0.15,
+     "hex": "#00b140"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:5",
+      "figmaName": "brand/green-a15",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "lime-a15": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.72941,
+      1,
+      0.16078
+     ],
+     "alpha": 0.15,
+     "hex": "#baff29"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:8",
+      "figmaName": "brand/lime-a15",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "green-a12": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0.69412,
+      0.25098
+     ],
+     "alpha": 0.12,
+     "hex": "#00b140"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "143:11",
+      "figmaName": "brand/green-a12",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "lime-a12": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.72941,
+      1,
+      0.16078
+     ],
+     "alpha": 0.12,
+     "hex": "#baff29"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "143:14",
+      "figmaName": "brand/lime-a12",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   }
+  },
+  "base": {
+   "black": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#000000"
+    },
+    "$description": "#000000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:5",
+      "figmaName": "base/black",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "white": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      1,
+      1
+     ],
+     "alpha": 1,
+     "hex": "#ffffff"
+    },
+    "$description": "#FFFFFF",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:6",
+      "figmaName": "base/white",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "black-a45": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0,
+      0
+     ],
+     "alpha": 0.45,
+     "hex": "#000000"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:12",
+      "figmaName": "base/black-a45",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   }
+  },
+  "grey": {
+   "01": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.06667,
+      0.06667,
+      0.06667
+     ],
+     "alpha": 1,
+     "hex": "#111111"
+    },
+    "$description": "#111111",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:7",
+      "figmaName": "grey/01",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "015": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.10196,
+      0.10196,
+      0.10196
+     ],
+     "alpha": 1,
+     "hex": "#1a1a1a"
+    },
+    "$description": "#1A1A1A",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:8",
+      "figmaName": "grey/015",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "02": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.13333,
+      0.13333,
+      0.13333
+     ],
+     "alpha": 1,
+     "hex": "#222222"
+    },
+    "$description": "#222222",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:9",
+      "figmaName": "grey/02",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "03": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.2,
+      0.2,
+      0.2
+     ],
+     "alpha": 1,
+     "hex": "#333333"
+    },
+    "$description": "#333333",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:10",
+      "figmaName": "grey/03",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "04": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.26667,
+      0.26667,
+      0.26667
+     ],
+     "alpha": 1,
+     "hex": "#444444"
+    },
+    "$description": "#444444",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:11",
+      "figmaName": "grey/04",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "05": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.33333,
+      0.33333,
+      0.33333
+     ],
+     "alpha": 1,
+     "hex": "#555555"
+    },
+    "$description": "#555555",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:12",
+      "figmaName": "grey/05",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "06": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "alpha": 1,
+     "hex": "#666666"
+    },
+    "$description": "#666666",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:13",
+      "figmaName": "grey/06",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "07": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.46667,
+      0.46667,
+      0.46667
+     ],
+     "alpha": 1,
+     "hex": "#777777"
+    },
+    "$description": "#777777",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:14",
+      "figmaName": "grey/07",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "08": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.53333,
+      0.53333,
+      0.53333
+     ],
+     "alpha": 1,
+     "hex": "#888888"
+    },
+    "$description": "#888888",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:15",
+      "figmaName": "grey/08",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "09": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.6,
+      0.6,
+      0.6
+     ],
+     "alpha": 1,
+     "hex": "#999999"
+    },
+    "$description": "#999999",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:16",
+      "figmaName": "grey/09",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "10": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.66667,
+      0.66667,
+      0.66667
+     ],
+     "alpha": 1,
+     "hex": "#aaaaaa"
+    },
+    "$description": "#AAAAAA",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:17",
+      "figmaName": "grey/10",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "11": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.73333,
+      0.73333,
+      0.73333
+     ],
+     "alpha": 1,
+     "hex": "#bbbbbb"
+    },
+    "$description": "#BBBBBB",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:18",
+      "figmaName": "grey/11",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "12": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "alpha": 1,
+     "hex": "#cccccc"
+    },
+    "$description": "#CCCCCC",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:19",
+      "figmaName": "grey/12",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "13": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.86667,
+      0.86667,
+      0.86667
+     ],
+     "alpha": 1,
+     "hex": "#dddddd"
+    },
+    "$description": "#DDDDDD",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:20",
+      "figmaName": "grey/13",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "14": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.96863,
+      0.96863,
+      0.96863
+     ],
+     "alpha": 1,
+     "hex": "#f7f7f7"
+    },
+    "$description": "#F7F7F7",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:21",
+      "figmaName": "grey/14",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "01-a04": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.06667,
+      0.06667,
+      0.06667
+     ],
+     "alpha": 0.04,
+     "hex": "#111111"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:14",
+      "figmaName": "grey/01-a04",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "14-a04": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.96863,
+      0.96863,
+      0.96863
+     ],
+     "alpha": 0.04,
+     "hex": "#f7f7f7"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:15",
+      "figmaName": "grey/14-a04",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "018": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.11765,
+      0.11765,
+      0.11765
+     ],
+     "alpha": 1,
+     "hex": "#1e1e1e"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "143:5",
+      "figmaName": "grey/018",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   }
+  },
+  "red": {
+   "01": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.10196,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#1a0000"
+    },
+    "$description": "#1A0000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:22",
+      "figmaName": "red/01",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "02": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.2,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#330000"
+    },
+    "$description": "#330000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:23",
+      "figmaName": "red/02",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "03": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.30196,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#4d0000"
+    },
+    "$description": "#4D0000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:24",
+      "figmaName": "red/03",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "04": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.4,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#660000"
+    },
+    "$description": "#660000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:25",
+      "figmaName": "red/04",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "05": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.50196,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#800000"
+    },
+    "$description": "#800000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:26",
+      "figmaName": "red/05",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "06": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.6,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#990000"
+    },
+    "$description": "#990000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:27",
+      "figmaName": "red/06",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "07": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.70196,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#b30000"
+    },
+    "$description": "#B30000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:28",
+      "figmaName": "red/07",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "08": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.77255,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#c50000"
+    },
+    "$description": "#C50000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:29",
+      "figmaName": "red/08",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "09": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.90196,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#e60000"
+    },
+    "$description": "#E60000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:30",
+      "figmaName": "red/09",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "10": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#ff0000"
+    },
+    "$description": "#FF0000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:31",
+      "figmaName": "red/10",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "11": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.2,
+      0.2
+     ],
+     "alpha": 1,
+     "hex": "#ff3333"
+    },
+    "$description": "#FF3333",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:32",
+      "figmaName": "red/11",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "12": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.4,
+      0.4
+     ],
+     "alpha": 1,
+     "hex": "#ff6666"
+    },
+    "$description": "#FF6666",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:33",
+      "figmaName": "red/12",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "13": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.6,
+      0.6
+     ],
+     "alpha": 1,
+     "hex": "#ff9999"
+    },
+    "$description": "#FF9999",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:34",
+      "figmaName": "red/13",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "14": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.8,
+      0.8
+     ],
+     "alpha": 1,
+     "hex": "#ffcccc"
+    },
+    "$description": "#FFCCCC",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:35",
+      "figmaName": "red/14",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "08-a60": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.77255,
+      0,
+      0
+     ],
+     "alpha": 0.6,
+     "hex": "#c50000"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:17",
+      "figmaName": "red/08-a60",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "12-a60": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.4,
+      0.4
+     ],
+     "alpha": 0.6,
+     "hex": "#ff6666"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:18",
+      "figmaName": "red/12-a60",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "10-a12": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0,
+      0
+     ],
+     "alpha": 0.12,
+     "hex": "#ff0000"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "143:19",
+      "figmaName": "red/10-a12",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   }
+  },
+  "green": {
+   "deep": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0.47843,
+      0.17255
+     ],
+     "alpha": 1,
+     "hex": "#007a2c"
+    },
+    "$description": "#007A2C",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:36",
+      "figmaName": "green/deep",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "bright": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.12157,
+      0.83922,
+      0.38039
+     ],
+     "alpha": 1,
+     "hex": "#1fd661"
+    },
+    "$description": "#1FD661",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:37",
+      "figmaName": "green/bright",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "deep-a15": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0.47843,
+      0.17255
+     ],
+     "alpha": 0.15,
+     "hex": "#007a2c"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:6",
+      "figmaName": "green/deep-a15",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "bright-a15": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.12157,
+      0.83922,
+      0.38039
+     ],
+     "alpha": 0.15,
+     "hex": "#1fd661"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "135:9",
+      "figmaName": "green/bright-a15",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "deep-a12": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0.47843,
+      0.17255
+     ],
+     "alpha": 0.12,
+     "hex": "#007a2c"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "143:12",
+      "figmaName": "green/deep-a12",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "bright-a12": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.12157,
+      0.83922,
+      0.38039
+     ],
+     "alpha": 0.12,
+     "hex": "#1fd661"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "143:15",
+      "figmaName": "green/bright-a12",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   }
+  },
+  "direct": {
+   "overlay-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.11765,
+      0.11765,
+      0.11765
+     ],
+     "alpha": 1,
+     "hex": "#1e1e1e"
+    },
+    "$description": "#1E1E1E",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:38",
+      "figmaName": "direct/overlay-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "overlay-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.32941,
+      0.32941,
+      0.32941
+     ],
+     "alpha": 1,
+     "hex": "#545454"
+    },
+    "$description": "#545454",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:39",
+      "figmaName": "direct/overlay-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "glass-destructive": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.71373,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#b60000"
+    },
+    "$description": "#B60000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:40",
+      "figmaName": "direct/glass-destructive",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "chat-bubble-user-bg-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.9098,
+      1,
+      0.92941
+     ],
+     "alpha": 1,
+     "hex": "#e8ffed"
+    },
+    "$description": "#E8FFED",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:41",
+      "figmaName": "direct/chat-bubble-user-bg-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "chat-bubble-user-bg-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.11765,
+      0.17255,
+      0.13333
+     ],
+     "alpha": 1,
+     "hex": "#1e2c22"
+    },
+    "$description": "#1E2C22",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:42",
+      "figmaName": "direct/chat-bubble-user-bg-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "chat-bubble-user-title-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0.38431,
+      0.13725
+     ],
+     "alpha": 1,
+     "hex": "#006223"
+    },
+    "$description": "#006223",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:43",
+      "figmaName": "direct/chat-bubble-user-title-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "chat-bubble-user-title-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.73333,
+      1,
+      0.61176
+     ],
+     "alpha": 1,
+     "hex": "#bbff9c"
+    },
+    "$description": "#BBFF9C",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:44",
+      "figmaName": "direct/chat-bubble-user-title-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "action-card-highlight-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.86275,
+      1,
+      0.89412
+     ],
+     "alpha": 1,
+     "hex": "#dcffe4"
+    },
+    "$description": "#DCFFE4",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:45",
+      "figmaName": "direct/action-card-highlight-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "action-card-highlight-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.13725,
+      0.20392,
+      0.15686
+     ],
+     "alpha": 1,
+     "hex": "#233428"
+    },
+    "$description": "#233428",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:46",
+      "figmaName": "direct/action-card-highlight-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "action-bottom-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.92157,
+      0.92157,
+      0.92157
+     ],
+     "alpha": 1,
+     "hex": "#ebebeb"
+    },
+    "$description": "#EBEBEB",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:47",
+      "figmaName": "direct/action-bottom-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "action-bottom-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.09804,
+      0.09804,
+      0.09804
+     ],
+     "alpha": 1,
+     "hex": "#191919"
+    },
+    "$description": "#191919",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:48",
+      "figmaName": "direct/action-bottom-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "orange": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.87843,
+      0.39608,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#e06500"
+    },
+    "$description": "#E06500",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:49",
+      "figmaName": "direct/orange",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "orange-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.62353,
+      0.16078
+     ],
+     "alpha": 1,
+     "hex": "#ff9f29"
+    },
+    "$description": "#FF9F29",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:50",
+      "figmaName": "direct/orange-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "toast-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.17255,
+      0.17255,
+      0.17255
+     ],
+     "alpha": 1,
+     "hex": "#2c2c2c"
+    },
+    "$description": "#2C2C2C",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:51",
+      "figmaName": "direct/toast-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "toast-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.23529,
+      0.23529,
+      0.23529
+     ],
+     "alpha": 1,
+     "hex": "#3c3c3c"
+    },
+    "$description": "#3C3C3C",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:52",
+      "figmaName": "direct/toast-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "skeleton-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.90196,
+      0.90196,
+      0.90196
+     ],
+     "alpha": 1,
+     "hex": "#e6e6e6"
+    },
+    "$description": "#E6E6E6",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:53",
+      "figmaName": "direct/skeleton-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "skeleton-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.19608,
+      0.19608,
+      0.19608
+     ],
+     "alpha": 1,
+     "hex": "#323232"
+    },
+    "$description": "#323232",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:54",
+      "figmaName": "direct/skeleton-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "control-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.96078,
+      0.96078,
+      0.96078
+     ],
+     "alpha": 1,
+     "hex": "#f5f5f5"
+    },
+    "$description": "#F5F5F5",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:55",
+      "figmaName": "direct/control-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "field-edge-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.81569,
+      0.81569,
+      0.81569
+     ],
+     "alpha": 1,
+     "hex": "#d0d0d0"
+    },
+    "$description": "#D0D0D0",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:56",
+      "figmaName": "direct/field-edge-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "field-edge-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.25882,
+      0.25882,
+      0.25882
+     ],
+     "alpha": 1,
+     "hex": "#424242"
+    },
+    "$description": "#424242",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:57",
+      "figmaName": "direct/field-edge-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "toggle-track-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.87843,
+      0.87843,
+      0.87843
+     ],
+     "alpha": 1,
+     "hex": "#e0e0e0"
+    },
+    "$description": "#E0E0E0",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:58",
+      "figmaName": "direct/toggle-track-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "toggle-thumb-off-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.43137,
+      0.43137,
+      0.43137
+     ],
+     "alpha": 1,
+     "hex": "#6e6e6e"
+    },
+    "$description": "#6E6E6E",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:59",
+      "figmaName": "direct/toggle-thumb-off-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "toggle-glyph-on": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.1098,
+      0.10588,
+      0.12157
+     ],
+     "alpha": 1,
+     "hex": "#1c1b1f"
+    },
+    "$description": "#1C1B1F",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:60",
+      "figmaName": "direct/toggle-glyph-on",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "toggle-glyph-off": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.61961,
+      0.61961,
+      0.61961
+     ],
+     "alpha": 1,
+     "hex": "#9e9e9e"
+    },
+    "$description": "#9E9E9E",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:61",
+      "figmaName": "direct/toggle-glyph-off",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "checkbox-edge-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.81961,
+      0.81961,
+      0.81961
+     ],
+     "alpha": 1,
+     "hex": "#d1d1d1"
+    },
+    "$description": "#D1D1D1",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:62",
+      "figmaName": "direct/checkbox-edge-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "checkbox-edge-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.36863,
+      0.36863,
+      0.36863
+     ],
+     "alpha": 1,
+     "hex": "#5e5e5e"
+    },
+    "$description": "#5E5E5E",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:63",
+      "figmaName": "direct/checkbox-edge-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "brand-tint-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.91373,
+      1,
+      0.91765
+     ],
+     "alpha": 1,
+     "hex": "#e9ffea"
+    },
+    "$description": "#E9FFEA",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:64",
+      "figmaName": "direct/brand-tint-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "brand-tint-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.11765,
+      0.22745,
+      0.14118
+     ],
+     "alpha": 1,
+     "hex": "#1e3a24"
+    },
+    "$description": "#1E3A24",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:65",
+      "figmaName": "direct/brand-tint-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "timeline-surface-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.98039,
+      0.98039,
+      0.98039
+     ],
+     "alpha": 1,
+     "hex": "#fafafa"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:7",
+      "figmaName": "direct/timeline-surface-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-surface-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.07843,
+      0.07843,
+      0.07843
+     ],
+     "alpha": 1,
+     "hex": "#141414"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:8",
+      "figmaName": "direct/timeline-surface-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-bubble-own-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.93725,
+      1,
+      0.96078
+     ],
+     "alpha": 1,
+     "hex": "#effff5"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:9",
+      "figmaName": "direct/timeline-bubble-own-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-bubble-own-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.24706,
+      0.28627,
+      0.27451
+     ],
+     "alpha": 1,
+     "hex": "#3f4946"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:10",
+      "figmaName": "direct/timeline-bubble-own-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-sender-caller-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.76078,
+      0.41569,
+      0.03922
+     ],
+     "alpha": 1,
+     "hex": "#c26a0a"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:11",
+      "figmaName": "direct/timeline-sender-caller-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-sender-caller-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.91373,
+      0.63529,
+      0.23137
+     ],
+     "alpha": 1,
+     "hex": "#e9a23b"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:12",
+      "figmaName": "direct/timeline-sender-caller-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-timestamp-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.47843,
+      0.47843,
+      0.47843
+     ],
+     "alpha": 1,
+     "hex": "#7a7a7a"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:13",
+      "figmaName": "direct/timeline-timestamp-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-timestamp-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.61961,
+      0.61961,
+      0.61961
+     ],
+     "alpha": 1,
+     "hex": "#9e9e9e"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:14",
+      "figmaName": "direct/timeline-timestamp-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-detail-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.14118,
+      0.14118,
+      0.14118
+     ],
+     "alpha": 1,
+     "hex": "#242424"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:15",
+      "figmaName": "direct/timeline-detail-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-detail-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.94902,
+      0.94902,
+      0.94902
+     ],
+     "alpha": 1,
+     "hex": "#f2f2f2"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:16",
+      "figmaName": "direct/timeline-detail-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-detail-secondary-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.41961,
+      0.41961,
+      0.41961
+     ],
+     "alpha": 1,
+     "hex": "#6b6b6b"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:17",
+      "figmaName": "direct/timeline-detail-secondary-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-detail-secondary-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.6902,
+      0.6902,
+      0.6902
+     ],
+     "alpha": 1,
+     "hex": "#b0b0b0"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:18",
+      "figmaName": "direct/timeline-detail-secondary-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-date-pill-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      1,
+      1
+     ],
+     "alpha": 0.92,
+     "hex": "#ffffff"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:19",
+      "figmaName": "direct/timeline-date-pill-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-date-pill-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.16471,
+      0.16078,
+      0.16078
+     ],
+     "alpha": 0.92,
+     "hex": "#2a2929"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:20",
+      "figmaName": "direct/timeline-date-pill-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-card-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.16471,
+      0.16078,
+      0.16078
+     ],
+     "alpha": 1,
+     "hex": "#2a2929"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:21",
+      "figmaName": "direct/timeline-card-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-pill-text-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.23529,
+      0.23529,
+      0.23529
+     ],
+     "alpha": 1,
+     "hex": "#3c3c3c"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:22",
+      "figmaName": "direct/timeline-pill-text-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-pill-text-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.90196,
+      0.90196,
+      0.90196
+     ],
+     "alpha": 1,
+     "hex": "#e6e6e6"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:23",
+      "figmaName": "direct/timeline-pill-text-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-tag-border-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.2902,
+      0.2902,
+      0.2902
+     ],
+     "alpha": 1,
+     "hex": "#4a4a4a"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:24",
+      "figmaName": "direct/timeline-tag-border-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-notice-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.14118,
+      0.22745,
+      0.14118
+     ],
+     "alpha": 1,
+     "hex": "#243a24"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:25",
+      "figmaName": "direct/timeline-notice-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-notice-text-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.35294,
+      0.41961,
+      0.37255
+     ],
+     "alpha": 1,
+     "hex": "#5a6b5f"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:26",
+      "figmaName": "direct/timeline-notice-text-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-notice-text-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.78039,
+      0.83922,
+      0.79608
+     ],
+     "alpha": 1,
+     "hex": "#c7d6cb"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:27",
+      "figmaName": "direct/timeline-notice-text-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-divider-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.92941,
+      0.92941,
+      0.92941
+     ],
+     "alpha": 1,
+     "hex": "#ededed"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:28",
+      "figmaName": "direct/timeline-divider-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-divider-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.22745,
+      0.22745,
+      0.22745
+     ],
+     "alpha": 1,
+     "hex": "#3a3a3a"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:29",
+      "figmaName": "direct/timeline-divider-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-disabled-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.43137,
+      0.43137,
+      0.43137
+     ],
+     "alpha": 1,
+     "hex": "#6e6e6e"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:30",
+      "figmaName": "direct/timeline-disabled-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-waveform-track-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.72549,
+      0.76863,
+      0.74118
+     ],
+     "alpha": 1,
+     "hex": "#b9c4bd"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:31",
+      "figmaName": "direct/timeline-waveform-track-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-waveform-track-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.43137,
+      0.47843,
+      0.44706
+     ],
+     "alpha": 1,
+     "hex": "#6e7a72"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:32",
+      "figmaName": "direct/timeline-waveform-track-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-missed-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.92157,
+      0.1098,
+      0.13725
+     ],
+     "alpha": 1,
+     "hex": "#eb1c23"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:33",
+      "figmaName": "direct/timeline-missed-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-muted-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.59608,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#ff9800"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:34",
+      "figmaName": "direct/timeline-muted-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-muted-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.71765,
+      0.30196
+     ],
+     "alpha": 1,
+     "hex": "#ffb74d"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:35",
+      "figmaName": "direct/timeline-muted-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-muted-well-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.95294,
+      0.87843
+     ],
+     "alpha": 1,
+     "hex": "#fff3e0"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:36",
+      "figmaName": "direct/timeline-muted-well-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-patched-well-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.89412,
+      1,
+      0.93333
+     ],
+     "alpha": 1,
+     "hex": "#e4ffee"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:37",
+      "figmaName": "direct/timeline-patched-well-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-star-off-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.87451,
+      0.87451,
+      0.87451
+     ],
+     "alpha": 1,
+     "hex": "#dfdfdf"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:38",
+      "figmaName": "direct/timeline-star-off-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-ring-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0,
+      0
+     ],
+     "alpha": 0.05,
+     "hex": "#000000"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:39",
+      "figmaName": "direct/timeline-ring-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-ring-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      1,
+      1
+     ],
+     "alpha": 0.08,
+     "hex": "#ffffff"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:40",
+      "figmaName": "direct/timeline-ring-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-disclaimer-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.94118,
+      1,
+      0.95686
+     ],
+     "alpha": 1,
+     "hex": "#f0fff4"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:41",
+      "figmaName": "direct/timeline-disclaimer-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-disclaimer-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.10196,
+      0.18431,
+      0.10196
+     ],
+     "alpha": 1,
+     "hex": "#1a2f1a"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:42",
+      "figmaName": "direct/timeline-disclaimer-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-disclaimer-text-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.62745,
+      0.62745,
+      0.62745
+     ],
+     "alpha": 1,
+     "hex": "#a0a0a0"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:43",
+      "figmaName": "direct/timeline-disclaimer-text-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-rule-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.87843,
+      0.87843,
+      0.87843
+     ],
+     "alpha": 1,
+     "hex": "#e0e0e0"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:44",
+      "figmaName": "direct/timeline-rule-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   },
+   "timeline-avatar-ground": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.55686,
+      0.55686,
+      0.57647
+     ],
+     "alpha": 0.15,
+     "hex": "#8e8e93"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "166:45",
+      "figmaName": "direct/timeline-avatar-ground",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "hiddenFromPublishing": true
+     }
+    }
+   }
+  },
+  "messages": {
+   "bubble-own-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.96078,
+      0.92157,
+      0.8549
+     ],
+     "alpha": 1,
+     "hex": "#f5ebda"
+    },
+    "$description": "#F5EBDA",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:66",
+      "figmaName": "messages/bubble-own-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "bubble-own-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.22745,
+      0.18824,
+      0.12549
+     ],
+     "alpha": 1,
+     "hex": "#3a3020"
+    },
+    "$description": "#3A3020",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:67",
+      "figmaName": "messages/bubble-own-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "attach-blue": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.3098,
+      0.5451,
+      0.94118
+     ],
+     "alpha": 1,
+     "hex": "#4f8bf0"
+    },
+    "$description": "#4F8BF0",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:70",
+      "figmaName": "messages/attach-blue",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "attach-green": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.23922,
+      0.7451,
+      0.5451
+     ],
+     "alpha": 1,
+     "hex": "#3dbe8b"
+    },
+    "$description": "#3DBE8B",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:71",
+      "figmaName": "messages/attach-green",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "attach-yellow": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.94902,
+      0.70196,
+      0.23922
+     ],
+     "alpha": 1,
+     "hex": "#f2b33d"
+    },
+    "$description": "#F2B33D",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:72",
+      "figmaName": "messages/attach-yellow",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "attach-red": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.89804,
+      0.28235,
+      0.30196
+     ],
+     "alpha": 1,
+     "hex": "#e5484d"
+    },
+    "$description": "#E5484D",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:73",
+      "figmaName": "messages/attach-red",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "attach-teal": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.23922,
+      0.71765,
+      0.65098
+     ],
+     "alpha": 1,
+     "hex": "#3db7a6"
+    },
+    "$description": "#3DB7A6",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:74",
+      "figmaName": "messages/attach-teal",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "ai-violet-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.48627,
+      0.36078,
+      1
+     ],
+     "alpha": 1,
+     "hex": "#7c5cff"
+    },
+    "$description": "#7C5CFF",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:75",
+      "figmaName": "messages/ai-violet-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "ai-violet-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.66275,
+      0.58824,
+      1
+     ],
+     "alpha": 1,
+     "hex": "#a996ff"
+    },
+    "$description": "#A996FF",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:76",
+      "figmaName": "messages/ai-violet-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "ai-blue-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.23137,
+      0.5098,
+      0.96471
+     ],
+     "alpha": 1,
+     "hex": "#3b82f6"
+    },
+    "$description": "#3B82F6",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:77",
+      "figmaName": "messages/ai-blue-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "ai-blue-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.49804,
+      0.69804,
+      1
+     ],
+     "alpha": 1,
+     "hex": "#7fb2ff"
+    },
+    "$description": "#7FB2FF",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:78",
+      "figmaName": "messages/ai-blue-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "ai-teal-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.0549,
+      0.64706,
+      0.64314
+     ],
+     "alpha": 1,
+     "hex": "#0ea5a4"
+    },
+    "$description": "#0EA5A4",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:79",
+      "figmaName": "messages/ai-teal-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "ai-teal-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.3098,
+      0.81961,
+      0.77255
+     ],
+     "alpha": 1,
+     "hex": "#4fd1c5"
+    },
+    "$description": "#4FD1C5",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:80",
+      "figmaName": "messages/ai-teal-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "plan-tint-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.95294,
+      0.81961
+     ],
+     "alpha": 1,
+     "hex": "#fff3d1"
+    },
+    "$description": "#FFF3D1",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:81",
+      "figmaName": "messages/plan-tint-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "plan-tint-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.18039,
+      0.14902,
+      0.06275
+     ],
+     "alpha": 1,
+     "hex": "#2e2610"
+    },
+    "$description": "#2E2610",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:82",
+      "figmaName": "messages/plan-tint-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "plan-gold": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.81569,
+      0.25098
+     ],
+     "alpha": 1,
+     "hex": "#ffd040"
+    },
+    "$description": "#FFD040",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:83",
+      "figmaName": "messages/plan-gold",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "plan-gold-text-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.54118,
+      0.35294,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#8a5a00"
+    },
+    "$description": "#8A5A00",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:84",
+      "figmaName": "messages/plan-gold-text-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "plan-gold-deep": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.78824,
+      0.59216,
+      0.16863
+     ],
+     "alpha": 1,
+     "hex": "#c9972b"
+    },
+    "$description": "#C9972B",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:85",
+      "figmaName": "messages/plan-gold-deep",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "plan-gold-pale": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.9451,
+      0.76078
+     ],
+     "alpha": 1,
+     "hex": "#fff1c2"
+    },
+    "$description": "#FFF1C2",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:86",
+      "figmaName": "messages/plan-gold-pale",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "bloom-cyan": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.58824,
+      0.93725,
+      1
+     ],
+     "alpha": 1,
+     "hex": "#96efff"
+    },
+    "$description": "#96EFFF",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:87",
+      "figmaName": "messages/bloom-cyan",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "bloom-indigo": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.16078,
+      0,
+      0.69412
+     ],
+     "alpha": 1,
+     "hex": "#2900b1"
+    },
+    "$description": "#2900B1",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:88",
+      "figmaName": "messages/bloom-indigo",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "bloom-sky": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0,
+      0.46275,
+      0.69412
+     ],
+     "alpha": 1,
+     "hex": "#0076b1"
+    },
+    "$description": "#0076B1",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:89",
+      "figmaName": "messages/bloom-sky",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "bloom-pink": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.36863,
+      0.61176
+     ],
+     "alpha": 1,
+     "hex": "#ff5e9c"
+    },
+    "$description": "#FF5E9C",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:90",
+      "figmaName": "messages/bloom-pink",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "bloom-red": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.69412,
+      0,
+      0
+     ],
+     "alpha": 1,
+     "hex": "#b10000"
+    },
+    "$description": "#B10000",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:91",
+      "figmaName": "messages/bloom-red",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "bloom-purple": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.58824,
+      0,
+      0.69412
+     ],
+     "alpha": 1,
+     "hex": "#9600b1"
+    },
+    "$description": "#9600B1",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:92",
+      "figmaName": "messages/bloom-purple",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "pill-fill-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.88235,
+      0.93725,
+      0.89804
+     ],
+     "alpha": 1,
+     "hex": "#e1efe5"
+    },
+    "$description": "#E1EFE5",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:93",
+      "figmaName": "messages/pill-fill-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "pill-fill-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.08627,
+      0.14902,
+      0.1098
+     ],
+     "alpha": 1,
+     "hex": "#16261c"
+    },
+    "$description": "#16261C",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:94",
+      "figmaName": "messages/pill-fill-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "pill-label-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.52549,
+      0.83137,
+      0.64314
+     ],
+     "alpha": 1,
+     "hex": "#86d4a4"
+    },
+    "$description": "#86D4A4",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:95",
+      "figmaName": "messages/pill-label-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "call-ground-top": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.16863,
+      0.22745,
+      0.2902
+     ],
+     "alpha": 1,
+     "hex": "#2b3a4a"
+    },
+    "$description": "#2B3A4A",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:96",
+      "figmaName": "messages/call-ground-top",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "call-ground-bottom": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.0549,
+      0.07451,
+      0.09412
+     ],
+     "alpha": 1,
+     "hex": "#0e1318"
+    },
+    "$description": "#0E1318",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:97",
+      "figmaName": "messages/call-ground-bottom",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "call-tile": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.23922,
+      0.3098,
+      0.37255
+     ],
+     "alpha": 1,
+     "hex": "#3d4f5f"
+    },
+    "$description": "#3D4F5F",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:98",
+      "figmaName": "messages/call-tile",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "call-equal-top": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.0549,
+      0.16471,
+      0.1098
+     ],
+     "alpha": 1,
+     "hex": "#0e2a1c"
+    },
+    "$description": "#0E2A1C",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:99",
+      "figmaName": "messages/call-equal-top",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "call-equal-bottom": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.01961,
+      0.04314,
+      0.03529
+     ],
+     "alpha": 1,
+     "hex": "#050b09"
+    },
+    "$description": "#050B09",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:100",
+      "figmaName": "messages/call-equal-bottom",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sky-day-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.74902,
+      0.88235,
+      1
+     ],
+     "alpha": 1,
+     "hex": "#bfe1ff"
+    },
+    "$description": "#BFE1FF",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:101",
+      "figmaName": "messages/sky-day-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sky-day-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.18431,
+      0.43529,
+      0.7098
+     ],
+     "alpha": 1,
+     "hex": "#2f6fb5"
+    },
+    "$description": "#2F6FB5",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:102",
+      "figmaName": "messages/sky-day-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sky-golden-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.88627,
+      0.6902
+     ],
+     "alpha": 1,
+     "hex": "#ffe2b0"
+    },
+    "$description": "#FFE2B0",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:103",
+      "figmaName": "messages/sky-golden-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sky-golden-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.72157,
+      0.4549,
+      0.16471
+     ],
+     "alpha": 1,
+     "hex": "#b8742a"
+    },
+    "$description": "#B8742A",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:104",
+      "figmaName": "messages/sky-golden-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sky-overcast-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.83529,
+      0.87059,
+      0.9098
+     ],
+     "alpha": 1,
+     "hex": "#d5dee8"
+    },
+    "$description": "#D5DEE8",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:105",
+      "figmaName": "messages/sky-overcast-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sky-overcast-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.2902,
+      0.33333,
+      0.39216
+     ],
+     "alpha": 1,
+     "hex": "#4a5564"
+    },
+    "$description": "#4A5564",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:106",
+      "figmaName": "messages/sky-overcast-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sky-rain-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.73725,
+      0.78431,
+      0.83922
+     ],
+     "alpha": 1,
+     "hex": "#bcc8d6"
+    },
+    "$description": "#BCC8D6",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:107",
+      "figmaName": "messages/sky-rain-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sky-rain-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.20784,
+      0.2549,
+      0.3098
+     ],
+     "alpha": 1,
+     "hex": "#35414f"
+    },
+    "$description": "#35414F",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:108",
+      "figmaName": "messages/sky-rain-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sky-night-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.78824,
+      0.8,
+      0.96863
+     ],
+     "alpha": 1,
+     "hex": "#c9ccf7"
+    },
+    "$description": "#C9CCF7",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:109",
+      "figmaName": "messages/sky-night-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sky-night-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.16471,
+      0.18431,
+      0.41961
+     ],
+     "alpha": 1,
+     "hex": "#2a2f6b"
+    },
+    "$description": "#2A2F6B",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:110",
+      "figmaName": "messages/sky-night-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sun-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.83137,
+      0.36078
+     ],
+     "alpha": 1,
+     "hex": "#ffd45c"
+    },
+    "$description": "#FFD45C",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:111",
+      "figmaName": "messages/sun-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sun-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.85098,
+      0.54118
+     ],
+     "alpha": 1,
+     "hex": "#ffd98a"
+    },
+    "$description": "#FFD98A",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:112",
+      "figmaName": "messages/sun-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sun-golden-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.7098,
+      0.2902
+     ],
+     "alpha": 1,
+     "hex": "#ffb54a"
+    },
+    "$description": "#FFB54A",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:113",
+      "figmaName": "messages/sun-golden-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "sun-golden-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.72157,
+      0.4
+     ],
+     "alpha": 1,
+     "hex": "#ffb866"
+    },
+    "$description": "#FFB866",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:114",
+      "figmaName": "messages/sun-golden-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "moon": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.94902,
+      0.93725,
+      0.84706
+     ],
+     "alpha": 1,
+     "hex": "#f2efd8"
+    },
+    "$description": "#F2EFD8",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:115",
+      "figmaName": "messages/moon",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "cloud-rain-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.57647,
+      0.63137,
+      0.69804
+     ],
+     "alpha": 1,
+     "hex": "#93a1b2"
+    },
+    "$description": "#93A1B2",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:116",
+      "figmaName": "messages/cloud-rain-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "cloud-rain-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.50196,
+      0.56471,
+      0.63922
+     ],
+     "alpha": 1,
+     "hex": "#8090a3"
+    },
+    "$description": "#8090A3",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:117",
+      "figmaName": "messages/cloud-rain-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "rain-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.37255,
+      0.45098,
+      0.53725
+     ],
+     "alpha": 1,
+     "hex": "#5f7389"
+    },
+    "$description": "#5F7389",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:118",
+      "figmaName": "messages/rain-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "rain-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.7098,
+      0.76863,
+      0.83137
+     ],
+     "alpha": 1,
+     "hex": "#b5c4d4"
+    },
+    "$description": "#B5C4D4",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:119",
+      "figmaName": "messages/rain-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "star-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.43137,
+      0.46275,
+      0.76863
+     ],
+     "alpha": 1,
+     "hex": "#6e76c4"
+    },
+    "$description": "#6E76C4",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:120",
+      "figmaName": "messages/star-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-green-ground-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.86667,
+      0.94118,
+      0.8902
+     ],
+     "alpha": 1,
+     "hex": "#ddf0e3"
+    },
+    "$description": "#DDF0E3",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:121",
+      "figmaName": "messages/avatar-green-ground-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-green-ink-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.12157,
+      0.47843,
+      0.27059
+     ],
+     "alpha": 1,
+     "hex": "#1f7a45"
+    },
+    "$description": "#1F7A45",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:122",
+      "figmaName": "messages/avatar-green-ink-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-green-ground-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.12157,
+      0.35294,
+      0.21176
+     ],
+     "alpha": 1,
+     "hex": "#1f5a36"
+    },
+    "$description": "#1F5A36",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:123",
+      "figmaName": "messages/avatar-green-ground-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-green-ink-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.74118,
+      0.92941,
+      0.80392
+     ],
+     "alpha": 1,
+     "hex": "#bdedcd"
+    },
+    "$description": "#BDEDCD",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:124",
+      "figmaName": "messages/avatar-green-ink-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-blue-ground-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.86275,
+      0.9098,
+      0.96471
+     ],
+     "alpha": 1,
+     "hex": "#dce8f6"
+    },
+    "$description": "#DCE8F6",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:125",
+      "figmaName": "messages/avatar-blue-ground-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-blue-ink-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.16471,
+      0.37255,
+      0.61961
+     ],
+     "alpha": 1,
+     "hex": "#2a5f9e"
+    },
+    "$description": "#2A5F9E",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:126",
+      "figmaName": "messages/avatar-blue-ink-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-blue-ground-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.13725,
+      0.29412,
+      0.47059
+     ],
+     "alpha": 1,
+     "hex": "#234b78"
+    },
+    "$description": "#234B78",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:127",
+      "figmaName": "messages/avatar-blue-ground-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-blue-ink-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.76471,
+      0.8549,
+      0.96471
+     ],
+     "alpha": 1,
+     "hex": "#c3daf6"
+    },
+    "$description": "#C3DAF6",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:128",
+      "figmaName": "messages/avatar-blue-ink-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-purple-ground-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.9098,
+      0.88235,
+      0.96078
+     ],
+     "alpha": 1,
+     "hex": "#e8e1f5"
+    },
+    "$description": "#E8E1F5",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:129",
+      "figmaName": "messages/avatar-purple-ground-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-purple-ink-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.36863,
+      0.27451,
+      0.62745
+     ],
+     "alpha": 1,
+     "hex": "#5e46a0"
+    },
+    "$description": "#5E46A0",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:130",
+      "figmaName": "messages/avatar-purple-ink-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-purple-ground-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.27451,
+      0.21961,
+      0.48627
+     ],
+     "alpha": 1,
+     "hex": "#46387c"
+    },
+    "$description": "#46387C",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:131",
+      "figmaName": "messages/avatar-purple-ground-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-purple-ink-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.8549,
+      0.81569,
+      0.96471
+     ],
+     "alpha": 1,
+     "hex": "#dad0f6"
+    },
+    "$description": "#DAD0F6",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:132",
+      "figmaName": "messages/avatar-purple-ink-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-orange-ground-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.96863,
+      0.90196,
+      0.84706
+     ],
+     "alpha": 1,
+     "hex": "#f7e6d8"
+    },
+    "$description": "#F7E6D8",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:133",
+      "figmaName": "messages/avatar-orange-ground-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-orange-ink-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.63529,
+      0.33725,
+      0.1098
+     ],
+     "alpha": 1,
+     "hex": "#a2561c"
+    },
+    "$description": "#A2561C",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:134",
+      "figmaName": "messages/avatar-orange-ink-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-orange-ground-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.43922,
+      0.27059,
+      0.12157
+     ],
+     "alpha": 1,
+     "hex": "#70451f"
+    },
+    "$description": "#70451F",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:135",
+      "figmaName": "messages/avatar-orange-ground-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-orange-ink-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.97255,
+      0.83922,
+      0.71373
+     ],
+     "alpha": 1,
+     "hex": "#f8d6b6"
+    },
+    "$description": "#F8D6B6",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:136",
+      "figmaName": "messages/avatar-orange-ink-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-teal-ground-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.8549,
+      0.93725,
+      0.93333
+     ],
+     "alpha": 1,
+     "hex": "#daefee"
+    },
+    "$description": "#DAEFEE",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:137",
+      "figmaName": "messages/avatar-teal-ground-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-teal-ink-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.11765,
+      0.4549,
+      0.44706
+     ],
+     "alpha": 1,
+     "hex": "#1e7472"
+    },
+    "$description": "#1E7472",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:138",
+      "figmaName": "messages/avatar-teal-ink-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-teal-ground-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.1098,
+      0.3451,
+      0.33725
+     ],
+     "alpha": 1,
+     "hex": "#1c5856"
+    },
+    "$description": "#1C5856",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:139",
+      "figmaName": "messages/avatar-teal-ground-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-teal-ink-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.71765,
+      0.91765,
+      0.90588
+     ],
+     "alpha": 1,
+     "hex": "#b7eae7"
+    },
+    "$description": "#B7EAE7",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:140",
+      "figmaName": "messages/avatar-teal-ink-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-pink-ground-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.96078,
+      0.87843,
+      0.89804
+     ],
+     "alpha": 1,
+     "hex": "#f5e0e5"
+    },
+    "$description": "#F5E0E5",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:141",
+      "figmaName": "messages/avatar-pink-ground-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-pink-ink-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.61961,
+      0.22745,
+      0.33333
+     ],
+     "alpha": 1,
+     "hex": "#9e3a55"
+    },
+    "$description": "#9E3A55",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:142",
+      "figmaName": "messages/avatar-pink-ink-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-pink-ground-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.42353,
+      0.17255,
+      0.25098
+     ],
+     "alpha": 1,
+     "hex": "#6c2c40"
+    },
+    "$description": "#6C2C40",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:143",
+      "figmaName": "messages/avatar-pink-ground-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-pink-ink-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.96471,
+      0.78039,
+      0.82745
+     ],
+     "alpha": 1,
+     "hex": "#f6c7d3"
+    },
+    "$description": "#F6C7D3",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:144",
+      "figmaName": "messages/avatar-pink-ink-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-red-ground-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.97647,
+      0.87059,
+      0.85882
+     ],
+     "alpha": 1,
+     "hex": "#f9dedb"
+    },
+    "$description": "#F9DEDB",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:145",
+      "figmaName": "messages/avatar-red-ground-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-red-ink-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.70196,
+      0.14902,
+      0.11765
+     ],
+     "alpha": 1,
+     "hex": "#b3261e"
+    },
+    "$description": "#B3261E",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:146",
+      "figmaName": "messages/avatar-red-ink-light",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-red-ground-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.43137,
+      0.14118,
+      0.12549
+     ],
+     "alpha": 1,
+     "hex": "#6e2420"
+    },
+    "$description": "#6E2420",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:147",
+      "figmaName": "messages/avatar-red-ground-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "avatar-red-ink-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.96863,
+      0.75686,
+      0.73725
+     ],
+     "alpha": 1,
+     "hex": "#f7c1bc"
+    },
+    "$description": "#F7C1BC",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "4:148",
+      "figmaName": "messages/avatar-red-ink-dark",
+      "collection": "Primitives",
+      "origin": "messages",
+      "tags": [
+       "Messages extension"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   }
+  },
+  "alpha": {
+   "green": {
+    "08": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0.69412,
+       0.25098
+      ],
+      "alpha": 0.08,
+      "hex": "#00b140"
+     },
+     "$description": "#00B140 at 8%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:153",
+       "figmaName": "alpha/green/08",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "16": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0.69412,
+       0.25098
+      ],
+      "alpha": 0.16,
+      "hex": "#00b140"
+     },
+     "$description": "#00B140 at 16%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:159",
+       "figmaName": "alpha/green/16",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "36": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0.69412,
+       0.25098
+      ],
+      "alpha": 0.36,
+      "hex": "#00b140"
+     },
+     "$description": "#00B140 at 36%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:165",
+       "figmaName": "alpha/green/36",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "02": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0.69412,
+       0.25098
+      ],
+      "alpha": 0.02,
+      "hex": "#00b140"
+     },
+     "$description": "#00B140 at 2%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:292",
+       "figmaName": "alpha/green/02",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "deep": {
+    "08": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0.47843,
+       0.17255
+      ],
+      "alpha": 0.08,
+      "hex": "#007a2c"
+     },
+     "$description": "#007A2C at 8%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:154",
+       "figmaName": "alpha/deep/08",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "16": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0.47843,
+       0.17255
+      ],
+      "alpha": 0.16,
+      "hex": "#007a2c"
+     },
+     "$description": "#007A2C at 16%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:160",
+       "figmaName": "alpha/deep/16",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "36": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0.47843,
+       0.17255
+      ],
+      "alpha": 0.36,
+      "hex": "#007a2c"
+     },
+     "$description": "#007A2C at 36%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:166",
+       "figmaName": "alpha/deep/36",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "lime": {
+    "08": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.72941,
+       1,
+       0.16078
+      ],
+      "alpha": 0.08,
+      "hex": "#baff29"
+     },
+     "$description": "#BAFF29 at 8%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:156",
+       "figmaName": "alpha/lime/08",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "16": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.72941,
+       1,
+       0.16078
+      ],
+      "alpha": 0.16,
+      "hex": "#baff29"
+     },
+     "$description": "#BAFF29 at 16%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:162",
+       "figmaName": "alpha/lime/16",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "36": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.72941,
+       1,
+       0.16078
+      ],
+      "alpha": 0.36,
+      "hex": "#baff29"
+     },
+     "$description": "#BAFF29 at 36%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:168",
+       "figmaName": "alpha/lime/36",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "bright": {
+    "08": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.12157,
+       0.83922,
+       0.38039
+      ],
+      "alpha": 0.08,
+      "hex": "#1fd661"
+     },
+     "$description": "#1FD661 at 8%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:157",
+       "figmaName": "alpha/bright/08",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "16": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.12157,
+       0.83922,
+       0.38039
+      ],
+      "alpha": 0.16,
+      "hex": "#1fd661"
+     },
+     "$description": "#1FD661 at 16%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:163",
+       "figmaName": "alpha/bright/16",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "36": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.12157,
+       0.83922,
+       0.38039
+      ],
+      "alpha": 0.36,
+      "hex": "#1fd661"
+     },
+     "$description": "#1FD661 at 36%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:169",
+       "figmaName": "alpha/bright/36",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "02": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.12157,
+       0.83922,
+       0.38039
+      ],
+      "alpha": 0.02,
+      "hex": "#1fd661"
+     },
+     "$description": "#1FD661 at 2%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:293",
+       "figmaName": "alpha/bright/02",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "white": {
+    "16": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       1,
+       1
+      ],
+      "alpha": 0.16,
+      "hex": "#ffffff"
+     },
+     "$description": "#FFFFFF at 16%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:181",
+       "figmaName": "alpha/white/16",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "08": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       1,
+       1
+      ],
+      "alpha": 0.08,
+      "hex": "#ffffff"
+     },
+     "$description": "#FFFFFF at 8%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:182",
+       "figmaName": "alpha/white/08",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "80": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       1,
+       1
+      ],
+      "alpha": 0.8,
+      "hex": "#ffffff"
+     },
+     "$description": "#FFFFFF at 80%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:189",
+       "figmaName": "alpha/white/80",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "60": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       1,
+       1
+      ],
+      "alpha": 0.6,
+      "hex": "#ffffff"
+     },
+     "$description": "#FFFFFF at 60%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:192",
+       "figmaName": "alpha/white/60",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "32": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       1,
+       1
+      ],
+      "alpha": 0.32,
+      "hex": "#ffffff"
+     },
+     "$description": "#FFFFFF at 32%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:218",
+       "figmaName": "alpha/white/32",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "30": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       1,
+       1
+      ],
+      "alpha": 0.3,
+      "hex": "#ffffff"
+     },
+     "$description": "#FFFFFF at 30%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:223",
+       "figmaName": "alpha/white/30",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "02": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       1,
+       1
+      ],
+      "alpha": 0.02,
+      "hex": "#ffffff"
+     },
+     "$description": "#FFFFFF at 2%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:245",
+       "figmaName": "alpha/white/02",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "20": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       1,
+       1
+      ],
+      "alpha": 0.2,
+      "hex": "#ffffff"
+     },
+     "$description": "White at 20%.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "187:7",
+       "figmaName": "alpha/white/20",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "overlay-light": {
+    "40": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.11765,
+       0.11765,
+       0.11765
+      ],
+      "alpha": 0.4,
+      "hex": "#1e1e1e"
+     },
+     "$description": "#1E1E1E at 40%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:184",
+       "figmaName": "alpha/overlay-light/40",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "85": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.11765,
+       0.11765,
+       0.11765
+      ],
+      "alpha": 0.85,
+      "hex": "#1e1e1e"
+     },
+     "$description": "#1E1E1E at 85%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:187",
+       "figmaName": "alpha/overlay-light/85",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "overlay-dark": {
+    "40": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.32941,
+       0.32941,
+       0.32941
+      ],
+      "alpha": 0.4,
+      "hex": "#545454"
+     },
+     "$description": "#545454 at 40%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:185",
+       "figmaName": "alpha/overlay-dark/40",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "015": {
+    "80": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.10196,
+       0.10196,
+       0.10196
+      ],
+      "alpha": 0.8,
+      "hex": "#1a1a1a"
+     },
+     "$description": "#1A1A1A at 80%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:190",
+       "figmaName": "alpha/015/80",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "60": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.10196,
+       0.10196,
+       0.10196
+      ],
+      "alpha": 0.6,
+      "hex": "#1a1a1a"
+     },
+     "$description": "#1A1A1A at 60%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:193",
+       "figmaName": "alpha/015/60",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "black": {
+    "60": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0,
+       0
+      ],
+      "alpha": 0.6,
+      "hex": "#000000"
+     },
+     "$description": "#000000 at 60%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:202",
+       "figmaName": "alpha/black/60",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "05": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0,
+       0
+      ],
+      "alpha": 0.05,
+      "hex": "#000000"
+     },
+     "$description": "#000000 at 5%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:213",
+       "figmaName": "alpha/black/05",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "08": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0,
+       0
+      ],
+      "alpha": 0.08,
+      "hex": "#000000"
+     },
+     "$description": "#000000 at 8%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:215",
+       "figmaName": "alpha/black/08",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "32": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0,
+       0
+      ],
+      "alpha": 0.32,
+      "hex": "#000000"
+     },
+     "$description": "#000000 at 32%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:217",
+       "figmaName": "alpha/black/32",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "20": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0,
+       0
+      ],
+      "alpha": 0.2,
+      "hex": "#000000"
+     },
+     "$description": "#000000 at 20%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:222",
+       "figmaName": "alpha/black/20",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "03": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0,
+       0
+      ],
+      "alpha": 0.03,
+      "hex": "#000000"
+     },
+     "$description": "#000000 at 3%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:238",
+       "figmaName": "alpha/black/03",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "08": {
+    "08": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.77255,
+       0,
+       0
+      ],
+      "alpha": 0.08,
+      "hex": "#c50000"
+     },
+     "$description": "#C50000 at 8%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:229",
+       "figmaName": "alpha/08/08",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "12": {
+    "16": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       0.4,
+       0.4
+      ],
+      "alpha": 0.16,
+      "hex": "#ff6666"
+     },
+     "$description": "#FF6666 at 16%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:230",
+       "figmaName": "alpha/12/16",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "glass-destructive": {
+    "02": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.71373,
+       0,
+       0
+      ],
+      "alpha": 0.02,
+      "hex": "#b60000"
+     },
+     "$description": "#B60000 at 2%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:247",
+       "figmaName": "alpha/glass-destructive/02",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "04": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.71373,
+       0,
+       0
+      ],
+      "alpha": 0.04,
+      "hex": "#b60000"
+     },
+     "$description": "#B60000 at 4%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:248",
+       "figmaName": "alpha/glass-destructive/04",
+       "collection": "Primitives",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "plan-gold": {
+    "40": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       0.81569,
+       0.25098
+      ],
+      "alpha": 0.4,
+      "hex": "#ffd040"
+     },
+     "$description": "#FFD040 at 40%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:286",
+       "figmaName": "alpha/plan-gold/40",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "20": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       0.81569,
+       0.25098
+      ],
+      "alpha": 0.2,
+      "hex": "#ffd040"
+     },
+     "$description": "#FFD040 at 20%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:287",
+       "figmaName": "alpha/plan-gold/20",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "ai-teal-light": {
+    "04": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.0549,
+       0.64706,
+       0.64314
+      ],
+      "alpha": 0.04,
+      "hex": "#0ea5a4"
+     },
+     "$description": "#0EA5A4 at 4%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:296",
+       "figmaName": "alpha/ai-teal-light/04",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "ai-teal-dark": {
+    "04": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.3098,
+       0.81961,
+       0.77255
+      ],
+      "alpha": 0.04,
+      "hex": "#4fd1c5"
+     },
+     "$description": "#4FD1C5 at 4%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:297",
+       "figmaName": "alpha/ai-teal-dark/04",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "sky-day-light": {
+    "40": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.74902,
+       0.88235,
+       1
+      ],
+      "alpha": 0.4,
+      "hex": "#bfe1ff"
+     },
+     "$description": "#BFE1FF at 40%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:299",
+       "figmaName": "alpha/sky-day-light/40",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "sky-day-dark": {
+    "16": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.18431,
+       0.43529,
+       0.7098
+      ],
+      "alpha": 0.16,
+      "hex": "#2f6fb5"
+     },
+     "$description": "#2F6FB5 at 16%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:300",
+       "figmaName": "alpha/sky-day-dark/16",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "sky-golden-light": {
+    "40": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       0.88627,
+       0.6902
+      ],
+      "alpha": 0.4,
+      "hex": "#ffe2b0"
+     },
+     "$description": "#FFE2B0 at 40%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:302",
+       "figmaName": "alpha/sky-golden-light/40",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "sky-golden-dark": {
+    "16": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.72157,
+       0.4549,
+       0.16471
+      ],
+      "alpha": 0.16,
+      "hex": "#b8742a"
+     },
+     "$description": "#B8742A at 16%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:303",
+       "figmaName": "alpha/sky-golden-dark/16",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "sky-overcast-light": {
+    "40": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.83529,
+       0.87059,
+       0.9098
+      ],
+      "alpha": 0.4,
+      "hex": "#d5dee8"
+     },
+     "$description": "#D5DEE8 at 40%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:305",
+       "figmaName": "alpha/sky-overcast-light/40",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "sky-overcast-dark": {
+    "20": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.2902,
+       0.33333,
+       0.39216
+      ],
+      "alpha": 0.2,
+      "hex": "#4a5564"
+     },
+     "$description": "#4A5564 at 20%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:306",
+       "figmaName": "alpha/sky-overcast-dark/20",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "sky-rain-light": {
+    "40": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.73725,
+       0.78431,
+       0.83922
+      ],
+      "alpha": 0.4,
+      "hex": "#bcc8d6"
+     },
+     "$description": "#BCC8D6 at 40%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:308",
+       "figmaName": "alpha/sky-rain-light/40",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "sky-rain-dark": {
+    "30": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.20784,
+       0.2549,
+       0.3098
+      ],
+      "alpha": 0.3,
+      "hex": "#35414f"
+     },
+     "$description": "#35414F at 30%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:309",
+       "figmaName": "alpha/sky-rain-dark/30",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "sky-night-light": {
+    "30": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.78824,
+       0.8,
+       0.96863
+      ],
+      "alpha": 0.3,
+      "hex": "#c9ccf7"
+     },
+     "$description": "#C9CCF7 at 30%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:311",
+       "figmaName": "alpha/sky-night-light/30",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "sky-night-dark": {
+    "30": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.16471,
+       0.18431,
+       0.41961
+      ],
+      "alpha": 0.3,
+      "hex": "#2a2f6b"
+     },
+     "$description": "#2A2F6B at 30%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:312",
+       "figmaName": "alpha/sky-night-dark/30",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "cloud-rain-light": {
+    "30": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.57647,
+       0.63137,
+       0.69804
+      ],
+      "alpha": 0.3,
+      "hex": "#93a1b2"
+     },
+     "$description": "#93A1B2 at 30%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:318",
+       "figmaName": "alpha/cloud-rain-light/30",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "cloud-rain-dark": {
+    "16": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.50196,
+       0.56471,
+       0.63922
+      ],
+      "alpha": 0.16,
+      "hex": "#8090a3"
+     },
+     "$description": "#8090A3 at 16%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:319",
+       "figmaName": "alpha/cloud-rain-dark/16",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "rain-light": {
+    "30": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.37255,
+       0.45098,
+       0.53725
+      ],
+      "alpha": 0.3,
+      "hex": "#5f7389"
+     },
+     "$description": "#5F7389 at 30%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:321",
+       "figmaName": "alpha/rain-light/30",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "rain-dark": {
+    "20": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.7098,
+       0.76863,
+       0.83137
+      ],
+      "alpha": 0.2,
+      "hex": "#b5c4d4"
+     },
+     "$description": "#B5C4D4 at 20%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:322",
+       "figmaName": "alpha/rain-dark/20",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   },
+   "star-light": {
+    "40": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0.43137,
+       0.46275,
+       0.76863
+      ],
+      "alpha": 0.4,
+      "hex": "#6e76c4"
+     },
+     "$description": "#6E76C4 at 40%",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "4:324",
+       "figmaName": "alpha/star-light/40",
+       "collection": "Primitives",
+       "origin": "messages",
+       "tags": [
+        "Messages extension"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    }
+   }
+  },
+  "core": {
+   "on-button-disabled-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.36863,
+      0.36863,
+      0.36863
+     ],
+     "alpha": 1,
+     "hex": "#5e5e5e"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "126:5",
+      "figmaName": "core/on-button-disabled-light",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "on-button-disabled-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.81961,
+      0.82745,
+      0.85098
+     ],
+     "alpha": 1,
+     "hex": "#d1d3d9"
+    },
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "126:6",
+      "figmaName": "core/on-button-disabled-dark",
+      "collection": "Primitives",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   }
+  }
+ }
+}

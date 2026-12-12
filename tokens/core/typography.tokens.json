@@ -1,0 +1,1473 @@
+{
+ "typography": {
+  "family": {
+   "base": {
+    "$type": "fontFamily",
+    "$value": "DM Sans",
+    "$description": "Noto Sans cascade behind it for Indic scripts (Gujarati added in Messages).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:129",
+      "figmaName": "family/base",
+      "collection": "Typography",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSFont.default",
+       "android": null
+      }
+     }
+    }
+   }
+  },
+  "ios": {
+   "size": {
+    "large-title": {
+     "$type": "dimension",
+     "$value": {
+      "value": 34,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:130",
+       "figmaName": "ios/size/large-title",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSTextStyle.largeTitle",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "title1": {
+     "$type": "dimension",
+     "$value": {
+      "value": 28,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:131",
+       "figmaName": "ios/size/title1",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSTextStyle.title1",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "title2": {
+     "$type": "dimension",
+     "$value": {
+      "value": 22,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:132",
+       "figmaName": "ios/size/title2",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSTextStyle.title2",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "title3": {
+     "$type": "dimension",
+     "$value": {
+      "value": 20,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:133",
+       "figmaName": "ios/size/title3",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSTextStyle.title3",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "headline": {
+     "$type": "dimension",
+     "$value": {
+      "value": 18,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:134",
+       "figmaName": "ios/size/headline",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSTextStyle.headline",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "body": {
+     "$type": "dimension",
+     "$value": {
+      "value": 17,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:135",
+       "figmaName": "ios/size/body",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSTextStyle.body",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "callout": {
+     "$type": "dimension",
+     "$value": {
+      "value": 16,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:136",
+       "figmaName": "ios/size/callout",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSTextStyle.callout",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "subhead": {
+     "$type": "dimension",
+     "$value": {
+      "value": 15,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:137",
+       "figmaName": "ios/size/subhead",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSTextStyle.subhead",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "footnote": {
+     "$type": "dimension",
+     "$value": {
+      "value": 13,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:138",
+       "figmaName": "ios/size/footnote",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSTextStyle.footnote",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "caption1": {
+     "$type": "dimension",
+     "$value": {
+      "value": 12,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:139",
+       "figmaName": "ios/size/caption1",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSTextStyle.caption1",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "caption2": {
+     "$type": "dimension",
+     "$value": {
+      "value": 11,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:140",
+       "figmaName": "ios/size/caption2",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": "DSTextStyle.caption2",
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    }
+   },
+   "line-height": {
+    "large-title": {
+     "$type": "dimension",
+     "$value": {
+      "value": 41,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:141",
+       "figmaName": "ios/line-height/large-title",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "title1": {
+     "$type": "dimension",
+     "$value": {
+      "value": 34,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:142",
+       "figmaName": "ios/line-height/title1",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "title2": {
+     "$type": "dimension",
+     "$value": {
+      "value": 28,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:143",
+       "figmaName": "ios/line-height/title2",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "title3": {
+     "$type": "dimension",
+     "$value": {
+      "value": 25,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:144",
+       "figmaName": "ios/line-height/title3",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "headline": {
+     "$type": "dimension",
+     "$value": {
+      "value": 22,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:145",
+       "figmaName": "ios/line-height/headline",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "body": {
+     "$type": "dimension",
+     "$value": {
+      "value": 22,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:146",
+       "figmaName": "ios/line-height/body",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "callout": {
+     "$type": "dimension",
+     "$value": {
+      "value": 21,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:147",
+       "figmaName": "ios/line-height/callout",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "subhead": {
+     "$type": "dimension",
+     "$value": {
+      "value": 20,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:148",
+       "figmaName": "ios/line-height/subhead",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "footnote": {
+     "$type": "dimension",
+     "$value": {
+      "value": 18,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:149",
+       "figmaName": "ios/line-height/footnote",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "caption1": {
+     "$type": "dimension",
+     "$value": {
+      "value": 16,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:150",
+       "figmaName": "ios/line-height/caption1",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "caption2": {
+     "$type": "dimension",
+     "$value": {
+      "value": 13,
+      "unit": "px"
+     },
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "5:151",
+       "figmaName": "ios/line-height/caption2",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    }
+   }
+  },
+  "tracking": {
+   "latin-percent": {
+    "$type": "number",
+    "$value": -2.6,
+    "$description": "-2.6% of size on Latin; 0 for Indic scripts.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "5:152",
+      "figmaName": "tracking/latin-percent",
+      "collection": "Typography",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": "DSPrimitive.TypeScale.trackingRatio",
+       "android": null
+      },
+      "unit": "percent of the font size"
+     }
+    }
+   }
+  },
+  "android": {
+   "size": {
+    "display-large": {
+     "$type": "dimension",
+     "$value": {
+      "value": 57,
+      "unit": "px"
+     },
+     "$description": "Material 3 DisplayLarge 57/64sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:9",
+       "figmaName": "android/size/display-large",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.DisplayLarge"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "display-medium": {
+     "$type": "dimension",
+     "$value": {
+      "value": 45,
+      "unit": "px"
+     },
+     "$description": "Material 3 DisplayMedium 45/52sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:11",
+       "figmaName": "android/size/display-medium",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.DisplayMedium"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "display-small": {
+     "$type": "dimension",
+     "$value": {
+      "value": 36,
+      "unit": "px"
+     },
+     "$description": "Material 3 DisplaySmall 36/44sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:13",
+       "figmaName": "android/size/display-small",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.DisplaySmall"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "headline-large": {
+     "$type": "dimension",
+     "$value": {
+      "value": 32,
+      "unit": "px"
+     },
+     "$description": "Material 3 HeadlineLarge 32/40sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:15",
+       "figmaName": "android/size/headline-large",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.HeadlineLarge"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "headline-medium": {
+     "$type": "dimension",
+     "$value": {
+      "value": 28,
+      "unit": "px"
+     },
+     "$description": "Material 3 HeadlineMedium 28/36sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:17",
+       "figmaName": "android/size/headline-medium",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.HeadlineMedium"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "headline-small": {
+     "$type": "dimension",
+     "$value": {
+      "value": 24,
+      "unit": "px"
+     },
+     "$description": "Material 3 HeadlineSmall 24/32sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:19",
+       "figmaName": "android/size/headline-small",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.HeadlineSmall"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "title-large": {
+     "$type": "dimension",
+     "$value": {
+      "value": 22,
+      "unit": "px"
+     },
+     "$description": "Material 3 TitleLarge 22/28sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:21",
+       "figmaName": "android/size/title-large",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.TitleLarge"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "title-medium": {
+     "$type": "dimension",
+     "$value": {
+      "value": 16,
+      "unit": "px"
+     },
+     "$description": "Material 3 TitleMedium 16/24sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:23",
+       "figmaName": "android/size/title-medium",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.TitleMedium"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "title-small": {
+     "$type": "dimension",
+     "$value": {
+      "value": 14,
+      "unit": "px"
+     },
+     "$description": "Material 3 TitleSmall 14/20sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:25",
+       "figmaName": "android/size/title-small",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.TitleSmall"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "body-large": {
+     "$type": "dimension",
+     "$value": {
+      "value": 16,
+      "unit": "px"
+     },
+     "$description": "Material 3 BodyLarge 16/24sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:27",
+       "figmaName": "android/size/body-large",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.BodyLarge"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "body-medium": {
+     "$type": "dimension",
+     "$value": {
+      "value": 14,
+      "unit": "px"
+     },
+     "$description": "Material 3 BodyMedium 14/20sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:29",
+       "figmaName": "android/size/body-medium",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.BodyMedium"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "body-small": {
+     "$type": "dimension",
+     "$value": {
+      "value": 12,
+      "unit": "px"
+     },
+     "$description": "Material 3 BodySmall 12/16sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:31",
+       "figmaName": "android/size/body-small",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.BodySmall"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "label-large": {
+     "$type": "dimension",
+     "$value": {
+      "value": 14,
+      "unit": "px"
+     },
+     "$description": "Material 3 LabelLarge 14/20sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:33",
+       "figmaName": "android/size/label-large",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.LabelLarge"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "label-medium": {
+     "$type": "dimension",
+     "$value": {
+      "value": 12,
+      "unit": "px"
+     },
+     "$description": "Material 3 LabelMedium 12/16sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:35",
+       "figmaName": "android/size/label-medium",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.LabelMedium"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "label-small": {
+     "$type": "dimension",
+     "$value": {
+      "value": 11,
+      "unit": "px"
+     },
+     "$description": "Material 3 LabelSmall 11/16sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:37",
+       "figmaName": "android/size/label-small",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.LabelSmall"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    }
+   },
+   "line-height": {
+    "display-large": {
+     "$type": "dimension",
+     "$value": {
+      "value": 64,
+      "unit": "px"
+     },
+     "$description": "Material 3 DisplayLarge 57/64sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:10",
+       "figmaName": "android/line-height/display-large",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.DisplayLarge"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "display-medium": {
+     "$type": "dimension",
+     "$value": {
+      "value": 52,
+      "unit": "px"
+     },
+     "$description": "Material 3 DisplayMedium 45/52sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:12",
+       "figmaName": "android/line-height/display-medium",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.DisplayMedium"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "display-small": {
+     "$type": "dimension",
+     "$value": {
+      "value": 44,
+      "unit": "px"
+     },
+     "$description": "Material 3 DisplaySmall 36/44sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:14",
+       "figmaName": "android/line-height/display-small",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.DisplaySmall"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "headline-large": {
+     "$type": "dimension",
+     "$value": {
+      "value": 40,
+      "unit": "px"
+     },
+     "$description": "Material 3 HeadlineLarge 32/40sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:16",
+       "figmaName": "android/line-height/headline-large",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.HeadlineLarge"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "headline-medium": {
+     "$type": "dimension",
+     "$value": {
+      "value": 36,
+      "unit": "px"
+     },
+     "$description": "Material 3 HeadlineMedium 28/36sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:18",
+       "figmaName": "android/line-height/headline-medium",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.HeadlineMedium"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "headline-small": {
+     "$type": "dimension",
+     "$value": {
+      "value": 32,
+      "unit": "px"
+     },
+     "$description": "Material 3 HeadlineSmall 24/32sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:20",
+       "figmaName": "android/line-height/headline-small",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.HeadlineSmall"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "title-large": {
+     "$type": "dimension",
+     "$value": {
+      "value": 28,
+      "unit": "px"
+     },
+     "$description": "Material 3 TitleLarge 22/28sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:22",
+       "figmaName": "android/line-height/title-large",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.TitleLarge"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "title-medium": {
+     "$type": "dimension",
+     "$value": {
+      "value": 24,
+      "unit": "px"
+     },
+     "$description": "Material 3 TitleMedium 16/24sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:24",
+       "figmaName": "android/line-height/title-medium",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.TitleMedium"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "title-small": {
+     "$type": "dimension",
+     "$value": {
+      "value": 20,
+      "unit": "px"
+     },
+     "$description": "Material 3 TitleSmall 14/20sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:26",
+       "figmaName": "android/line-height/title-small",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.TitleSmall"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "body-large": {
+     "$type": "dimension",
+     "$value": {
+      "value": 24,
+      "unit": "px"
+     },
+     "$description": "Material 3 BodyLarge 16/24sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:28",
+       "figmaName": "android/line-height/body-large",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.BodyLarge"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "body-medium": {
+     "$type": "dimension",
+     "$value": {
+      "value": 20,
+      "unit": "px"
+     },
+     "$description": "Material 3 BodyMedium 14/20sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:30",
+       "figmaName": "android/line-height/body-medium",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.BodyMedium"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "body-small": {
+     "$type": "dimension",
+     "$value": {
+      "value": 16,
+      "unit": "px"
+     },
+     "$description": "Material 3 BodySmall 12/16sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:32",
+       "figmaName": "android/line-height/body-small",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.BodySmall"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "label-large": {
+     "$type": "dimension",
+     "$value": {
+      "value": 20,
+      "unit": "px"
+     },
+     "$description": "Material 3 LabelLarge 14/20sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:34",
+       "figmaName": "android/line-height/label-large",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.LabelLarge"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "label-medium": {
+     "$type": "dimension",
+     "$value": {
+      "value": 16,
+      "unit": "px"
+     },
+     "$description": "Material 3 LabelMedium 12/16sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:36",
+       "figmaName": "android/line-height/label-medium",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.LabelMedium"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "label-small": {
+     "$type": "dimension",
+     "$value": {
+      "value": 16,
+      "unit": "px"
+     },
+     "$description": "Material 3 LabelSmall 11/16sp in DM Sans. Internal: screens use a text role.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "40:38",
+       "figmaName": "android/line-height/label-small",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "Android"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": "EqualTypeScale.LabelSmall"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}
