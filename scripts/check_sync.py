@@ -163,11 +163,18 @@ def check_tokens():
                 ok = v == f
             if not ok:
                 problems.append('%s in %s: token files give %s, Figma %s' % (name, core.ctx_key(ctx), v, f))
+    # Figma shows each variable's token name in Dev Mode (its Web code syntax): it must be the name used here
+    V = core.Variables(raw)
+    for v in raw['vars']:
+        name = V.name(v[0])
+        want = '' if name.startswith('palette.') else 'var(%s)' % core.css_name(name)
+        if v[6][2] != want:
+            problems.append('%s: Figma shows the name "%s" in Dev Mode, this repository uses "%s": run figma/scripts/set-web-names.js' % (name, v[6][2], want))
     figma_names = {core.Variables(raw).name(v[0]) for v in raw['vars']}
     for missing in sorted(figma_names - names)[:20]:
         problems.append('%s is a Figma variable with no token' % missing)
     return result('tokens', 'The token files are valid and, read on their own, give Figma’s values', problems,
-                  '%d values read through tokens/equal.resolver.json and compared; %d token names' % (n, len(names)))
+                  '%d values read through tokens/equal.resolver.json and compared; %d token names, each the name Figma shows in Dev Mode' % (n, len(names)))
 
 
 def check_references():
