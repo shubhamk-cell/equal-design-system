@@ -95,6 +95,23 @@ The palette is left out of the Swift, Android and CSS files: screens use semanti
 - `assets/illustrations/index.json`: every illustration with `id`, `name`, `variant`, `width`, `height`, `file`. A bitmap embedded in an illustration is scaled to 3 times its drawn size.
 - `assets/figma/<page>/<section id>.png`: one image per documentation section, one pixel per Figma unit.
 
+## `figma/snapshot/layers/`
+
+The layer tree of every documentation section, one file per page, as `figma/scripts/export-layers.js` exports it. The website draws the documentation from these with the tokens, instead of showing pictures. Keys are short because the files are large:
+
+| Key | Meaning |
+|---|---|
+| `k` | The kind of layer: `F` frame (also components and instances), `T` text, `R` rectangle, `E` ellipse, `S` a vector graphic (an index into `_svgs.json`), `A` an illustration (`id` is its entry in `assets/illustrations/index.json`). |
+| `x`, `y`, `w`, `h` | Position in the parent and size, in Figma units. |
+| `l`, `g`, `p`, `ja`, `aa`, `wr`, `cg` | Auto layout: direction (`H`, `V`), gap, padding (top, right, bottom, left), alignment along and across the direction, wrapping and the gap between wrapped rows. |
+| `sh`, `sv`, `ab` | How the layer is sized in its parent (`H` hugs its content, `L` fills; absent is fixed), and `ab` for a layer placed freely inside an auto-layout parent. |
+| `f`, `st`, `r`, `o`, `fx`, `cl` | Fills, stroke, corner radius, opacity, effects, and whether the layer clips. A paint has `h` (hex), `a` (opacity), and `v`: the id of the Figma variable it is bound to. |
+| `m` | The variable modes pinned on the layer: `b` brand, `t` theme, `p` platform. |
+| `s` (text) | The text in runs, each with its font, size, weight, line height, letter spacing and colour. |
+| `c` | Child layers. |
+
+Images used as fills are in `assets/figma/images/`, named by Figma's image hash. `_svgs.json` holds the vector graphics the `S` layers point at. `_illustration-inks.json` lists the line-art illustrations whose shapes are bound to a colour variable, so they are drawn in that colour and follow the theme.
+
 ## `figma/snapshot/` and `MANIFEST.json`
 
 `variables.raw.json` and `structure.raw.json` are the export exactly as Figma produced it; everything else is generated from them. `resolved-by-figma.json` holds Figma's own resolved value of every variable, used to prove the tokens resolve the same way. `MANIFEST.json` lists every generated file with its SHA-256 hash.

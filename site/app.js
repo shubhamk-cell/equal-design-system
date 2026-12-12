@@ -194,18 +194,55 @@
     img.src = src; img.alt = alt; box.hidden = false; document.getElementById('lightbox-close').focus();
   }
   function closeImage() { document.getElementById('lightbox').hidden = true; }
-  function sectionBlock(s) {
+  // The layer trees of a page's documentation, loaded when the page is first opened.
+  var layerWaiters = {};
+  function loadLayers(slug, done) {
+    var have = window.DS_LAYERS && window.DS_LAYERS[slug];
+    if (have) return done(have);
+    if (layerWaiters[slug]) return layerWaiters[slug].push(done);
+    layerWaiters[slug] = [done];
+    var sc = document.createElement('script');
+    sc.src = 'data/layers/' + slug + '.js?v=' + (META.stamp || META.built);
+    sc.onload = sc.onerror = function () { var d = (window.DS_LAYERS || {})[slug] || null; layerWaiters[slug].forEach(function (f) { f(d); }); delete layerWaiters[slug]; };
+    document.head.appendChild(sc);
+  }
+  function firstText(n) { if (n.k === 'T') return n.s.map(function (g) { return g.t; }).join(''); var c = n.c || []; for (var i = 0; i < c.length; i++) { var t = firstText(c[i]); if (t) return t; } return ''; }
+  // Draw a section live. Its title and lead text are set by the site; everything else is drawn from the layers.
+  function drawSection(holder, tree, data, sectionTitle) {
+    holder.textContent = ''; holder.classList.remove('wait');
+    var kids = (tree.c || []).filter(function (c, i) { return c.k !== 'T' && !(i === 0 && c.k === 'F' && firstText(c) === sectionTitle); });
+    if (!kids.length) { holder.remove(); return; }
+    holder.style.gap = (tree.g || 16) + 'px';
+    kids.forEach(function (k) { holder.appendChild(window.EqualRender.block(k, data, state.brand)); });
+    window.EqualRender.fit(holder, 0.4);
+    requestAnimationFrame(function () { window.EqualRender.fit(holder, 0.4); });
+  }
+  var observer = 'IntersectionObserver' in window ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting && e.target._draw) { var f = e.target._draw; e.target._draw = null; observer.unobserve(e.target); f(); } });
+  }, { rootMargin: '900px 0px' }) : null;
+  function sectionBlock(s, slug) {
     var alt = s.title + (s.lead.length ? '. ' + s.lead.join(' ') : '');
+    var holder = h('div', { class: 'live wait', style: 'min-height:' + Math.min(Math.round(s.image.height * 0.5), 600) + 'px' });
+    function fallback() { holder.replaceWith(h('button', { class: 'shot', type: 'button', 'aria-label': 'Open full size: ' + s.title, onclick: function () { openImage(s.image.file, alt); } },
+      h('img', { src: s.image.file, width: s.image.width, height: s.image.height, alt: alt, loading: 'lazy' }))); }
+    holder._draw = function () {
+      loadLayers(slug, function (data) {
+        var tree = data && data.sections[s.id];
+        if (!tree || !window.EqualRender) return fallback();
+        holder.style.minHeight = '';
+        try { drawSection(holder, tree, data, s.title); } catch (err) { fallback(); }
+      });
+    };
+    if (observer) observer.observe(holder); else holder._draw();
     return h('section', { class: 'fsec', id: 's-' + s.id },
-      h('header', {}, h('h3', {}, s.title), figmaLink(s.id)),
-      h('button', { class: 'shot', type: 'button', 'aria-label': 'Open full size: ' + s.title, onclick: function () { openImage(s.image.file, alt); } },
-        h('img', { src: s.image.file, width: s.image.width, height: s.image.height, alt: alt, loading: 'lazy' })));
+      h('header', {}, h('h3', {}, s.title), h('button', { class: 'cmp-link', type: 'button', onclick: function () { openImage(s.image.file, alt); } }, 'Figma image'), figmaLink(s.id)),
+      s.lead.map(function (t) { return h('p', { class: 'lead-text' }, t); }), holder);
   }
   function figmaDocs(slug, heading) {
     var p = pageBySlug[slug];
     if (!p || !p.sections.length) return null;
     return h('div', { class: 'block' }, h('h2', {}, heading || 'Guidelines'),
-      h('p', { class: 'sub' }, 'From the Figma file. Select an image to see it at full size.'), p.sections.map(sectionBlock));
+      h('p', { class: 'sub' }, 'Drawn live from the Figma layers with the tokens on this site.'), p.sections.map(function (x) { return sectionBlock(x, slug); }));
   }
   function componentBlock(c) {
     var groups = {};
@@ -231,13 +268,13 @@
   function componentPage(p) {
     var page = h('div', { class: 'page' }, head('Components', p.name, intro(p.slug), p.id));
     if (p.components.length > 1) page.appendChild(h('div', { class: 'toc' }, p.components.map(function (c) { return h('button', { class: 'chip', type: 'button', onclick: function () { jump('c-' + c.id); } }, c.name); })));
-    if (p.sections.length) page.appendChild(h('div', { class: 'block' }, h('h2', {}, 'Design'), h('p', { class: 'sub' }, 'From the Figma file. Select an image to see it at full size.'), p.sections.map(sectionBlock)));
+    if (p.sections.length) page.appendChild(h('div', { class: 'block' }, h('h2', {}, 'Design'), h('p', { class: 'sub' }, 'Drawn live from the Figma layers with the tokens on this site. Anything not pinned to a brand in Figma follows the brand switch.'), p.sections.map(function (x) { return sectionBlock(x, p.slug); })));
     if (p.components.length) page.appendChild(h('div', { class: 'block' }, h('h2', {}, 'Specification'), h('p', { class: 'sub' }, 'Each component’s properties and the tokens it is built from.'), p.components.map(componentBlock)));
     return page;
   }
   function docPage(slug, eyebrow, name) {
     var p = pageBySlug[slug];
-    return h('div', { class: 'page' }, head(eyebrow, name || p.name, intro(slug), p.id), p.sections.map(sectionBlock));
+    return h('div', { class: 'page' }, head(eyebrow, name || p.name, intro(slug), p.id), p.sections.map(function (x) { return sectionBlock(x, slug); }));
   }
 
   // ---- foundations --------------------------------------------------------------------------------------------
@@ -376,8 +413,18 @@
           h('a', { class: 'tile', href: '#brands' }, h('strong', {}, 'Two brands, one system'), h('span', {}, 'Equal AI is the core. Messages uses the same tokens and changes ' + n.byBrand + ' of ' + n.semantic + ' values.')),
           h('a', { class: 'tile', href: '#platform-ios-and-android' }, h('strong', {}, 'The same on iOS and Android'), h('span', {}, 'Every token has one name and one value on both platforms. Only ' + n.byPlatform + ' follow a platform’s own conventions, such as the type scale.')),
           h('a', { class: 'tile', href: '#using-tokens' }, h('strong', {}, 'Use the tokens'), h('span', {}, 'Ready-made files for Swift, Android and CSS, generated from Figma.')))),
-      h('button', { class: 'shot', type: 'button', 'aria-label': 'Open the cover at full size', onclick: function () { openImage(cover.image.file, 'Cover of the Figma file'); } },
-        h('img', { src: cover.image.file, alt: 'Cover of the Equal design system Figma file', width: cover.image.width, height: cover.image.height })));
+      coverBlock(cover));
+  }
+  function coverBlock(cover) {
+    var holder = h('div', { class: 'live bare wait', style: 'min-height:240px' });
+    loadLayers('cover', function (data) {
+      var tree = data && data.sections[cover.id];
+      if (!tree) { holder.replaceWith(h('img', { src: cover.image.file, alt: 'Cover of the Equal design system Figma file', width: cover.image.width, height: cover.image.height })); return; }
+      holder.style.minHeight = ''; holder.classList.remove('wait');
+      holder.appendChild(window.EqualRender.block(tree, data, 'equal-ai'));
+      requestAnimationFrame(function () { window.EqualRender.fit(holder, 0.1); });
+    });
+    return holder;
   }
   function usingTokens() {
     var ex = byName['color.bg.surface'], sp = byName['spacing.scale.medium'], tx = byName['color.text.primary'];
@@ -592,6 +639,7 @@
     if (currentRoute() === slug) render(); else location.hash = slug;
   }
   window.addEventListener('hashchange', render);
+  var refit; window.addEventListener('resize', function () { clearTimeout(refit); refit = setTimeout(function () { Array.prototype.forEach.call(document.querySelectorAll('.live'), function (l) { if (!l.classList.contains('wait')) window.EqualRender.fit(l, l.classList.contains('bare') ? 0.1 : 0.4); }); }, 150); });
 
   // ---- switches -----------------------------------------------------------------------------------------------
   (function () {

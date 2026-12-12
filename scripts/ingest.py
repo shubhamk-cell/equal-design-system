@@ -4,12 +4,13 @@
     python3 scripts/ingest.py all                       regenerate tokens/, dist/, components/ and STATUS.md from figma/snapshot
     python3 scripts/ingest.py vectors DATE FILE...      decoded icon / illustration exports -> assets/icons, assets/illustrations
     python3 scripts/ingest.py docs DATE DIR             page screenshots (<doc-id>.png) -> assets/figma/<page>/<section>.png
+    python3 scripts/ingest.py layers FILE...            decoded layer exports -> figma/snapshot/layers, assets/figma/images
     python3 scripts/ingest.py manifest                  rewrite MANIFEST.json (every command above does this too)
 
 DATE is the day the icons or screenshots were taken from Figma (YYYY-MM-DD). Python 3.9+, standard library only;
 `vectors` and `docs` also use macOS `sips`.
 """
-import base64, hashlib, os, re, subprocess, sys, tempfile
+import base64, hashlib, json, os, re, subprocess, sys, tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ingest_core import *  # noqa: E402,F401,F403
@@ -151,6 +152,50 @@ def do_docs(date, folder):
     print('docs: %d images' % n)
 
 
+def do_layers(files):
+    """The layer tree of every documentation section, as figma/scripts/export-layers.js exports it."""
+    items, svgs, images, inks, stamp = [], {}, {}, {}, None
+    for path in files:
+        d = read(path)
+        if d['kind'] == 'layers':
+            items += d['items']
+            stamp = d['exportedAt']
+        elif d['kind'] == 'svgs':
+            for i, s in enumerate(d['list']):
+                svgs[d['start'] + i] = s
+        elif d['kind'] == 'images':
+            images.update(d['images'])
+        elif d['kind'] == 'inks':
+            inks.update(d['inks'])
+    if not items:
+        raise SystemExit('No layer parts given')
+    comp = read(P('components/components.json'))
+    slug_of = {p['id']: p['slug'] for p in comp['pages']}
+    out = P('figma/snapshot/layers')
+    if os.path.exists(out):
+        for old in os.listdir(out):
+            os.remove(os.path.join(out, old))
+    pages = {}
+    for page_id, section_id, tree in items:
+        pages.setdefault(slug_of[page_id], {})[section_id] = tree
+    compact = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')) + '\n'
+    for s, sections in pages.items():
+        write(os.path.join(out, s + '.json'), compact({'exportedAt': stamp, 'sections': sections}))
+    write(os.path.join(out, '_svgs.json'), compact({'exportedAt': stamp, 'svgs': [svgs[i] for i in range(len(svgs))]}))
+    write(os.path.join(out, '_illustration-inks.json'), compact({'exportedAt': stamp, 'inks': dict(sorted(inks.items()))}))
+    img_dir = P('assets/figma/images')
+    if os.path.exists(img_dir):
+        for old in os.listdir(img_dir):
+            os.remove(os.path.join(img_dir, old))
+    os.makedirs(img_dir, exist_ok=True)
+    for h, b64 in images.items():
+        data = base64.b64decode(b64)
+        ext = 'png' if data[:8] == b'\x89PNG\r\n\x1a\n' else 'jpg' if data[:2] == b'\xff\xd8' else 'gif' if data[:3] == b'GIF' else 'bin'
+        with open(os.path.join(img_dir, '%s.%s' % (h, ext)), 'wb') as f:
+            f.write(data)
+    print('layers: %d sections on %d pages, %d vector graphics, %d images' % (len(items), len(pages), len(svgs), len(images)))
+
+
 def manifest():
     files = {}
     for top in GENERATED_DIRS:
@@ -176,6 +221,8 @@ def main():
         do_vectors(sys.argv[2], sys.argv[3:])
     elif cmd == 'docs':
         do_docs(sys.argv[2], sys.argv[3])
+    elif cmd == 'layers':
+        do_layers(sys.argv[2:])
     elif cmd != 'manifest':
         raise SystemExit(__doc__)
     write(P('MANIFEST.json'), manifest())

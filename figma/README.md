@@ -17,6 +17,8 @@ python3 scripts/decode_channel.py screenshot.png figma/snapshot/variables.raw.js
 | `_channel.js` | The `emit()` helper. Paste it above `export.js` or `export-vectors.js`. |
 | `export.js` | One run, one time stamp, three channel images: the variables and styles (decode into `figma/snapshot/variables.raw.json`), Figma's own resolved values (`resolved-by-figma.json`) and the pages, sections and components (`structure.raw.json`). |
 | `export-vectors.js` | Every icon and illustration as SVG, in parts of about 1.2 MB. Decode each part into a temporary file. |
+| `export-layers.js` | The layer tree of every documentation section, in parts, plus its vector graphics. The website draws the documentation from these. Decode each part into a temporary file. |
+| `set-web-names.js` | Gives every variable its token name as the Web code syntax, so Dev Mode shows the name this repository uses. Run it after adding or renaming variables. |
 | `fingerprint.js` | A small fingerprint of every variable and text style, for `check_sync.py --live`. It returns its result directly; no channel. |
 
 The three files from `export.js` must come from the same run. `ingest.py` refuses to mix exports.
@@ -38,8 +40,14 @@ The three files from `export.js` must come from the same run. `ingest.py` refuse
    ```
 
    It needs a screenshot of every page, each at exactly the frame's size, and crops one image per section.
-4. Delete the temporary page in Figma.
-5. `python3 scripts/ingest.py all`, then `python3 scripts/check_sync.py`.
+4. If any documentation page changed: run `_channel.js` + `export-layers.js`, decode each part, then
+
+   ```bash
+   python3 scripts/ingest.py layers part0.json part1.json
+   ```
+
+5. Delete the temporary page in Figma.
+6. `python3 scripts/ingest.py all`, then `python3 scripts/check_sync.py`.
 
 Steps 2 and 3 use macOS `sips`.
 

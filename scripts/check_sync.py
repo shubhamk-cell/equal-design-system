@@ -12,6 +12,7 @@
   references  every token, text style, elevation style and component that something points at exists
   outputs     the Swift files compile, the Android resources are well-formed, and every output holds every token
   assets      every documentation image, icon and illustration listed exists, at its stated size, and nothing else does
+  layers      every documentation section has its layer tree, bound only to variables, graphics and images that exist
   manifest    MANIFEST.json lists every generated file with its current hash
   apps        the colours the Messages iOS build uses equal the token values for the Messages brand
   live        (with --live) the Figma file has not moved on since the snapshot
@@ -286,6 +287,7 @@ def check_assets():
     if len({e['file'] for e in icons + ills}) != len(icons) + len(ills):
         problems.append('two icons or illustrations share a file')
     expected |= {'assets/icons/index.json', 'assets/icons/platform-map.json', 'assets/illustrations/index.json'}
+    expected |= {'assets/figma/images/' + name for name in os.listdir(P('assets/figma/images'))}   # checked against the layers in check_layers
     for d, _, files in os.walk(P('assets')):
         for x in files:
             rel = os.path.relpath(os.path.join(d, x), core.ROOT)
@@ -293,6 +295,44 @@ def check_assets():
                 problems.append('%s is not referenced by any index: remove it or re-run ingest' % rel)
     return result('assets', 'Images, icons and illustrations match their indexes', problems,
                   '%d documentation images at their stated size, %d icons, %d illustrations; no stray files' % (n_img, len(icons), len(ills)))
+
+
+def check_layers():
+    """The layer trees the site draws the documentation from."""
+    comp = core.read(P('components/components.json'))
+    ids = {v[0] for v in core.read(P('figma/snapshot/variables.raw.json'))['vars']}
+    ills = {i['id'] for i in core.read(P('assets/illustrations/index.json'))}
+    svgs = len(core.read(P('figma/snapshot/layers/_svgs.json'))['svgs'])
+    images = {name.split('.')[0] for name in os.listdir(P('assets/figma/images'))}
+    problems, nodes, sections = [], 0, 0
+
+    def walk(n, where):
+        nonlocal nodes
+        nodes += 1
+        paints = list(n.get('f', [])) + list(n.get('st', {}).get('c', [])) + ([g['f'] for g in n['s'] if 'f' in g] if n['k'] == 'T' else [])
+        for x in paints:
+            if 'v' in x and x['v'] not in ids:
+                problems.append('%s: a layer is bound to variable %s, which is not in the export' % (where, x['v']))
+            if 'im' in x and x['im'] not in images:
+                problems.append('%s: image %s is missing from assets/figma/images' % (where, x['im']))
+        if n['k'] == 'S' and not 0 <= n['s'] < svgs:
+            problems.append('%s: a vector graphic is missing' % where)
+        if n['k'] == 'A' and n['id'] not in ills:
+            problems.append('%s: illustration %s is not in assets/illustrations' % (where, n['id']))
+        for c in n.get('c', []):
+            walk(c, where)
+
+    for p in comp['pages']:
+        path = P('figma/snapshot/layers', p['slug'] + '.json')
+        have = core.read(path)['sections'] if os.path.exists(path) else {}
+        for s in p['sections']:
+            if s['id'] not in have:
+                problems.append('%s / %s has no layer tree: run figma/scripts/export-layers.js' % (p['name'], s['title']))
+                continue
+            sections += 1
+            walk(have[s['id']], '%s / %s' % (p['name'], s['title']))
+    return result('layers', 'Every documentation section has its layers, and they point at things that exist', problems,
+                  '%d sections, %d layers, %d vector graphics, %d images' % (sections, nodes, svgs, len(images)))
 
 
 def check_manifest():
@@ -365,7 +405,7 @@ def check_live(path):
 
 
 def run(live=None):
-    out = [check_generated(), check_figma(), check_tokens(), check_references(), check_outputs(), check_assets(), check_manifest(), check_apps()]
+    out = [check_generated(), check_figma(), check_tokens(), check_references(), check_outputs(), check_assets(), check_layers(), check_manifest(), check_apps()]
     if live:
         out.append(check_live(live))
     return out

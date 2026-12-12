@@ -77,7 +77,7 @@ Lengths are dp, text sizes sp, durations milliseconds. Dark values are in `value
 | `assets/icons/`, `assets/illustrations/` | Every icon and illustration as SVG, each with an index. |
 | `assets/figma/` | An image of every documentation section of the Figma file. |
 | `apps/` | What the apps ship today, for comparison. Not generated from Figma. |
-| `figma/` | The raw export everything is generated from, and the scripts that take it. |
+| `figma/` | The raw export everything is generated from (including the layers of every documentation section, which the website draws live), and the scripts that take it. |
 | `scripts/` | `ingest.py` generates, `check_sync.py` verifies, `build_site.py` builds the website. Python 3.9 or later, no dependencies. |
 | `site/` | The website's source. |
 
@@ -118,6 +118,7 @@ python3 scripts/check_sync.py
 | references | Everything a component or style points at exists, and every name is unique. |
 | outputs | The Swift files compile, the Android resources are well-formed, and each output holds every token. |
 | assets | Every image, icon and illustration listed exists at its stated size, and nothing else is in `assets/`. |
+| layers | Every documentation section has its layer tree, bound only to variables, graphics and images that exist. |
 | manifest | `MANIFEST.json` holds the current hash of every generated file. |
 | apps | The colours the Messages iOS app ships equal the token values. |
 

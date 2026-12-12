@@ -2,6 +2,11 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 1.1.0 (2026-12-12)
+
+- The layers of every documentation section are now part of the export (`figma/snapshot/layers/`). The website draws the documentation live from them with the tokens; it no longer shows pictures of Figma.
+- Every Figma variable shows its token name in Dev Mode (Web code syntax). A check fails if Figma and the repository disagree.
+
 ## 1.0.0 (2026-12-12)
 
 The repository now follows the W3C Design Tokens format.
