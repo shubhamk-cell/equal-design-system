@@ -2,17 +2,17 @@
   "id": "2026-12-14-call-surfaces-2-1-0",
   "title": "Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)",
   "date": "2026-12-14T15:42:38Z",
-  "status": "approved",
+  "status": "applied",
   "source": "figma",
   "direction": "figma → repo",
   "author": "Shubham",
   "reason": "The DS now provides the iOS Live Activity in Apple's four presentations (Compact, Minimal, Expanded, Lock Screen) following the HIG, and the Android Green Card with or without actions, drawn from the notification design pages of the EQAI iOS and Android files. User decision D15, 14 Dec 2026.",
   "decision": "D15",
   "bump": "minor",
-  "version": null,
+  "version": "2.1.0",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-14T15:42:47Z",
-  "commit": null,
+  "commit": "0d1e14ae0b383399c280ba7e1c988f7fbe96880d",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-14T15:38:54.310Z",
@@ -36,5 +36,6 @@
       "action": "add",
       "page": "Call surfaces"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-14T15:43:04Z"
 }
