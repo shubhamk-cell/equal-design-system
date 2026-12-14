@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-14-green-card-design-2-1-2",
+  "title": "Green Card follows the linked Green Card design",
+  "date": "2026-12-14T17:13:33Z",
+  "status": "approved",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Shubham pointed to the Green Card frames in the EQAI Android file (Notification flow v3, 2987:3994) as the Green Card design, replacing Green Card v2 as the source. Rebuilt in place to match, on DS tokens and text styles.",
+  "decision": "D15",
+  "bump": "patch",
+  "version": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-14T17:13:33Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-14T17:10:44.686Z",
+    "previousExport": "2026-12-14T16:08:41.703Z"
+  },
+  "base": "b480dd0",
+  "notes": "Same component key and variants (Actions=With, Actions=Without). Black card with a soft lime glow; header with the contact avatar, the caller's name and the Equal logo; one line from Equal fading into lime; actions are one tinted lime pill with a lime key line and one grey pill; black View in app footer. No live header, status or timer any more. DS kept over the frames: contact avatar instead of a photo, View in app in labelLarge (14) where the frame uses 13.",
+  "summary": {
+    "component describe": 1
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Green Card · Android",
+      "action": "describe",
+      "page": "Call surfaces"
+    }
+  ]
+}

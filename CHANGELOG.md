@@ -2,6 +2,13 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.1.2 (2026-12-14)
+
+Values are those of the Figma export of 2026-12-14T17:10:44Z. A patch: one component looks different, with the same key, variants and tokens. 734 tokens, 62 text styles.
+
+- **Green Card · Android** now follows the Green Card frames in the EQAI Android file (Notification flow · v3, 2987:3994), which replace Green Card v2 as its source: a black card with a soft lime glow, the caller (avatar and name) and the Equal logo, one line from Equal fading into lime, and below it a black View in app footer. With actions adds one tinted lime pill with a lime key line and one grey pill. The live header (dot, status, timer) is gone.
+- Kept from the DS where the frames differ: the contact avatar instead of a photo, and View in app in `labelLarge` (14) where the frame uses 13.
+
 ## 2.1.1 (2026-12-14)
 
 Values are those of the Figma export of 2026-12-14T16:08:41Z. A patch: the two call-surface components look different, with the same keys, variants and tokens. 734 tokens, 62 text styles.
