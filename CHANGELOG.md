@@ -2,6 +2,14 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.1.1 (2026-12-14)
+
+Values are those of the Figma export of 2026-12-14T16:08:41Z. A patch: the two call-surface components look different, with the same keys, variants and tokens. 734 tokens, 62 text styles.
+
+- **Live Activity · iOS** now looks like the cards on the EQAI iOS Notifications page: a timer chip with the call direction, a status line that fades into the brand colour, a tinted Join pill with a brand key line, a soft brand glow on the Lock Screen (light and dark), and the Equal mark in Compact and Minimal. Compact is drawn as one 230 × 36 pt pill.
+- **Green Card · Android** now looks like Green Card v2 in the EQAI Android file: a frosted near-black shell with a soft lime glow, a glowing live dot, a glossy lime panel and 32 dp action chips.
+- Kept from the DS where the product cards differ: the category avatar (iOS) and contact avatar (Android) instead of photos, the copy "Equal is on the call…" and the action Join (decision 47), and no 12 pt italic style for the expanded footer line.
+
 ## 2.1.0 (2026-12-14)
 
 Values are those of the Figma export of 2026-12-14T15:44:43Z. A minor version: two components added, no token changed. 734 tokens, 62 text styles, 30 pages.

@@ -1,6 +1,6 @@
 {
   "name": "equal-design-system",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Equal design system: design tokens, component specifications and assets for Equal AI and Equal Messages on iOS, Android and the web.",
   "private": true,
   "files": ["tokens", "dist", "components", "assets/icons", "assets/illustrations", "TOKENS.md", "STATUS.md", "CHANGELOG.md"],

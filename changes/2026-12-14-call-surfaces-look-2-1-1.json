@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-14-call-surfaces-look-2-1-1",
+  "title": "Call surfaces look like the product cards",
+  "date": "2026-12-14T16:11:52Z",
+  "status": "approved",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "The 2.1.0 Live Activity and Green Card did not look like the cards on the EQAI iOS Notifications page and the EQAI Android Green Card v2. Rebuilt in place to match them, still on DS tokens and text styles.",
+  "decision": "D15",
+  "bump": "patch",
+  "version": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-14T16:11:52Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-14T16:08:41.703Z",
+    "previousExport": "2026-12-14T15:44:43.058Z"
+  },
+  "base": "50e0f4f",
+  "notes": "Same component keys and variants. Live Activity: timer chip with call direction, status line fading to the brand colour, tinted Join pill with a brand key line, brand glow on the Lock Screen, Equal mark in Compact and Minimal. Green Card: frosted near-black shell with a lime glow, glowing live dot, glossy lime panel, 32 dp chips. Kept from the DS where the product differs: the category avatar (iOS) and contact avatar (Android) instead of photos, the copy Equal is on the call and Join (decision 47), no 12 pt italic style for the expanded footer.",
+  "summary": {
+    "component describe": 2
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Green Card · Android",
+      "action": "describe",
+      "page": "Call surfaces"
+    },
+    {
+      "kind": "component",
+      "name": "Live Activity · iOS",
+      "action": "describe",
+      "page": "Call surfaces"
+    }
+  ]
+}
