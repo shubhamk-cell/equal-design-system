@@ -2,17 +2,17 @@
   "id": "2026-12-14-call-surfaces-look-2-1-1",
   "title": "Call surfaces look like the product cards",
   "date": "2026-12-14T16:11:52Z",
-  "status": "approved",
+  "status": "applied",
   "source": "figma",
   "direction": "figma → repo",
   "author": "Shubham",
   "reason": "The 2.1.0 Live Activity and Green Card did not look like the cards on the EQAI iOS Notifications page and the EQAI Android Green Card v2. Rebuilt in place to match them, still on DS tokens and text styles.",
   "decision": "D15",
   "bump": "patch",
-  "version": null,
+  "version": "2.1.1",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-14T16:11:52Z",
-  "commit": null,
+  "commit": "2520cb5",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-14T16:08:41.703Z",
@@ -36,5 +36,6 @@
       "action": "describe",
       "page": "Call surfaces"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-14T16:12:06Z"
 }

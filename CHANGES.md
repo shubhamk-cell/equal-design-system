@@ -6,8 +6,26 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## Call surfaces look like the product cards
+<a id="2026-12-14-call-surfaces-look-2-1-1"></a>
+
+- **Id:** `2026-12-14-call-surfaces-look-2-1-1` · **Status:** applied · **Version:** 2.1.1 (patch)
+- **Why:** The 2.1.0 Live Activity and Green Card did not look like the cards on the EQAI iOS Notifications page and the EQAI Android Green Card v2. Rebuilt in place to match them, still on DS tokens and text styles.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-14T16:11:52Z
+- **Approved by:** Shubham, 2026-12-14T16:11:52Z
+- **Decision:** D15
+- **Landed:** commit `2520cb5`, Figma export 2026-12-14T16:08:41.703Z
+- **Notes:** Same component keys and variants. Live Activity: timer chip with call direction, status line fading to the brand colour, tinted Join pill with a brand key line, brand glow on the Lock Screen, Equal mark in Compact and Minimal. Green Card: frosted near-black shell with a lime glow, glowing live dot, glossy lime panel, 32 dp chips. Kept from the DS where the product differs: the category avatar (iOS) and contact avatar (Android) instead of photos, the copy Equal is on the call and Join (decision 47), no 12 pt italic style for the expanded footer.
+- **Summary:** 2 component describe
+
+| What | Name | Before | After |
+|---|---|---|---|
+| describe component | `Green Card · Android` |  |  |
+| describe component | `Live Activity · iOS` |  |  |
 
 ## Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)
 <a id="2026-12-14-call-surfaces-2-1-0"></a>
