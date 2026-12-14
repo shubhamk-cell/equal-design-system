@@ -1,0 +1,776 @@
+{
+  "id": "2026-12-14-contrast-fixes-2-0-0",
+  "title": "Contrast fixes, card label type, red avatar tone removed (2.0.0)",
+  "date": "2026-12-14T12:09:10Z",
+  "status": "applied",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Fix every colour pair that failed WCAG AA contrast (decision D13), bind the card label to its own type tokens, drop the unused red avatar tone, and add web layout tokens.",
+  "decision": "D13",
+  "bump": "major",
+  "version": "2.0.0",
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-14T12:09:10Z",
+  "commit": "f4a19f1621ea65d03115ceffaeece53f89d0a62e",
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-14T06:52:21.944Z",
+    "previousExport": "2026-12-12T15:46:50.407Z"
+  },
+  "base": "6284332",
+  "notes": "Backfilled from the 2.0.0 release; color.button.secondary deprecated in f4a19f1, to be removed in 3.0.0.",
+  "summary": {
+    "component add": 14,
+    "component describe": 10,
+    "component remove": 1,
+    "icon add": 7,
+    "text-style change": 3,
+    "token add": 17,
+    "token change": 20,
+    "token deprecate": 1,
+    "token describe": 9,
+    "token remove": 2
+  },
+  "items": [
+    {
+      "kind": "token",
+      "name": "palette.alpha.black.43",
+      "action": "add",
+      "after": {
+        "*": "#000000 @0.43"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.alpha.white.34",
+      "action": "add",
+      "after": {
+        "*": "#FFFFFF @0.34"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.feedback-error-dark",
+      "action": "add",
+      "after": {
+        "*": "#FF6A6A"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.placeholder-dark",
+      "action": "add",
+      "after": {
+        "*": "#9B9B9B"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.placeholder-light",
+      "action": "add",
+      "after": {
+        "*": "#717171"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "platform.type.cardLabel.line-height",
+      "action": "add",
+      "after": {
+        "*": "16px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "platform.type.cardLabel.size",
+      "action": "add",
+      "after": {
+        "*": "12px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "platform.type.cardLabel.weight",
+      "action": "add",
+      "after": {
+        "*": "600"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "size.web.breakpoint.lg",
+      "action": "add",
+      "after": {
+        "*": "1024px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "size.web.breakpoint.md",
+      "action": "add",
+      "after": {
+        "*": "768px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "size.web.breakpoint.sm",
+      "action": "add",
+      "after": {
+        "*": "640px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "size.web.breakpoint.xl",
+      "action": "add",
+      "after": {
+        "*": "1280px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "size.web.content-width",
+      "action": "add",
+      "after": {
+        "*": "1200px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "typography.web.line-height.display-1",
+      "action": "add",
+      "after": {
+        "*": "56px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "typography.web.line-height.display-2",
+      "action": "add",
+      "after": {
+        "*": "72px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "typography.web.size.display-1",
+      "action": "add",
+      "after": {
+        "*": "48px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "typography.web.size.display-2",
+      "action": "add",
+      "after": {
+        "*": "64px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.avatar-tone.red.ground",
+      "action": "remove",
+      "before": {
+        "equal-ai.light.ios": "#F9DEDB",
+        "equal-ai.light.android": "#F9DEDB",
+        "equal-ai.dark.ios": "#6E2420",
+        "equal-ai.dark.android": "#6E2420",
+        "messages.light.ios": "#F9DEDB",
+        "messages.light.android": "#F9DEDB",
+        "messages.dark.ios": "#6E2420",
+        "messages.dark.android": "#6E2420"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.avatar-tone.red.ink",
+      "action": "remove",
+      "before": {
+        "equal-ai.light.ios": "#B3261E",
+        "equal-ai.light.android": "#B3261E",
+        "equal-ai.dark.ios": "#F7C1BC",
+        "equal-ai.dark.android": "#F7C1BC",
+        "messages.light.ios": "#B3261E",
+        "messages.light.android": "#B3261E",
+        "messages.dark.ios": "#F7C1BC",
+        "messages.dark.android": "#F7C1BC"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.button.secondary",
+      "action": "deprecate"
+    },
+    {
+      "kind": "token",
+      "name": "color.button.secondary",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.avatar-tone.green.ink",
+      "action": "change",
+      "before": {
+        "equal-ai.light.android": "#1F7A45",
+        "equal-ai.light.ios": "#1F7A45",
+        "messages.light.android": "#1F7A45",
+        "messages.light.ios": "#1F7A45"
+      },
+      "after": {
+        "equal-ai.light.android": "#1F7945",
+        "equal-ai.light.ios": "#1F7945",
+        "messages.light.android": "#1F7945",
+        "messages.light.ios": "#1F7945"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.avatar-tone.orange.ink",
+      "action": "change",
+      "before": {
+        "equal-ai.light.android": "#A2561C",
+        "equal-ai.light.ios": "#A2561C",
+        "messages.light.android": "#A2561C",
+        "messages.light.ios": "#A2561C"
+      },
+      "after": {
+        "equal-ai.light.android": "#A1551C",
+        "equal-ai.light.ios": "#A1551C",
+        "messages.light.android": "#A1551C",
+        "messages.light.ios": "#A1551C"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.field.edge",
+      "action": "change",
+      "before": {
+        "equal-ai.dark.android": "#424242",
+        "equal-ai.dark.ios": "#424242",
+        "equal-ai.light.android": "#D0D0D0",
+        "equal-ai.light.ios": "#D0D0D0",
+        "messages.dark.android": "#424242",
+        "messages.dark.ios": "#424242",
+        "messages.light.android": "#D0D0D0",
+        "messages.light.ios": "#D0D0D0"
+      },
+      "after": {
+        "equal-ai.dark.android": "#666666",
+        "equal-ai.dark.ios": "#666666",
+        "equal-ai.light.android": "#949494",
+        "equal-ai.light.ios": "#949494",
+        "messages.dark.android": "#666666",
+        "messages.dark.ios": "#666666",
+        "messages.light.android": "#949494",
+        "messages.light.ios": "#949494"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.edge",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.gold",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.gold-deep",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.gold-pale",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.gold-text",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.sheen",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.tint",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.selection.edge",
+      "action": "change",
+      "before": {
+        "equal-ai.dark.android": "#5E5E5E",
+        "equal-ai.dark.ios": "#5E5E5E",
+        "equal-ai.light.android": "#D1D1D1",
+        "equal-ai.light.ios": "#D1D1D1",
+        "messages.dark.android": "#5E5E5E",
+        "messages.dark.ios": "#5E5E5E",
+        "messages.light.android": "#D1D1D1",
+        "messages.light.ios": "#D1D1D1"
+      },
+      "after": {
+        "equal-ai.dark.android": "#666666",
+        "equal-ai.dark.ios": "#666666",
+        "equal-ai.light.android": "#949494",
+        "equal-ai.light.ios": "#949494",
+        "messages.dark.android": "#666666",
+        "messages.dark.ios": "#666666",
+        "messages.light.android": "#949494",
+        "messages.light.ios": "#949494"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.timeline.sender-caller",
+      "action": "change",
+      "before": {
+        "equal-ai.light.android": "#C26A0A",
+        "equal-ai.light.ios": "#C26A0A",
+        "messages.light.android": "#C26A0A",
+        "messages.light.ios": "#C26A0A"
+      },
+      "after": {
+        "equal-ai.light.android": "#B26209",
+        "equal-ai.light.ios": "#B26209",
+        "messages.light.android": "#B26209",
+        "messages.light.ios": "#B26209"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.timeline.timestamp",
+      "action": "change",
+      "before": {
+        "equal-ai.light.android": "#7A7A7A",
+        "equal-ai.light.ios": "#7A7A7A",
+        "messages.light.android": "#7A7A7A",
+        "messages.light.ios": "#7A7A7A"
+      },
+      "after": {
+        "equal-ai.light.android": "#737373",
+        "equal-ai.light.ios": "#737373",
+        "messages.light.android": "#737373",
+        "messages.light.ios": "#737373"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.toast.error",
+      "action": "change",
+      "before": {
+        "*": "#FF0000"
+      },
+      "after": {
+        "*": "#C50000"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.feedback.error",
+      "action": "change",
+      "before": {
+        "equal-ai.dark.android": "#FF6666",
+        "equal-ai.dark.ios": "#FF6666",
+        "messages.dark.android": "#FF6666",
+        "messages.dark.ios": "#FF6666"
+      },
+      "after": {
+        "equal-ai.dark.android": "#FF6A6A",
+        "equal-ai.dark.ios": "#FF6A6A",
+        "messages.dark.android": "#FF6A6A",
+        "messages.dark.ios": "#FF6A6A"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.fill.strong",
+      "action": "change",
+      "before": {
+        "equal-ai.dark.android": "#FFFFFF @0.3",
+        "equal-ai.dark.ios": "#FFFFFF @0.3",
+        "equal-ai.light.android": "#000000 @0.2",
+        "equal-ai.light.ios": "#000000 @0.2",
+        "messages.dark.android": "#FFFFFF @0.3",
+        "messages.dark.ios": "#FFFFFF @0.3",
+        "messages.light.android": "#000000 @0.2",
+        "messages.light.ios": "#000000 @0.2"
+      },
+      "after": {
+        "equal-ai.dark.android": "#FFFFFF @0.34",
+        "equal-ai.dark.ios": "#FFFFFF @0.34",
+        "equal-ai.light.android": "#000000 @0.43",
+        "equal-ai.light.ios": "#000000 @0.43",
+        "messages.dark.android": "#FFFFFF @0.34",
+        "messages.dark.ios": "#FFFFFF @0.34",
+        "messages.light.android": "#000000 @0.43",
+        "messages.light.ios": "#000000 @0.43"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.text.placeholder",
+      "action": "change",
+      "before": {
+        "equal-ai.dark.android": "#777777",
+        "equal-ai.dark.ios": "#777777",
+        "equal-ai.light.android": "#AAAAAA",
+        "equal-ai.light.ios": "#AAAAAA",
+        "messages.dark.android": "#777777",
+        "messages.dark.ios": "#777777",
+        "messages.light.android": "#AAAAAA",
+        "messages.light.ios": "#AAAAAA"
+      },
+      "after": {
+        "equal-ai.dark.android": "#9B9B9B",
+        "equal-ai.dark.ios": "#9B9B9B",
+        "equal-ai.light.android": "#717171",
+        "equal-ai.light.ios": "#717171",
+        "messages.dark.android": "#9B9B9B",
+        "messages.dark.ios": "#9B9B9B",
+        "messages.light.android": "#717171",
+        "messages.light.ios": "#717171"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.checkbox-edge-dark",
+      "action": "change",
+      "before": {
+        "*": "#5E5E5E"
+      },
+      "after": {
+        "*": "#666666"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.checkbox-edge-light",
+      "action": "change",
+      "before": {
+        "*": "#D1D1D1"
+      },
+      "after": {
+        "*": "#949494"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.field-edge-dark",
+      "action": "change",
+      "before": {
+        "*": "#424242"
+      },
+      "after": {
+        "*": "#666666"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.field-edge-light",
+      "action": "change",
+      "before": {
+        "*": "#D0D0D0"
+      },
+      "after": {
+        "*": "#949494"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.timeline-sender-caller-light",
+      "action": "change",
+      "before": {
+        "*": "#C26A0A"
+      },
+      "after": {
+        "*": "#B26209"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.timeline-timestamp-light",
+      "action": "change",
+      "before": {
+        "*": "#7A7A7A"
+      },
+      "after": {
+        "*": "#737373"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.messages.avatar-green-ink-light",
+      "action": "change",
+      "before": {
+        "*": "#1F7A45"
+      },
+      "after": {
+        "*": "#1F7945"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.messages.avatar-orange-ink-light",
+      "action": "change",
+      "before": {
+        "*": "#A2561C"
+      },
+      "after": {
+        "*": "#A1551C"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "platform.type.button.weight",
+      "action": "change",
+      "before": {
+        "*": "600",
+        "equal-ai.dark.android": null,
+        "equal-ai.dark.ios": null,
+        "equal-ai.light.android": null,
+        "equal-ai.light.ios": null,
+        "messages.dark.android": null,
+        "messages.dark.ios": null,
+        "messages.light.android": null,
+        "messages.light.ios": null
+      },
+      "after": {
+        "*": null,
+        "equal-ai.dark.android": "700",
+        "equal-ai.dark.ios": "700",
+        "equal-ai.light.android": "700",
+        "equal-ai.light.ios": "700",
+        "messages.dark.android": "600",
+        "messages.dark.ios": "600",
+        "messages.light.android": "600",
+        "messages.light.ios": "600"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "platform.type.sheetTitle.weight",
+      "action": "change",
+      "before": {
+        "*": "700"
+      },
+      "after": {
+        "*": "600"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "size.control.min-tap-target",
+      "action": "describe"
+    },
+    {
+      "kind": "text-style",
+      "name": "text.role.button",
+      "action": "change"
+    },
+    {
+      "kind": "text-style",
+      "name": "text.role.cardLabel",
+      "action": "change"
+    },
+    {
+      "kind": "text-style",
+      "name": "text.role.sheetTitle",
+      "action": "change"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · Android/block [DRAFT]",
+      "action": "add",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · Android/exclamationmark.circle",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · Android/hand.thumbsdown",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · Android/hand.thumbsdown.fill",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · Android/hand.thumbsup",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · Android/hand.thumbsup.fill",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · Android/phone.down",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · Android/star.fill",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · iOS/block [DRAFT]",
+      "action": "add",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "On it status · Equal AI [DRAFT]",
+      "action": "add",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Paywall footer · Equal AI [DRAFT]",
+      "action": "add",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Plan card · Equal AI [DRAFT]",
+      "action": "add",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Sheet action · Equal AI · states [DRAFT]",
+      "action": "add",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Skeleton row · Equal AI [DRAFT]",
+      "action": "add",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Verified seal",
+      "action": "remove",
+      "page": "Avatars"
+    },
+    {
+      "kind": "component",
+      "name": "Announcement sheet · Equal AI",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Dialog",
+      "action": "describe",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · Android/doneAll",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Info sheet · Equal AI",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Sheet action · Equal AI",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Snooze error sheet · Equal AI",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Tab bar (Equal AI)",
+      "action": "describe",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Toggle",
+      "action": "describe",
+      "page": "Selection controls"
+    },
+    {
+      "kind": "component",
+      "name": "Top bar (Messages)",
+      "action": "describe",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Upgrade sheet · Equal AI",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "icon",
+      "name": "android/exclamationmark.circle",
+      "action": "add"
+    },
+    {
+      "kind": "icon",
+      "name": "android/hand.thumbsdown",
+      "action": "add"
+    },
+    {
+      "kind": "icon",
+      "name": "android/hand.thumbsdown.fill",
+      "action": "add"
+    },
+    {
+      "kind": "icon",
+      "name": "android/hand.thumbsup",
+      "action": "add"
+    },
+    {
+      "kind": "icon",
+      "name": "android/hand.thumbsup.fill",
+      "action": "add"
+    },
+    {
+      "kind": "icon",
+      "name": "android/phone.down",
+      "action": "add"
+    },
+    {
+      "kind": "icon",
+      "name": "android/star.fill",
+      "action": "add"
+    }
+  ],
+  "appliedAt": "2026-12-14T12:09:10Z"
+}

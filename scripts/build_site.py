@@ -228,7 +228,7 @@ def main():
 
     guides = []
     for path, slug, title, group in (('TOKENS.md', 'token-format', 'Token format', 'Resources'), ('CONTRIBUTING.md', 'contributing', 'Contributing', 'Resources'),
-                                     ('CHANGELOG.md', 'changelog', 'Changelog', 'Resources')):
+                                     ('CHANGELOG.md', 'changelog', 'Changelog', 'Resources'), ('CHANGES.md', 'change-log', 'Change log', 'Resources')):
         guides.append({'slug': slug, 'title': title, 'group': group, 'html': markdown(text(P(path))), 'source': path})
     gdir = P('apps/messages-ios/guides')
     titles = {'0-foundations': 'Foundations', '1-chats-and-messages': 'Chats and messages', '2-profile-settings-and-sheets': 'Profile, settings and sheets',

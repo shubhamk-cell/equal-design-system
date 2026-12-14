@@ -8,6 +8,14 @@ set -e
 cd "$(dirname "$0")/.."
 python3 scripts/check_sync.py
 python3 scripts/build_site.py
+# The data bundle installed equal-ds plugins download once a day (ds-data/latest.json + a zip). Built from this
+# checkout by the plugin's make_bundle.py; skipped if the plugin isn't next to this repository.
+PLUGIN="${EQUAL_DS_PLUGIN:-../equal-ds-plugin}"
+if [ -f "$PLUGIN/skills/equal-ds/scripts/make_bundle.py" ]; then
+  python3 "$PLUGIN/skills/equal-ds/scripts/make_bundle.py" --repo . --out _site/ds-data
+else
+  echo "note: $PLUGIN not found; deploying without the plugin data bundle" >&2
+fi
 STAGE="$(mktemp -d)"
 trap 'rm -rf "$STAGE"' EXIT
 cp -R _site "$STAGE/equal-design-system"

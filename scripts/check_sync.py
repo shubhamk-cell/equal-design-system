@@ -413,8 +413,27 @@ def check_live(path):
     return result('live', 'Figma has not changed since the snapshot', items, '%d variables compared' % len(lv))
 
 
+def check_changes():
+    """The change log: every entry in changes/ follows changes/SCHEMA.md and CHANGES.md is rendered from them."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('ds_changes', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ds_changes.py'))
+    dc = importlib.util.module_from_spec(spec); spec.loader.exec_module(dc)
+    es = dc.entries()
+    items = ['%s: %s' % (e.get('id', '?'), p) for e in es for p in dc.problems(e)]
+    md = os.path.join(dc.ROOT, 'CHANGES.md')
+    before = open(md).read() if os.path.exists(md) else ''
+    dc.render()
+    after = open(md).read()
+    if before != after:
+        open(md, 'w').write(before)
+        items.append('CHANGES.md is stale: run python3 scripts/ds_changes.py render')
+    applied = sum(1 for e in es if e.get('status') == 'applied')
+    return {'title': 'The change log is complete and rendered', 'ok': not items, 'problemCount': len(items), 'items': items[:10],
+            'detail': '%d entries (%d applied, %d waiting for approval)' % (len(es), applied, sum(1 for e in es if e.get('status') in ('proposed', 'approved')))}
+
+
 def run(live=None):
-    out = [check_generated(), check_figma(), check_tokens(), check_references(), check_outputs(), check_assets(), check_layers(), check_manifest(), check_apps()]
+    out = [check_generated(), check_figma(), check_tokens(), check_references(), check_outputs(), check_assets(), check_layers(), check_manifest(), check_apps(), check_changes()]
     if live:
         out.append(check_live(live))
     return out
