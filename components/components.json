@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-14T06:52:21.944Z"
+  "exportedAt": "2026-12-14T15:38:54.310Z"
  },
  "pages": [
   {
@@ -14863,14 +14863,14 @@
      "description": "Forward sheet · Messages · ForwardShareSheet (grabber). bg/sheet. Header: “Forward” Role/listTitle over a one-line preview (arrow + Role/caption, text/secondary); close is dismiss 16 in a 32 elevated circle inside a 44 target. Faces 4 across (8 / 16 gaps): Avatar 52 (avatarL) + first name Role/caption; picked gets a 2pt ink ring and an ink check badge. Compose: “Add a message” field, Primary “Send to %@”, limit note “You can send to 5 at a time”.",
      "size": {
       "width": 393,
-      "height": 408
+      "height": 356
      },
      "properties": {},
      "variants": [],
      "tokens": [
       "brand.component.button.label-size-regular",
       "brand.component.button.label-style-regular",
-      "brand.component.button.padding-h-regular",
+      "brand.component.button.padding-h-large",
       "color.bg.elevated",
       "color.bg.primary",
       "color.bg.sheet",
@@ -19493,6 +19493,244 @@
    ]
   },
   {
+   "id": "306:7",
+   "name": "Call surfaces",
+   "slug": "call-surfaces",
+   "group": "Components",
+   "documentationFrame": {
+    "id": "308:38",
+    "width": 1600,
+    "height": 1809
+   },
+   "intro": [
+    "COMPONENTS · CALLS",
+    "Call surfaces",
+    "What Equal shows outside the app while it handles a call. iOS uses Apple’s Live Activity in its four presentations; Android uses the Green Card, with or without actions. Both are drawn from the notification design pages of the EQAI iOS and EQAI Android files (December 2026) and bound to DS tokens. Decision D15, 14 Dec 2026."
+   ],
+   "sections": [
+    {
+     "id": "308:43",
+     "title": "Live Activity · iOS",
+     "tag": "iOS · NEW",
+     "lead": [
+      "One Live Activity per Equal call, in the four presentations Apple defines. The Dynamic Island is always black, with the lime key line; only the Lock Screen view takes a background, and it follows light and dark. Content: the caller (category avatar, number, tag), the call timer, Equal’s status line and one action, Take over.",
+      "• Sizes follow Apple: compact 62.33 × 36.67 pt each side, minimal 36.67–45 pt, expanded and Lock Screen at most 160 pt tall; 14 pt Lock Screen margins.",
+      "• One button at most (Take over). It needs at least 44 pt to tap. CarPlay turns buttons off.",
+      "• Medium or heavier type, the logo with no container, animations of 2 s or less. No ads, nothing sensitive, and don’t copy the notification layout.",
+      "• Starts when Equal takes a call and ends with the call; Apple keeps an ended activity on the Lock Screen for up to 4 hours. Stale (no update): timer goes grey."
+     ],
+     "frame": {
+      "x": 80,
+      "y": 284,
+      "width": 1440,
+      "height": 758
+     },
+     "image": {
+      "file": "assets/figma/call-surfaces/308-43.png",
+      "width": 1440,
+      "height": 758
+     },
+     "usesComponents": [
+      "306:82"
+     ],
+     "usesRemovedComponents": []
+    },
+    {
+     "id": "308:143",
+     "title": "Green Card · Android",
+     "tag": "ANDROID · NEW",
+     "lead": [
+      "Android’s counterpart to the Live Activity. It shows over the call screen only when the user has something to decide or do. It has no states: it comes with actions or without. The shell is black with a live header (dot, status, timer), a lime panel (caller, the line Equal heard, close) and a footer (Equal logo, View in app).",
+      "• Actions come from what was said on the call: one primary (black, lime text) and up to two secondary. They never replace the system Answer and Decline.",
+      "• Chips are 32 dp tall and get a 48 dp touch target; the footer link is 48 dp tall.",
+      "• The panel uses the light values of the colour tokens (black on lime) in both themes; the shell stays black."
+     ],
+     "frame": {
+      "x": 80,
+      "y": 1098,
+      "width": 1440,
+      "height": 631
+     },
+     "image": {
+      "file": "assets/figma/call-surfaces/308-143.png",
+      "width": 1440,
+      "height": 631
+     },
+     "usesComponents": [
+      "307:86"
+     ],
+     "usesRemovedComponents": []
+    }
+   ],
+   "components": [
+    {
+     "id": "306:82",
+     "name": "Live Activity · iOS",
+     "type": "component-set",
+     "description": "Live Activity (iOS) for an Equal call. Presentation: Compact (leading timer, trailing waveform), Minimal, Expanded (Dynamic Island), Lock Screen Light and Dark. Follows Apple’s Live Activity rules (HIG, Oct 2026): Dynamic Island always black with a lime key line, only the Lock Screen view has a background, at most one button (Take over), at most 160 pt tall. Decision D15, 14 Dec 2026. Source: EQAI iOS file, pages Notifications and Live activity for Review.",
+     "size": {
+      "width": 1627,
+      "height": 237
+     },
+     "properties": {
+      "Presentation": {
+       "type": "variant",
+       "default": "Compact",
+       "options": [
+        "Compact",
+        "Minimal",
+        "Expanded",
+        "Lock Screen · Light",
+        "Lock Screen · Dark"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "306:8",
+       "name": "Presentation=Compact",
+       "width": 237,
+       "height": 37
+      },
+      {
+       "id": "306:16",
+       "name": "Presentation=Minimal",
+       "width": 37,
+       "height": 37
+      },
+      {
+       "id": "306:19",
+       "name": "Presentation=Expanded",
+       "width": 371,
+       "height": 157
+      },
+      {
+       "id": "306:40",
+       "name": "Presentation=Lock Screen · Light",
+       "width": 371,
+       "height": 147
+      },
+      {
+       "id": "306:61",
+       "name": "Presentation=Lock Screen · Dark",
+       "width": 371,
+       "height": 147
+      }
+     ],
+     "tokens": [
+      "color.bg.surface",
+      "color.brand.black",
+      "color.brand.lime",
+      "color.component.media.content",
+      "color.fill.brand-medium",
+      "color.fill.medium",
+      "color.text.action",
+      "color.text.primary",
+      "platform.type.label.line-height",
+      "platform.type.label.size",
+      "platform.type.label.weight",
+      "platform.type.listTitle.line-height",
+      "platform.type.listTitle.size",
+      "platform.type.listTitle.weight",
+      "platform.type.rowTitle.line-height",
+      "platform.type.rowTitle.size",
+      "platform.type.rowTitle.weight",
+      "radius.layout.tag",
+      "radius.layout.tile",
+      "radius.scale.full",
+      "spacing.layout.pill-padding",
+      "spacing.layout.title-gap",
+      "spacing.optical.14",
+      "typography.family.base",
+      "typography.ios.line-height.caption2",
+      "typography.ios.line-height.footnote",
+      "typography.ios.size.caption2",
+      "typography.ios.size.footnote"
+     ],
+     "textStyles": [
+      "text.role.label",
+      "text.role.listTitle",
+      "text.role.rowTitle",
+      "text.scale-ios.caption-2.emphasized",
+      "text.scale-ios.footnote.emphasized"
+     ],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "307:86",
+     "name": "Green Card · Android",
+     "type": "component-set",
+     "description": "Green Card (Android) for an Equal call. Actions: With (up to three AI actions suggested from the call, one primary) or Without. Black shell with live header, lime panel, footer with the Equal logo and View in app. Shows over the call screen only when the user has something to decide; never replaces the system Answer and Decline. Decision D15, 14 Dec 2026. Source: EQAI Android file, Notification flow · v3, Green Card v2.",
+     "size": {
+      "width": 808,
+      "height": 384
+     },
+     "properties": {
+      "Actions": {
+       "type": "variant",
+       "default": "With",
+       "options": [
+        "With",
+        "Without"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "307:19",
+       "name": "Actions=With",
+       "width": 344,
+       "height": 304
+      },
+      {
+       "id": "307:62",
+       "name": "Actions=Without",
+       "width": 344,
+       "height": 166
+      }
+     ],
+     "tokens": [
+      "color.bg.surface",
+      "color.brand.black",
+      "color.brand.lime",
+      "color.button.primary",
+      "color.component.media.content",
+      "color.fill.medium",
+      "color.stroke.subtle",
+      "color.text.on-action",
+      "radius.layout.card",
+      "radius.layout.tile",
+      "radius.scale.full",
+      "spacing.optical.10",
+      "spacing.optical.14",
+      "spacing.optical.6",
+      "spacing.scale.compact",
+      "spacing.scale.small",
+      "spacing.scale.xs",
+      "spacing.scale.xxs",
+      "typography.android.line-height.body-small",
+      "typography.android.line-height.label-large",
+      "typography.android.line-height.label-medium",
+      "typography.android.line-height.title-medium",
+      "typography.android.size.body-small",
+      "typography.android.size.label-large",
+      "typography.android.size.label-medium",
+      "typography.android.size.title-medium",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.scale-android.bodySmall",
+      "text.scale-android.labelLarge",
+      "text.scale-android.labelMedium",
+      "text.scale-android.titleMedium"
+     ],
+     "elevation": [],
+     "brands": []
+    }
+   ]
+  },
+  {
    "id": "5:233",
    "name": "Surfaces & layering",
    "slug": "surfaces-and-layering",
@@ -19599,7 +19837,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 7615
+    "height": 7700
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -19637,12 +19875,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 1267
+      "height": 1352
      },
      "image": {
       "file": "assets/figma/core-to-messages-changelog/157-88.png",
       "width": 1440,
-      "height": 1267
+      "height": 1352
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19656,7 +19894,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1851,
+      "y": 1936,
       "width": 1440,
       "height": 737
      },
@@ -19677,7 +19915,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2644,
+      "y": 2729,
       "width": 1440,
       "height": 752
      },
@@ -19698,7 +19936,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3452,
+      "y": 3537,
       "width": 1440,
       "height": 896
      },
@@ -19719,7 +19957,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4404,
+      "y": 4489,
       "width": 1440,
       "height": 1561
      },
@@ -19740,7 +19978,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6021,
+      "y": 6106,
       "width": 1440,
       "height": 756
      },
@@ -19761,7 +19999,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6833,
+      "y": 6918,
       "width": 1440,
       "height": 686
      },

@@ -2,6 +2,15 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.1.0 (2026-12-14)
+
+Values are those of the Figma export of 2026-12-14T15:38:54Z. A minor version: two components added, no token changed. 734 tokens, 62 text styles, 30 pages.
+
+- New page **Call surfaces** (decision D15): what Equal shows outside the app while it handles a call.
+- **Live Activity · iOS**: Apple's four presentations, Compact, Minimal, Expanded (Dynamic Island) and Lock Screen in light and dark. It follows Apple's Live Activity rules: the Dynamic Island is always black with the lime key line, only the Lock Screen view takes a background, there is at most one button (Take over), and it is at most 160 pt tall. Drawn from the EQAI iOS file (Notifications, Live activity for Review).
+- **Green Card · Android**: with actions (up to three, suggested from the call, one primary) or without. Black shell with a live header, a lime panel and a footer with the logo and View in app. It never replaces the system Answer and Decline. Drawn from the EQAI Android file (Notification flow · v3, Green Card v2).
+- Both are bound to existing tokens and text styles; no token was added. The Core → Messages changelog page has a row for them, so its images and layers were taken again.
+
 ## 2.0.0 (2026-12-14)
 
 Values are those of the Figma export of 2026-12-14T06:52:21Z. A major version because two tokens were removed. 734 tokens (719 before), 62 text styles, 509 components on 29 pages (496 on 28).

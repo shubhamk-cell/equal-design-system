@@ -1,6 +1,6 @@
 # Status
 
-Generated from the Figma export of 2026-12-14T06:52:21.944Z by `scripts/ingest.py`. Do not edit by hand.
+Generated from the Figma export of 2026-12-14T15:38:54.310Z by `scripts/ingest.py`. Do not edit by hand.
 
 ## What the export contains
 
@@ -10,8 +10,8 @@ Generated from the Figma export of 2026-12-14T06:52:21.944Z by `scripts/ingest.p
 | of which palette colours (not for direct use) | 261 |
 | Text styles | 62 |
 | Elevation styles | 9 |
-| Components and component sets | 131 |
-| Documentation sections | 183 |
+| Components and component sets | 133 |
+| Documentation sections | 185 |
 
 ## What differs, and by what
 

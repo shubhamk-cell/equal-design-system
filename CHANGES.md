@@ -6,7 +6,25 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | - | approved | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)
+<a id="2026-12-14-call-surfaces-2-1-0"></a>
+
+- **Id:** `2026-12-14-call-surfaces-2-1-0` · **Status:** approved · **Version:** unreleased (minor)
+- **Why:** The DS now provides the iOS Live Activity in Apple's four presentations (Compact, Minimal, Expanded, Lock Screen) following the HIG, and the Android Green Card with or without actions, drawn from the notification design pages of the EQAI iOS and Android files. User decision D15, 14 Dec 2026.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-14T15:42:38Z
+- **Approved by:** Shubham, 2026-12-14T15:42:47Z
+- **Decision:** D15
+- **Landed:** Figma export 2026-12-14T15:38:54.310Z
+- **Notes:** New Figma page Call surfaces (306:7) with Doc frame 308:38; Live Activity · iOS set 306:82, Green Card · Android set 307:86. Changelog row added on Core → Messages changelog. Not yet built in app code.
+- **Summary:** 2 component add
+
+| What | Name | Before | After |
+|---|---|---|---|
+| add component | `Green Card · Android` |  |  |
+| add component | `Live Activity · iOS` |  |  |
 
 ## Contrast fixes, card label type, red avatar tone removed (2.0.0)
 <a id="2026-12-14-contrast-fixes-2-0-0"></a>
