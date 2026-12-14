@@ -6,9 +6,26 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | [Green Card follows the linked Green Card design](#2026-12-14-green-card-design-2-1-2) | 2.1.2 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## Green Card follows the linked Green Card design
+<a id="2026-12-14-green-card-design-2-1-2"></a>
+
+- **Id:** `2026-12-14-green-card-design-2-1-2` · **Status:** applied · **Version:** 2.1.2 (patch)
+- **Why:** Shubham pointed to the Green Card frames in the EQAI Android file (Notification flow v3, 2987:3994) as the Green Card design, replacing Green Card v2 as the source. Rebuilt in place to match, on DS tokens and text styles.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-14T17:13:33Z
+- **Approved by:** Shubham, 2026-12-14T17:13:33Z
+- **Decision:** D15
+- **Landed:** commit `9f905ee`, Figma export 2026-12-14T17:10:44.686Z
+- **Notes:** Same component key and variants (Actions=With, Actions=Without). Black card with a soft lime glow; header with the contact avatar, the caller's name and the Equal logo; one line from Equal fading into lime; actions are one tinted lime pill with a lime key line and one grey pill; black View in app footer. No live header, status or timer any more. DS kept over the frames: contact avatar instead of a photo, View in app in labelLarge (14) where the frame uses 13.
+- **Summary:** 1 component describe
+
+| What | Name | Before | After |
+|---|---|---|---|
+| describe component | `Green Card · Android` |  |  |
 
 ## Call surfaces look like the product cards
 <a id="2026-12-14-call-surfaces-look-2-1-1"></a>
