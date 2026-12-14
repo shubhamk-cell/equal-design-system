@@ -4,6 +4,26 @@
    "bytes": 1201,
    "sha256": "6092638fe703520a8949c927c84232916e26ba2954c847366e9218095ab9383c"
   },
+  "assets/brand/equal-ai-logo-dark.png": {
+   "bytes": 10090,
+   "sha256": "2e9e0b5d39f681a11dfe29b5efb93da3c6820df7d6fe140ba6bef4e66e75ba0f"
+  },
+  "assets/brand/equal-ai-logo-light.png": {
+   "bytes": 9828,
+   "sha256": "03f05a4d6a77c0e4e1a29566f332a026f8b365ce10f2a799a72407bfb6721d5f"
+  },
+  "assets/brand/equal-button-art-dark.png": {
+   "bytes": 9931,
+   "sha256": "707a42d2c9e969bc86eaaa0f948d72ccf94357fee1daa11b4ac3ef60559c6512"
+  },
+  "assets/brand/equal-button-art-light.png": {
+   "bytes": 12117,
+   "sha256": "916f661a037c56b04cfa62454e29f00ff15d67a0339cad8ec95724d744f0d892"
+  },
+  "assets/brand/index.json": {
+   "bytes": 7521,
+   "sha256": "ea71d340818cc97c5361c2f8d095c8c5059fe0ea90aeed48d6bde5c87029f7d0"
+  },
   "assets/figma/avatars/30-142.png": {
    "bytes": 28207,
    "sha256": "c5b2166eea911a896e0cae7485e6d345ebf4cc567f968d47b1edb2c9fa71e782"
@@ -2219,6 +2239,66 @@
   "assets/illustrations/3d-whatsappupdateshero.svg": {
    "bytes": 58290,
    "sha256": "956c2108094a961ce303232ab010f87cb87ff7e67de422ab24415d2a72040853"
+  },
+  "assets/illustrations/caller-category/career.png": {
+   "bytes": 67584,
+   "sha256": "f7d7c39347ca9384d8c2c713cab7d4df0f7a71315db9cb5f3148222b9495d198"
+  },
+  "assets/illustrations/caller-category/delivery.png": {
+   "bytes": 114533,
+   "sha256": "5ca019c74da9a0eae99ea2e4d1ee6126384296a367b779de1cdea4b8f7a72e5a"
+  },
+  "assets/illustrations/caller-category/education.png": {
+   "bytes": 69218,
+   "sha256": "43e1d3679d72f33d4faf622805f88fedd9db67f70f3005d2fc4c35f5f2c7483f"
+  },
+  "assets/illustrations/caller-category/financial.png": {
+   "bytes": 58994,
+   "sha256": "332d689320311448ebe68c44b8caebde7e65ce351fb396f6c1020cb589956a63"
+  },
+  "assets/illustrations/caller-category/gate-approval.png": {
+   "bytes": 92911,
+   "sha256": "5b745fbc889235880342130cc4bf675f5d0fb93a6eaf2d3590ad643b4f2b865c"
+  },
+  "assets/illustrations/caller-category/home-services.png": {
+   "bytes": 113580,
+   "sha256": "96a5e36e5a131b1e9dcfac4981838c8512aba508ec771025357e02e5e98f386b"
+  },
+  "assets/illustrations/caller-category/order-confirmation.png": {
+   "bytes": 82136,
+   "sha256": "d1ee5303c2ff0f1f562abfd11c0706c016860cb04bdb397735668e2839607e17"
+  },
+  "assets/illustrations/caller-category/other.png": {
+   "bytes": 123561,
+   "sha256": "f13ceb502f6444661b560cc7fb5d7db3bd9dd2fac6630715d97ab8ff60d21793"
+  },
+  "assets/illustrations/caller-category/otp.png": {
+   "bytes": 64323,
+   "sha256": "edd0b14ef44b43c219e96643a6d934efcf24af70d7ecd41d7bfb7299ae9ec745"
+  },
+  "assets/illustrations/caller-category/political.png": {
+   "bytes": 75421,
+   "sha256": "17dca50c1478108b133b9589270255e7c6730b6b0b18e801da213dcbbabce932"
+  },
+  "assets/illustrations/caller-category/real-estate.png": {
+   "bytes": 112854,
+   "sha256": "1a09d4d4218319035122a6c658f8f770b5cd182faa2c433ddd5abf321ed55bf6"
+  },
+  "assets/illustrations/caller-category/ride.png": {
+   "bytes": 111813,
+   "sha256": "b38c6980a043c7310aa93a03ae028769b815115d0701aa60f8d50af6d9fc1e2d"
+  },
+  "assets/illustrations/caller-category/services.png": {
+   "bytes": 79319,
+   "sha256": "b8b452a4fe581e43aea0db61877d5566bc1fe53f7eeb6ff548362b7d13b2e567"
+  },
+  "assets/illustrations/caller-category/travel.png": {
+   "bytes": 60142,
+   "sha256": "6bced1b58a83dde47151d87ed890845500b337f7fcf611de12d1194bbf442741"
+  },
+  "assets/illustrations/caller-category/unknown.png": {
+   "bytes": 37649,
+   "sha256": "302f9531b86f149cef03f0385fbc19df0fa5e393e4532257caadbe707c24a6e4"
   },
   "assets/illustrations/caughtup.svg": {
    "bytes": 12177,

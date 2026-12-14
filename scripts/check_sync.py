@@ -287,6 +287,15 @@ def check_assets():
     if len({e['file'] for e in icons + ills}) != len(icons) + len(ills):
         problems.append('two icons or illustrations share a file')
     expected |= {'assets/icons/index.json', 'assets/icons/platform-map.json', 'assets/illustrations/index.json'}
+    # raster brand and category art (logo, Equal button art, caller categories): original Figma uploads, listed in assets/brand/index.json
+    brand = core.read(P('assets/brand/index.json')) if os.path.exists(P('assets/brand/index.json')) else {'images': []}
+    expected.add('assets/brand/index.json')
+    for e in brand['images']:
+        expected.add(e['file'])
+        if not os.path.exists(P(e['file'])):
+            problems.append('%s is missing (assets/brand/index.json)' % e['file'])
+        elif ingest.png_size(P(e['file'])) != (e['pixels']['width'], e['pixels']['height']):
+            problems.append('%s is %dx%d, assets/brand/index.json says %dx%d' % ((e['file'],) + ingest.png_size(P(e['file'])) + (e['pixels']['width'], e['pixels']['height'])))
     expected |= {'assets/figma/images/' + name for name in os.listdir(P('assets/figma/images'))}   # checked against the layers in check_layers
     for d, _, files in os.walk(P('assets')):
         for x in files:
@@ -294,7 +303,7 @@ def check_assets():
             if x != '.DS_Store' and rel not in expected:
                 problems.append('%s is not referenced by any index: remove it or re-run ingest' % rel)
     return result('assets', 'Images, icons and illustrations match their indexes', problems,
-                  '%d documentation images at their stated size, %d icons, %d illustrations; no stray files' % (n_img, len(icons), len(ills)))
+                  '%d documentation images at their stated size, %d icons, %d illustrations, %d brand/category images; no stray files' % (n_img, len(icons), len(ills), len(brand['images'])))
 
 
 def check_layers():

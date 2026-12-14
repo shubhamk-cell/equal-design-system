@@ -1,0 +1,311 @@
+{
+ "description": "Raster brand and category art exported from the Figma DS file (original uploads, byte-identical). Checked by scripts/check_sync.py (assets).",
+ "figmaFile": "dgdJ6OjhdqxKsrFwo4qgby",
+ "exported": "2026-12-14",
+ "images": [
+  {
+   "id": "108:5",
+   "component": "Brand/Equal AI logo",
+   "componentId": "108:7",
+   "variant": "Theme=Light",
+   "displaySize": {
+    "width": 130,
+    "height": 28
+   },
+   "pixels": {
+    "width": 336,
+    "height": 72
+   },
+   "file": "assets/brand/equal-ai-logo-light.png",
+   "note": "Raster in Figma (original upload). Use on its own theme. A vector master is held by the Brand team."
+  },
+  {
+   "id": "108:6",
+   "component": "Brand/Equal AI logo",
+   "componentId": "108:7",
+   "variant": "Theme=Dark",
+   "displaySize": {
+    "width": 130,
+    "height": 28
+   },
+   "pixels": {
+    "width": 336,
+    "height": 72
+   },
+   "file": "assets/brand/equal-ai-logo-dark.png",
+   "note": "Raster in Figma (original upload). Use on its own theme. A vector master is held by the Brand team."
+  },
+  {
+   "id": "61:165",
+   "component": "Equal button (Equal AI)",
+   "componentId": "63:2",
+   "variant": "Theme=Light",
+   "displaySize": {
+    "width": 70,
+    "height": 70
+   },
+   "pixels": {
+    "width": 240,
+    "height": 240
+   },
+   "file": "assets/brand/equal-button-art-light.png",
+   "note": "Art layer of the tab-bar Equal button (assistant avatar). Raster in Figma."
+  },
+  {
+   "id": "61:167",
+   "component": "Equal button (Equal AI)",
+   "componentId": "63:2",
+   "variant": "Theme=Dark",
+   "displaySize": {
+    "width": 70,
+    "height": 70
+   },
+   "pixels": {
+    "width": 240,
+    "height": 240
+   },
+   "file": "assets/brand/equal-button-art-dark.png",
+   "note": "Art layer of the tab-bar Equal button (assistant avatar). Raster in Figma."
+  },
+  {
+   "id": "171:174",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Delivery",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/delivery.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:176",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Unknown",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/unknown.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:178",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Career",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/career.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:180",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Education",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/education.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:182",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Financial",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/financial.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:184",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Gate approval",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/gate-approval.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:186",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Home services",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/home-services.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:188",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=OTP",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/otp.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:190",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Order confirmation",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/order-confirmation.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:192",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Other",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/other.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:194",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Political",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/political.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:196",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Real estate",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/real-estate.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:198",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Ride",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/ride.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:200",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Services",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/services.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  },
+  {
+   "id": "171:202",
+   "component": "Caller avatar · Equal AI",
+   "componentId": "171:204",
+   "variant": "Category=Travel",
+   "displaySize": {
+    "width": 40,
+    "height": 40
+   },
+   "pixels": {
+    "width": 360,
+    "height": 360
+   },
+   "file": "assets/illustrations/caller-category/travel.png",
+   "note": "Caller category picture (3D). Raster in Figma."
+  }
+ ]
+}
