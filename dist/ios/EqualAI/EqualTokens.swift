@@ -1,5 +1,5 @@
 // Equal design tokens for Equal AI on iOS.
-// Generated from the Figma export of 2026-12-12T15:46:50.407Z by scripts/ingest.py. Do not edit.
+// Generated from the Figma export of 2026-12-14T06:46:26.223Z by scripts/ingest.py. Do not edit.
 // Lengths are points. Durations are seconds. Colours follow the light or dark appearance.
 // swiftlint:disable all
 
@@ -116,7 +116,7 @@ public enum EqualTokens {
         /// color.text.secondary
         public static let textSecondary = EqualTokens.color(0x555555, 1, dark: 0xBBBBBB, 1)
         /// color.text.placeholder
-        public static let textPlaceholder = EqualTokens.color(0xAAAAAA, 1, dark: 0x777777, 1)
+        public static let textPlaceholder = EqualTokens.color(0x717171, 1, dark: 0x9B9B9B, 1)
         /// color.text.action
         public static let textAction = EqualTokens.color(0x00B140, 1, dark: 0xBAFF29, 1)
         /// color.text.action-disabled
@@ -156,7 +156,7 @@ public enum EqualTokens {
         /// color.fill.medium
         public static let fillMedium = EqualTokens.color(0x000000, 0.08, dark: 0xFFFFFF, 0.16)
         /// color.fill.strong
-        public static let fillStrong = EqualTokens.color(0x000000, 0.2, dark: 0xFFFFFF, 0.3)
+        public static let fillStrong = EqualTokens.color(0x000000, 0.43, dark: 0xFFFFFF, 0.34)
         /// color.fill.brand-subtle
         public static let fillBrandSubtle = EqualTokens.color(0x00B140, 0.08, dark: 0xBAFF29, 0.08)
         /// color.fill.brand-medium
@@ -168,7 +168,7 @@ public enum EqualTokens {
         /// color.fill.danger-subtle
         public static let fillDangerSubtle = EqualTokens.color(0xC50000, 0.08, dark: 0xFF6666, 0.16)
         /// color.feedback.error
-        public static let feedbackError = EqualTokens.color(0xC50000, 1, dark: 0xFF6666, 1)
+        public static let feedbackError = EqualTokens.color(0xC50000, 1, dark: 0xFF6A6A, 1)
         /// color.feedback.warning
         public static let feedbackWarning = EqualTokens.color(0xE06500, 1, dark: 0xFF9F29, 1)
         /// color.feedback.success
@@ -220,9 +220,9 @@ public enum EqualTokens {
         /// color.component.toggle.glyph-off
         public static let componentToggleGlyphOff = EqualTokens.color(0x9E9E9E, 1, dark: 0x1C1B1F, 1)
         /// color.component.selection.edge
-        public static let componentSelectionEdge = EqualTokens.color(0xD1D1D1, 1, dark: 0x5E5E5E, 1)
+        public static let componentSelectionEdge = EqualTokens.color(0x949494, 1, dark: 0x666666, 1)
         /// color.component.field.edge
-        public static let componentFieldEdge = EqualTokens.color(0xD0D0D0, 1, dark: 0x424242, 1)
+        public static let componentFieldEdge = EqualTokens.color(0x949494, 1, dark: 0x666666, 1)
         /// color.component.skeleton.fill
         public static let componentSkeletonFill = EqualTokens.color(0xE6E6E6, 1, dark: 0x323232, 1)
         /// color.component.suggestion-pill.fill
@@ -318,7 +318,7 @@ public enum EqualTokens {
         /// color.component.avatar-tone.green.ground
         public static let componentAvatarToneGreenGround = EqualTokens.color(0xDDF0E3, 1, dark: 0x1F5A36, 1)
         /// color.component.avatar-tone.green.ink
-        public static let componentAvatarToneGreenInk = EqualTokens.color(0x1F7A45, 1, dark: 0xBDEDCD, 1)
+        public static let componentAvatarToneGreenInk = EqualTokens.color(0x1F7945, 1, dark: 0xBDEDCD, 1)
         /// color.component.avatar-tone.blue.ground
         public static let componentAvatarToneBlueGround = EqualTokens.color(0xDCE8F6, 1, dark: 0x234B78, 1)
         /// color.component.avatar-tone.blue.ink
@@ -330,7 +330,7 @@ public enum EqualTokens {
         /// color.component.avatar-tone.orange.ground
         public static let componentAvatarToneOrangeGround = EqualTokens.color(0xF7E6D8, 1, dark: 0x70451F, 1)
         /// color.component.avatar-tone.orange.ink
-        public static let componentAvatarToneOrangeInk = EqualTokens.color(0xA2561C, 1, dark: 0xF8D6B6, 1)
+        public static let componentAvatarToneOrangeInk = EqualTokens.color(0xA1551C, 1, dark: 0xF8D6B6, 1)
         /// color.component.avatar-tone.teal.ground
         public static let componentAvatarToneTealGround = EqualTokens.color(0xDAEFEE, 1, dark: 0x1C5856, 1)
         /// color.component.avatar-tone.teal.ink
@@ -339,10 +339,6 @@ public enum EqualTokens {
         public static let componentAvatarTonePinkGround = EqualTokens.color(0xF5E0E5, 1, dark: 0x6C2C40, 1)
         /// color.component.avatar-tone.pink.ink
         public static let componentAvatarTonePinkInk = EqualTokens.color(0x9E3A55, 1, dark: 0xF6C7D3, 1)
-        /// color.component.avatar-tone.red.ground
-        public static let componentAvatarToneRedGround = EqualTokens.color(0xF9DEDB, 1, dark: 0x6E2420, 1)
-        /// color.component.avatar-tone.red.ink
-        public static let componentAvatarToneRedInk = EqualTokens.color(0xB3261E, 1, dark: 0xF7C1BC, 1)
         /// color.component.badge.action-fill
         public static let componentBadgeActionFill = EqualTokens.color(0x00B140, 1, dark: 0xBAFF29, 0.16)
         /// color.component.badge.action-label
@@ -358,7 +354,7 @@ public enum EqualTokens {
         /// color.stroke.error-muted
         public static let strokeErrorMuted = EqualTokens.color(0xC50000, 0.6, dark: 0xFF6666, 0.6)
         /// color.component.toast.error
-        public static let componentToastError = EqualTokens.color(0xFF0000, 1, dark: 0xFF0000, 1)
+        public static let componentToastError = EqualTokens.color(0xC50000, 1, dark: 0xC50000, 1)
         /// color.component.sheet.opaque
         public static let componentSheetOpaque = EqualTokens.color(0xF7F7F7, 1, dark: 0x1A1A1A, 1)
         /// color.component.sheet.plain
@@ -386,11 +382,11 @@ public enum EqualTokens {
         /// color.component.timeline.sender-user
         public static let componentTimelineSenderUser = EqualTokens.color(0x006223, 1, dark: 0xBBFF9C, 1)
         /// color.component.timeline.sender-caller
-        public static let componentTimelineSenderCaller = EqualTokens.color(0xC26A0A, 1, dark: 0xE9A23B, 1)
+        public static let componentTimelineSenderCaller = EqualTokens.color(0xB26209, 1, dark: 0xE9A23B, 1)
         /// color.component.timeline.message
         public static let componentTimelineMessage = EqualTokens.color(0x000000, 1, dark: 0xFFFFFF, 1)
         /// color.component.timeline.timestamp
-        public static let componentTimelineTimestamp = EqualTokens.color(0x7A7A7A, 1, dark: 0x9E9E9E, 1)
+        public static let componentTimelineTimestamp = EqualTokens.color(0x737373, 1, dark: 0x9E9E9E, 1)
         /// color.component.timeline.detail
         public static let componentTimelineDetail = EqualTokens.color(0x242424, 1, dark: 0xF2F2F2, 1)
         /// color.component.timeline.detail-secondary
@@ -608,7 +604,7 @@ public enum EqualTokens {
         /// platform.type.sheetTitle.line-height
         public static let typeSheetTitleLineHeight: CGFloat = 28
         /// platform.type.sheetTitle.weight
-        public static let typeSheetTitleWeight: SwiftUI.Font.Weight = .bold
+        public static let typeSheetTitleWeight: SwiftUI.Font.Weight = .semibold
         /// platform.type.cardTitle.size
         public static let typeCardTitleSize: CGFloat = 20
         /// platform.type.cardTitle.line-height
@@ -662,7 +658,7 @@ public enum EqualTokens {
         /// platform.type.button.line-height
         public static let typeButtonLineHeight: CGFloat = 21
         /// platform.type.button.weight
-        public static let typeButtonWeight: SwiftUI.Font.Weight = .semibold
+        public static let typeButtonWeight: SwiftUI.Font.Weight = .bold
         /// platform.type.sectionHeader.size
         public static let typeSectionHeaderSize: CGFloat = 15
         /// platform.type.sectionHeader.line-height
@@ -705,6 +701,12 @@ public enum EqualTokens {
         public static let typeMicroLineHeight: CGFloat = 13
         /// platform.type.micro.weight
         public static let typeMicroWeight: SwiftUI.Font.Weight = .regular
+        /// platform.type.cardLabel.size
+        public static let typeCardLabelSize: CGFloat = 12
+        /// platform.type.cardLabel.weight
+        public static let typeCardLabelWeight: SwiftUI.Font.Weight = .semibold
+        /// platform.type.cardLabel.line-height
+        public static let typeCardLabelLineHeight: CGFloat = 16
     }
 
     public enum Radius {
@@ -807,6 +809,16 @@ public enum EqualTokens {
         public static let layoutRecapHeight: CGFloat = 200
         /// size.layout.food-tile-height
         public static let layoutFoodTileHeight: CGFloat = 120
+        /// size.web.breakpoint.sm
+        public static let webBreakpointSm: CGFloat = 640
+        /// size.web.breakpoint.md
+        public static let webBreakpointMd: CGFloat = 768
+        /// size.web.breakpoint.lg
+        public static let webBreakpointLg: CGFloat = 1024
+        /// size.web.breakpoint.xl
+        public static let webBreakpointXl: CGFloat = 1280
+        /// size.web.content-width
+        public static let webContentWidth: CGFloat = 1200
     }
 
     public enum Spacing {
@@ -951,7 +963,7 @@ public enum EqualTokens {
         /// text.role.screenTitle
         public static let roleScreenTitle = TextStyle(fontFamily: "DM Sans", fontSize: 28, lineHeight: 34, weight: .bold, italic: false, tracking: -0.728)
         /// text.role.sheetTitle
-        public static let roleSheetTitle = TextStyle(fontFamily: "DM Sans", fontSize: 22, lineHeight: 28, weight: .bold, italic: false, tracking: -0.572)
+        public static let roleSheetTitle = TextStyle(fontFamily: "DM Sans", fontSize: 22, lineHeight: 28, weight: .semibold, italic: false, tracking: -0.572)
         /// text.role.cardTitle
         public static let roleCardTitle = TextStyle(fontFamily: "DM Sans", fontSize: 20, lineHeight: 25, weight: .semibold, italic: false, tracking: -0.52)
         /// text.role.listTitle
@@ -963,7 +975,7 @@ public enum EqualTokens {
         /// text.role.description
         public static let roleDescription = TextStyle(fontFamily: "DM Sans", fontSize: 16, lineHeight: 21, weight: .regular, italic: false, tracking: -0.416)
         /// text.role.button
-        public static let roleButton = TextStyle(fontFamily: "DM Sans", fontSize: 16, lineHeight: 21, weight: .semibold, italic: false, tracking: -0.416)
+        public static let roleButton = TextStyle(fontFamily: "DM Sans", fontSize: 16, lineHeight: 21, weight: .bold, italic: false, tracking: -0.416)
         /// text.role.rowTitle
         public static let roleRowTitle = TextStyle(fontFamily: "DM Sans", fontSize: 15, lineHeight: 20, weight: .semibold, italic: false, tracking: -0.39)
         /// text.role.rowBody
@@ -1025,7 +1037,7 @@ public enum EqualTokens {
         /// text.scale-ios.subhead.italic
         public static let scaleIosSubheadItalic = TextStyle(fontFamily: "DM Sans", fontSize: 15, lineHeight: 20, weight: .regular, italic: true, tracking: -0.39)
         /// text.role.cardLabel
-        public static let roleCardLabel = TextStyle(fontFamily: "DM Sans", fontSize: 12, lineHeight: 16, weight: .semibold, italic: false, tracking: 0.5)
+        public static let roleCardLabel = TextStyle(fontFamily: "DM Sans", fontSize: 12, lineHeight: 16, weight: .semibold, italic: false, tracking: -0.312)
     }
 
     public enum Typography {
@@ -1137,5 +1149,13 @@ public enum EqualTokens {
         public static let androidSizeLabelSmall: CGFloat = 11
         /// typography.android.line-height.label-small
         public static let androidLineHeightLabelSmall: CGFloat = 16
+        /// typography.web.size.display-1
+        public static let webSizeDisplay1: CGFloat = 48
+        /// typography.web.line-height.display-1
+        public static let webLineHeightDisplay1: CGFloat = 56
+        /// typography.web.size.display-2
+        public static let webSizeDisplay2: CGFloat = 64
+        /// typography.web.line-height.display-2
+        public static let webLineHeightDisplay2: CGFloat = 72
     }
 }

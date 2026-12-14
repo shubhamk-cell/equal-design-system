@@ -291,14 +291,16 @@
     add(page, figmaDocs('color'));
     return page;
   }
+  // a text style's values on one platform for the brand on show; a few styles differ by brand
+  function styleValues(s, plat) { var b = s.brands && s.brands[state.brand]; return (b && b[plat]) || s.platforms[plat]; }
   function specimen(s, plat) {
-    var m = s.platforms[plat];
+    var m = styleValues(s, plat);
     var ls = m.letterSpacing.unit === 'percent' ? (m.letterSpacing.value / 100) + 'em' : m.letterSpacing.value + 'px';
     return 'font-family:"' + m.fontFamily + '",var(--font);font-size:' + m.fontSize + 'px;line-height:' + m.lineHeight + 'px;font-weight:' + m.fontWeight + ';letter-spacing:' + ls + (m.italic ? ';font-style:italic' : '');
   }
   function typeLine(m, unit) { return m.fontSize + '/' + m.lineHeight + ' ' + unit + ' · ' + (WEIGHT[m.fontWeight] || m.fontWeight) + (m.italic ? ' Italic' : ''); }
   function textRow(s, sample) {
-    var i = s.platforms.ios, a = s.platforms.android, same = JSON.stringify(i) === JSON.stringify(a);
+    var i = styleValues(s, 'ios'), a = styleValues(s, 'android'), same = JSON.stringify(i) === JSON.stringify(a);
     return h('div', { class: 'spec', id: 'ts-' + s.name },
       h('div', {}, h('span', { class: 'tok-name' }, s.name), s.origin === 'messages' ? h('span', { class: 'tok-badges' }, h('span', { class: 'badge msg' }, 'Messages only')) : null),
       h('div', { class: 'sample', style: specimen(s, 'ios') }, sample),
@@ -670,8 +672,9 @@
     index = [];
     navModel.forEach(function (g) { g[1].forEach(function (r) { index.push({ kind: 'Page', text: r[1], extra: '', where: g[0], slug: r[0] }); }); });
     C.pages.forEach(function (p) {
+      if (!routes[p.slug]) return;   // a page the site does not show, such as the Drafts page
       p.components.forEach(function (c) { index.push({ kind: 'Component', text: c.name, extra: '', where: p.name, slug: p.slug, target: 'c-' + c.id }); });
-      if (routes[p.slug]) p.sections.forEach(function (s) { index.push({ kind: 'Section', text: s.title, extra: s.lead.join(' '), where: p.name, slug: p.slug, target: 's-' + s.id }); });
+      p.sections.forEach(function (s) { index.push({ kind: 'Section', text: s.title, extra: s.lead.join(' '), where: p.name, slug: p.slug, target: 's-' + s.id }); });
     });
     T.tokens.forEach(function (t) { index.push({ kind: 'Token', text: t.name, extra: (t.appCode.ios || '') + ' ' + (t.appCode.android || '') + ' ' + t.names.swift + ' ' + t.names.android + ' ' + t.figma.name, where: '', token: t.name }); });
     T.textStyles.forEach(function (s) { index.push({ kind: 'Text style', text: s.name, extra: s.figma.name, where: 'Typography', slug: 'typography', target: 'ts-' + s.name }); });

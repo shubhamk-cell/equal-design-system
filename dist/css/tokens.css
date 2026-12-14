@@ -1,4 +1,4 @@
-/* Equal design tokens. Generated from the Figma export of 2026-12-12T15:46:50.407Z by scripts/ingest.py. Do not edit. */
+/* Equal design tokens. Generated from the Figma export of 2026-12-14T06:46:26.223Z by scripts/ingest.py. Do not edit. */
 /* Set data-brand="equal-ai|messages", data-theme="light|dark" and data-platform="ios|android" on any ancestor. */
 /* The default is Equal AI, light, iOS. Lengths are px: 1 px is 1 pt on iOS and 1 dp (or sp for text) on Android. */
 
@@ -27,7 +27,7 @@
   --eq-color-bg-glass-soft: rgba(255, 255, 255, 0.6);
   --eq-color-text-primary: #111111;
   --eq-color-text-secondary: #555555;
-  --eq-color-text-placeholder: #AAAAAA;
+  --eq-color-text-placeholder: #717171;
   --eq-color-text-action: #00B140;
   --eq-color-text-action-disabled: #CCCCCC;
   --eq-color-text-on-action: #FFFFFF;
@@ -47,7 +47,7 @@
   --eq-color-stroke-strong: rgba(0, 0, 0, 0.32);
   --eq-color-fill-subtle: rgba(0, 0, 0, 0.05);
   --eq-color-fill-medium: rgba(0, 0, 0, 0.08);
-  --eq-color-fill-strong: rgba(0, 0, 0, 0.2);
+  --eq-color-fill-strong: rgba(0, 0, 0, 0.43);
   --eq-color-fill-brand-subtle: rgba(0, 177, 64, 0.08);
   --eq-color-fill-brand-medium: rgba(0, 177, 64, 0.16);
   --eq-color-fill-brand-tint: #E9FFEA;
@@ -79,8 +79,8 @@
   --eq-color-component-toggle-thumb-off: #FFFFFF;
   --eq-color-component-toggle-glyph-on: #1C1B1F;
   --eq-color-component-toggle-glyph-off: #9E9E9E;
-  --eq-color-component-selection-edge: #D1D1D1;
-  --eq-color-component-field-edge: #D0D0D0;
+  --eq-color-component-selection-edge: #949494;
+  --eq-color-component-field-edge: #949494;
   --eq-color-component-skeleton-fill: #E6E6E6;
   --eq-color-component-suggestion-pill-fill: #E1EFE5;
   --eq-color-component-suggestion-pill-label: #007A2C;
@@ -128,19 +128,17 @@
   --eq-color-component-noticed-card-bloom-red: #B10000;
   --eq-color-component-noticed-card-bloom-purple: #9600B1;
   --eq-color-component-avatar-tone-green-ground: #DDF0E3;
-  --eq-color-component-avatar-tone-green-ink: #1F7A45;
+  --eq-color-component-avatar-tone-green-ink: #1F7945;
   --eq-color-component-avatar-tone-blue-ground: #DCE8F6;
   --eq-color-component-avatar-tone-blue-ink: #2A5F9E;
   --eq-color-component-avatar-tone-purple-ground: #E8E1F5;
   --eq-color-component-avatar-tone-purple-ink: #5E46A0;
   --eq-color-component-avatar-tone-orange-ground: #F7E6D8;
-  --eq-color-component-avatar-tone-orange-ink: #A2561C;
+  --eq-color-component-avatar-tone-orange-ink: #A1551C;
   --eq-color-component-avatar-tone-teal-ground: #DAEFEE;
   --eq-color-component-avatar-tone-teal-ink: #1E7472;
   --eq-color-component-avatar-tone-pink-ground: #F5E0E5;
   --eq-color-component-avatar-tone-pink-ink: #9E3A55;
-  --eq-color-component-avatar-tone-red-ground: #F9DEDB;
-  --eq-color-component-avatar-tone-red-ink: #B3261E;
   --eq-spacing-scale-xxs: 2px;
   --eq-spacing-scale-xs: 4px;
   --eq-spacing-scale-small: 8px;
@@ -342,7 +340,7 @@
   --eq-platform-type-app-bar-title-weight: 600;
   --eq-platform-type-sheet-title-size: 22px;
   --eq-platform-type-sheet-title-line-height: 28px;
-  --eq-platform-type-sheet-title-weight: 700;
+  --eq-platform-type-sheet-title-weight: 600;
   --eq-platform-type-card-title-size: 20px;
   --eq-platform-type-card-title-line-height: 25px;
   --eq-platform-type-card-title-weight: 600;
@@ -369,7 +367,7 @@
   --eq-platform-type-description-weight: 400;
   --eq-platform-type-button-size: 16px;
   --eq-platform-type-button-line-height: 21px;
-  --eq-platform-type-button-weight: 600;
+  --eq-platform-type-button-weight: 700;
   --eq-platform-type-section-header-size: 15px;
   --eq-platform-type-section-header-line-height: 20px;
   --eq-platform-type-section-header-weight: 600;
@@ -405,7 +403,7 @@
   --eq-color-component-media-scrim: rgba(0, 0, 0, 0.45);
   --eq-color-component-message-card-tile: rgba(17, 17, 17, 0.04);
   --eq-color-stroke-error-muted: rgba(197, 0, 0, 0.6);
-  --eq-color-component-toast-error: #FF0000;
+  --eq-color-component-toast-error: #C50000;
   --eq-color-component-sheet-opaque: #F7F7F7;
   --eq-color-component-sheet-plain: #F7F7F7;
   --eq-color-component-sheet-action-secondary: #FFFFFF;
@@ -421,9 +419,9 @@
   --eq-color-component-timeline-bubble-other: #FFFFFF;
   --eq-color-component-timeline-sender-assistant: #00B140;
   --eq-color-component-timeline-sender-user: #006223;
-  --eq-color-component-timeline-sender-caller: #C26A0A;
+  --eq-color-component-timeline-sender-caller: #B26209;
   --eq-color-component-timeline-message: #000000;
-  --eq-color-component-timeline-timestamp: #7A7A7A;
+  --eq-color-component-timeline-timestamp: #737373;
   --eq-color-component-timeline-detail: #242424;
   --eq-color-component-timeline-detail-secondary: #6B6B6B;
   --eq-color-component-timeline-date-pill: rgba(255, 255, 255, 0.92);
@@ -466,6 +464,18 @@
   --eq-size-layout-recap-width: 280px;
   --eq-size-layout-recap-height: 200px;
   --eq-size-layout-food-tile-height: 120px;
+  --eq-platform-type-card-label-size: 12px;
+  --eq-platform-type-card-label-weight: 600;
+  --eq-platform-type-card-label-line-height: 16px;
+  --eq-size-web-breakpoint-sm: 640px;
+  --eq-size-web-breakpoint-md: 768px;
+  --eq-size-web-breakpoint-lg: 1024px;
+  --eq-size-web-breakpoint-xl: 1280px;
+  --eq-size-web-content-width: 1200px;
+  --eq-typography-web-size-display-1: 48px;
+  --eq-typography-web-line-height-display-1: 56px;
+  --eq-typography-web-size-display-2: 64px;
+  --eq-typography-web-line-height-display-2: 72px;
 }
 
 [data-theme="dark"] {
@@ -492,7 +502,7 @@
   --eq-color-bg-glass-soft: rgba(26, 26, 26, 0.6);
   --eq-color-text-primary: #F7F7F7;
   --eq-color-text-secondary: #BBBBBB;
-  --eq-color-text-placeholder: #777777;
+  --eq-color-text-placeholder: #9B9B9B;
   --eq-color-text-action: #BAFF29;
   --eq-color-text-action-disabled: #444444;
   --eq-color-text-on-action: #000000;
@@ -507,13 +517,13 @@
   --eq-color-stroke-strong: rgba(255, 255, 255, 0.32);
   --eq-color-fill-subtle: rgba(255, 255, 255, 0.08);
   --eq-color-fill-medium: rgba(255, 255, 255, 0.16);
-  --eq-color-fill-strong: rgba(255, 255, 255, 0.3);
+  --eq-color-fill-strong: rgba(255, 255, 255, 0.34);
   --eq-color-fill-brand-subtle: rgba(186, 255, 41, 0.08);
   --eq-color-fill-brand-medium: rgba(186, 255, 41, 0.16);
   --eq-color-fill-brand-tint: #1E3A24;
   --eq-color-fill-control: rgba(255, 255, 255, 0.16);
   --eq-color-fill-danger-subtle: rgba(255, 102, 102, 0.16);
-  --eq-color-feedback-error: #FF6666;
+  --eq-color-feedback-error: #FF6A6A;
   --eq-color-feedback-warning: #FF9F29;
   --eq-color-feedback-success: #BAFF29;
   --eq-color-action-stroke-unread: rgba(186, 255, 41, 0.36);
@@ -532,8 +542,8 @@
   --eq-color-component-toggle-track: #444444;
   --eq-color-component-toggle-thumb-off: #6E6E6E;
   --eq-color-component-toggle-glyph-off: #1C1B1F;
-  --eq-color-component-selection-edge: #5E5E5E;
-  --eq-color-component-field-edge: #424242;
+  --eq-color-component-selection-edge: #666666;
+  --eq-color-component-field-edge: #666666;
   --eq-color-component-skeleton-fill: #323232;
   --eq-color-component-suggestion-pill-fill: #16261C;
   --eq-color-component-suggestion-pill-label: #86D4A4;
@@ -570,13 +580,12 @@
   --eq-color-component-avatar-tone-teal-ink: #B7EAE7;
   --eq-color-component-avatar-tone-pink-ground: #6C2C40;
   --eq-color-component-avatar-tone-pink-ink: #F6C7D3;
-  --eq-color-component-avatar-tone-red-ground: #6E2420;
-  --eq-color-component-avatar-tone-red-ink: #F7C1BC;
   --eq-color-component-badge-action-fill: rgba(186, 255, 41, 0.16);
   --eq-color-component-badge-action-label: #BAFF29;
   --eq-brand-component-button-pressed-opacity: 0.8;
   --eq-brand-component-button-pressed-overlay: 0;
   --eq-brand-component-button-loading-shows-label: true;
+  --eq-platform-type-button-weight: 700;
   --eq-brand-component-button-label-style-regular: 700;
   --eq-brand-component-button-label-style-large: 700;
   --eq-brand-component-button-label-size-regular: 16px;
@@ -666,7 +675,7 @@
   --eq-color-bg-glass-soft: rgba(255, 255, 255, 0.6);
   --eq-color-text-primary: #111111;
   --eq-color-text-secondary: #555555;
-  --eq-color-text-placeholder: #AAAAAA;
+  --eq-color-text-placeholder: #717171;
   --eq-color-text-action: #007A2C;
   --eq-color-text-action-disabled: #CCCCCC;
   --eq-color-text-on-action: #FFFFFF;
@@ -681,7 +690,7 @@
   --eq-color-stroke-strong: rgba(0, 0, 0, 0.32);
   --eq-color-fill-subtle: rgba(0, 0, 0, 0.05);
   --eq-color-fill-medium: rgba(0, 0, 0, 0.08);
-  --eq-color-fill-strong: rgba(0, 0, 0, 0.2);
+  --eq-color-fill-strong: rgba(0, 0, 0, 0.43);
   --eq-color-fill-brand-subtle: rgba(0, 122, 44, 0.08);
   --eq-color-fill-brand-medium: rgba(0, 122, 44, 0.16);
   --eq-color-fill-brand-tint: #E9FFEA;
@@ -706,8 +715,8 @@
   --eq-color-component-toggle-track: #E0E0E0;
   --eq-color-component-toggle-thumb-off: #FFFFFF;
   --eq-color-component-toggle-glyph-off: #9E9E9E;
-  --eq-color-component-selection-edge: #D1D1D1;
-  --eq-color-component-field-edge: #D0D0D0;
+  --eq-color-component-selection-edge: #949494;
+  --eq-color-component-field-edge: #949494;
   --eq-color-component-skeleton-fill: #E6E6E6;
   --eq-color-component-suggestion-pill-fill: #E1EFE5;
   --eq-color-component-suggestion-pill-label: #007A2C;
@@ -733,24 +742,23 @@
   --eq-color-component-weather-rain: rgba(95, 115, 137, 0.3);
   --eq-color-component-weather-star: rgba(110, 118, 196, 0.4);
   --eq-color-component-avatar-tone-green-ground: #DDF0E3;
-  --eq-color-component-avatar-tone-green-ink: #1F7A45;
+  --eq-color-component-avatar-tone-green-ink: #1F7945;
   --eq-color-component-avatar-tone-blue-ground: #DCE8F6;
   --eq-color-component-avatar-tone-blue-ink: #2A5F9E;
   --eq-color-component-avatar-tone-purple-ground: #E8E1F5;
   --eq-color-component-avatar-tone-purple-ink: #5E46A0;
   --eq-color-component-avatar-tone-orange-ground: #F7E6D8;
-  --eq-color-component-avatar-tone-orange-ink: #A2561C;
+  --eq-color-component-avatar-tone-orange-ink: #A1551C;
   --eq-color-component-avatar-tone-teal-ground: #DAEFEE;
   --eq-color-component-avatar-tone-teal-ink: #1E7472;
   --eq-color-component-avatar-tone-pink-ground: #F5E0E5;
   --eq-color-component-avatar-tone-pink-ink: #9E3A55;
-  --eq-color-component-avatar-tone-red-ground: #F9DEDB;
-  --eq-color-component-avatar-tone-red-ink: #B3261E;
   --eq-color-component-badge-action-fill: #007A2C;
   --eq-color-component-badge-action-label: #FFFFFF;
   --eq-brand-component-button-pressed-opacity: 1;
   --eq-brand-component-button-pressed-overlay: 1;
   --eq-brand-component-button-loading-shows-label: false;
+  --eq-platform-type-button-weight: 600;
   --eq-brand-component-button-label-style-regular: 600;
   --eq-brand-component-button-label-style-large: 600;
   --eq-brand-component-button-label-size-regular: 15px;
@@ -774,9 +782,9 @@
   --eq-color-component-timeline-bubble-other: #FFFFFF;
   --eq-color-component-timeline-sender-assistant: #00B140;
   --eq-color-component-timeline-sender-user: #006223;
-  --eq-color-component-timeline-sender-caller: #C26A0A;
+  --eq-color-component-timeline-sender-caller: #B26209;
   --eq-color-component-timeline-message: #000000;
-  --eq-color-component-timeline-timestamp: #7A7A7A;
+  --eq-color-component-timeline-timestamp: #737373;
   --eq-color-component-timeline-detail: #242424;
   --eq-color-component-timeline-detail-secondary: #6B6B6B;
   --eq-color-component-timeline-date-pill: rgba(255, 255, 255, 0.92);
@@ -840,7 +848,7 @@
   --eq-color-bg-glass-soft: rgba(26, 26, 26, 0.6);
   --eq-color-text-primary: #F7F7F7;
   --eq-color-text-secondary: #BBBBBB;
-  --eq-color-text-placeholder: #777777;
+  --eq-color-text-placeholder: #9B9B9B;
   --eq-color-text-action: #1FD661;
   --eq-color-text-action-disabled: #444444;
   --eq-color-text-on-action: #000000;
@@ -855,13 +863,13 @@
   --eq-color-stroke-strong: rgba(255, 255, 255, 0.32);
   --eq-color-fill-subtle: rgba(255, 255, 255, 0.08);
   --eq-color-fill-medium: rgba(255, 255, 255, 0.16);
-  --eq-color-fill-strong: rgba(255, 255, 255, 0.3);
+  --eq-color-fill-strong: rgba(255, 255, 255, 0.34);
   --eq-color-fill-brand-subtle: rgba(31, 214, 97, 0.08);
   --eq-color-fill-brand-medium: rgba(31, 214, 97, 0.16);
   --eq-color-fill-brand-tint: #1E3A24;
   --eq-color-fill-control: rgba(255, 255, 255, 0.16);
   --eq-color-fill-danger-subtle: rgba(255, 102, 102, 0.16);
-  --eq-color-feedback-error: #FF6666;
+  --eq-color-feedback-error: #FF6A6A;
   --eq-color-feedback-warning: #FF9F29;
   --eq-color-feedback-success: #1FD661;
   --eq-color-action-stroke-unread: rgba(31, 214, 97, 0.36);
@@ -880,8 +888,8 @@
   --eq-color-component-toggle-track: #444444;
   --eq-color-component-toggle-thumb-off: #6E6E6E;
   --eq-color-component-toggle-glyph-off: #1C1B1F;
-  --eq-color-component-selection-edge: #5E5E5E;
-  --eq-color-component-field-edge: #424242;
+  --eq-color-component-selection-edge: #666666;
+  --eq-color-component-field-edge: #666666;
   --eq-color-component-skeleton-fill: #323232;
   --eq-color-component-suggestion-pill-fill: #16261C;
   --eq-color-component-suggestion-pill-label: #86D4A4;
@@ -918,13 +926,12 @@
   --eq-color-component-avatar-tone-teal-ink: #B7EAE7;
   --eq-color-component-avatar-tone-pink-ground: #6C2C40;
   --eq-color-component-avatar-tone-pink-ink: #F6C7D3;
-  --eq-color-component-avatar-tone-red-ground: #6E2420;
-  --eq-color-component-avatar-tone-red-ink: #F7C1BC;
   --eq-color-component-badge-action-fill: rgba(31, 214, 97, 0.16);
   --eq-color-component-badge-action-label: #1FD661;
   --eq-brand-component-button-pressed-opacity: 1;
   --eq-brand-component-button-pressed-overlay: 1;
   --eq-brand-component-button-loading-shows-label: false;
+  --eq-platform-type-button-weight: 600;
   --eq-brand-component-button-label-style-regular: 600;
   --eq-brand-component-button-label-style-large: 600;
   --eq-brand-component-button-label-size-regular: 15px;
@@ -1014,7 +1021,7 @@
   --eq-color-bg-glass-soft: rgba(255, 255, 255, 0.6);
   --eq-color-text-primary: #111111;
   --eq-color-text-secondary: #555555;
-  --eq-color-text-placeholder: #AAAAAA;
+  --eq-color-text-placeholder: #717171;
   --eq-color-text-action: #00B140;
   --eq-color-text-action-disabled: #CCCCCC;
   --eq-color-text-on-action: #FFFFFF;
@@ -1029,7 +1036,7 @@
   --eq-color-stroke-strong: rgba(0, 0, 0, 0.32);
   --eq-color-fill-subtle: rgba(0, 0, 0, 0.05);
   --eq-color-fill-medium: rgba(0, 0, 0, 0.08);
-  --eq-color-fill-strong: rgba(0, 0, 0, 0.2);
+  --eq-color-fill-strong: rgba(0, 0, 0, 0.43);
   --eq-color-fill-brand-subtle: rgba(0, 177, 64, 0.08);
   --eq-color-fill-brand-medium: rgba(0, 177, 64, 0.16);
   --eq-color-fill-brand-tint: #E9FFEA;
@@ -1054,8 +1061,8 @@
   --eq-color-component-toggle-track: #E0E0E0;
   --eq-color-component-toggle-thumb-off: #FFFFFF;
   --eq-color-component-toggle-glyph-off: #9E9E9E;
-  --eq-color-component-selection-edge: #D1D1D1;
-  --eq-color-component-field-edge: #D0D0D0;
+  --eq-color-component-selection-edge: #949494;
+  --eq-color-component-field-edge: #949494;
   --eq-color-component-skeleton-fill: #E6E6E6;
   --eq-color-component-suggestion-pill-fill: #E1EFE5;
   --eq-color-component-suggestion-pill-label: #007A2C;
@@ -1081,24 +1088,23 @@
   --eq-color-component-weather-rain: rgba(95, 115, 137, 0.3);
   --eq-color-component-weather-star: rgba(110, 118, 196, 0.4);
   --eq-color-component-avatar-tone-green-ground: #DDF0E3;
-  --eq-color-component-avatar-tone-green-ink: #1F7A45;
+  --eq-color-component-avatar-tone-green-ink: #1F7945;
   --eq-color-component-avatar-tone-blue-ground: #DCE8F6;
   --eq-color-component-avatar-tone-blue-ink: #2A5F9E;
   --eq-color-component-avatar-tone-purple-ground: #E8E1F5;
   --eq-color-component-avatar-tone-purple-ink: #5E46A0;
   --eq-color-component-avatar-tone-orange-ground: #F7E6D8;
-  --eq-color-component-avatar-tone-orange-ink: #A2561C;
+  --eq-color-component-avatar-tone-orange-ink: #A1551C;
   --eq-color-component-avatar-tone-teal-ground: #DAEFEE;
   --eq-color-component-avatar-tone-teal-ink: #1E7472;
   --eq-color-component-avatar-tone-pink-ground: #F5E0E5;
   --eq-color-component-avatar-tone-pink-ink: #9E3A55;
-  --eq-color-component-avatar-tone-red-ground: #F9DEDB;
-  --eq-color-component-avatar-tone-red-ink: #B3261E;
   --eq-color-component-badge-action-fill: #00B140;
   --eq-color-component-badge-action-label: #FFFFFF;
   --eq-brand-component-button-pressed-opacity: 0.8;
   --eq-brand-component-button-pressed-overlay: 0;
   --eq-brand-component-button-loading-shows-label: true;
+  --eq-platform-type-button-weight: 700;
   --eq-brand-component-button-label-style-regular: 700;
   --eq-brand-component-button-label-style-large: 700;
   --eq-brand-component-button-label-size-regular: 16px;
@@ -1122,9 +1128,9 @@
   --eq-color-component-timeline-bubble-other: #FFFFFF;
   --eq-color-component-timeline-sender-assistant: #00B140;
   --eq-color-component-timeline-sender-user: #006223;
-  --eq-color-component-timeline-sender-caller: #C26A0A;
+  --eq-color-component-timeline-sender-caller: #B26209;
   --eq-color-component-timeline-message: #000000;
-  --eq-color-component-timeline-timestamp: #7A7A7A;
+  --eq-color-component-timeline-timestamp: #737373;
   --eq-color-component-timeline-detail: #242424;
   --eq-color-component-timeline-detail-secondary: #6B6B6B;
   --eq-color-component-timeline-date-pill: rgba(255, 255, 255, 0.92);
@@ -1188,7 +1194,7 @@
   --eq-color-bg-glass-soft: rgba(26, 26, 26, 0.6);
   --eq-color-text-primary: #F7F7F7;
   --eq-color-text-secondary: #BBBBBB;
-  --eq-color-text-placeholder: #777777;
+  --eq-color-text-placeholder: #9B9B9B;
   --eq-color-text-action: #BAFF29;
   --eq-color-text-action-disabled: #444444;
   --eq-color-text-on-action: #000000;
@@ -1203,13 +1209,13 @@
   --eq-color-stroke-strong: rgba(255, 255, 255, 0.32);
   --eq-color-fill-subtle: rgba(255, 255, 255, 0.08);
   --eq-color-fill-medium: rgba(255, 255, 255, 0.16);
-  --eq-color-fill-strong: rgba(255, 255, 255, 0.3);
+  --eq-color-fill-strong: rgba(255, 255, 255, 0.34);
   --eq-color-fill-brand-subtle: rgba(186, 255, 41, 0.08);
   --eq-color-fill-brand-medium: rgba(186, 255, 41, 0.16);
   --eq-color-fill-brand-tint: #1E3A24;
   --eq-color-fill-control: rgba(255, 255, 255, 0.16);
   --eq-color-fill-danger-subtle: rgba(255, 102, 102, 0.16);
-  --eq-color-feedback-error: #FF6666;
+  --eq-color-feedback-error: #FF6A6A;
   --eq-color-feedback-warning: #FF9F29;
   --eq-color-feedback-success: #BAFF29;
   --eq-color-action-stroke-unread: rgba(186, 255, 41, 0.36);
@@ -1228,8 +1234,8 @@
   --eq-color-component-toggle-track: #444444;
   --eq-color-component-toggle-thumb-off: #6E6E6E;
   --eq-color-component-toggle-glyph-off: #1C1B1F;
-  --eq-color-component-selection-edge: #5E5E5E;
-  --eq-color-component-field-edge: #424242;
+  --eq-color-component-selection-edge: #666666;
+  --eq-color-component-field-edge: #666666;
   --eq-color-component-skeleton-fill: #323232;
   --eq-color-component-suggestion-pill-fill: #16261C;
   --eq-color-component-suggestion-pill-label: #86D4A4;
@@ -1266,13 +1272,12 @@
   --eq-color-component-avatar-tone-teal-ink: #B7EAE7;
   --eq-color-component-avatar-tone-pink-ground: #6C2C40;
   --eq-color-component-avatar-tone-pink-ink: #F6C7D3;
-  --eq-color-component-avatar-tone-red-ground: #6E2420;
-  --eq-color-component-avatar-tone-red-ink: #F7C1BC;
   --eq-color-component-badge-action-fill: rgba(186, 255, 41, 0.16);
   --eq-color-component-badge-action-label: #BAFF29;
   --eq-brand-component-button-pressed-opacity: 0.8;
   --eq-brand-component-button-pressed-overlay: 0;
   --eq-brand-component-button-loading-shows-label: true;
+  --eq-platform-type-button-weight: 700;
   --eq-brand-component-button-label-style-regular: 700;
   --eq-brand-component-button-label-style-large: 700;
   --eq-brand-component-button-label-size-regular: 16px;

@@ -2,6 +2,19 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.0.0 (2026-12-14)
+
+Values are those of the Figma export of 2026-12-14T06:46:26Z. A major version because two tokens were removed. 734 tokens (719 before), 62 text styles, 509 components on 29 pages (496 on 28).
+
+- Colours: 14 values changed to fix contrast, among them placeholder text, the strong fill, dark-mode error, field and checkbox edges, the green and orange avatar ink in Messages, the error toast and two chat-timeline greys.
+- 17 new tokens: five colour primitives behind the contrast fixes (placeholder light and dark, dark-mode error, black at 43% and white at 34%), the size, weight and line height of the card-label type role, and nine web tokens for breakpoints, content width and the two display sizes.
+- Removed: the red avatar tone, `color.component.avatar-tone.red.*` (`.ground` and `.ink`), and its two rows on the Color page.
+- Deprecated: `color.button.secondary`. It will be removed in the next major version.
+- Text styles: the sheet title is now SemiBold; the card label is bound to its new type tokens; the button label's weight now comes from the brand (Bold in Equal AI, SemiBold in Messages). A text style's family and weight may now differ by brand: its token refers to the bound token, and `dist/tokens.json` lists the other brand's values under `brands` (see `TOKENS.md`).
+- Icons: seven new Android icons (exclamation mark in a circle, thumbs up and down with filled versions, phone down, filled star) and a redrawn Android "done all". 308 icons now.
+- Components: the Verified seal is gone and the Skeleton row's avatar is 60 pt. A new Drafts group page (`Drafts · design review`) holds draft components for design review (three sets and four single components, all marked `[DRAFT]`); it has no documentation frame, so the site does not show it or list its drafts in search.
+- Descriptions and the text on most documentation pages were updated, so every page's images and layers were taken again.
+
 ## 1.1.1 (2026-12-12)
 
 - The sample person's name in the text-field, typography and chat-timeline examples is now a made-up one ("Karan Mehta"), in Figma and here. No token or component changed.

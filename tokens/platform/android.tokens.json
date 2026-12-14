@@ -575,7 +575,7 @@
     },
     "weight": {
      "$type": "fontWeight",
-     "$value": 700,
+     "$value": 600,
      "$description": "Title of a sheet or dialog; empty and error states.",
      "$extensions": {
       "in.equal.ds": {
@@ -1211,8 +1211,8 @@
     },
     "weight": {
      "$type": "fontWeight",
-     "$value": 600,
-     "$description": "Button label when a button can't use a DS button style.",
+     "$value": "{brand.component.button.label-style-regular}",
+     "$description": "Follows the brand's button label weight (Product: component/button/label-style-regular): Bold in Equal AI, SemiBold in Messages, like DS buttons.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "40:78",
@@ -1721,6 +1721,76 @@
        "appCode": {
         "ios": ".dsText(role: .micro)",
         "android": "EqualTheme.typography.micro"
+       }
+      }
+     }
+    }
+   },
+   "cardLabel": {
+    "size": {
+     "$type": "dimension",
+     "$value": "{typography.android.size.body-small}",
+     "$description": "Card section labels (SUMMARY), uppercase copy.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "272:7",
+       "figmaName": "type/cardLabel/size",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "weight": {
+     "$type": "fontWeight",
+     "$value": 600,
+     "$description": "Card section labels (SUMMARY), uppercase copy.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "272:8",
+       "figmaName": "type/cardLabel/weight",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "line-height": {
+     "$type": "dimension",
+     "$value": "{typography.android.line-height.body-small}",
+     "$description": "Card section labels (SUMMARY), uppercase copy.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "272:9",
+       "figmaName": "type/cardLabel/line-height",
+       "collection": "Platform",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
        }
       }
      }
@@ -2733,7 +2803,7 @@
      },
      "lineHeight": 1.25
     },
-    "$description": "Hero statement on a celebration or empty screen.\niOS: .dsText(role: .hero) — largeTitle 34/41 Bold\nAndroid: EqualTheme.typography.hero — HeadlineLarge 32/40sp Bold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Hero statement on a celebration or empty screen.\niOS: .dsText(role: .hero) — largeTitle 34/41 Bold\nAndroid: EqualTheme.typography.hero — HeadlineLarge 32/40sp Bold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/hero",
@@ -2772,7 +2842,7 @@
      },
      "lineHeight": 1.285714
     },
-    "$description": "Headline of a full screen or flow step.\niOS: .dsText(role: .screenTitle) — title1 28/34 Bold\nAndroid: EqualTheme.typography.screenTitle — HeadlineMedium 28/36sp Bold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Headline of a full screen or flow step.\niOS: .dsText(role: .screenTitle) — title1 28/34 Bold\nAndroid: EqualTheme.typography.screenTitle — HeadlineMedium 28/36sp Bold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/screenTitle",
@@ -2804,14 +2874,14 @@
       "value": 24,
       "unit": "px"
      },
-     "fontWeight": 700,
+     "fontWeight": 600,
      "letterSpacing": {
       "value": -0.624,
       "unit": "px"
      },
      "lineHeight": 1.333333
     },
-    "$description": "Title of a sheet or dialog; empty and error states.\niOS: .dsText(role: .sheetTitle) — title2 22/28 Bold\nAndroid: EqualTheme.typography.sheetTitle — HeadlineSmall 24/32sp Bold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Title of a sheet or dialog; empty and error states.\niOS: .dsText(role: .sheetTitle) — title2 22/28 SemiBold\nAndroid: EqualTheme.typography.sheetTitle — HeadlineSmall 24/32sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/sheetTitle",
@@ -2850,7 +2920,7 @@
      },
      "lineHeight": 1.272727
     },
-    "$description": "Title of a card or content section.\niOS: .dsText(role: .cardTitle) — title3 20/25 SemiBold\nAndroid: EqualTheme.typography.cardTitle — TitleLarge 22/28sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Title of a card or content section.\niOS: .dsText(role: .cardTitle) — title3 20/25 SemiBold\nAndroid: EqualTheme.typography.cardTitle — TitleLarge 22/28sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/cardTitle",
@@ -2889,7 +2959,7 @@
      },
      "lineHeight": 1.5
     },
-    "$description": "Chat list and contact names. Android value proposed.\niOS: .dsText(role: .listTitle) — callout 16/21 SemiBold\nAndroid: EqualTheme.typography.listTitle (proposed) — TitleMedium 16/24sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Chat list and contact names. Android value proposed.\niOS: .dsText(role: .listTitle) — callout 16/21 SemiBold\nAndroid: EqualTheme.typography.listTitle (proposed) — TitleMedium 16/24sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/listTitle",
@@ -2929,7 +2999,7 @@
      },
      "lineHeight": 1.5
     },
-    "$description": "Reading text: messages, transcripts, long copy.\niOS: .dsText(role: .body) — body 17/22 Regular\nAndroid: EqualTheme.typography.body — BodyLarge 16/24sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Reading text: messages, transcripts, long copy.\niOS: .dsText(role: .body) — body 17/22 Regular\nAndroid: EqualTheme.typography.body — BodyLarge 16/24sp Regular\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/body",
@@ -2968,7 +3038,7 @@
      },
      "lineHeight": 1.5
     },
-    "$description": "Text a person types into a field.\niOS: .dsText(role: .input) — body 17/22 Regular\nAndroid: EqualTheme.typography.input — BodyLarge 16/24sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Text a person types into a field.\niOS: .dsText(role: .input) — body 17/22 Regular\nAndroid: EqualTheme.typography.input — BodyLarge 16/24sp Regular\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/input",
@@ -3007,7 +3077,7 @@
      },
      "lineHeight": 1.428571
     },
-    "$description": "Paragraph that explains a sheet, page or card. Platform-native: 16 on iOS, 14 on Android.\niOS: .dsText(role: .description) — callout 16/21 Regular\nAndroid: EqualTheme.typography.description — BodyMedium 14/20sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Paragraph that explains a sheet, page or card. Platform-native: 16 on iOS, 14 on Android.\niOS: .dsText(role: .description) — callout 16/21 Regular\nAndroid: EqualTheme.typography.description — BodyMedium 14/20sp Regular\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/description",
@@ -3039,14 +3109,14 @@
       "value": 14,
       "unit": "px"
      },
-     "fontWeight": 600,
+     "fontWeight": "{platform.type.button.weight}",
      "letterSpacing": {
       "value": -0.364,
       "unit": "px"
      },
      "lineHeight": 1.428571
     },
-    "$description": "Button label when a button can't use a DS button style.\niOS: .dsText(role: .button) — callout 16/21 SemiBold\nAndroid: EqualTheme.typography.button — LabelLarge 14/20sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Button label when a button can't use a DS button style.\niOS: .dsText(role: .button) — callout 16/21 Bold (Equal AI) / SemiBold (Messages), from the brand's button label weight\nAndroid: EqualTheme.typography.button — LabelLarge 14/20sp Bold (Equal AI) / SemiBold (Messages), from the brand's button label weight\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/button",
@@ -3085,7 +3155,7 @@
      },
      "lineHeight": 1.5
     },
-    "$description": "Main line of a list, toggle or option row.\niOS: .dsText(role: .rowTitle) — subhead 15/20 SemiBold\nAndroid: EqualTheme.typography.rowTitle — TitleMedium 16/24sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Main line of a list, toggle or option row.\niOS: .dsText(role: .rowTitle) — subhead 15/20 SemiBold\nAndroid: EqualTheme.typography.rowTitle — TitleMedium 16/24sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/rowTitle",
@@ -3124,7 +3194,7 @@
      },
      "lineHeight": 1.428571
     },
-    "$description": "Chat row previews and list rows that read as text. Android value proposed.\niOS: .dsText(role: .rowBody) — subhead 15/20 Regular\nAndroid: EqualTheme.typography.rowBody (proposed) — BodyMedium 14/20sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Chat row previews and list rows that read as text. Android value proposed.\niOS: .dsText(role: .rowBody) — subhead 15/20 Regular\nAndroid: EqualTheme.typography.rowBody (proposed) — BodyMedium 14/20sp Regular\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/rowBody",
@@ -3164,7 +3234,7 @@
      },
      "lineHeight": 1.428571
     },
-    "$description": "Label above a group of rows, uppercased (iOS uppercases itself; Android writes capitals into the string).\niOS: .dsText(role: .sectionHeader) — subhead 15/20 SemiBold\nAndroid: EqualTheme.typography.sectionHeader — TitleSmall 14/20sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Label above a group of rows, uppercased (iOS uppercases itself; Android writes capitals into the string).\niOS: .dsText(role: .sectionHeader) — subhead 15/20 SemiBold\nAndroid: EqualTheme.typography.sectionHeader — TitleSmall 14/20sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/sectionHeader",
@@ -3203,7 +3273,7 @@
      },
      "lineHeight": 1.428571
     },
-    "$description": "Chip and pill labels; selection shows through fill, not weight.\niOS: .dsText(role: .chip) — subhead 15/20 Regular\nAndroid: EqualTheme.typography.chip — LabelLarge 14/20sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Chip and pill labels; selection shows through fill, not weight.\niOS: .dsText(role: .chip) — subhead 15/20 Regular\nAndroid: EqualTheme.typography.chip — LabelLarge 14/20sp Regular\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/chip",
@@ -3242,7 +3312,7 @@
      },
      "lineHeight": 1.333333
     },
-    "$description": "Helper under a field, legal lines, toasts and snackbars.\niOS: .dsText(role: .helper) — footnote 13/18 Regular\nAndroid: EqualTheme.typography.helper — BodySmall 12/16sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Helper under a field, legal lines, toasts and snackbars.\niOS: .dsText(role: .helper) — footnote 13/18 Regular\nAndroid: EqualTheme.typography.helper — BodySmall 12/16sp Regular\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/helper",
@@ -3281,7 +3351,7 @@
      },
      "lineHeight": 1.333333
     },
-    "$description": "Running time and status in rows. Android value proposed.\niOS: .dsText(role: .status) — footnote 13/18 SemiBold\nAndroid: EqualTheme.typography.status (proposed) — LabelMedium 12/16sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Running time and status in rows. Android value proposed.\niOS: .dsText(role: .status) — footnote 13/18 SemiBold\nAndroid: EqualTheme.typography.status (proposed) — LabelMedium 12/16sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/status",
@@ -3321,7 +3391,7 @@
      },
      "lineHeight": 1.428571
     },
-    "$description": "Supporting line under a row title. Platform-native: 12 on iOS, 14 on Android.\niOS: .dsText(role: .rowDetail) — caption1 12/16 Regular\nAndroid: EqualTheme.typography.rowDetail — BodyMedium 14/20sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Supporting line under a row title. Platform-native: 12 on iOS, 14 on Android.\niOS: .dsText(role: .rowDetail) — caption1 12/16 Regular\nAndroid: EqualTheme.typography.rowDetail — BodyMedium 14/20sp Regular\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/rowDetail",
@@ -3360,7 +3430,7 @@
      },
      "lineHeight": 1.333333
     },
-    "$description": "Metadata, timestamps, badges.\niOS: .dsText(role: .caption) — caption1 12/16 Regular\nAndroid: EqualTheme.typography.caption — BodySmall 12/16sp Regular\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Metadata, timestamps, badges.\niOS: .dsText(role: .caption) — caption1 12/16 Regular\nAndroid: EqualTheme.typography.caption — BodySmall 12/16sp Regular\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/caption",
@@ -3399,7 +3469,7 @@
      },
      "lineHeight": 1.333333
     },
-    "$description": "Small bold label in content: a sender, a bubble heading. Android has no label role (gap): LabelMedium proposed.\niOS: .dsText(role: .label) — caption1 12/16 SemiBold\nAndroid: EqualTheme.typography.label (proposed) — LabelMedium 12/16sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Small bold label in content: a sender, a bubble heading. Android has no label role (gap): LabelMedium proposed.\niOS: .dsText(role: .label) — caption1 12/16 SemiBold\nAndroid: EqualTheme.typography.label (proposed) — LabelMedium 12/16sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/label",
@@ -3439,7 +3509,7 @@
      },
      "lineHeight": 1.454545
     },
-    "$description": "Tab labels, counters, tiny tags. Platform-native: Regular on iOS, SemiBold on Android.\niOS: .dsText(role: .micro) — caption2 11/13 Regular\nAndroid: EqualTheme.typography.micro — LabelSmall 11/16sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Tab labels, counters, tiny tags. Platform-native: Regular on iOS, SemiBold on Android.\niOS: .dsText(role: .micro) — caption2 11/13 Regular\nAndroid: EqualTheme.typography.micro — LabelSmall 11/16sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/micro",
@@ -3478,7 +3548,7 @@
      },
      "lineHeight": 1.272727
     },
-    "$description": "Title in the Material top app bar. iOS has no role: the system navigation bar draws the title (Apple inline title 17/22 shown for reference).\niOS: — (system navigation bar) — n/a\nAndroid: EqualTheme.typography.appBarTitle — TitleLarge 22/28sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on iOS). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Title in the Material top app bar. iOS has no role: the system navigation bar draws the title (Apple inline title 17/22 shown for reference).\niOS: — (system navigation bar) — n/a\nAndroid: EqualTheme.typography.appBarTitle — TitleLarge 22/28sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/appBarTitle",
@@ -3513,25 +3583,32 @@
      },
      "fontWeight": 600,
      "letterSpacing": {
-      "value": 0.5,
+      "value": -0.312,
       "unit": "px"
      },
      "lineHeight": 1.333333
     },
-    "$description": "Caption 12 semibold, +0.5 tracking, uppercase copy. Card section labels: SUMMARY.",
+    "$description": "Card section labels (SUMMARY); write the copy in capitals.\niOS: .dsText(role: .cardLabel) — caption1 12/16 SemiBold\nAndroid: EqualTheme.typography.cardLabel — BodySmall 12/16sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Bound to Platform type/cardLabel/* (14 Dec 2026; was +0.5 px and unbound).",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/cardLabel",
       "figmaId": "S:cc0e09218df344e7e44179799f33984986a85e09,",
-      "origin": null,
-      "tags": [],
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
       "lineHeightPx": 16,
       "letterSpacing": {
-       "unit": "px",
-       "value": 0.5
+       "unit": "percent",
+       "value": -2.6
       },
       "italic": false,
-      "boundTo": {}
+      "boundTo": {
+       "fontFamily": "typography.family.base",
+       "fontSize": "platform.type.cardLabel.size",
+       "fontStyle": "platform.type.cardLabel.weight",
+       "lineHeight": "platform.type.cardLabel.line-height"
+      }
      }
     }
    }

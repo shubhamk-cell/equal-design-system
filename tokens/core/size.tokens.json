@@ -275,7 +275,7 @@
      "value": 44,
      "unit": "px"
     },
-    "$description": "iOS 44 · Android 48 (see Platform). · Android code today: EqualTheme.sizes.minTouchTarget is 48dp today → change to 44 (follows iOS by decision)",
+    "$description": "44 on both platforms. The OS guidelines (Apple 44pt, Material 48dp) are in Platform/min-tap-target, for reference only. · Android code today: EqualTheme.sizes.minTouchTarget is 48dp today → change to 44 (follows iOS by decision)",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "5:63",
@@ -930,6 +930,165 @@
       },
       "appCodeNote": {
        "android": "no Android token"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   }
+  },
+  "web": {
+   "breakpoint": {
+    "sm": {
+     "$type": "dimension",
+     "$value": {
+      "value": 640,
+      "unit": "px"
+     },
+     "$description": "Web breakpoint: small (min-width 640px). Marketing and web pages only.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "275:258",
+       "figmaName": "web/breakpoint/sm",
+       "collection": "Size",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used (web only)",
+        "android": "not used (web only)"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "dp"
+       }
+      }
+     }
+    },
+    "md": {
+     "$type": "dimension",
+     "$value": {
+      "value": 768,
+      "unit": "px"
+     },
+     "$description": "Web breakpoint: medium (min-width 768px).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "275:259",
+       "figmaName": "web/breakpoint/md",
+       "collection": "Size",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used (web only)",
+        "android": "not used (web only)"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "dp"
+       }
+      }
+     }
+    },
+    "lg": {
+     "$type": "dimension",
+     "$value": {
+      "value": 1024,
+      "unit": "px"
+     },
+     "$description": "Web breakpoint: large (min-width 1024px).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "275:260",
+       "figmaName": "web/breakpoint/lg",
+       "collection": "Size",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used (web only)",
+        "android": "not used (web only)"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "dp"
+       }
+      }
+     }
+    },
+    "xl": {
+     "$type": "dimension",
+     "$value": {
+      "value": 1280,
+      "unit": "px"
+     },
+     "$description": "Web breakpoint: extra large (min-width 1280px).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "275:261",
+       "figmaName": "web/breakpoint/xl",
+       "collection": "Size",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used (web only)",
+        "android": "not used (web only)"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "dp"
+       }
+      }
+     }
+    }
+   },
+   "content-width": {
+    "$type": "dimension",
+    "$value": {
+     "value": 1200,
+     "unit": "px"
+    },
+    "$description": "Web: maximum content width, centred, with 24 side padding below it.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "275:262",
+      "figmaName": "web/content-width",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "appCodeNote": {
+       "ios": "not used (web only)",
+       "android": "not used (web only)"
       },
       "units": {
        "ios": "pt",

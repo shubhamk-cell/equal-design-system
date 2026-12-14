@@ -349,3 +349,20 @@ Both are now drawn on the unified DS file's "Inputs & composer" page. No token a
 - Screens still hold raw numbers and colours: paddings and gaps written as numbers, `lineWidth:` values, about 200 uses of plain white or black (mostly over photos, on the call screen and in the media editor), and art colours in Discover, avatars and Equal's panel.
 - Brand green `#00B140` is still written directly in art: the Discover illustrations, Equal's thinking animation, the old Equal panel and one game tile.
 - Red buttons and menu items (`destructive`) are kept; the Equal AI app's rule that confirmations use the primary style is not applied here.
+
+## Contrast fixes from the unified DS (14 Dec 2026)
+
+Brought in from the unified Figma DS the same day, so the build and Figma agree (all values now pass WCAG 2.2 AA):
+
+| Token | Was (light / dark) | Now |
+|---|---|---|
+| `text.placeholder` | grey10 #AAAAAA / grey07 #777777 | #717171 / #9B9B9B (4.5:1) |
+| `fill.strong` | black 20% / white 30% | black 43% / white 34% (3:1, the sheet close glyph) |
+| `feedback.error` (dark) | red12 #FF6666 | #FF6A6A |
+| `component.selection.edge` | #D1D1D1 / #5E5E5E | #949494 / #666666 (3:1) |
+| `component.field.edge` | #D0D0D0 / #424242 | #949494 / #666666 (3:1) |
+| Avatar tone green ink (light) | #1F7A45 | #1F7945 |
+| Avatar tone orange ink (light) | #A2561C | #A1551C |
+
+These change pixels with "Equal DS changes" on; the off state (originals) is untouched. The toggle track keeps its colour (exempt by decision).
+Red destructive buttons are now the unified rule too: irreversible deletions use the Destructive kind in both brands.

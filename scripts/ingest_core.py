@@ -312,6 +312,29 @@ def describe(V, v):
     return typ, summary, description, ext
 
 
+def text_style_values(s, bound, byname, brand, plat):
+    """A text style's values for one brand and platform, the bound variables resolved."""
+    family, style, size, lh = s['family'], s['style'], num(s['size']), num(s['lh']['value'])
+    for field, key in bound.items():
+        a = byname[key]['resolved']['%s.light.%s' % (brand, plat)]
+        if field == 'fontFamily':
+            family = a
+        elif field == 'fontStyle':
+            style = a
+        elif field == 'fontSize':
+            size = a['value']
+        elif field == 'lineHeight':
+            lh = a['value']
+    weight = style if isinstance(style, int) else WEIGHTS.get(str(style).replace(' Italic', '').replace('Italic', 'Regular').replace(' ', ''))
+    if weight is None:
+        raise SystemExit('Text style %s: no weight known for font style "%s"' % (s['name'], style))
+    # letter spacing is a percentage of the font size in Figma for all but a few styles, which give it in pixels
+    spacing = {'unit': 'percent' if s['ls']['unit'] == 'PERCENT' else 'px', 'value': num(s['ls']['value'])}
+    spacing_px = num(size * spacing['value'] / 100) if spacing['unit'] == 'percent' else spacing['value']
+    return {'fontFamily': family, 'fontWeight': weight, 'fontSize': size, 'lineHeight': lh, 'letterSpacing': spacing, 'letterSpacingPx': spacing_px,
+            'italic': 'Italic' in str(s['style'])}
+
+
 def build_tokens(raw):
     V = Variables(raw)
     files, records = {}, []
@@ -347,29 +370,25 @@ def build_tokens(raw):
         tags, summary, _, _ = split_description(description)
         bound = {k: V.name(x) for k, x in sorted(s['bound'].items()) if x}
         name = style_name(s['name'], 'text')
-        per = {}
+        per, by_brand = {}, {}
         for plat, _, _ in PLATFORMS:
-            family, style, size, lh = s['family'], s['style'], num(s['size']), num(s['lh']['value'])
-            for field, key in bound.items():
-                a, b = byname[key]['resolved']['equal-ai.light.' + plat], byname[key]['resolved']['messages.light.' + plat]
-                if a != b:
-                    raise SystemExit('Text style %s: %s differs by brand; TOKENS.md says it does not' % (s['name'], field))
-                if field == 'fontFamily':
-                    family = a
-                elif field == 'fontStyle':
-                    style = a
-                elif field == 'fontSize':
-                    size = a['value']
-                elif field == 'lineHeight':
-                    lh = a['value']
-            weight = style if isinstance(style, int) else WEIGHTS.get(str(style).replace(' Italic', '').replace('Italic', 'Regular').replace(' ', ''))
-            if weight is None:
-                raise SystemExit('Text style %s: no weight known for font style "%s"' % (s['name'], style))
-            # letter spacing is a percentage of the font size in Figma for all but a few styles, which give it in pixels
-            spacing = {'unit': 'percent' if s['ls']['unit'] == 'PERCENT' else 'px', 'value': num(s['ls']['value'])}
-            spacing_px = num(size * spacing['value'] / 100) if spacing['unit'] == 'percent' else spacing['value']
-            per[plat] = {'fontFamily': family, 'fontWeight': weight, 'fontSize': size, 'lineHeight': lh, 'letterSpacing': spacing, 'letterSpacingPx': spacing_px,
-                         'italic': 'Italic' in str(s['style'])}
+            # a style's family and weight may differ by brand (Role/button's weight does); its size and line height may not
+            vals = {b[0]: text_style_values(s, bound, byname, b[0], plat) for b in BRANDS}
+            default = vals[BRANDS[0][0]]
+            differs = sorted(k for k in default if any(vals[b[0]][k] != default[k] for b in BRANDS))
+            if set(differs) - {'fontFamily', 'fontWeight'}:
+                raise SystemExit('Text style %s: %s differs by brand; TOKENS.md says only the family and weight may' % (s['name'], ', '.join(differs)))
+            per[plat] = default
+            for b in BRANDS[1:]:
+                if vals[b[0]] != default:
+                    by_brand.setdefault(b[0], {})[plat] = vals[b[0]]
+            family, weight, size, lh, spacing_px = default['fontFamily'], default['fontWeight'], default['fontSize'], default['lineHeight'], default['letterSpacingPx']
+            spacing = default['letterSpacing']
+            # a value that differs by brand refers to the bound token, which the brand set resolves
+            if 'fontFamily' in differs:
+                family = '{%s}' % bound['fontFamily']
+            if 'fontWeight' in differs:
+                weight = '{%s}' % bound['fontStyle']
             token = {'$type': 'typography',
                      '$value': {'fontFamily': family, 'fontSize': {'value': size, 'unit': 'px'}, 'fontWeight': weight,
                                 'letterSpacing': {'value': spacing_px, 'unit': 'px'}, 'lineHeight': num(lh / size)}}
@@ -378,8 +397,11 @@ def build_tokens(raw):
             token['$extensions'] = {EXT: {'figmaStyle': s['name'], 'figmaId': s['id'], 'origin': origin_of(tags), 'tags': tags, 'lineHeightPx': lh,
                                           'letterSpacing': spacing, 'italic': per[plat]['italic'], 'boundTo': bound}}
             put(files.setdefault('tokens/platform/%s.tokens.json' % plat, {}), name, token)
-        styles.append({'name': name, 'figma': {'id': s['id'], 'name': s['name'], 'description': description, 'tags': tags}, 'description': summary,
-                       'origin': origin_of(tags), 'boundTo': bound, 'platforms': per})
+        style = {'name': name, 'figma': {'id': s['id'], 'name': s['name'], 'description': description, 'tags': tags}, 'description': summary,
+                 'origin': origin_of(tags), 'boundTo': bound, 'platforms': per}
+        if by_brand:
+            style['brands'] = by_brand   # the other brands' values, where they differ from the default brand's
+        styles.append(style)
 
     # effect styles: shadow tokens
     effects = []
@@ -532,7 +554,7 @@ def build_swift(ref, brand, label):
         groups.setdefault(head, []).append((member, '        /// %s\n        %s' % (r['name'], line)))
     text = []
     for s in ref['textStyles']:
-        p = s['platforms']['ios']
+        p = s.get('brands', {}).get(brand, {}).get('ios', s['platforms']['ios'])
         member = swift_member(s['name'].split('.')[1:])
         text.append((member, '        /// %s\n        public static let %s = TextStyle(fontFamily: "%s", fontSize: %s, lineHeight: %s, weight: %s, italic: %s, tracking: %s)'
                      % (s['name'], member, p['fontFamily'], p['fontSize'], p['lineHeight'], SWIFT_WEIGHT[p['fontWeight']], 'true' if p['italic'] else 'false',

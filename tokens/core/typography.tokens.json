@@ -1468,6 +1468,136 @@
      }
     }
    }
+  },
+  "web": {
+   "size": {
+    "display-1": {
+     "$type": "dimension",
+     "$value": {
+      "value": 48,
+      "unit": "px"
+     },
+     "$description": "Web display headline 1: DM Sans Bold 48/56, tracking −2.6%. Marketing hero only.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "275:263",
+       "figmaName": "web/size/display-1",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used (web only)",
+        "android": "not used (web only)"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "display-2": {
+     "$type": "dimension",
+     "$value": {
+      "value": 64,
+      "unit": "px"
+     },
+     "$description": "Web display headline 2: DM Sans Bold 64/72, tracking −2.6%. Large-screen hero (lg and up).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "275:265",
+       "figmaName": "web/size/display-2",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used (web only)",
+        "android": "not used (web only)"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    }
+   },
+   "line-height": {
+    "display-1": {
+     "$type": "dimension",
+     "$value": {
+      "value": 56,
+      "unit": "px"
+     },
+     "$description": "Web display headline 1 line height.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "275:264",
+       "figmaName": "web/line-height/display-1",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used (web only)",
+        "android": "not used (web only)"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    },
+    "display-2": {
+     "$type": "dimension",
+     "$value": {
+      "value": 72,
+      "unit": "px"
+     },
+     "$description": "Web display headline 2 line height.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "275:266",
+       "figmaName": "web/line-height/display-2",
+       "collection": "Typography",
+       "origin": "equal-ai",
+       "tags": [
+        "Core"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used (web only)",
+        "android": "not used (web only)"
+       },
+       "units": {
+        "ios": "pt",
+        "android": "sp"
+       }
+      }
+     }
+    }
+   }
   }
  }
 }

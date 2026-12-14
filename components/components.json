@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-12T15:46:50.407Z"
+  "exportedAt": "2026-12-14T06:46:26.223Z"
  },
  "pages": [
   {
@@ -46,7 +46,7 @@
    "documentationFrame": {
     "id": "6:2",
     "width": 1600,
-    "height": 2907
+    "height": 2939
    },
    "intro": [
     "EQUAL DESIGN SYSTEM · V1.0 · DEC 2026",
@@ -151,12 +151,12 @@
       "x": 80,
       "y": 1864,
       "width": 1440,
-      "height": 561
+      "height": 593
      },
      "image": {
       "file": "assets/figma/getting-started/6-115.png",
       "width": 1440,
-      "height": 561
+      "height": 593
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -168,7 +168,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2481,
+      "y": 2513,
       "width": 1440,
       "height": 330
      },
@@ -191,7 +191,7 @@
    "documentationFrame": {
     "id": "7:2",
     "width": 1600,
-    "height": 13529
+    "height": 13411
    },
    "intro": [
     "FOUNDATIONS · COLOR",
@@ -544,12 +544,12 @@
       "x": 80,
       "y": 9203,
       "width": 1440,
-      "height": 953
+      "height": 835
      },
      "image": {
       "file": "assets/figma/color/8-725.png",
       "width": 1440,
-      "height": 953
+      "height": 835
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -563,7 +563,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 10212,
+      "y": 10094,
       "width": 1440,
       "height": 540
      },
@@ -584,7 +584,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 10808,
+      "y": 10690,
       "width": 1440,
       "height": 1366
      },
@@ -605,7 +605,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 12230,
+      "y": 12112,
       "width": 1440,
       "height": 261
      },
@@ -626,7 +626,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 12547,
+      "y": 12429,
       "width": 1440,
       "height": 886
      },
@@ -649,7 +649,7 @@
    "documentationFrame": {
     "id": "42:2",
     "width": 1600,
-    "height": 3972
+    "height": 3992
    },
    "intro": [
     "FOUNDATIONS",
@@ -666,12 +666,12 @@
       "x": 80,
       "y": 284,
       "width": 1440,
-      "height": 364
+      "height": 384
      },
      "image": {
       "file": "assets/figma/typography/42-7.png",
       "width": 1440,
-      "height": 364
+      "height": 384
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -685,7 +685,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 704,
+      "y": 724,
       "width": 1440,
       "height": 1322
      },
@@ -706,7 +706,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2082,
+      "y": 2102,
       "width": 1440,
       "height": 393
      },
@@ -730,7 +730,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2531,
+      "y": 2551,
       "width": 1440,
       "height": 817
      },
@@ -749,7 +749,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 3404,
+      "y": 3424,
       "width": 1440,
       "height": 298
      },
@@ -768,7 +768,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 3758,
+      "y": 3778,
       "width": 1440,
       "height": 118
      },
@@ -1100,7 +1100,7 @@
    "documentationFrame": {
     "id": "19:2",
     "width": 1600,
-    "height": 3295
+    "height": 3315
    },
    "intro": [
     "FOUNDATIONS",
@@ -1161,12 +1161,12 @@
       "x": 80,
       "y": 2127,
       "width": 1440,
-      "height": 718
+      "height": 738
      },
      "image": {
       "file": "assets/figma/platform-ios-and-android/19-125.png",
       "width": 1440,
-      "height": 718
+      "height": 738
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -1178,7 +1178,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2901,
+      "y": 2921,
       "width": 1440,
       "height": 298
      },
@@ -1206,7 +1206,7 @@
    "intro": [
     "FOUNDATIONS",
     "Iconography",
-    "Each platform draws its icons natively. Equal AI on iOS uses SF Symbols through DSIcon: 83 icons named by meaning. Equal AI on Android uses Material Icons, one per DSIcon name, filled or outlined to match iOS. The Messages extension adds Fluent System Icons on iOS, plus a few Lucide and Tabler glyphs for read ticks and calls. Every glyph is a component bound to text/primary, so it follows Light, Dark and the product mode."
+    "Each platform draws its icons natively. Equal AI on iOS uses SF Symbols through DSIcon: 90 icons named by meaning. Equal AI on Android uses Material Icons, one per DSIcon name, filled or outlined to match iOS. The Messages extension adds Fluent System Icons on iOS, plus a few Lucide and Tabler glyphs for read ticks and calls. Every glyph is a component bound to text/primary, so it follows Light, Dark and the product mode."
    ],
    "sections": [
     {
@@ -2803,7 +2803,7 @@
      "id": "46:436",
      "name": "Icon · Android/doneAll",
      "type": "component",
-     "description": "DSIcon.doneAll on Android → Material Icons done_all (Filled), 24 dp. Compose: Icons.Filled.DoneAll. Filled where the iOS SF Symbol is .fill, Outlined where it is an outline.",
+     "description": "DSIcon.doneAll on Android → Material Icons check_circle (Filled), 24 dp. Compose: Icons.Filled.CheckCircle. Matches iOS checkmark.circle.fill (\"Android follows iOS\"; SF Symbols has no double tick). Changed from done_all on 14 Dec 2026 (RECONCILIATION §9 #40).",
      "size": {
       "width": 24,
       "height": 24
@@ -4052,6 +4052,118 @@
      "name": "Icon · Android/stop",
      "type": "component",
      "description": "DSIcon.stop on Android → Material Icons stop (Filled), 24 dp. Compose: Icons.Filled.Stop. Filled where the iOS SF Symbol is .fill, Outlined where it is an outline.",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "271:7",
+     "name": "Icon · Android/exclamationmark.circle",
+     "type": "component",
+     "description": "DSIcon.exclamationmark.circle on Android → Material Icons error_outline, 24 dp. Compose: Icons.Outlined.ErrorOutline. Material's own error is solid even in the Outlined style, so the _outline icon matches the iOS outline glyph. Added 14 Dec 2026 (RECONCILIATION §9 #12).",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "271:11",
+     "name": "Icon · Android/hand.thumbsup",
+     "type": "component",
+     "description": "DSIcon.hand.thumbsup on Android → Material Icons thumb_up (Outlined), 24 dp. Compose: Icons.Outlined.ThumbUp. Filled where the iOS SF Symbol is .fill, Outlined where it is an outline. Added 14 Dec 2026 (RECONCILIATION §9 #12).",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "271:15",
+     "name": "Icon · Android/hand.thumbsup.fill",
+     "type": "component",
+     "description": "DSIcon.hand.thumbsup.fill on Android → Material Icons thumb_up (Filled), 24 dp. Compose: Icons.Filled.ThumbUp. Filled where the iOS SF Symbol is .fill, Outlined where it is an outline. Added 14 Dec 2026 (RECONCILIATION §9 #12).",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "271:19",
+     "name": "Icon · Android/hand.thumbsdown",
+     "type": "component",
+     "description": "DSIcon.hand.thumbsdown on Android → Material Icons thumb_down (Outlined), 24 dp. Compose: Icons.Outlined.ThumbDown. Filled where the iOS SF Symbol is .fill, Outlined where it is an outline. Added 14 Dec 2026 (RECONCILIATION §9 #12).",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "271:23",
+     "name": "Icon · Android/hand.thumbsdown.fill",
+     "type": "component",
+     "description": "DSIcon.hand.thumbsdown.fill on Android → Material Icons thumb_down (Filled), 24 dp. Compose: Icons.Filled.ThumbDown. Filled where the iOS SF Symbol is .fill, Outlined where it is an outline. Added 14 Dec 2026 (RECONCILIATION §9 #12).",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "271:27",
+     "name": "Icon · Android/phone.down",
+     "type": "component",
+     "description": "DSIcon.phone.down on Android → Material Icons call_end (Filled), 24 dp. Compose: Icons.Filled.CallEnd. SF phone.down is an outline; Material has no matching outline, and call_end reads the same at 24 dp. Added 14 Dec 2026 (RECONCILIATION §9 #12).",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "271:31",
+     "name": "Icon · Android/star.fill",
+     "type": "component",
+     "description": "DSIcon.star.fill on Android → Material Icons star (Filled), 24 dp. Compose: Icons.Filled.Star. Filled where the iOS SF Symbol is .fill, Outlined where it is an outline. Added 14 Dec 2026 (RECONCILIATION §9 #12).",
      "size": {
       "width": 24,
       "height": 24
@@ -6153,7 +6265,7 @@
      "title": "Equal robot · states and errors",
      "tag": "CORE",
      "lead": [
-      "The robot in a scene, as the hero of a full-screen state. Error, no-internet and addresses art ship separate light and dark files; the rest use one file in both modes."
+      "The robot in a scene, as the hero of a full-screen state. Error, no-internet, success and addresses art ship separate light and dark files; the rest use one file in both modes."
      ],
      "frame": {
       "x": 80,
@@ -10394,22 +10506,6 @@
      "brands": []
     },
     {
-     "id": "27:155",
-     "name": "Verified seal",
-     "type": "component",
-     "description": "Verified expert seal · Messages · NEW. Green starburst check after an expert's name in bubbles and rows (Anjali ✓ · Health expert). 16, text/action.",
-     "size": {
-      "width": 16,
-      "height": 16
-     },
-     "properties": {},
-     "variants": [],
-     "tokens": [],
-     "textStyles": [],
-     "elevation": [],
-     "brands": []
-    },
-    {
      "id": "171:204",
      "name": "Caller avatar · Equal AI",
      "type": "component-set",
@@ -11349,7 +11445,7 @@
      "id": "34:34",
      "name": "Toggle",
      "type": "component-set",
-     "description": "Toggle. DS toggle (Equal AI · DSToggle, 3 uses: call preferences ×2 with the .mute bell glyphs, WhatsApp updates): 58 × 34, thumb 26 inset 4; track the same on and off (ships #E0E0E0 / #212121 with inner shadows), thumb button/primary when on, white / #6E6E6E when off; no disabled styling, so no Disabled variant. Settings toggle (Equal AI · SettingsToggleStyle, 2 uses: AI data sharing, assistant snooze): 44 × 24, track button/primary on / #E0E0E0 off, white 20 thumb inset 2, 50% when disabled. Native (Messages · EqualSwitch): the system switch tinted button/primary; 28 uses via YouToggleRow. Android: Material Switch with the same colours.",
+     "description": "Toggle. DS toggle (Equal AI · DSToggle, 3 uses: call preferences ×2 with the .mute bell glyphs, WhatsApp updates): ships 58 × 34 → change to 56 × 36 (switch token and Platform page), thumb 26 inset 4; track the same on and off (ships #E0E0E0 / #212121 with inner shadows), thumb button/primary when on, white / #6E6E6E when off; no disabled styling, so no Disabled variant. Settings toggle (Equal AI · SettingsToggleStyle, 2 uses: AI data sharing, assistant snooze): 44 × 24, track button/primary on / #E0E0E0 off, white 20 thumb inset 2, 50% when disabled. Native (Messages · EqualSwitch): the system switch tinted button/primary; 28 uses via YouToggleRow. Android follows iOS: the same DS toggle and settings toggle drawn in Compose; the native switch is 51 × 31 like iOS (Android today: Material Switch 52 × 32 → change).",
      "size": {
       "width": 384,
       "height": 185
@@ -13590,7 +13686,7 @@
      "title": "Dialogs",
      "tag": "CORE",
      "lead": [
-      "A dialog interrupts, so keep it for destructive or irreversible choices. It sits 32 from the screen edges over a scrim of brand/black at opacity/disabled."
+      "A dialog interrupts, so keep it for destructive or irreversible choices. It sits 32 from the screen edges over a scrim of bg/overlay."
      ],
      "frame": {
       "x": 80,
@@ -13711,7 +13807,7 @@
      "id": "59:150",
      "name": "Dialog",
      "type": "component-set",
-     "description": "Dialog · Equal AI (core) · ModalDialog. A centred card over a black 45% scrim: bg/surface, radius layout/sheet 28, max width 360, 32 from the screen edges; content brings 24 × 20 padding (the dialog itself has none). Close button (xmark.circle.fill, .title) exists but is hidden at the only call site (onboarding permission step, max height 460). Messages has no custom dialog: EqualDialog has 0 call sites; all 22 .equalDialog calls render the system confirmationDialog (see System action sheet on Bottom sheets). Android: Material AlertDialog with these values.",
+     "description": "Dialog · Equal AI (core) · ModalDialog. A centred card over the bg/overlay scrim: bg/surface, radius layout/sheet 28, max width 360, 32 from the screen edges; content brings 24 × 20 padding (the dialog itself has none). Close button (xmark.circle.fill, .title) exists but is hidden at the only call site (onboarding permission step, max height 460). Messages has no custom dialog: EqualDialog has 0 call sites; all 22 .equalDialog calls render the system confirmationDialog (see System action sheet on Bottom sheets). Android follows iOS: the same dialog drawn in Compose (Android today: Material AlertDialog → change).",
      "size": {
       "width": 379,
       "height": 286
@@ -14094,7 +14190,7 @@
      "id": "143:226",
      "name": "Sheet action · Equal AI",
      "type": "component-set",
-     "description": "Sheet action · Equal AI (core) · InfoSheetActionButton. Full-width capsule actions inside InfoSheet and its relatives (Callout 16, padding 14, optional 18 leading glyph). Primary — button/primary, Bold label in text/on-action (PrimaryButtonStyle: 80% opacity and 0.95 scale on press). Secondary — pureColor with an 8% edge, SemiBold. Text — underlined Callout SemiBold, no capsule. Outlined (primary) — action 12% fill + action edge (MutedContacts “Unmute”). Outlined (error) — #FF0000 12% + #FF0000 edge (“Revoke consent & log out”). Destructive — #C50000 in both themes with a white Bold label (“Delete” + trash.fill). These are the only outline buttons in Equal AI; there is no generic Outline button. Android follows iOS.",
+     "description": "Sheet action · Equal AI (core) · InfoSheetActionButton. Full-width capsule actions inside InfoSheet and its relatives (Callout 16, padding 14, optional 18 leading glyph). Primary — button/primary, Bold label in text/on-action (PrimaryButtonStyle: 80% opacity and 0.95 scale on press). Secondary — pureColor with an 8% edge, SemiBold. Text — underlined Callout SemiBold, no capsule. Outlined (primary) — action 12% fill + action edge (no shipped use; Unmute uses Primary). Outlined (error) — #FF0000 12% + #FF0000 edge (“Revoke consent & log out”). Destructive — #C50000 in both themes with a white Bold label (“Delete” + trash.fill). These are the only outline buttons in Equal AI; there is no generic Outline button. Android follows iOS.",
      "size": {
       "width": 425,
       "height": 416
@@ -14102,7 +14198,7 @@
      "properties": {
       "Label": {
        "type": "text",
-       "default": "Open settings",
+       "default": "Open Settings",
        "options": null
       },
       "Icon": {
@@ -14190,7 +14286,7 @@
      "id": "145:259",
      "name": "Info sheet · Equal AI",
      "type": "component-set",
-     "description": "",
+     "description": "Info sheet · Equal AI (core) · InfoSheet. An 80 3D illustration (120 for Unmute) 24 from the top, the title in Role/sheetTitle (Title 2 SemiBold), an optional subtitle in Callout at 50%, the body in Callout at 70%, then Sheet actions: primary 28 below, secondary 16 below that, and 32 to the bottom. Close is xmark.circle.fill 16 in. Kinds: Delete chat (Destructive action), Enable permissions, Unmute (Primary action), Revoke consent (Outlined error action). Android follows iOS.",
      "size": {
       "width": 1772,
       "height": 432
@@ -14243,14 +14339,16 @@
       "color.stroke.medium",
       "color.text.on-action",
       "color.text.primary",
+      "platform.type.sheetTitle.line-height",
+      "platform.type.sheetTitle.size",
+      "platform.type.sheetTitle.weight",
       "radius.layout.sheet",
       "typography.family.base",
       "typography.ios.line-height.callout",
-      "typography.ios.line-height.title2",
-      "typography.ios.size.callout",
-      "typography.ios.size.title2"
+      "typography.ios.size.callout"
      ],
      "textStyles": [
+      "text.role.sheetTitle",
       "text.scale-ios.callout.regular"
      ],
      "elevation": [],
@@ -14260,7 +14358,7 @@
      "id": "145:260",
      "name": "Snooze error sheet · Equal AI",
      "type": "component",
-     "description": "",
+     "description": "Snooze error sheet · Equal AI (core). The one Equal AI sheet with a grabber; it also shows the close button (every other Equal AI sheet shows only the close button). Title in Title 3, body in Callout. Android follows iOS.",
      "size": {
       "width": 393,
       "height": 323
@@ -14276,15 +14374,17 @@
       "color.fill.strong",
       "color.text.on-action",
       "color.text.primary",
+      "platform.type.cardTitle.line-height",
+      "platform.type.cardTitle.size",
+      "platform.type.cardTitle.weight",
       "radius.layout.sheet",
       "spacing.scale.small",
       "typography.family.base",
       "typography.ios.line-height.subhead",
-      "typography.ios.line-height.title3",
-      "typography.ios.size.subhead",
-      "typography.ios.size.title3"
+      "typography.ios.size.subhead"
      ],
      "textStyles": [
+      "text.role.cardTitle",
       "text.scale-ios.subhead.emphasized",
       "text.scale-ios.subhead.regular"
      ],
@@ -14297,7 +14397,7 @@
      "id": "145:274",
      "name": "Announcement sheet · Equal AI",
      "type": "component",
-     "description": "",
+     "description": "Announcement sheet · Equal AI (core). Introduces a feature: title, body and a content slot, then Sheet actions. Android follows iOS.",
      "size": {
       "width": 393,
       "height": 538
@@ -14336,7 +14436,7 @@
      "id": "145:293",
      "name": "Upgrade sheet · Equal AI",
      "type": "component",
-     "description": "",
+     "description": "Upgrade sheet · Equal AI (core). Gates a plan feature. Today it uses system fonts (20 / 14 / 13 / 16 / 15) instead of DM Sans text styles, a system-yellow lock, a #2A2929 dark CTA label and a hand-drawn 28-radius CTA. Proposal: rebuild it as an Info sheet with a Primary Sheet action. Android follows iOS.",
      "size": {
       "width": 393,
       "height": 294
@@ -15104,7 +15204,7 @@
    "documentationFrame": {
     "id": "64:46",
     "width": 1600,
-    "height": 2823
+    "height": 2843
    },
    "intro": [
     "COMPONENTS",
@@ -15117,7 +15217,7 @@
      "title": "Equal AI bars",
      "tag": "CORE",
      "lead": [
-      "Native navigation bar (inline title, 44) and the native tab bar with Chats and You; the 72 Equal button floats on the tab row."
+      "Native navigation bar (inline title, 44) and the native tab bar with Chats and You; the 70 Equal button floats on the tab row."
      ],
      "frame": {
       "x": 80,
@@ -15192,12 +15292,12 @@
       "x": 80,
       "y": 2043,
       "width": 1440,
-      "height": 360
+      "height": 380
      },
      "image": {
       "file": "assets/figma/navigation/64-348.png",
       "width": 1440,
-      "height": 360
+      "height": 380
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -15209,7 +15309,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2459,
+      "y": 2479,
       "width": 1440,
       "height": 268
      },
@@ -15332,7 +15432,7 @@
      "id": "63:49",
      "name": "Tab bar (Equal AI)",
      "type": "component-set",
-     "description": "Tab bar · Equal AI (core) · MainTabView. The native TabView (iOS 26 Liquid Glass bar; the classic 49 row before iOS 26) with two tabs: Chats (chat ↔ chat.fill when selected) and You (your avatar). Selected tint text/action, unselected text/primary, micro labels. The 72 Equal button floats beside it. Android follows iOS: same two tabs and floating Equal button (Android today: a custom 75 floating pill on bg/raised with a 67 EqualOrb, selected chip fill/brand-subtle → change).",
+     "description": "Tab bar · Equal AI (core) · MainTabView. The native TabView (iOS 26 Liquid Glass bar; the classic 49 row before iOS 26) with two tabs: Chats (chat ↔ chat.fill when selected) and You (your avatar). Selected tint text/action, unselected text/primary, micro labels. The 70 Equal button floats beside it. Android follows iOS: same two tabs and floating Equal button (Android today: a custom 75 floating pill on bg/raised with a 67 EqualOrb, selected chip fill/brand-subtle → change).",
      "size": {
       "width": 443,
       "height": 214
@@ -15388,7 +15488,7 @@
      "id": "63:78",
      "name": "Top bar (Messages)",
      "type": "component-set",
-     "description": "Top bar · Messages extension. What ships is the native navigation bar (EqualTopBar, the custom 56 / 48 bar, has 0 call sites and is dropped): .navigationTitle on 24 screens — Inline on 20 (44 tall, the title centred in appBarTitle 17 SemiBold, the system Liquid Glass back at 44), Large title on 4 (34 Bold under the 44 bar, collapsing to Inline on scroll). Page colour behind it, no hairline until content scrolls under. Exceptions drawn elsewhere: the Chats root uses its own header (Cards & banners · Chats header), a chat uses Chat header, and selection mode uses the selection bar in the thread. Removed: Selection (never shipped as a top bar). Android: a Material TopAppBar (small / large) with these type roles.",
+     "description": "Top bar · Messages extension. What ships is the native navigation bar (EqualTopBar, the custom 56 / 48 bar, has 0 call sites and is dropped): .navigationTitle on 24 screens — Inline on 20 (44 tall, the title centred in appBarTitle 17 SemiBold, the system Liquid Glass back at 44), Large title on 4 (34 Bold under the 44 bar, collapsing to Inline on scroll). Page colour behind it, no hairline until content scrolls under. Exceptions drawn elsewhere: the Chats root uses its own header (Cards & banners · Chats header), a chat uses Chat header, and selection mode uses the selection bar in the thread. Removed: Selection (never shipped as a top bar). Android follows iOS: the same Inline and Large title bars drawn in Compose, with the Android appBarTitle role (Android today: Material TopAppBar → change).",
      "size": {
       "width": 443,
       "height": 170
@@ -18055,6 +18155,9 @@
       "color.component.timeline.timestamp",
       "color.component.timeline.waveform-track",
       "color.text.on-action",
+      "platform.type.cardLabel.line-height",
+      "platform.type.cardLabel.size",
+      "platform.type.cardLabel.weight",
       "typography.family.base",
       "typography.ios.line-height.caption1",
       "typography.ios.line-height.caption2",
@@ -18198,7 +18301,7 @@
    "documentationFrame": {
     "id": "69:18",
     "width": 1600,
-    "height": 4836
+    "height": 4860
    },
    "intro": [
     "COMPONENTS",
@@ -18217,12 +18320,12 @@
       "x": 80,
       "y": 263,
       "width": 1440,
-      "height": 974
+      "height": 998
      },
      "image": {
       "file": "assets/figma/feedback-and-loading/69-23.png",
       "width": 1198,
-      "height": 974
+      "height": 998
      },
      "usesComponents": [
       "21:14",
@@ -18241,7 +18344,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1293,
+      "y": 1317,
       "width": 1440,
       "height": 319
      },
@@ -18264,7 +18367,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1668,
+      "y": 1692,
       "width": 1440,
       "height": 2187
      },
@@ -18288,7 +18391,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 3911,
+      "y": 3935,
       "width": 1440,
       "height": 505
      },
@@ -18307,7 +18410,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 4472,
+      "y": 4496,
       "width": 1440,
       "height": 268
      },
@@ -18453,7 +18556,7 @@
      "description": "Skeleton row · Messages extension · NEW · EqualSkeletonRow. A 52 circle and two pills (140 × 12, full × 10), 12 apart, padding 16 × 12. Stand-in for a chat row while the list loads. Android follows iOS.\nCode check: matches EqualSkeletonRow (52 circle, bars 140 × 12 and full × 10, gap 12, padding 16 × 12; States2:104 ×7). Flag: live chat rows use a 60 avatar with padding 10 / 8 / 12, so the skeleton does not line up with Chat row — align it to 60 when the row next changes.",
      "size": {
       "width": 393,
-      "height": 76
+      "height": 84
      },
      "properties": {
       "Avatar": {
@@ -19978,6 +20081,255 @@
     }
    ],
    "components": []
+  },
+  {
+   "id": "278:8",
+   "name": "Drafts · design review",
+   "slug": "drafts-design-review",
+   "group": "Drafts",
+   "documentationFrame": null,
+   "intro": [],
+   "sections": [],
+   "components": [
+    {
+     "id": "278:11",
+     "name": "Skeleton row · Equal AI [DRAFT]",
+     "type": "component",
+     "description": "Skeleton row · Equal AI. Loading placeholder for Chat row (Equal AI): a 42 circle (its avatar size) and two shimmer bars, 12 / 16 padding. DRAFT for design review (14 Dec 2026, RECONCILIATION §9 #28). Not shipped; don't build from it until design signs off.",
+     "size": {
+      "width": 393,
+      "height": 66
+     },
+     "properties": {
+      "Avatar": {
+       "type": "boolean",
+       "default": true,
+       "options": null
+      }
+     },
+     "variants": [],
+     "tokens": [
+      "color.bg.fill"
+     ],
+     "textStyles": [],
+     "elevation": [],
+     "brands": [
+      "messages"
+     ]
+    },
+    {
+     "id": "278:17",
+     "name": "Icon · iOS/block [DRAFT]",
+     "type": "component",
+     "description": "DSIcon.block → SF Symbol nosign, drawn with Image(dsIcon: .block). Shown at 17 pt (body) Regular in a 24 frame. The glyph here is a stand-in with the right proportions; export the real nosign symbol before shipping. DRAFT for design review (14 Dec 2026, RECONCILIATION §9 #33). Not shipped; don't build from it until design signs off.",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [
+      "color.text.primary"
+     ],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "278:21",
+     "name": "Icon · Android/block [DRAFT]",
+     "type": "component",
+     "description": "DSIcon.block on Android → Material Icons block (Filled), 24 dp. Compose: Icons.Filled.Block. DRAFT for design review (14 Dec 2026, RECONCILIATION §9 #33). Not shipped; don't build from it until design signs off.",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [
+      "color.text.primary"
+     ],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "278:35",
+     "name": "Sheet action · Equal AI · states [DRAFT]",
+     "type": "component-set",
+     "description": "Sheet action · Equal AI states. Loading: the Primary capsule with a 20 spinner before the label in progress form (\"Unmute\" → \"Unmuting…\"), not tappable, same width. Disabled: button/disabled fill with text/on-action-disabled label. Merge into Sheet action · Equal AI as a State property after review. DRAFT for design review (14 Dec 2026, RECONCILIATION §9 #34). Not shipped; don't build from it until design signs off.",
+     "size": {
+      "width": 738,
+      "height": 81
+     },
+     "properties": {
+      "State": {
+       "type": "variant",
+       "default": "Loading",
+       "options": [
+        "Loading",
+        "Disabled"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "278:26",
+       "name": "State=Loading",
+       "width": 345,
+       "height": 49
+      },
+      {
+       "id": "278:29",
+       "name": "State=Disabled",
+       "width": 345,
+       "height": 49
+      }
+     ],
+     "tokens": [
+      "color.button.disabled",
+      "color.button.primary",
+      "color.text.on-action",
+      "color.text.on-action-disabled",
+      "typography.family.base",
+      "typography.ios.line-height.callout",
+      "typography.ios.size.callout"
+     ],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "279:42",
+     "name": "Plan card · Equal AI [DRAFT]",
+     "type": "component-set",
+     "description": "Plan card · Equal AI. One plan on the paywall: Plan chip, plan name in Role/cardTitle, price, then three benefits with checkmarks. Selected: 2 button/primary edge; unselected: 1 stroke/subtle. Uses only Equal AI tokens (not the Messages plan-card tokens). Benefit copy and price are placeholders until Content approves the Gold benefit list. DRAFT for design review (14 Dec 2026, RECONCILIATION §9 #35). Not shipped; don't build from it until design signs off.",
+     "size": {
+      "width": 734,
+      "height": 248
+     },
+     "properties": {
+      "Selected": {
+       "type": "variant",
+       "default": "false",
+       "options": [
+        "false",
+        "true"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "279:8",
+       "name": "Selected=false",
+       "width": 343,
+       "height": 214
+      },
+      {
+       "id": "279:25",
+       "name": "Selected=true",
+       "width": 343,
+       "height": 216
+      }
+     ],
+     "tokens": [
+      "color.bg.surface",
+      "color.button.primary",
+      "color.stroke.subtle",
+      "color.text.primary",
+      "color.text.secondary",
+      "platform.type.body.line-height",
+      "platform.type.body.size",
+      "platform.type.body.weight",
+      "platform.type.cardTitle.line-height",
+      "platform.type.cardTitle.size",
+      "platform.type.cardTitle.weight",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.body",
+      "text.role.cardTitle"
+     ],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "279:44",
+     "name": "Paywall footer · Equal AI [DRAFT]",
+     "type": "component",
+     "description": "Paywall footer · Equal AI. Pinned under the plan cards: Primary Large button (label \"Continue\" or the plan action Content picks), a Text button \"Restore purchase\", then the renewal terms in Role/caption, centred. 16 side margins, 24 to the safe area. DRAFT for design review (14 Dec 2026, RECONCILIATION §9 #35). Not shipped; don't build from it until design signs off.",
+     "size": {
+      "width": 393,
+      "height": 156
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [
+      "brand.component.button.padding-h-large",
+      "brand.component.button.padding-h-regular",
+      "color.bg.primary",
+      "color.button.primary",
+      "color.text.secondary",
+      "platform.type.caption.line-height",
+      "platform.type.caption.size",
+      "platform.type.caption.weight",
+      "spacing.scale.small",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.caption"
+     ],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "279:69",
+     "name": "On it status · Equal AI [DRAFT]",
+     "type": "component-set",
+     "description": "On it status · Equal AI. Shows On it mode in the chat: a 20 spinner and one line of plain progress with a full stop (\"Understanding your request.\", \"Calling the clinic.\"). No push (On it never pushes). The line updates in place; Needs you and Done replace it. DRAFT for design review (14 Dec 2026, RECONCILIATION §9 #44). Not shipped; don't build from it until design signs off.",
+     "size": {
+      "width": 440,
+      "height": 76
+     },
+     "properties": {
+      "Step": {
+       "type": "variant",
+       "default": "Thinking",
+       "options": [
+        "Thinking",
+        "Working"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "279:59",
+       "name": "Step=Thinking",
+       "width": 231,
+       "height": 44
+      },
+      {
+       "id": "279:64",
+       "name": "Step=Working",
+       "width": 161,
+       "height": 44
+      }
+     ],
+     "tokens": [
+      "color.bg.surface",
+      "color.text.secondary",
+      "platform.type.status.line-height",
+      "platform.type.status.size",
+      "platform.type.status.weight",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.status"
+     ],
+     "elevation": [],
+     "brands": []
+    }
+   ]
   }
  ]
 }

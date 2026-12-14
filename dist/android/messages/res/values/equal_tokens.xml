@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Equal design tokens for Messages on Android. -->
-<!-- Generated from the Figma export of 2026-12-12T15:46:50.407Z by scripts/ingest.py. Do not edit. -->
+<!-- Generated from the Figma export of 2026-12-14T06:46:26.223Z by scripts/ingest.py. Do not edit. -->
 <!-- Lengths are dp, text sizes sp, durations milliseconds, opacity 0 to 1. A colour's alpha is rounded to 1/255, as Android resources require. -->
 <resources>
     <color name="eq_brand_action_light">#FF007A2C</color>
@@ -27,7 +27,7 @@
     <color name="eq_color_bg_glass_soft">#99FFFFFF</color>
     <color name="eq_color_text_primary">#FF111111</color>
     <color name="eq_color_text_secondary">#FF555555</color>
-    <color name="eq_color_text_placeholder">#FFAAAAAA</color>
+    <color name="eq_color_text_placeholder">#FF717171</color>
     <color name="eq_color_text_action">#FF007A2C</color>
     <color name="eq_color_text_action_disabled">#FFCCCCCC</color>
     <color name="eq_color_text_on_action">#FFFFFFFF</color>
@@ -47,7 +47,7 @@
     <color name="eq_color_stroke_strong">#52000000</color>
     <color name="eq_color_fill_subtle">#0D000000</color>
     <color name="eq_color_fill_medium">#14000000</color>
-    <color name="eq_color_fill_strong">#33000000</color>
+    <color name="eq_color_fill_strong">#6E000000</color>
     <color name="eq_color_fill_brand_subtle">#14007A2C</color>
     <color name="eq_color_fill_brand_medium">#29007A2C</color>
     <color name="eq_color_fill_brand_tint">#FFE9FFEA</color>
@@ -79,8 +79,8 @@
     <color name="eq_color_component_toggle_thumb_off">#FFFFFFFF</color>
     <color name="eq_color_component_toggle_glyph_on">#FF1C1B1F</color>
     <color name="eq_color_component_toggle_glyph_off">#FF9E9E9E</color>
-    <color name="eq_color_component_selection_edge">#FFD1D1D1</color>
-    <color name="eq_color_component_field_edge">#FFD0D0D0</color>
+    <color name="eq_color_component_selection_edge">#FF949494</color>
+    <color name="eq_color_component_field_edge">#FF949494</color>
     <color name="eq_color_component_skeleton_fill">#FFE6E6E6</color>
     <color name="eq_color_component_suggestion_pill_fill">#FFE1EFE5</color>
     <color name="eq_color_component_suggestion_pill_label">#FF007A2C</color>
@@ -128,19 +128,17 @@
     <color name="eq_color_component_noticed_card_bloom_red">#FFB10000</color>
     <color name="eq_color_component_noticed_card_bloom_purple">#FF9600B1</color>
     <color name="eq_color_component_avatar_tone_green_ground">#FFDDF0E3</color>
-    <color name="eq_color_component_avatar_tone_green_ink">#FF1F7A45</color>
+    <color name="eq_color_component_avatar_tone_green_ink">#FF1F7945</color>
     <color name="eq_color_component_avatar_tone_blue_ground">#FFDCE8F6</color>
     <color name="eq_color_component_avatar_tone_blue_ink">#FF2A5F9E</color>
     <color name="eq_color_component_avatar_tone_purple_ground">#FFE8E1F5</color>
     <color name="eq_color_component_avatar_tone_purple_ink">#FF5E46A0</color>
     <color name="eq_color_component_avatar_tone_orange_ground">#FFF7E6D8</color>
-    <color name="eq_color_component_avatar_tone_orange_ink">#FFA2561C</color>
+    <color name="eq_color_component_avatar_tone_orange_ink">#FFA1551C</color>
     <color name="eq_color_component_avatar_tone_teal_ground">#FFDAEFEE</color>
     <color name="eq_color_component_avatar_tone_teal_ink">#FF1E7472</color>
     <color name="eq_color_component_avatar_tone_pink_ground">#FFF5E0E5</color>
     <color name="eq_color_component_avatar_tone_pink_ink">#FF9E3A55</color>
-    <color name="eq_color_component_avatar_tone_red_ground">#FFF9DEDB</color>
-    <color name="eq_color_component_avatar_tone_red_ink">#FFB3261E</color>
     <dimen name="eq_spacing_scale_xxs">2dp</dimen>
     <dimen name="eq_spacing_scale_xs">4dp</dimen>
     <dimen name="eq_spacing_scale_small">8dp</dimen>
@@ -342,7 +340,7 @@
     <integer name="eq_platform_type_app_bar_title_weight">600</integer>
     <dimen name="eq_platform_type_sheet_title_size">24sp</dimen>
     <dimen name="eq_platform_type_sheet_title_line_height">32sp</dimen>
-    <integer name="eq_platform_type_sheet_title_weight">700</integer>
+    <integer name="eq_platform_type_sheet_title_weight">600</integer>
     <dimen name="eq_platform_type_card_title_size">22sp</dimen>
     <dimen name="eq_platform_type_card_title_line_height">28sp</dimen>
     <integer name="eq_platform_type_card_title_weight">600</integer>
@@ -405,7 +403,7 @@
     <color name="eq_color_component_media_scrim">#73000000</color>
     <color name="eq_color_component_message_card_tile">#0A111111</color>
     <color name="eq_color_stroke_error_muted">#99C50000</color>
-    <color name="eq_color_component_toast_error">#FFFF0000</color>
+    <color name="eq_color_component_toast_error">#FFC50000</color>
     <color name="eq_color_component_sheet_opaque">#FFF7F7F7</color>
     <color name="eq_color_component_sheet_plain">#FFF7F7F7</color>
     <color name="eq_color_component_sheet_action_secondary">#FFFFFFFF</color>
@@ -421,9 +419,9 @@
     <color name="eq_color_component_timeline_bubble_other">#FFFFFFFF</color>
     <color name="eq_color_component_timeline_sender_assistant">#FF00B140</color>
     <color name="eq_color_component_timeline_sender_user">#FF006223</color>
-    <color name="eq_color_component_timeline_sender_caller">#FFC26A0A</color>
+    <color name="eq_color_component_timeline_sender_caller">#FFB26209</color>
     <color name="eq_color_component_timeline_message">#FF000000</color>
-    <color name="eq_color_component_timeline_timestamp">#FF7A7A7A</color>
+    <color name="eq_color_component_timeline_timestamp">#FF737373</color>
     <color name="eq_color_component_timeline_detail">#FF242424</color>
     <color name="eq_color_component_timeline_detail_secondary">#FF6B6B6B</color>
     <color name="eq_color_component_timeline_date_pill">#EBFFFFFF</color>
@@ -466,4 +464,16 @@
     <dimen name="eq_size_layout_recap_width">280dp</dimen>
     <dimen name="eq_size_layout_recap_height">200dp</dimen>
     <dimen name="eq_size_layout_food_tile_height">120dp</dimen>
+    <dimen name="eq_platform_type_card_label_size">12sp</dimen>
+    <integer name="eq_platform_type_card_label_weight">600</integer>
+    <dimen name="eq_platform_type_card_label_line_height">16sp</dimen>
+    <dimen name="eq_size_web_breakpoint_sm">640dp</dimen>
+    <dimen name="eq_size_web_breakpoint_md">768dp</dimen>
+    <dimen name="eq_size_web_breakpoint_lg">1024dp</dimen>
+    <dimen name="eq_size_web_breakpoint_xl">1280dp</dimen>
+    <dimen name="eq_size_web_content_width">1200dp</dimen>
+    <dimen name="eq_typography_web_size_display_1">48sp</dimen>
+    <dimen name="eq_typography_web_line_height_display_1">56sp</dimen>
+    <dimen name="eq_typography_web_size_display_2">64sp</dimen>
+    <dimen name="eq_typography_web_line_height_display_2">72sp</dimen>
 </resources>

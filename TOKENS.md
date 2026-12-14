@@ -27,6 +27,8 @@ A token's name is the path to it in the file, joined with dots: `color.bg.surfac
 
 Text styles are named `text.` and the style's Figma name (`Role/button` is `text.role.button`). Elevation styles keep their Figma name (`Elevation/level2` is `elevation.level2`).
 
+A text style's size and line height never differ by brand. Its family and weight may: then its `typography` token refers to the bound token for that value (for example `"fontWeight": "{platform.type.button.weight}"`), which the brand set resolves, and in `dist/tokens.json` the style lists the other brand's values under `brands`.
+
 Platform names are made from the token name and nothing else:
 
 | Platform | Rule | `color.bg.surface` |

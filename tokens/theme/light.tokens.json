@@ -297,7 +297,7 @@
    },
    "placeholder": {
     "$type": "color",
-    "$value": "{palette.grey.10}",
+    "$value": "{palette.direct.placeholder-light}",
     "$description": "Placeholders and disabled text only — never supporting copy.",
     "$extensions": {
      "in.equal.ds": {
@@ -549,7 +549,7 @@
    "secondary": {
     "$type": "color",
     "$value": "{palette.brand.lime}",
-    "$description": "Lime CTA (Equal AI only — not used in Messages).",
+    "$description": "DEPRECATED 14 Dec 2026; removed in the next major version. The lime Button kind was removed, so don't use this. Was: Lime CTA (Equal AI only — not used in Messages).",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:208",
@@ -777,7 +777,7 @@
    },
    "strong": {
     "$type": "color",
-    "$value": "{palette.alpha.black.20}",
+    "$value": "{palette.alpha.black.43}",
     "$description": "Dimmed handle, unselected dot.",
     "$extensions": {
      "in.equal.ds": {
@@ -1403,7 +1403,7 @@
     },
     "error": {
      "$type": "color",
-     "$value": "{palette.red.10}",
+     "$value": "{palette.red.08}",
      "$description": "Error toast fill. Ships as DSColors.error = #FF0000 in both themes (not feedback/error). Flagged: pure red, off the feedback scale.",
      "$extensions": {
       "in.equal.ds": {
@@ -2002,6 +2002,7 @@
     "tint": {
      "$type": "color",
      "$value": "{palette.messages.plan-tint-light}",
+     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:282",
@@ -2025,6 +2026,7 @@
     "gold": {
      "$type": "color",
      "$value": "{palette.messages.plan-gold}",
+     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:283",
@@ -2048,6 +2050,7 @@
     "gold-text": {
      "$type": "color",
      "$value": "{palette.messages.plan-gold-text-light}",
+     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:284",
@@ -2071,6 +2074,7 @@
     "edge": {
      "$type": "color",
      "$value": "{palette.alpha.plan-gold.40}",
+     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:285",
@@ -2094,6 +2098,7 @@
     "gold-deep": {
      "$type": "color",
      "$value": "{palette.messages.plan-gold-deep}",
+     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:288",
@@ -2117,6 +2122,7 @@
     "gold-pale": {
      "$type": "color",
      "$value": "{palette.messages.plan-gold-pale}",
+     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:289",
@@ -2140,6 +2146,7 @@
     "sheen": {
      "$type": "color",
      "$value": "{palette.alpha.white.80}",
+     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:290",
@@ -2960,56 +2967,6 @@
         ],
         "appCode": {
          "ios": "DSColors.component.AvatarTone.pink.ink",
-         "android": null
-        },
-        "appCodeNote": {
-         "android": "not built yet (Messages extension)"
-        }
-       }
-      }
-     }
-    },
-    "red": {
-     "ground": {
-      "$type": "color",
-      "$value": "{palette.messages.avatar-red-ground-light}",
-      "$description": "Likely-spam caller only.",
-      "$extensions": {
-       "in.equal.ds": {
-        "figmaId": "4:343",
-        "figmaName": "component/avatar-tone/red/ground",
-        "collection": "Color",
-        "origin": "messages",
-        "tags": [
-         "Messages extension",
-         "NEW"
-        ],
-        "appCode": {
-         "ios": "DSColors.component.AvatarTone.red.ground",
-         "android": null
-        },
-        "appCodeNote": {
-         "android": "not built yet (Messages extension)"
-        }
-       }
-      }
-     },
-     "ink": {
-      "$type": "color",
-      "$value": "{palette.messages.avatar-red-ink-light}",
-      "$description": "Initials on the tone ground.",
-      "$extensions": {
-       "in.equal.ds": {
-        "figmaId": "4:344",
-        "figmaName": "component/avatar-tone/red/ink",
-        "collection": "Color",
-        "origin": "messages",
-        "tags": [
-         "Messages extension",
-         "NEW"
-        ],
-        "appCode": {
-         "ios": "DSColors.component.AvatarTone.red.ink",
          "android": null
         },
         "appCodeNote": {

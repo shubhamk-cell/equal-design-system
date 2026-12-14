@@ -680,16 +680,6 @@
   "android": null
  },
  {
-  "token": "color.component.avatar-tone.red.ground",
-  "ios": "DSColors.component.AvatarTone.red.ground",
-  "android": null
- },
- {
-  "token": "color.component.avatar-tone.red.ink",
-  "ios": "DSColors.component.AvatarTone.red.ink",
-  "android": null
- },
- {
   "token": "spacing.scale.xxs",
   "ios": "DSSpacing.xxs",
   "android": "EqualTheme.spacing.x0_5"
@@ -2312,6 +2302,66 @@
  {
   "token": "size.layout.food-tile-height",
   "ios": "DSLayout.foodTileHeight",
+  "android": null
+ },
+ {
+  "token": "platform.type.cardLabel.size",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "platform.type.cardLabel.weight",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "platform.type.cardLabel.line-height",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "size.web.breakpoint.sm",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "size.web.breakpoint.md",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "size.web.breakpoint.lg",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "size.web.breakpoint.xl",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "size.web.content-width",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "typography.web.size.display-1",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "typography.web.line-height.display-1",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "typography.web.size.display-2",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "typography.web.line-height.display-2",
+  "ios": null,
   "android": null
  }
 ]

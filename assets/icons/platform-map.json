@@ -177,7 +177,7 @@
  {
   "name": "exclamationmark.circle",
   "ios": "assets/icons/ios/exclamationmark-circle.svg",
-  "android": null
+  "android": "assets/icons/android/exclamationmark-circle.svg"
  },
  {
   "name": "gear",
@@ -192,22 +192,22 @@
  {
   "name": "hand.thumbsdown",
   "ios": "assets/icons/ios/hand-thumbsdown.svg",
-  "android": null
+  "android": "assets/icons/android/hand-thumbsdown.svg"
  },
  {
   "name": "hand.thumbsdown.fill",
   "ios": "assets/icons/ios/hand-thumbsdown-fill.svg",
-  "android": null
+  "android": "assets/icons/android/hand-thumbsdown-fill.svg"
  },
  {
   "name": "hand.thumbsup",
   "ios": "assets/icons/ios/hand-thumbsup.svg",
-  "android": null
+  "android": "assets/icons/android/hand-thumbsup.svg"
  },
  {
   "name": "hand.thumbsup.fill",
   "ios": "assets/icons/ios/hand-thumbsup-fill.svg",
-  "android": null
+  "android": "assets/icons/android/hand-thumbsup-fill.svg"
  },
  {
   "name": "hangUp",
@@ -332,7 +332,7 @@
  {
   "name": "phone.down",
   "ios": "assets/icons/ios/phone-down.svg",
-  "android": null
+  "android": "assets/icons/android/phone-down.svg"
  },
  {
   "name": "phoneEnabled",
@@ -412,7 +412,7 @@
  {
   "name": "star.fill",
   "ios": "assets/icons/ios/star-fill.svg",
-  "android": null
+  "android": "assets/icons/android/star-fill.svg"
  },
  {
   "name": "stop",

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Equal design tokens for Equal AI on Android. -->
-<!-- Generated from the Figma export of 2026-12-12T15:46:50.407Z by scripts/ingest.py. Do not edit. -->
+<!-- Generated from the Figma export of 2026-12-14T06:46:26.223Z by scripts/ingest.py. Do not edit. -->
 <!-- Lengths are dp, text sizes sp, durations milliseconds, opacity 0 to 1. A colour's alpha is rounded to 1/255, as Android resources require. -->
 <resources>
     <color name="eq_color_bg_primary">#FF000000</color>
@@ -16,7 +16,7 @@
     <color name="eq_color_bg_glass_soft">#991A1A1A</color>
     <color name="eq_color_text_primary">#FFF7F7F7</color>
     <color name="eq_color_text_secondary">#FFBBBBBB</color>
-    <color name="eq_color_text_placeholder">#FF777777</color>
+    <color name="eq_color_text_placeholder">#FF9B9B9B</color>
     <color name="eq_color_text_action">#FFBAFF29</color>
     <color name="eq_color_text_action_disabled">#FF444444</color>
     <color name="eq_color_text_on_action">#FF000000</color>
@@ -31,13 +31,13 @@
     <color name="eq_color_stroke_strong">#52FFFFFF</color>
     <color name="eq_color_fill_subtle">#14FFFFFF</color>
     <color name="eq_color_fill_medium">#29FFFFFF</color>
-    <color name="eq_color_fill_strong">#4DFFFFFF</color>
+    <color name="eq_color_fill_strong">#57FFFFFF</color>
     <color name="eq_color_fill_brand_subtle">#14BAFF29</color>
     <color name="eq_color_fill_brand_medium">#29BAFF29</color>
     <color name="eq_color_fill_brand_tint">#FF1E3A24</color>
     <color name="eq_color_fill_control">#29FFFFFF</color>
     <color name="eq_color_fill_danger_subtle">#29FF6666</color>
-    <color name="eq_color_feedback_error">#FFFF6666</color>
+    <color name="eq_color_feedback_error">#FFFF6A6A</color>
     <color name="eq_color_feedback_warning">#FFFF9F29</color>
     <color name="eq_color_feedback_success">#FFBAFF29</color>
     <color name="eq_color_action_stroke_unread">#5CBAFF29</color>
@@ -55,8 +55,8 @@
     <color name="eq_color_component_toggle_track">#FF444444</color>
     <color name="eq_color_component_toggle_thumb_off">#FF6E6E6E</color>
     <color name="eq_color_component_toggle_glyph_off">#FF1C1B1F</color>
-    <color name="eq_color_component_selection_edge">#FF5E5E5E</color>
-    <color name="eq_color_component_field_edge">#FF424242</color>
+    <color name="eq_color_component_selection_edge">#FF666666</color>
+    <color name="eq_color_component_field_edge">#FF666666</color>
     <color name="eq_color_component_skeleton_fill">#FF323232</color>
     <color name="eq_color_component_suggestion_pill_fill">#FF16261C</color>
     <color name="eq_color_component_suggestion_pill_label">#FF86D4A4</color>
@@ -93,8 +93,6 @@
     <color name="eq_color_component_avatar_tone_teal_ink">#FFB7EAE7</color>
     <color name="eq_color_component_avatar_tone_pink_ground">#FF6C2C40</color>
     <color name="eq_color_component_avatar_tone_pink_ink">#FFF6C7D3</color>
-    <color name="eq_color_component_avatar_tone_red_ground">#FF6E2420</color>
-    <color name="eq_color_component_avatar_tone_red_ink">#FFF7C1BC</color>
     <color name="eq_color_component_badge_action_fill">#29BAFF29</color>
     <color name="eq_color_component_badge_action_label">#FFBAFF29</color>
     <color name="eq_color_text_muted">#FFD1D3D9</color>

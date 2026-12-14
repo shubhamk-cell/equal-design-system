@@ -31,7 +31,7 @@
     },
     "inset": false
    },
-   "$description": "DSElevation.level1 (= .card). SwiftUI radius 4 → Figma blur 8. Android ≈ 2dp. Cards are flat by rule (DSLayout.cardElevation = none).",
+   "$description": "DSElevation.level1 (raised controls and toasts; cards are flat). SwiftUI radius 4 → Figma blur 8. Android ≈ 2dp. Cards are flat by rule (DSLayout.cardElevation = none).",
    "$extensions": {
     "in.equal.ds": {
      "figmaStyle": "Elevation/level1",
@@ -117,7 +117,7 @@
     },
     "inset": false
    },
-   "$description": "DSElevation.level3 (= .sheet). Android ≈ 12dp. Messages: Equal's glass panel.",
+   "$description": "DSElevation.level3 (dialogs, menus and popovers). Android ≈ 12dp. Messages: Equal's glass panel.",
    "$extensions": {
     "in.equal.ds": {
      "figmaStyle": "Elevation/level3",

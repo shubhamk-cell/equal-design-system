@@ -280,6 +280,14 @@
   "file": "assets/icons/android/errorcircle.svg"
  },
  {
+  "id": "271:7",
+  "figmaName": "Icon · Android/exclamationmark.circle",
+  "family": "android",
+  "name": "exclamationmark.circle",
+  "size": 24,
+  "file": "assets/icons/android/exclamationmark-circle.svg"
+ },
+ {
   "id": "46:444",
   "figmaName": "Icon · Android/gear",
   "family": "android",
@@ -294,6 +302,38 @@
   "name": "globe",
   "size": 24,
   "file": "assets/icons/android/globe.svg"
+ },
+ {
+  "id": "271:19",
+  "figmaName": "Icon · Android/hand.thumbsdown",
+  "family": "android",
+  "name": "hand.thumbsdown",
+  "size": 24,
+  "file": "assets/icons/android/hand-thumbsdown.svg"
+ },
+ {
+  "id": "271:23",
+  "figmaName": "Icon · Android/hand.thumbsdown.fill",
+  "family": "android",
+  "name": "hand.thumbsdown.fill",
+  "size": 24,
+  "file": "assets/icons/android/hand-thumbsdown-fill.svg"
+ },
+ {
+  "id": "271:11",
+  "figmaName": "Icon · Android/hand.thumbsup",
+  "family": "android",
+  "name": "hand.thumbsup",
+  "size": 24,
+  "file": "assets/icons/android/hand-thumbsup.svg"
+ },
+ {
+  "id": "271:15",
+  "figmaName": "Icon · Android/hand.thumbsup.fill",
+  "family": "android",
+  "name": "hand.thumbsup.fill",
+  "size": 24,
+  "file": "assets/icons/android/hand-thumbsup-fill.svg"
  },
  {
   "id": "46:556",
@@ -488,6 +528,14 @@
   "file": "assets/icons/android/person.svg"
  },
  {
+  "id": "271:27",
+  "figmaName": "Icon · Android/phone.down",
+  "family": "android",
+  "name": "phone.down",
+  "size": 24,
+  "file": "assets/icons/android/phone-down.svg"
+ },
+ {
   "id": "46:476",
   "figmaName": "Icon · Android/phoneEnabled",
   "family": "android",
@@ -606,6 +654,14 @@
   "name": "star",
   "size": 24,
   "file": "assets/icons/android/star.svg"
+ },
+ {
+  "id": "271:31",
+  "figmaName": "Icon · Android/star.fill",
+  "family": "android",
+  "name": "star.fill",
+  "size": 24,
+  "file": "assets/icons/android/star-fill.svg"
  },
  {
   "id": "46:592",

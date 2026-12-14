@@ -1973,12 +1973,12 @@
     "$value": {
      "colorSpace": "srgb",
      "components": [
-      0.81569,
-      0.81569,
-      0.81569
+      0.58039,
+      0.58039,
+      0.58039
      ],
      "alpha": 1,
-     "hex": "#d0d0d0"
+     "hex": "#949494"
     },
     "$description": "#D0D0D0",
     "$extensions": {
@@ -2002,12 +2002,12 @@
     "$value": {
      "colorSpace": "srgb",
      "components": [
-      0.25882,
-      0.25882,
-      0.25882
+      0.4,
+      0.4,
+      0.4
      ],
      "alpha": 1,
-     "hex": "#424242"
+     "hex": "#666666"
     },
     "$description": "#424242",
     "$extensions": {
@@ -2147,12 +2147,12 @@
     "$value": {
      "colorSpace": "srgb",
      "components": [
-      0.81961,
-      0.81961,
-      0.81961
+      0.58039,
+      0.58039,
+      0.58039
      ],
      "alpha": 1,
-     "hex": "#d1d1d1"
+     "hex": "#949494"
     },
     "$description": "#D1D1D1",
     "$extensions": {
@@ -2176,12 +2176,12 @@
     "$value": {
      "colorSpace": "srgb",
      "components": [
-      0.36863,
-      0.36863,
-      0.36863
+      0.4,
+      0.4,
+      0.4
      ],
      "alpha": 1,
-     "hex": "#5e5e5e"
+     "hex": "#666666"
     },
     "$description": "#5E5E5E",
     "$extensions": {
@@ -2379,12 +2379,12 @@
     "$value": {
      "colorSpace": "srgb",
      "components": [
-      0.76078,
-      0.41569,
-      0.03922
+      0.69804,
+      0.38431,
+      0.03529
      ],
      "alpha": 1,
-     "hex": "#c26a0a"
+     "hex": "#b26209"
     },
     "$extensions": {
      "in.equal.ds": {
@@ -2437,12 +2437,12 @@
     "$value": {
      "colorSpace": "srgb",
      "components": [
-      0.47843,
-      0.47843,
-      0.47843
+      0.45098,
+      0.45098,
+      0.45098
      ],
      "alpha": 1,
-     "hex": "#7a7a7a"
+     "hex": "#737373"
     },
     "$extensions": {
      "in.equal.ds": {
@@ -3386,6 +3386,87 @@
        "android": null
       },
       "hiddenFromPublishing": true
+     }
+    }
+   },
+   "placeholder-light": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.44314,
+      0.44314,
+      0.44314
+     ],
+     "alpha": 1,
+     "hex": "#717171"
+    },
+    "$description": "text/placeholder light. 4.56:1 on bg/primary (contrast fix, 14 Dec 2026).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "269:7",
+      "figmaName": "direct/placeholder-light",
+      "collection": "Primitives",
+      "origin": null,
+      "tags": [],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "placeholder-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      0.60784,
+      0.60784,
+      0.60784
+     ],
+     "alpha": 1,
+     "hex": "#9b9b9b"
+    },
+    "$description": "text/placeholder dark. 4.55:1 on bg/elevated (contrast fix, 14 Dec 2026).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "269:8",
+      "figmaName": "direct/placeholder-dark",
+      "collection": "Primitives",
+      "origin": null,
+      "tags": [],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
+     }
+    }
+   },
+   "feedback-error-dark": {
+    "$type": "color",
+    "$value": {
+     "colorSpace": "srgb",
+     "components": [
+      1,
+      0.41569,
+      0.41569
+     ],
+     "alpha": 1,
+     "hex": "#ff6a6a"
+    },
+    "$description": "feedback/error dark. 4.53:1 on bg/elevated (contrast fix, 14 Dec 2026).",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "269:9",
+      "figmaName": "direct/feedback-error-dark",
+      "collection": "Primitives",
+      "origin": null,
+      "tags": [],
+      "appCode": {
+       "ios": null,
+       "android": null
+      }
      }
     }
    }
@@ -4963,11 +5044,11 @@
      "colorSpace": "srgb",
      "components": [
       0.12157,
-      0.47843,
+      0.47451,
       0.27059
      ],
      "alpha": 1,
-     "hex": "#1f7a45"
+     "hex": "#1f7945"
     },
     "$description": "#1F7A45",
     "$extensions": {
@@ -5310,12 +5391,12 @@
     "$value": {
      "colorSpace": "srgb",
      "components": [
-      0.63529,
-      0.33725,
+      0.63137,
+      0.33333,
       0.1098
      ],
      "alpha": 1,
-     "hex": "#a2561c"
+     "hex": "#a1551c"
     },
     "$description": "#A2561C",
     "$extensions": {
@@ -6388,6 +6469,33 @@
        }
       }
      }
+    },
+    "34": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       1,
+       1,
+       1
+      ],
+      "alpha": 0.34,
+      "hex": "#ffffff"
+     },
+     "$description": "fill/strong dark: 3:1 over bg/sheet (contrast fix, 14 Dec 2026).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "269:11",
+       "figmaName": "alpha/white/34",
+       "collection": "Primitives",
+       "origin": null,
+       "tags": [],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
     }
    },
    "overlay-light": {
@@ -6709,6 +6817,33 @@
        "tags": [
         "Core"
        ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "43": {
+     "$type": "color",
+     "$value": {
+      "colorSpace": "srgb",
+      "components": [
+       0,
+       0,
+       0
+      ],
+      "alpha": 0.43,
+      "hex": "#000000"
+     },
+     "$description": "fill/strong light: 3:1 over bg/sheet (contrast fix, 14 Dec 2026).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "269:10",
+       "figmaName": "alpha/black/43",
+       "collection": "Primitives",
+       "origin": null,
+       "tags": [],
        "appCode": {
         "ios": null,
         "android": null
