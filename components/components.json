@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-14T15:38:54.310Z"
+  "exportedAt": "2026-12-14T15:44:43.058Z"
  },
  "pages": [
   {
@@ -19513,9 +19513,9 @@
      "title": "Live Activity · iOS",
      "tag": "iOS · NEW",
      "lead": [
-      "One Live Activity per Equal call, in the four presentations Apple defines. The Dynamic Island is always black, with the lime key line; only the Lock Screen view takes a background, and it follows light and dark. Content: the caller (category avatar, number, tag), the call timer, Equal’s status line and one action, Take over.",
+      "One Live Activity per Equal call, in the four presentations Apple defines. The Dynamic Island is always black, with the lime key line; only the Lock Screen view takes a background, and it follows light and dark. Content: the caller (category avatar, number, tag), the call timer, Equal’s status line and one action, Join.",
       "• Sizes follow Apple: compact 62.33 × 36.67 pt each side, minimal 36.67–45 pt, expanded and Lock Screen at most 160 pt tall; 14 pt Lock Screen margins.",
-      "• One button at most (Take over). It needs at least 44 pt to tap. CarPlay turns buttons off.",
+      "• One button at most (Join). It needs at least 44 pt to tap. CarPlay turns buttons off.",
       "• Medium or heavier type, the logo with no container, animations of 2 s or less. No ads, nothing sensitive, and don’t copy the notification layout.",
       "• Starts when Equal takes a call and ends with the call; Apple keeps an ended activity on the Lock Screen for up to 4 hours. Stale (no update): timer goes grey."
      ],
@@ -19567,7 +19567,7 @@
      "id": "306:82",
      "name": "Live Activity · iOS",
      "type": "component-set",
-     "description": "Live Activity (iOS) for an Equal call. Presentation: Compact (leading timer, trailing waveform), Minimal, Expanded (Dynamic Island), Lock Screen Light and Dark. Follows Apple’s Live Activity rules (HIG, Oct 2026): Dynamic Island always black with a lime key line, only the Lock Screen view has a background, at most one button (Take over), at most 160 pt tall. Decision D15, 14 Dec 2026. Source: EQAI iOS file, pages Notifications and Live activity for Review.",
+     "description": "Live Activity (iOS) for an Equal call. Presentation: Compact (leading timer, trailing waveform), Minimal, Expanded (Dynamic Island), Lock Screen Light and Dark. Follows Apple’s Live Activity rules (HIG, Oct 2026): Dynamic Island always black with a lime key line, only the Lock Screen view has a background, at most one button (Join), at most 160 pt tall. Decision D15, 14 Dec 2026. Source: EQAI iOS file, pages Notifications and Live activity for Review. The action is Join (decision 47: one verb for stepping into a call on every surface).",
      "size": {
       "width": 1627,
       "height": 237

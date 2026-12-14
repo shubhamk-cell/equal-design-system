@@ -1,5 +1,5 @@
 // Equal design tokens for Messages on iOS.
-// Generated from the Figma export of 2026-12-14T15:38:54.310Z by scripts/ingest.py. Do not edit.
+// Generated from the Figma export of 2026-12-14T15:44:43.058Z by scripts/ingest.py. Do not edit.
 // Lengths are points. Durations are seconds. Colours follow the light or dark appearance.
 // swiftlint:disable all
 
