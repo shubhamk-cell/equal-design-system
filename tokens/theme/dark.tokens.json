@@ -549,7 +549,8 @@
    "secondary": {
     "$type": "color",
     "$value": "{palette.brand.green}",
-    "$description": "DEPRECATED 14 Dec 2026; removed in the next major version. The lime Button kind was removed, so don't use this. Was: Lime CTA (Equal AI only — not used in Messages).",
+    "$description": "Deprecated 14 Dec 2026; removed in the next major version. The lime Button kind was removed, so don't use this. Was: Lime CTA (Equal AI only — not used in Messages).",
+    "$deprecated": true,
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:208",
@@ -557,7 +558,8 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Core",
+       "Retired"
       ],
       "appCode": {
        "ios": "DSColors.button.secondary",

@@ -4,7 +4,7 @@ Versions follow [semantic versioning](https://semver.org): major when a token or
 
 ## 2.0.0 (2026-12-14)
 
-Values are those of the Figma export of 2026-12-14T06:46:26Z. A major version because two tokens were removed. 734 tokens (719 before), 62 text styles, 509 components on 29 pages (496 on 28).
+Values are those of the Figma export of 2026-12-14T06:52:21Z. A major version because two tokens were removed. 734 tokens (719 before), 62 text styles, 509 components on 29 pages (496 on 28).
 
 - Colours: 14 values changed to fix contrast, among them placeholder text, the strong fill, dark-mode error, field and checkbox edges, the green and orange avatar ink in Messages, the error toast and two chat-timeline greys.
 - 17 new tokens: five colour primitives behind the contrast fixes (placeholder light and dark, dark-mode error, black at 43% and white at 34%), the size, weight and line height of the card-label type role, and nine web tokens for breakpoints, content width and the two display sizes.

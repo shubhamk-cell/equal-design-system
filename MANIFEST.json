@@ -2,7 +2,7 @@
  "files": {
   "STATUS.md": {
    "bytes": 1550,
-   "sha256": "19a3483686138784aecc51d577ca676b14a90abc02b8d8781c88370a589b6882"
+   "sha256": "d37904839c3c32d6e63f5f77eff8cbb9de81a61f42cd56bf8f18484ba5a40dc3"
   },
   "assets/brand/equal-ai-logo-dark.png": {
    "bytes": 10090,
@@ -2378,23 +2378,23 @@
   },
   "components/components.json": {
    "bytes": 572997,
-   "sha256": "7f033ea9ed73878f0b4c79df2cc62470f68f7b7a64af1bc72e06727faa9b1637"
+   "sha256": "120084b2cba0d3698f3084fec003dc2f1e1fa37ec5d13e5aabcdb778d77b865e"
   },
   "dist/android/equal-ai/res/values-night/equal_tokens.xml": {
    "bytes": 10538,
-   "sha256": "823ba3bf0209a45411e9b446c75cdaac9e1689791f17c097ecada1df83e5b1fe"
+   "sha256": "c06f953ad849c78f7c34cfcad84ea2418a9038c5a04ab650d1b0971d696f4db5"
   },
   "dist/android/equal-ai/res/values/equal_tokens.xml": {
    "bytes": 31731,
-   "sha256": "5496942c483f0d3238f054f8083f000a7dfc1680aa7d16d3fa5a699b759297a5"
+   "sha256": "0f4ccbabe01b417704b8966e48c98fff375a7d14005a89fcf4c26438307bcb99"
   },
   "dist/android/messages/res/values-night/equal_tokens.xml": {
    "bytes": 10602,
-   "sha256": "5eefff572f440f7f3eefa83f3b499da687890cb88021a58ecb0320caa8d5b016"
+   "sha256": "14fdd34c9cf9822f77f55a7a68a82c4f07957dee915969cdc094d3dc9959dde3"
   },
   "dist/android/messages/res/values/equal_tokens.xml": {
    "bytes": 31730,
-   "sha256": "7348e6b88cd12696f089e244deb949850a8ca000f9e2166de2cf095924d2bf3c"
+   "sha256": "e98bcb6d56294c976dab710405a295cf68f0e1a114b3a4cc6455b2a3d514e98d"
   },
   "dist/app-code-names.json": {
    "bytes": 54229,
@@ -2402,15 +2402,15 @@
   },
   "dist/css/tokens.css": {
    "bytes": 68980,
-   "sha256": "9f752bf498acd59c16ca373ca96d3a8a52da9e7d833437a0553fffbefcd8e64b"
+   "sha256": "f6cf61fae9e36a45ec0a2124eee682ad3eb97867c533ec5e5906fffa9f95302a"
   },
   "dist/ios/EqualAI/EqualTokens.swift": {
    "bytes": 71851,
-   "sha256": "296cb8dcd08680dc795617add4b4d8f6f7da59f0b2aeb387742b69611353a328"
+   "sha256": "c74b77f4cb4220e53fb50ab9bf42c3fa6ac2d3019914128a9f8e8ed1654c8277"
   },
   "dist/ios/Messages/EqualTokens.swift": {
    "bytes": 71866,
-   "sha256": "a501c34c75a64d800ad297e681fb215b3688c2a548bced97eed08a4af0f6b81d"
+   "sha256": "78c31a46c1dde82f9155f7139470736990273d4274be69a10e038209de6cec39"
   },
   "dist/json/equal-ai.dark.android.json": {
    "bytes": 120119,
@@ -2445,8 +2445,8 @@
    "sha256": "1e4c1d063d9534b8a510f8d8ff7ecb7874cb91b261f24018dae1cc39bc96f21a"
   },
   "dist/tokens.json": {
-   "bytes": 1622349,
-   "sha256": "3f142f732ee3673c715d8be597d6efe2c5db5ad2460b132199774d1d2b3af768"
+   "bytes": 1622375,
+   "sha256": "023a0bc93ad158a89aab0468b9ce051d24bfac5acb314e2d1d3b1a4a7d5a12d7"
   },
   "figma/snapshot/assets.json": {
    "bytes": 176,
@@ -2578,15 +2578,15 @@
   },
   "figma/snapshot/resolved-by-figma.json": {
    "bytes": 99849,
-   "sha256": "9754d55b64f16976d2daf66015fc2d74d76298d236cf43f824c09aacfdb87e81"
+   "sha256": "baefe56ae2e5c334eb5e7d8645b249bd21c3becad3e3913e1209b00a31919ede"
   },
   "figma/snapshot/structure.raw.json": {
    "bytes": 318645,
-   "sha256": "b0a7eacd5ff8ba437d2345c0d216a8a610ad4fd7d7f3c63f75fe8fa347210a6a"
+   "sha256": "2dc543ce1057a9e7495840f7cacd2e375e41def8d4fa5f0c35e194288171b6b2"
   },
   "figma/snapshot/variables.raw.json": {
-   "bytes": 197607,
-   "sha256": "b3e34f027698d7c9ee82d078927adbd774484b7955b7e7830b02d92ebdf879a9"
+   "bytes": 197622,
+   "sha256": "57201d16dbb77360b7bbbe5bd6063337e3d89e55303eb30c5c4afc1770d5bbe6"
   },
   "tokens/brand/equal-ai.tokens.json": {
    "bytes": 11824,
@@ -2645,12 +2645,12 @@
    "sha256": "297981ec9f7eebdc3b0c0bc50181b7bad247b342fc4716d129dc9a8191782ad1"
   },
   "tokens/theme/dark.tokens.json": {
-   "bytes": 104869,
-   "sha256": "3ed8e085a4b88c55ea36f5b6af962672e8ace72d88580c95ee11eeb7e63c05f2"
+   "bytes": 104912,
+   "sha256": "0b0a9076175d785a0d20cd4b178b8c56a7440d370df026068c8ad87f98d6b577"
   },
   "tokens/theme/light.tokens.json": {
-   "bytes": 104949,
-   "sha256": "f64673ddb309f1f84efe3dd367c1a061e6e9998743c85e6bc27c8d3b5a8da349"
+   "bytes": 104992,
+   "sha256": "9477265291f8258c10b39c0f8210cd1c257cbee3b2548baa8f435131de0899bc"
   }
  }
 }
