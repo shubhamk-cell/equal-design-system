@@ -2,17 +2,17 @@
   "id": "2026-12-15-stale-value-text",
   "title": "Descriptions and doc tables still quote values from before 2.0.0",
   "date": "2026-12-15T08:17:17Z",
-  "status": "approved",
+  "status": "applied",
   "source": "repo",
   "direction": "repo → figma",
   "author": "Shubham",
   "reason": "The 2.0.0 contrast fixes (D13) changed values but not the text that quotes them, so descriptions and doc tables disagree with the tokens (e.g. direct/field-edge-light is #949494, its description says #D0D0D0). Found during the EQAI-iOS variable sync. Text only; no value changes.",
   "decision": "D13",
   "bump": "patch",
-  "version": null,
+  "version": "2.2.1",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-15T08:47:42Z",
-  "commit": null,
+  "commit": "57cf330",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": null,
@@ -78,5 +78,6 @@
       "action": "describe",
       "page": "Sheets, dialogs & toasts"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-15T08:54:17Z"
 }
