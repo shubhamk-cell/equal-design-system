@@ -2,6 +2,12 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.2.1 (2026-12-15)
+
+Values are those of the Figma export of 2026-12-15T08:49:45Z. A patch version: text only; no token value, component or icon changed. 734 tokens, 62 text styles, 310 icons.
+
+- **Values quoted in text match the tokens again.** The 2.0.0 contrast fixes (D13) changed values but not the text that quotes them. Corrected: the descriptions of `palette.direct.field-edge-light` and `checkbox-edge-light` (#949494), `field-edge-dark` and `checkbox-edge-dark` (#666666), `palette.messages.avatar-green-ink-light` (#1F7945) and `avatar-orange-ink-light` (#A1551C), and `color.component.toast.error` (#C50000 in both themes, the destructive red; #FF0000 before 2.0.0). The Text field, Checkbox and Toast · Equal AI descriptions quote the same values. On the Color page 21 value cells and on the Token usage map 11 rows now show the live values (also `text.placeholder`, `fill.strong`, `feedback.error` dark, `component.suggestion-pill.fill`, `component.timeline.sender-caller` and `timestamp`).
+
 ## 2.2.0 (2026-12-15)
 
 Values are those of the Figma export of 2026-12-15T08:34:35Z. A minor version: two component sets gain properties and one icon is added; no token changed. 734 tokens, 62 text styles, 310 icons.

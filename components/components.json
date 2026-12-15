@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-15T08:34:35.338Z"
+  "exportedAt": "2026-12-15T08:49:45.807Z"
  },
  "pages": [
   {
@@ -10862,7 +10862,7 @@
      "id": "31:95",
      "name": "Text field",
      "type": "component-set",
-     "description": "Text field. Pill field (Equal AI · PillField): capsule ~54, 20 × 16 padding, bg/surface on the page (bg/raised inside a surface), component/field/edge 1; focus button/primary 1.5; error feedback/error 1.5; helper 13 centred. Field and Search (Messages · NEW · EqualTextField): capsule 56 / 48, bg/raised, stroke/medium 1; focus text/primary; input 15/20; search has a 20 magnifier. Android follows iOS: the same capsule fields (today stock OutlinedTextField → change).\nCode check (develop): Pill field (PillField · OTP, phone, name) has NO fill, padding 20 × 14 (≈50 tall), stroke #D0D0D0 / #424242 at 1, focus primary 1.5, error 1.5; helper: info Caption 12 italic at 70%, error Caption Medium. Address field (Equal AI · AddressFormField): 52 tall, radius 16, bg/surface fill, stroke 1 (1.5 focused), 17 text — the address form. Disabled removed: 0 uses in either app.",
+     "description": "Text field. Pill field (Equal AI · PillField): capsule ~54, 20 × 16 padding, bg/surface on the page (bg/raised inside a surface), component/field/edge 1; focus button/primary 1.5; error feedback/error 1.5; helper 13 centred. Field and Search (Messages · NEW · EqualTextField): capsule 56 / 48, bg/raised, stroke/medium 1; focus text/primary; input 15/20; search has a 20 magnifier. Android follows iOS: the same capsule fields (today stock OutlinedTextField → change).\nCode check (develop): Pill field (PillField · OTP, phone, name) has NO fill, padding 20 × 14 (≈50 tall), stroke #949494 / #666666 at 1, focus primary 1.5, error 1.5; helper: info Caption 12 italic at 70%, error Caption Medium. Address field (Equal AI · AddressFormField): 52 tall, radius 16, bg/surface fill, stroke 1 (1.5 focused), 17 text — the address form. Disabled removed: 0 uses in either app.",
      "size": {
       "width": 1596,
       "height": 456
@@ -11606,7 +11606,7 @@
      "id": "34:47",
      "name": "Checkbox",
      "type": "component-set",
-     "description": "Checkbox. Square (Equal AI · DSSelectionCheckbox): 18 default, radius 4, stroke 2 (#D1D1D1 / #5E5E5E); checked fills button/primary with a check at 0.55 of the size. Ships at 24 (forwarding step) and 20 r6 (unmute reason). Square ink (Messages): 20, radius 4, stroke 1.5 text/secondary; checked text/primary fill with a 16 check (1 use). Removed: Circle (0 uses). Equal AI also ships SF-symbol checkboxes outside the DS (login, forwarding, voicemail, delete-account confirm) — adopt this component there.",
+     "description": "Checkbox. Square (Equal AI · DSSelectionCheckbox): 18 default, radius 4, stroke 2 (#949494 / #666666); checked fills button/primary with a check at 0.55 of the size. Ships at 24 (forwarding step) and 20 r6 (unmute reason). Square ink (Messages): 20, radius 4, stroke 1.5 text/secondary; checked text/primary fill with a 16 check (1 use). Removed: Circle (0 uses). Equal AI also ships SF-symbol checkboxes outside the DS (login, forwarding, voicemail, delete-account confirm) — adopt this component there.",
      "size": {
       "width": 128,
       "height": 128
@@ -13931,7 +13931,7 @@
      "id": "138:407",
      "name": "Toast · Equal AI",
      "type": "component-set",
-     "description": "Toast · Equal AI (core) · DSToast. A capsule that rises from the bottom of the screen it belongs to (16 sides, 20 above the bottom), stays 2.5 s and fades (0.3 s ease-in-out). Padding 20 × 14, gap 8: a 14 SF glyph (medium) and Footnote Medium, both white, max 2 lines. Shadow Elevation/toast. Default — the dark capsule (component/toast/background #2C2C2C / #3C3C3C) with the glyph the screen passes; with none it falls back to trash (flagged: “Marked as read” shows a bin). Success — dark capsule + checkmark.circle.fill. Error — component/toast/error (#FF0000 both themes) + xmark.circle.fill. Swap the nested Icon for the screen’s glyph (info.circle.fill, hand.thumbsup.fill, exclamationmark.triangle…). The code also has warning (system orange) and an action button; neither ships, so neither is drawn. Android follows iOS with Material glyphs.",
+     "description": "Toast · Equal AI (core) · DSToast. A capsule that rises from the bottom of the screen it belongs to (16 sides, 20 above the bottom), stays 2.5 s and fades (0.3 s ease-in-out). Padding 20 × 14, gap 8: a 14 SF glyph (medium) and Footnote Medium, both white, max 2 lines. Shadow Elevation/toast. Default — the dark capsule (component/toast/background #2C2C2C / #3C3C3C) with the glyph the screen passes; with none it falls back to trash (flagged: “Marked as read” shows a bin). Success — dark capsule + checkmark.circle.fill. Error — component/toast/error (#C50000 both themes) + xmark.circle.fill. Swap the nested Icon for the screen’s glyph (info.circle.fill, hand.thumbsup.fill, exclamationmark.triangle…). The code also has warning (system orange) and an action button; neither ships, so neither is drawn. Android follows iOS with Material glyphs.",
      "size": {
       "width": 616,
       "height": 126
@@ -19905,7 +19905,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 7850
+    "height": 7955
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -19943,12 +19943,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 1437
+      "height": 1542
      },
      "image": {
       "file": "assets/figma/core-to-messages-changelog/157-88.png",
       "width": 1440,
-      "height": 1437
+      "height": 1542
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19962,7 +19962,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2021,
+      "y": 2126,
       "width": 1440,
       "height": 737
      },
@@ -19983,7 +19983,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2814,
+      "y": 2919,
       "width": 1440,
       "height": 752
      },
@@ -20004,7 +20004,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3622,
+      "y": 3727,
       "width": 1440,
       "height": 896
      },
@@ -20025,7 +20025,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4574,
+      "y": 4679,
       "width": 1440,
       "height": 1626
      },
@@ -20046,7 +20046,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6256,
+      "y": 6361,
       "width": 1440,
       "height": 756
      },
@@ -20067,7 +20067,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7068,
+      "y": 7173,
       "width": 1440,
       "height": 686
      },

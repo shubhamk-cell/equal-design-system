@@ -1406,7 +1406,7 @@
     "error": {
      "$type": "color",
      "$value": "{palette.red.08}",
-     "$description": "Error toast fill. Ships as DSColors.error = #FF0000 in both themes (not feedback/error). Flagged: pure red, off the feedback scale.",
+     "$description": "Error toast fill: red/08 #C50000 in both themes, the same red as sheet-action/destructive, 6.22:1 with white. Since 2.0.0 (D13); before that it was #FF0000, which today's app code still ships as DSColors.error.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "138:5",

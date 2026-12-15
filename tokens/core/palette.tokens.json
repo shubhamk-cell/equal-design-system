@@ -1980,7 +1980,7 @@
      "alpha": 1,
      "hex": "#949494"
     },
-    "$description": "#D0D0D0",
+    "$description": "#949494",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:56",
@@ -2009,7 +2009,7 @@
      "alpha": 1,
      "hex": "#666666"
     },
-    "$description": "#424242",
+    "$description": "#666666",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:57",
@@ -2154,7 +2154,7 @@
      "alpha": 1,
      "hex": "#949494"
     },
-    "$description": "#D1D1D1",
+    "$description": "#949494",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:62",
@@ -2183,7 +2183,7 @@
      "alpha": 1,
      "hex": "#666666"
     },
-    "$description": "#5E5E5E",
+    "$description": "#666666",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:63",
@@ -5050,7 +5050,7 @@
      "alpha": 1,
      "hex": "#1f7945"
     },
-    "$description": "#1F7A45",
+    "$description": "#1F7945",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:122",
@@ -5398,7 +5398,7 @@
      "alpha": 1,
      "hex": "#a1551c"
     },
-    "$description": "#A2561C",
+    "$description": "#A1551C",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:134",

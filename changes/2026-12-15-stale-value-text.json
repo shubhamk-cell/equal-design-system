@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-15-stale-value-text",
+  "title": "Descriptions and doc tables still quote values from before 2.0.0",
+  "date": "2026-12-15T08:17:17Z",
+  "status": "approved",
+  "source": "repo",
+  "direction": "repo → figma",
+  "author": "Shubham",
+  "reason": "The 2.0.0 contrast fixes (D13) changed values but not the text that quotes them, so descriptions and doc tables disagree with the tokens (e.g. direct/field-edge-light is #949494, its description says #D0D0D0). Found during the EQAI-iOS variable sync. Text only; no value changes.",
+  "decision": "D13",
+  "bump": "patch",
+  "version": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-15T08:47:42Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": null,
+    "previousExport": null
+  },
+  "base": "0912d01",
+  "notes": "Proposed text: field-edge-light and checkbox-edge-light \"#949494\", field-edge-dark and checkbox-edge-dark \"#666666\", avatar-green-ink-light \"#1F7945\", avatar-orange-ink-light \"#A1551C\" (tags kept); component/toast/error \"#C50000 in both themes (red/08, the destructive red), 6.22:1 with white; #FF0000 (DSColors.error) before 2.0.0\". Component descriptions: Text field edge #949494 / #666666, Checkbox edge #949494 / #666666, Toast error #C50000. Doc tables: 21 value cells on Color (text/placeholder, fill/strong, feedback/error, selection/edge, field/edge, suggestion-pill/fill, avatar-tone green and orange ink) and 11 value cells on Token usage map (those plus toast/error, timeline/sender-caller, timeline/timestamp), set to the live values. Then the EQAI-iOS file (u5G1GPeBjpKKfOWTgHbVg4) gets the same 7 variable descriptions. Items are what is expected; they are recomputed from the export on apply.",
+  "summary": {
+    "token describe": 7,
+    "component describe": 3
+  },
+  "items": [
+    {
+      "kind": "token",
+      "name": "palette.direct.field-edge-light",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.field-edge-dark",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.checkbox-edge-light",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.checkbox-edge-dark",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "palette.messages.avatar-green-ink-light",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "palette.messages.avatar-orange-ink-light",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.toast.error",
+      "action": "describe"
+    },
+    {
+      "kind": "component",
+      "name": "Text field",
+      "action": "describe",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Checkbox",
+      "action": "describe",
+      "page": "Selection controls"
+    },
+    {
+      "kind": "component",
+      "name": "Toast · Equal AI",
+      "action": "describe",
+      "page": "Sheets, dialogs & toasts"
+    }
+  ]
+}

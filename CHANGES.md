@@ -8,6 +8,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 |---|---|---|---|---|---|---|
 | 2026-12-15 | [AI actions lead with an emoji, not an icon (for now)](#2026-12-15-ai-action-emoji) | 2.2.0 | applied | repo | Shubham | Shubham |
 | 2026-12-15 | [Promote the block icon (DSIcon.block) from draft to the core icon set](#2026-12-15-block-icon) | 2.2.0 | applied | repo | Shubham | Shubham |
+| 2026-12-15 | [Descriptions and doc tables still quote values from before 2.0.0](#2026-12-15-stale-value-text) | - | approved | repo | Shubham | Shubham |
 | 2026-12-14 | [Green Card follows the linked Green Card design](#2026-12-14-green-card-design-2-1-2) | 2.1.2 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
@@ -49,6 +50,30 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | remove component | `Icon · iOS/block [DRAFT]` |  |  |
 | add icon | `android/block` |  |  |
 | add icon | `ios/block` |  |  |
+
+## Descriptions and doc tables still quote values from before 2.0.0
+<a id="2026-12-15-stale-value-text"></a>
+
+- **Id:** `2026-12-15-stale-value-text` · **Status:** approved · **Version:** unreleased (patch)
+- **Why:** The 2.0.0 contrast fixes (D13) changed values but not the text that quotes them, so descriptions and doc tables disagree with the tokens (e.g. direct/field-edge-light is #949494, its description says #D0D0D0). Found during the EQAI-iOS variable sync. Text only; no value changes.
+- **From:** repo, repo → figma · **Asked by:** Shubham · **Date:** 2026-12-15T08:17:17Z
+- **Approved by:** Shubham, 2026-12-15T08:47:42Z
+- **Decision:** D13
+- **Notes:** Proposed text: field-edge-light and checkbox-edge-light "#949494", field-edge-dark and checkbox-edge-dark "#666666", avatar-green-ink-light "#1F7945", avatar-orange-ink-light "#A1551C" (tags kept); component/toast/error "#C50000 in both themes (red/08, the destructive red), 6.22:1 with white; #FF0000 (DSColors.error) before 2.0.0". Component descriptions: Text field edge #949494 / #666666, Checkbox edge #949494 / #666666, Toast error #C50000. Doc tables: 21 value cells on Color (text/placeholder, fill/strong, feedback/error, selection/edge, field/edge, suggestion-pill/fill, avatar-tone green and orange ink) and 11 value cells on Token usage map (those plus toast/error, timeline/sender-caller, timeline/timestamp), set to the live values. Then the EQAI-iOS file (u5G1GPeBjpKKfOWTgHbVg4) gets the same 7 variable descriptions. Items are what is expected; they are recomputed from the export on apply.
+- **Summary:** 7 token describe, 3 component describe
+
+| What | Name | Before | After |
+|---|---|---|---|
+| describe token | `palette.direct.field-edge-light` |  |  |
+| describe token | `palette.direct.field-edge-dark` |  |  |
+| describe token | `palette.direct.checkbox-edge-light` |  |  |
+| describe token | `palette.direct.checkbox-edge-dark` |  |  |
+| describe token | `palette.messages.avatar-green-ink-light` |  |  |
+| describe token | `palette.messages.avatar-orange-ink-light` |  |  |
+| describe token | `color.component.toast.error` |  |  |
+| describe component | `Text field` |  |  |
+| describe component | `Checkbox` |  |  |
+| describe component | `Toast · Equal AI` |  |  |
 
 ## Green Card follows the linked Green Card design
 <a id="2026-12-14-green-card-design-2-1-2"></a>
