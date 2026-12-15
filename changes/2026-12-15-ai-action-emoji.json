@@ -2,17 +2,17 @@
   "id": "2026-12-15-ai-action-emoji",
   "title": "AI actions lead with an emoji, not an icon (for now)",
   "date": "2026-12-15T08:20:13Z",
-  "status": "approved",
+  "status": "applied",
   "source": "repo",
   "direction": "repo → figma",
   "author": "Shubham",
   "reason": "Owner's rule, 15 Dec 2026: for now, actions Equal suggests use emojis instead of icons. The shipped screens already do (Call back 📞, Add to calendar 🗓️, Mute 🔕, Add to DND 🛑, Update address ✏️, Set reminder 🔔), and the DS has no icon for some of them (no do-not-disturb glyph).",
   "decision": null,
   "bump": "minor",
-  "version": null,
+  "version": "2.2.0",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-15T08:20:13Z",
-  "commit": null,
+  "commit": "6b1d9ed",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-15T08:34:35.338Z",
@@ -48,5 +48,6 @@
         "variants": 4
       }
     }
-  ]
+  ],
+  "appliedAt": "2026-12-15T08:44:17Z"
 }

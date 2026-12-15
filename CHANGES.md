@@ -6,8 +6,8 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | [AI actions lead with an emoji, not an icon (for now)](#2026-12-15-ai-action-emoji) | - | approved | repo | Shubham | Shubham |
-| 2026-12-15 | [Promote the block icon (DSIcon.block) from draft to the core icon set](#2026-12-15-block-icon) | - | approved | repo | Shubham | Shubham |
+| 2026-12-15 | [AI actions lead with an emoji, not an icon (for now)](#2026-12-15-ai-action-emoji) | 2.2.0 | applied | repo | Shubham | Shubham |
+| 2026-12-15 | [Promote the block icon (DSIcon.block) from draft to the core icon set](#2026-12-15-block-icon) | 2.2.0 | applied | repo | Shubham | Shubham |
 | 2026-12-14 | [Green Card follows the linked Green Card design](#2026-12-14-green-card-design-2-1-2) | 2.1.2 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
@@ -16,11 +16,11 @@ Every change to the Equal design system, from Figma, this repository or an app b
 ## AI actions lead with an emoji, not an icon (for now)
 <a id="2026-12-15-ai-action-emoji"></a>
 
-- **Id:** `2026-12-15-ai-action-emoji` · **Status:** approved · **Version:** unreleased (minor)
+- **Id:** `2026-12-15-ai-action-emoji` · **Status:** applied · **Version:** 2.2.0 (minor)
 - **Why:** Owner's rule, 15 Dec 2026: for now, actions Equal suggests use emojis instead of icons. The shipped screens already do (Call back 📞, Add to calendar 🗓️, Mute 🔕, Add to DND 🛑, Update address ✏️, Set reminder 🔔), and the DS has no icon for some of them (no do-not-disturb glyph).
 - **From:** repo, repo → figma · **Asked by:** Shubham · **Date:** 2026-12-15T08:20:13Z
 - **Approved by:** Shubham, 2026-12-15T08:20:13Z
-- **Landed:** Figma export 2026-12-15T08:34:35.338Z
+- **Landed:** commit `6b1d9ed`, Figma export 2026-12-15T08:34:35.338Z
 - **Notes:** Scope: AI actions = what Equal suggests the user do next: Action chip (Equal AI) under a Timeline summary and on Chat row (Equal AI) 'Unread + chips', and the Suggestion chip under Equal's replies. Row pill and Suggestion pill already use emoji. Not in scope: navigation, settings rows, buttons the user always has (Call, Mute, Save, Share on Contact info), system chrome; those keep SF Symbols on iOS and Material on Android. Rule: the leading slot is an emoji sized to the icon slot (14 in the 18 slot on Equal AI, 13 in 16 on Messages) in the system emoji font, the same emoji on iOS and Android; no tint; hidden from VoiceOver/TalkBack when the label says the same. One emoji per action meaning, listed in the Action chip description: call back 📞, add to calendar 🗓️, mute 🔕, add to DND 🛑, update (address, details) ✏️, add instruction ✏️, set reminder 🔔, reply on WhatsApp 💬. Figma: Action chip and Suggestion chip get a TEXT property 'Emoji' and a BOOLEAN 'Emoji lead' (default on; Icon default off); Skill source foundations/iconography.md: replace 'Don't use emoji as icons, except where a spec asks for emoji (Row pill, Suggestion pill)' with 'Don't use emoji as icons, except for AI actions (Action chip, Suggestion chip, Row pill, Suggestion pill), where the emoji is the rule for now.' 'For now': revisit when an AI action icon set is designed. Retires the do-not-disturb icon gap raised in the EQAI-iOS audit. Items are what is expected; they are recomputed from the export on apply.
 - **Summary:** 2 component change
 
@@ -32,12 +32,12 @@ Every change to the Equal design system, from Figma, this repository or an app b
 ## Promote the block icon (DSIcon.block) from draft to the core icon set
 <a id="2026-12-15-block-icon"></a>
 
-- **Id:** `2026-12-15-block-icon` · **Status:** approved · **Version:** unreleased (minor)
+- **Id:** `2026-12-15-block-icon` · **Status:** applied · **Version:** 2.2.0 (minor)
 - **Why:** Chats needs an icon for adding a caller to DND or blocking spam (chat list action chip "Add to DND", Equal AI, iOS). DSIcon.block was drafted on 14 Dec 2026 for RECONCILIATION §9 #33 and waits for design sign-off.
 - **From:** repo, repo → figma · **Asked by:** Shubham · **Date:** 2026-12-15T08:19:41Z
 - **Approved by:** Shubham, 2026-12-15T08:30:13Z
 - **Decision:** §9 #33
-- **Landed:** Figma export 2026-12-15T08:34:35.338Z
+- **Landed:** commit `6b1d9ed`, Figma export 2026-12-15T08:34:35.338Z
 - **Notes:** One meaning, block, on both platforms: iOS SF Symbol nosign (Regular, 17 pt in a 24 frame; real glyph taken from the macOS symbol outline, 16.93 x 16.92 centred), Android Material block (Filled, Icons.Filled.Block). Not Material do_not_disturb_on, which is Android's Do Not Disturb mode glyph. Figma: both components moved from Drafts · design review into the iOS and Android icon libraries without [DRAFT] (same keys), icon map row added, Iconography counts 90 → 91, cover icon count 310 and variable count 734 (both were stale), changelog row added; empty draft frame removed. Scope next to 2026-12-15-ai-action-emoji: AI action chips (the Chats 'Add to DND' chip included) lead with 🛑, so DSIcon.block is for blocking outside AI actions (contact info, settings, a blocked list). Watch: nosign already marks a deleted message in the Equal AI chat list on develop (messagingDeleted). Closes RECONCILIATION §9 #33. The two [DRAFT] component removals are the drafts being promoted (same keys), not a removal: bump stays minor.
 - **Summary:** 2 component add, 2 component remove, 2 icon add
 

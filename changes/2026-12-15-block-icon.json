@@ -2,17 +2,17 @@
   "id": "2026-12-15-block-icon",
   "title": "Promote the block icon (DSIcon.block) from draft to the core icon set",
   "date": "2026-12-15T08:19:41Z",
-  "status": "approved",
+  "status": "applied",
   "source": "repo",
   "direction": "repo → figma",
   "author": "Shubham",
   "reason": "Chats needs an icon for adding a caller to DND or blocking spam (chat list action chip \"Add to DND\", Equal AI, iOS). DSIcon.block was drafted on 14 Dec 2026 for RECONCILIATION §9 #33 and waits for design sign-off.",
   "decision": "§9 #33",
   "bump": "minor",
-  "version": null,
+  "version": "2.2.0",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-15T08:30:13Z",
-  "commit": null,
+  "commit": "6b1d9ed",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-15T08:34:35.338Z",
@@ -60,5 +60,6 @@
       "name": "ios/block",
       "action": "add"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-15T08:44:17Z"
 }
