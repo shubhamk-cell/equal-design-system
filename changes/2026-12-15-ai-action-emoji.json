@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-15-ai-action-emoji",
+  "title": "AI actions lead with an emoji, not an icon (for now)",
+  "date": "2026-12-15T08:20:13Z",
+  "status": "approved",
+  "source": "repo",
+  "direction": "repo → figma",
+  "author": "Shubham",
+  "reason": "Owner's rule, 15 Dec 2026: for now, actions Equal suggests use emojis instead of icons. The shipped screens already do (Call back 📞, Add to calendar 🗓️, Mute 🔕, Add to DND 🛑, Update address ✏️, Set reminder 🔔), and the DS has no icon for some of them (no do-not-disturb glyph).",
+  "decision": null,
+  "bump": "minor",
+  "version": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-15T08:20:13Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-15T08:34:35.338Z",
+    "previousExport": "2026-12-14T17:10:44.686Z"
+  },
+  "base": "0912d01",
+  "notes": "Scope: AI actions = what Equal suggests the user do next: Action chip (Equal AI) under a Timeline summary and on Chat row (Equal AI) 'Unread + chips', and the Suggestion chip under Equal's replies. Row pill and Suggestion pill already use emoji. Not in scope: navigation, settings rows, buttons the user always has (Call, Mute, Save, Share on Contact info), system chrome; those keep SF Symbols on iOS and Material on Android. Rule: the leading slot is an emoji sized to the icon slot (14 in the 18 slot on Equal AI, 13 in 16 on Messages) in the system emoji font, the same emoji on iOS and Android; no tint; hidden from VoiceOver/TalkBack when the label says the same. One emoji per action meaning, listed in the Action chip description: call back 📞, add to calendar 🗓️, mute 🔕, add to DND 🛑, update (address, details) ✏️, add instruction ✏️, set reminder 🔔, reply on WhatsApp 💬. Figma: Action chip and Suggestion chip get a TEXT property 'Emoji' and a BOOLEAN 'Emoji lead' (default on; Icon default off); Skill source foundations/iconography.md: replace 'Don't use emoji as icons, except where a spec asks for emoji (Row pill, Suggestion pill)' with 'Don't use emoji as icons, except for AI actions (Action chip, Suggestion chip, Row pill, Suggestion pill), where the emoji is the rule for now.' 'For now': revisit when an AI action icon set is designed. Retires the do-not-disturb icon gap raised in the EQAI-iOS audit. Items are what is expected; they are recomputed from the export on apply.",
+  "summary": {
+    "component change": 2
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Action chip",
+      "action": "change",
+      "page": "Chips, badges & tags",
+      "before": {
+        "variants": 3
+      },
+      "after": {
+        "variants": 3
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Suggestion chip",
+      "action": "change",
+      "page": "Chips, badges & tags",
+      "before": {
+        "variants": 4
+      },
+      "after": {
+        "variants": 4
+      }
+    }
+  ]
+}

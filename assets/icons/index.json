@@ -80,6 +80,14 @@
   "file": "assets/icons/android/bell.svg"
  },
  {
+  "id": "278:21",
+  "figmaName": "Icon · Android/block",
+  "family": "android",
+  "name": "block",
+  "size": 24,
+  "file": "assets/icons/android/block.svg"
+ },
+ {
   "id": "46:454",
   "figmaName": "Icon · Android/bolt",
   "family": "android",
@@ -798,6 +806,14 @@
   "name": "bell",
   "size": 24,
   "file": "assets/icons/ios/bell.svg"
+ },
+ {
+  "id": "278:17",
+  "figmaName": "Icon · iOS/block",
+  "family": "ios",
+  "name": "block",
+  "size": 24,
+  "file": "assets/icons/ios/block.svg"
  },
  {
   "id": "45:562",

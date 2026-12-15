@@ -50,6 +50,11 @@
   "android": "assets/icons/android/bell.svg"
  },
  {
+  "name": "block",
+  "ios": "assets/icons/ios/block.svg",
+  "android": "assets/icons/android/block.svg"
+ },
+ {
   "name": "bolt",
   "ios": "assets/icons/ios/bolt.svg",
   "android": "assets/icons/android/bolt.svg"

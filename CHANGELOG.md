@@ -2,6 +2,14 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.2.0 (2026-12-15)
+
+Values are those of the Figma export of 2026-12-15T08:34:35Z. A minor version: two component sets gain properties and one icon is added; no token changed. 734 tokens, 62 text styles, 310 icons.
+
+- **AI actions lead with an emoji, not an icon** (decision D17, the owner's rule for now). Action chip and Suggestion chip get a text property `Emoji` and a boolean `Emoji lead` (on by default); `Icon` is now off by default. The emoji sits in the icon slot (14 in 18 on Equal AI, 13 in 16 on Messages), untinted, the same on iOS and Android, and is skipped by VoiceOver and TalkBack when the label says the same. One emoji per meaning: call back 📞, add to calendar 🗓️, mute 🔕, add to DND 🛑, update or add instruction ✏️, set reminder 🔔, reply on WhatsApp 💬. Row pill and Suggestion pill already used emoji. Everything else keeps SF Symbols on iOS and Material on Android. The Chat row (Equal AI) chips show 📞.
+- **Added: DSIcon.block** (iOS SF Symbol `nosign`, Android Material `block`, Filled) for blocking a caller or adding them to DND outside AI actions; AI action chips use 🛑. The two drafts were promoted from Drafts · design review with the same keys. Closes RECONCILIATION §9 #33. Cover counts corrected to 310 icons and 734 variables.
+- Also in this export, with no recorded reason: the Lock Screen · Dark stage behind the Live Activity on Call surfaces (308:117) is #BEBEBE instead of #1F1F1F, and the Green Card header frames no longer clip. Reason needed.
+
 ## 2.1.2 (2026-12-14)
 
 Values are those of the Figma export of 2026-12-14T17:10:44Z. A patch: one component looks different, with the same key, variants and tokens. 734 tokens, 62 text styles.

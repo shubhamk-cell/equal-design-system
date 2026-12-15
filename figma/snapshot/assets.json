@@ -1,13 +1,17 @@
 {
  "vectors": {
-  "takenFromFigmaOn": "2026-12-14"
+  "takenFromFigmaOn": "2026-12-15"
  },
  "documentationImages": {
   "takenFromFigmaOn": "2026-12-14",
   "pagesRetakenLater": {
-   "call-surfaces": "2026-12-14",
+   "call-surfaces": "2026-12-15",
+   "cards-and-banners": "2026-12-15",
+   "chips-badges-and-tags": "2026-12-15",
    "color": "2026-12-14",
-   "core-to-messages-changelog": "2026-12-14"
+   "core-to-messages-changelog": "2026-12-15",
+   "cover": "2026-12-15",
+   "iconography": "2026-12-15"
   }
  }
 }

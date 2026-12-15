@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-15-block-icon",
+  "title": "Promote the block icon (DSIcon.block) from draft to the core icon set",
+  "date": "2026-12-15T08:19:41Z",
+  "status": "approved",
+  "source": "repo",
+  "direction": "repo → figma",
+  "author": "Shubham",
+  "reason": "Chats needs an icon for adding a caller to DND or blocking spam (chat list action chip \"Add to DND\", Equal AI, iOS). DSIcon.block was drafted on 14 Dec 2026 for RECONCILIATION §9 #33 and waits for design sign-off.",
+  "decision": "§9 #33",
+  "bump": "minor",
+  "version": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-15T08:30:13Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-15T08:34:35.338Z",
+    "previousExport": "2026-12-14T17:10:44.686Z"
+  },
+  "base": "0912d01",
+  "notes": "One meaning, block, on both platforms: iOS SF Symbol nosign (Regular, 17 pt in a 24 frame; real glyph taken from the macOS symbol outline, 16.93 x 16.92 centred), Android Material block (Filled, Icons.Filled.Block). Not Material do_not_disturb_on, which is Android's Do Not Disturb mode glyph. Figma: both components moved from Drafts · design review into the iOS and Android icon libraries without [DRAFT] (same keys), icon map row added, Iconography counts 90 → 91, cover icon count 310 and variable count 734 (both were stale), changelog row added; empty draft frame removed. Scope next to 2026-12-15-ai-action-emoji: AI action chips (the Chats 'Add to DND' chip included) lead with 🛑, so DSIcon.block is for blocking outside AI actions (contact info, settings, a blocked list). Watch: nosign already marks a deleted message in the Equal AI chat list on develop (messagingDeleted). Closes RECONCILIATION §9 #33. The two [DRAFT] component removals are the drafts being promoted (same keys), not a removal: bump stays minor.",
+  "summary": {
+    "component add": 2,
+    "component remove": 2,
+    "icon add": 2
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Icon · Android/block",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · iOS/block",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · Android/block [DRAFT]",
+      "action": "remove",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · iOS/block [DRAFT]",
+      "action": "remove",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "icon",
+      "name": "android/block",
+      "action": "add"
+    },
+    {
+      "kind": "icon",
+      "name": "ios/block",
+      "action": "add"
+    }
+  ]
+}

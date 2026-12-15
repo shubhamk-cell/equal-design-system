@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-14T17:10:44.686Z"
+  "exportedAt": "2026-12-15T08:34:35.338Z"
  },
  "pages": [
   {
@@ -1206,7 +1206,7 @@
    "intro": [
     "FOUNDATIONS",
     "Iconography",
-    "Each platform draws its icons natively. Equal AI on iOS uses SF Symbols through DSIcon: 90 icons named by meaning. Equal AI on Android uses Material Icons, one per DSIcon name, filled or outlined to match iOS. The Messages extension adds Fluent System Icons on iOS, plus a few Lucide and Tabler glyphs for read ticks and calls. Every glyph is a component bound to text/primary, so it follows Light, Dark and the product mode."
+    "Each platform draws its icons natively. Equal AI on iOS uses SF Symbols through DSIcon: 91 icons named by meaning. Equal AI on Android uses Material Icons, one per DSIcon name, filled or outlined to match iOS. The Messages extension adds Fluent System Icons on iOS, plus a few Lucide and Tabler glyphs for read ticks and calls. Every glyph is a component bound to text/primary, so it follows Light, Dark and the product mode."
    ],
    "sections": [
     {
@@ -2736,6 +2736,22 @@
      "brands": []
     },
     {
+     "id": "278:17",
+     "name": "Icon · iOS/block",
+     "type": "component",
+     "description": "DSIcon.block → SF Symbol nosign, drawn with Image(dsIcon: .block). Shown at 17 pt (body) Regular in a 24 frame; in code the glyph follows the text style beside it. For blocking a caller or adding them to DND outside AI actions: contact info, settings, the blocked list. AI action chips lead with the 🛑 emoji instead (AI action emoji rule, 15 Dec 2026).",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
      "id": "46:428",
      "name": "Icon · Android/search",
      "type": "component",
@@ -4164,6 +4180,22 @@
      "name": "Icon · Android/star.fill",
      "type": "component",
      "description": "DSIcon.star.fill on Android → Material Icons star (Filled), 24 dp. Compose: Icons.Filled.Star. Filled where the iOS SF Symbol is .fill, Outlined where it is an outline. Added 14 Dec 2026 (RECONCILIATION §9 #12).",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "278:21",
+     "name": "Icon · Android/block",
+     "type": "component",
+     "description": "DSIcon.block on Android → Material Icons block (Filled), 24 dp. Compose: Icons.Filled.Block. For blocking a caller or adding them to DND outside AI actions: contact info, settings, the blocked list. AI action chips lead with the 🛑 emoji instead (AI action emoji rule, 15 Dec 2026).",
      "size": {
       "width": 24,
       "height": 24
@@ -8894,7 +8926,7 @@
    "documentationFrame": {
     "id": "26:10",
     "width": 1600,
-    "height": 3303
+    "height": 3324
    },
    "intro": [
     "COMPONENTS",
@@ -8930,18 +8962,18 @@
      "title": "Suggestion chips",
      "tag": "MESSAGES · NEW",
      "lead": [
-      "Next steps under Equal's replies and in the composer tray. Commit is the action green and appears once per row."
+      "Next steps under Equal's replies and in the composer tray. Commit is the action green and appears once per row. They lead with an emoji, not an icon: the DS rule for AI actions, for now."
      ],
      "frame": {
       "x": 80,
       "y": 576,
       "width": 1440,
-      "height": 281
+      "height": 302
      },
      "image": {
       "file": "assets/figma/chips-badges-and-tags/26-84.png",
       "width": 1100,
-      "height": 281
+      "height": 302
      },
      "usesComponents": [
       "25:37"
@@ -8957,7 +8989,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 913,
+      "y": 934,
       "width": 1440,
       "height": 265
      },
@@ -8976,11 +9008,11 @@
      "title": "Action chips",
      "tag": "CORE",
      "lead": [
-      "Equal AI's ActionChipView (44, card shadow) and Messages' 32 action chip."
+      "Equal AI's ActionChipView (44, card shadow) and Messages' 32 action chip. They lead with an emoji, not an icon: the DS rule for AI actions, for now."
      ],
      "frame": {
       "x": 80,
-      "y": 1234,
+      "y": 1255,
       "width": 1440,
       "height": 469
      },
@@ -9003,7 +9035,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1759,
+      "y": 1780,
       "width": 1440,
       "height": 273
      },
@@ -9026,7 +9058,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2088,
+      "y": 2109,
       "width": 1440,
       "height": 314
      },
@@ -9048,7 +9080,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2458,
+      "y": 2479,
       "width": 1440,
       "height": 455
      },
@@ -9067,7 +9099,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2969,
+      "y": 2990,
       "width": 1440,
       "height": 238
      },
@@ -9171,7 +9203,7 @@
      "id": "25:37",
      "name": "Suggestion chip",
      "type": "component-set",
-     "description": "Messages · NEW. Next-step suggestions under Equal's replies and in the composer tray. 44 high, 16 padding, capsule, icon 20. Neutral (surface + stroke/medium), Suggested (brand tint, green label), Highlight (surface, green edge and label), Commit (the action green: one per row). iOS: EqualChip(.suggestion(style)).",
+     "description": "Messages · NEW. Next-step suggestions under Equal's replies and in the composer tray. 44 high, 16 padding, capsule, icon 20. Neutral (surface + stroke/medium), Suggested (brand tint, green label), Highlight (surface, green edge and label), Commit (the action green: one per row). iOS: EqualChip(.suggestion(style)). Lead (DS rule for AI actions, for now): an emoji, not an icon. Emoji lead on, Icon off: the emoji 13 in the 16 slot; system emoji font, no tint, the same emoji on iOS and Android. Hidden from VoiceOver and TalkBack when the label says the same.",
      "size": {
       "width": 904,
       "height": 88
@@ -9184,12 +9216,22 @@
       },
       "Icon": {
        "type": "boolean",
-       "default": true,
+       "default": false,
        "options": null
       },
       "Icon swap": {
        "type": "instance-swap",
        "default": "45:634",
+       "options": null
+      },
+      "Emoji": {
+       "type": "text",
+       "default": "💸",
+       "options": null
+      },
+      "Emoji lead": {
+       "type": "boolean",
+       "default": true,
        "options": null
       },
       "Style": {
@@ -9253,7 +9295,7 @@
      "id": "25:54",
      "name": "Action chip",
      "type": "component-set",
-     "description": "Action chip. Equal AI (core): ActionChipView, 44 high, 20 × 12 padding, green icon 20, surface→sheet gradient with a 1.5 grey edge and the card shadow (gradient drawn here as surface + stroke/medium). Highlight uses the brand tint. Messages (NEW): 32 high, 12 padding, text/primary edge, icon 16.",
+     "description": "Action chip. Equal AI (core): ActionChipView, 44 high, 20 × 12 padding, green icon 20, surface→sheet gradient with a 1.5 grey edge and the card shadow (gradient drawn here as surface + stroke/medium). Highlight uses the brand tint. Messages (NEW): 32 high, 12 padding, text/primary edge, icon 16. Lead (DS rule for AI actions, for now): an emoji, not an icon. Emoji lead on, Icon off: the emoji 14 in the 18 slot on Equal AI, 13 in 16 on Messages; system emoji font, no tint, the same emoji on iOS and Android. One emoji per meaning: call back 📞, add to calendar 🗓️, mute 🔕, add to DND 🛑, update or add instruction ✏️, set reminder 🔔, reply on WhatsApp 💬. Hidden from VoiceOver and TalkBack when the label says the same. Icon stays for chips that are not AI actions.",
      "size": {
       "width": 246,
       "height": 216
@@ -9266,7 +9308,7 @@
       },
       "Icon": {
        "type": "boolean",
-       "default": true,
+       "default": false,
        "options": null
       },
       "Icon swap": {
@@ -9277,6 +9319,16 @@
       "Chevron": {
        "type": "boolean",
        "default": false,
+       "options": null
+      },
+      "Emoji": {
+       "type": "text",
+       "default": "🗓️",
+       "options": null
+      },
+      "Emoji lead": {
+       "type": "boolean",
+       "default": true,
        "options": null
       },
       "App": {
@@ -9320,7 +9372,6 @@
       "color.bg.surface",
       "color.fill.brand-tint",
       "color.stroke.medium",
-      "color.text.action",
       "color.text.primary",
       "platform.type.chip.line-height",
       "platform.type.chip.size",
@@ -19854,7 +19905,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 7700
+    "height": 7850
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -19892,12 +19943,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 1352
+      "height": 1437
      },
      "image": {
       "file": "assets/figma/core-to-messages-changelog/157-88.png",
       "width": 1440,
-      "height": 1352
+      "height": 1437
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19911,7 +19962,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1936,
+      "y": 2021,
       "width": 1440,
       "height": 737
      },
@@ -19932,7 +19983,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2729,
+      "y": 2814,
       "width": 1440,
       "height": 752
      },
@@ -19953,7 +20004,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3537,
+      "y": 3622,
       "width": 1440,
       "height": 896
      },
@@ -19974,14 +20025,14 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4489,
+      "y": 4574,
       "width": 1440,
-      "height": 1561
+      "height": 1626
      },
      "image": {
       "file": "assets/figma/core-to-messages-changelog/78-424.png",
       "width": 1440,
-      "height": 1561
+      "height": 1626
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19995,7 +20046,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6106,
+      "y": 6256,
       "width": 1440,
       "height": 756
      },
@@ -20016,7 +20067,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6918,
+      "y": 7068,
       "width": 1440,
       "height": 686
      },
@@ -20371,42 +20422,6 @@
      "brands": [
       "messages"
      ]
-    },
-    {
-     "id": "278:17",
-     "name": "Icon · iOS/block [DRAFT]",
-     "type": "component",
-     "description": "DSIcon.block → SF Symbol nosign, drawn with Image(dsIcon: .block). Shown at 17 pt (body) Regular in a 24 frame. The glyph here is a stand-in with the right proportions; export the real nosign symbol before shipping. DRAFT for design review (14 Dec 2026, RECONCILIATION §9 #33). Not shipped; don't build from it until design signs off.",
-     "size": {
-      "width": 24,
-      "height": 24
-     },
-     "properties": {},
-     "variants": [],
-     "tokens": [
-      "color.text.primary"
-     ],
-     "textStyles": [],
-     "elevation": [],
-     "brands": []
-    },
-    {
-     "id": "278:21",
-     "name": "Icon · Android/block [DRAFT]",
-     "type": "component",
-     "description": "DSIcon.block on Android → Material Icons block (Filled), 24 dp. Compose: Icons.Filled.Block. DRAFT for design review (14 Dec 2026, RECONCILIATION §9 #33). Not shipped; don't build from it until design signs off.",
-     "size": {
-      "width": 24,
-      "height": 24
-     },
-     "properties": {},
-     "variants": [],
-     "tokens": [
-      "color.text.primary"
-     ],
-     "textStyles": [],
-     "elevation": [],
-     "brands": []
     },
     {
      "id": "278:35",
