@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Equal design tokens for Equal AI on Android. -->
-<!-- Generated from the Figma export of 2026-12-15T08:49:45.807Z by scripts/ingest.py. Do not edit. -->
+<!-- Generated from the Figma export of 2026-12-16T05:43:31.789Z by scripts/ingest.py. Do not edit. -->
 <!-- Lengths are dp, text sizes sp, durations milliseconds, opacity 0 to 1. A colour's alpha is rounded to 1/255, as Android resources require. -->
 <resources>
     <color name="eq_color_bg_primary">#FF000000</color>

@@ -2,6 +2,14 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.2.2 (2026-12-16)
+
+Values are those of the Figma export of 2026-12-16T05:43:31Z. A patch version: two components look different, with the same keys and variants; no token or icon changed. 734 tokens, 62 text styles, 310 icons.
+
+- **The Equal AI chat never has a verified badge** (the owner's rule, for every version, brand, theme and platform). Chat row (Equal AI), `State=Assistant`, light and dark: the seal after the name is gone, so the name stands alone. It had been copied from the shipped app. The rule is in the Chat row (Equal AI) and Chat row descriptions and on Cards & banners. The icon `DSIcon.verified` stays in the library.
+- **Saved contacts show a contact icon, not a tick** (the owner's rule). Contact avatar, `In contacts=true`, in all three sizes: SF Symbol `person.crop.circle.fill` on iOS, Material `account_circle` (Filled) on Android, in `color.text.action` on a `color.bg.surface` disc. The badge is 0.36 of the avatar (24 at most) and sits inside its frame, as `DSContactAvatarView` draws it. Chat row (Equal AI) and Green Card · Android show it through their avatar.
+- App work needed: the Equal AI iOS app still draws the seal (`ConversationItemView`, when `callLog.isAssistant`). Its contact badge is already right.
+
 ## 2.2.1 (2026-12-15)
 
 Values are those of the Figma export of 2026-12-15T08:49:45Z. A patch version: text only; no token value, component or icon changed. 734 tokens, 62 text styles, 310 icons.

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-16-equal-ai-chat-no-badge",
+  "title": "The Equal AI chat never has a verified badge",
+  "date": "2026-12-16T05:34:59Z",
+  "status": "approved",
+  "source": "repo",
+  "direction": "repo → figma",
+  "author": "Shubham",
+  "reason": "Owner's rule: the Equal AI chat in the chat list never has a verified badge, in any version. The DS had one because Chat row (Equal AI), State=Assistant, was copied from the shipped app, which draws checkmark.seal.fill after the name.",
+  "decision": null,
+  "bump": "patch",
+  "version": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-16T05:34:59Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": null,
+    "previousExport": null
+  },
+  "base": "ba89dc7",
+  "notes": "Seal removed from State=Assistant, light and dark (the Equal AI home phones use those variants). Rule written into the Chat row (Equal AI) and Chat row descriptions and on Cards & banners. The icon DSIcon.verified stays in the library. App work needed, not done here: the Equal AI iOS app still draws the seal in ConversationItemView when callLog.isAssistant, and in the onboarding home prototype (HomeView, row.verified).",
+  "summary": {
+    "component describe": 2
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Chat row (Equal AI)",
+      "action": "describe"
+    },
+    {
+      "kind": "component",
+      "name": "Chat row",
+      "action": "describe"
+    }
+  ]
+}

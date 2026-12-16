@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-15T08:49:45.807Z"
+  "exportedAt": "2026-12-16T05:43:31.789Z"
  },
  "pages": [
   {
@@ -9810,7 +9810,7 @@
    "documentationFrame": {
     "id": "30:17",
     "width": 1600,
-    "height": 2431
+    "height": 2452
    },
    "intro": [
     "COMPONENTS",
@@ -9893,18 +9893,18 @@
      "title": "Equal AI contact avatar",
      "tag": "CORE",
      "lead": [
-      "Contacts in Equal AI: white Medium initials at .38 on the mint-to-grey gradient (raw feature art), with a check badge when the person is in your contacts."
+      "Contacts in Equal AI: white Medium initials at .38 on the mint-to-grey gradient (raw feature art), with a contact icon badge, never a tick, when the person is in your contacts."
      ],
      "frame": {
       "x": 80,
       "y": 1308,
       "width": 1440,
-      "height": 305
+      "height": 326
      },
      "image": {
       "file": "assets/figma/avatars/30-269.png",
       "width": 1100,
-      "height": 305
+      "height": 326
      },
      "usesComponents": [
       "27:154"
@@ -9918,7 +9918,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 1669,
+      "y": 1690,
       "width": 1440,
       "height": 372
      },
@@ -9937,7 +9937,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2097,
+      "y": 2118,
       "width": 1440,
       "height": 238
      },
@@ -10480,7 +10480,7 @@
      "id": "27:154",
      "name": "Contact avatar",
      "type": "component-set",
-     "description": "Contact avatar · Equal AI (core) · DSContactAvatarView. One disc for every contact: a phonebook photo, or initials (DM Sans Medium at 0.38 of the size) on a raw mint→grey gradient (#E3FFE4 → #898989, feature art); “?” (no usable name) draws person.fill. Initials use the page colour (bg/surface: white in light, dark in dark — ships tokens.colors.background). In contacts: a person.crop.circle.fill badge at 0.36 of the size (max 24) at the bottom-right. Sizes: 42 — the home list default (ConversationItemView); 40 — the excluded-contacts picker; 56 — picker header and search recents. Also shipped off-grid: 14, 18, 36 and 120 (caller profile, with its own #C3D7FD / #2A3A57 ground). The assistant row uses its own art (AvatarAssistant).",
+     "description": "Contact avatar · Equal AI (core) · DSContactAvatarView. One disc for every contact: a phonebook photo, or initials (DM Sans Medium at 0.38 of the size) on a raw mint→grey gradient (#E3FFE4 → #898989, feature art); “?” (no usable name) draws person.fill. Initials use the page colour (bg/surface: white in light, dark in dark — ships tokens.colors.background). In contacts: a contact icon, never a tick (owner’s rule, 16 Dec 2026). iOS: SF Symbol person.crop.circle.fill; Android: Material account_circle (Filled). In text/action on a bg/surface disc that shows as a ring of 0.1 of the badge; the badge is 0.36 of the size (max 24) and sits at the bottom-right, inside the avatar’s frame. Sizes: 42 — the home list default (ConversationItemView); 40 — the excluded-contacts picker; 56 — picker header and search recents. Also shipped off-grid: 14, 18, 36 and 120 (caller profile, with its own #C3D7FD / #2A3A57 ground). The assistant row uses its own art (AvatarAssistant).",
      "size": {
       "width": 204,
       "height": 264
@@ -10549,8 +10549,7 @@
      ],
      "tokens": [
       "color.bg.surface",
-      "color.button.primary",
-      "color.text.on-action"
+      "color.text.action"
      ],
      "textStyles": [],
      "elevation": [],
@@ -12169,7 +12168,7 @@
      "id": "56:128",
      "name": "Chat row",
      "type": "component-set",
-     "description": "Chat row · Messages extension · NEW · ChatRow. 10 above and below, 8 leading, 12 trailing; a 60 avatar (avatar/chat-list), 14 to the text. Name in listTitle (16/21 SemiBold), time in caption (text/action when unread). Preview in rowBody (15) text/secondary, with read ticks in text/action (Equal own look) when the last message is yours; the unread count badge at the end. Divider stroke/medium inset 82. Android follows iOS; not built yet (Messages extension).",
+     "description": "Chat row · Messages extension · NEW · ChatRow. 10 above and below, 8 leading, 12 trailing; a 60 avatar (avatar/chat-list), 14 to the text. Name in listTitle (16/21 SemiBold), time in caption (text/action when unread). Preview in rowBody (15) text/secondary, with read ticks in text/action (Equal own look) when the last message is yours; the unread count badge at the end. Divider stroke/medium inset 82. Android follows iOS; not built yet (Messages extension). The Equal AI chat never has a verified badge (16 Dec 2026).",
      "size": {
       "width": 427,
       "height": 210
@@ -12356,7 +12355,7 @@
    "documentationFrame": {
     "id": "113:179",
     "width": 1600,
-    "height": 3580
+    "height": 3625
    },
    "intro": [
     "COMPONENTS · HOME AND CHATS",
@@ -12369,7 +12368,7 @@
      "title": "Equal AI home",
      "tag": "CORE",
      "lead": [
-      "Header, dashboard carousel, search row, then the list. The carousel only shows when there is a card to show; with one card there are no dots and no peek. Android draws the same layout in Compose with Material icons."
+      "Header, dashboard carousel, search row, then the list. The carousel only shows when there is a card to show; with one card there are no dots and no peek. Android draws the same layout in Compose with Material icons. The Equal AI chat never has a verified badge, in any version."
      ],
      "frame": {
       "x": 80,
@@ -12452,12 +12451,12 @@
       "x": 80,
       "y": 2663,
       "width": 1440,
-      "height": 536
+      "height": 581
      },
      "image": {
       "file": "assets/figma/cards-and-banners/113-720.png",
       "width": 1440,
-      "height": 536
+      "height": 581
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -12475,7 +12474,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3255,
+      "y": 3300,
       "width": 1440,
       "height": 229
      },
@@ -13019,7 +13018,7 @@
      "id": "111:368",
      "name": "Chat row (Equal AI)",
      "type": "component-set",
-     "description": "Chat row · Equal AI (core) · ConversationItemView in ConversationListView (the home list). 12 padding on every side, a 42 Contact avatar (with the in-contacts badge when a phonebook name exists), 12 to the content; name and preview 2 apart; trailing column right-aligned. Name: Body Emphasized (DM Sans 17 semibold), text/primary, one line (ships #313131 / #FFFFFF). Time: Footnote 13 text/secondary (ships #636363 / #B8B8B8); unread: Footnote semibold in text/action. Preview: Subhead 15 text/secondary, one line; an ongoing call shows it in Medium text/action. Unread: a count pill (Caption 1 semibold, text/on-action on button/primary, min 20, 6 side padding) or an 8 dot. Ongoing: phone 12 + “Ongoing” Caption 1 Medium on button/primary, padding 10 × 4. Muted: bell.slash 14 before the time. Assistant: a verified seal 17 in text/action after the name. Action chips (unread rows): Action chip (Equal AI, highlighted) 66 in, 3 above, 5 below. Rows sit on bg/primary (ships listBackground #F7F7F7 / #1E1E1E) with a 1 separator inset 54 (ships Color.gray 20%; first row hides its top line). Context menu: Share Contact, Mark as Read, Add to Contact, Mute Caller, Delete conversation (red). Full swipe: Delete. Select mode: chips at 60%.",
+     "description": "Chat row · Equal AI (core) · ConversationItemView in ConversationListView (the home list). 12 padding on every side, a 42 Contact avatar (with the in-contacts badge, a contact icon and never a tick, when a phonebook name exists), 12 to the content; name and preview 2 apart; trailing column right-aligned. Name: Body Emphasized (DM Sans 17 semibold), text/primary, one line (ships #313131 / #FFFFFF). Time: Footnote 13 text/secondary (ships #636363 / #B8B8B8); unread: Footnote semibold in text/action. Preview: Subhead 15 text/secondary, one line; an ongoing call shows it in Medium text/action. Unread: a count pill (Caption 1 semibold, text/on-action on button/primary, min 20, 6 side padding) or an 8 dot. Ongoing: phone 12 + “Ongoing” Caption 1 Medium on button/primary, padding 10 × 4. Muted: bell.slash 14 before the time. Assistant (the Equal AI chat): the name alone, never a verified badge, in any version, brand, theme or platform (owner’s rule, 16 Dec 2026; the shipped app still draws a seal there). Action chips (unread rows): Action chip (Equal AI, highlighted) 66 in, 3 above, 5 below. Rows sit on bg/primary (ships listBackground #F7F7F7 / #1E1E1E) with a 1 separator inset 54 (ships Color.gray 20%; first row hides its top line). Context menu: Share Contact, Mark as Read, Add to Contact, Mute Caller, Delete conversation (red). Full swipe: Delete. Select mode: chips at 60%.",
      "size": {
       "width": 858,
       "height": 1032
@@ -19760,13 +19759,11 @@
       "color.bg.surface",
       "color.brand.black",
       "color.brand.lime",
-      "color.button.primary",
       "color.fill.brand-medium",
       "color.fill.medium",
       "color.fill.strong",
       "color.stroke.strong",
       "color.text.action",
-      "color.text.on-action",
       "color.text.primary",
       "radius.scale.full",
       "radius.scale.m",
@@ -19905,7 +19902,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 7955
+    "height": 8125
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -19943,12 +19940,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 1542
+      "height": 1712
      },
      "image": {
       "file": "assets/figma/core-to-messages-changelog/157-88.png",
       "width": 1440,
-      "height": 1542
+      "height": 1712
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19962,7 +19959,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2126,
+      "y": 2296,
       "width": 1440,
       "height": 737
      },
@@ -19983,7 +19980,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2919,
+      "y": 3089,
       "width": 1440,
       "height": 752
      },
@@ -20004,7 +20001,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3727,
+      "y": 3897,
       "width": 1440,
       "height": 896
      },
@@ -20025,7 +20022,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4679,
+      "y": 4849,
       "width": 1440,
       "height": 1626
      },
@@ -20046,7 +20043,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6361,
+      "y": 6531,
       "width": 1440,
       "height": 756
      },
@@ -20067,7 +20064,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7173,
+      "y": 7343,
       "width": 1440,
       "height": 686
      },

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-16-contact-icon-badge",
+  "title": "Saved contacts show a contact icon, not a tick",
+  "date": "2026-12-16T05:43:27Z",
+  "status": "approved",
+  "source": "repo",
+  "direction": "repo → figma",
+  "author": "Shubham",
+  "reason": "Owner's rule: a saved contact is marked with a contact icon, never a tick. The DS drew a tick although its own spec and the shipped iOS app already use the person icon.",
+  "decision": null,
+  "bump": "patch",
+  "version": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-16T05:43:27Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": null,
+    "previousExport": null
+  },
+  "base": "ba89dc7",
+  "notes": "Contact avatar, In contacts=true, sizes 40, 42 and 56. iOS: SF Symbol person.crop.circle.fill (outline taken from the system symbol); Android: Material account_circle (Filled). color.text.action on a color.bg.surface disc, 0.36 of the avatar (max 24), ring 0.1 of the badge, placed as DSContactAvatarView places it. Shows in Chat row (Equal AI) and Green Card · Android through the instance. No app work on iOS: it already draws this. Android: check that its ContactAvatar does the same.",
+  "summary": {
+    "component describe": 2
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Contact avatar",
+      "action": "describe"
+    },
+    {
+      "kind": "component",
+      "name": "Chat row (Equal AI)",
+      "action": "describe"
+    }
+  ]
+}
