@@ -2,17 +2,17 @@
   "id": "2026-12-16-contact-icon-badge",
   "title": "Saved contacts show a contact icon, not a tick",
   "date": "2026-12-16T05:43:27Z",
-  "status": "approved",
+  "status": "applied",
   "source": "repo",
   "direction": "repo → figma",
   "author": "Shubham",
   "reason": "Owner's rule: a saved contact is marked with a contact icon, never a tick. The DS drew a tick although its own spec and the shipped iOS app already use the person icon.",
   "decision": null,
   "bump": "patch",
-  "version": null,
+  "version": "2.2.2",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-16T05:43:27Z",
-  "commit": null,
+  "commit": "fd621ad",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": null,
@@ -34,5 +34,6 @@
       "name": "Chat row (Equal AI)",
       "action": "describe"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-16T05:52:28Z"
 }

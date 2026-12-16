@@ -2,17 +2,17 @@
   "id": "2026-12-16-equal-ai-chat-no-badge",
   "title": "The Equal AI chat never has a verified badge",
   "date": "2026-12-16T05:34:59Z",
-  "status": "approved",
+  "status": "applied",
   "source": "repo",
   "direction": "repo → figma",
   "author": "Shubham",
   "reason": "Owner's rule: the Equal AI chat in the chat list never has a verified badge, in any version. The DS had one because Chat row (Equal AI), State=Assistant, was copied from the shipped app, which draws checkmark.seal.fill after the name.",
   "decision": null,
   "bump": "patch",
-  "version": null,
+  "version": "2.2.2",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-16T05:34:59Z",
-  "commit": null,
+  "commit": "fd621ad",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": null,
@@ -34,5 +34,6 @@
       "name": "Chat row",
       "action": "describe"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-16T05:52:28Z"
 }

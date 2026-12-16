@@ -7,8 +7,8 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
 | 2026-12-16 | [White trash icon on the Delete chat sheet example](#2026-12-16-delete-sheet-icon-white) | - | proposed | figma | Not known | - |
-| 2026-12-16 | [Saved contacts show a contact icon, not a tick](#2026-12-16-contact-icon-badge) | - | approved | repo | Shubham | Shubham |
-| 2026-12-16 | [The Equal AI chat never has a verified badge](#2026-12-16-equal-ai-chat-no-badge) | - | approved | repo | Shubham | Shubham |
+| 2026-12-16 | [Saved contacts show a contact icon, not a tick](#2026-12-16-contact-icon-badge) | 2.2.2 | applied | repo | Shubham | Shubham |
+| 2026-12-16 | [The Equal AI chat never has a verified badge](#2026-12-16-equal-ai-chat-no-badge) | 2.2.2 | applied | repo | Shubham | Shubham |
 | 2026-12-15 | [AI actions lead with an emoji, not an icon (for now)](#2026-12-15-ai-action-emoji) | 2.2.0 | applied | repo | Shubham | Shubham |
 | 2026-12-15 | [Promote the block icon (DSIcon.block) from draft to the core icon set](#2026-12-15-block-icon) | 2.2.0 | applied | repo | Shubham | Shubham |
 | 2026-12-15 | [Descriptions and doc tables still quote values from before 2.0.0](#2026-12-15-stale-value-text) | 2.2.1 | applied | repo | Shubham | Shubham |
@@ -34,10 +34,11 @@ Every change to the Equal design system, from Figma, this repository or an app b
 ## Saved contacts show a contact icon, not a tick
 <a id="2026-12-16-contact-icon-badge"></a>
 
-- **Id:** `2026-12-16-contact-icon-badge` · **Status:** approved · **Version:** unreleased (patch)
+- **Id:** `2026-12-16-contact-icon-badge` · **Status:** applied · **Version:** 2.2.2 (patch)
 - **Why:** Owner's rule: a saved contact is marked with a contact icon, never a tick. The DS drew a tick although its own spec and the shipped iOS app already use the person icon.
 - **From:** repo, repo → figma · **Asked by:** Shubham · **Date:** 2026-12-16T05:43:27Z
 - **Approved by:** Shubham, 2026-12-16T05:43:27Z
+- **Landed:** commit `fd621ad`
 - **Notes:** Contact avatar, In contacts=true, sizes 40, 42 and 56. iOS: SF Symbol person.crop.circle.fill (outline taken from the system symbol); Android: Material account_circle (Filled). color.text.action on a color.bg.surface disc, 0.36 of the avatar (max 24), ring 0.1 of the badge, placed as DSContactAvatarView places it. Shows in Chat row (Equal AI) and Green Card · Android through the instance. No app work on iOS: it already draws this. Android: check that its ContactAvatar does the same.
 - **Summary:** 2 component describe
 
@@ -49,10 +50,11 @@ Every change to the Equal design system, from Figma, this repository or an app b
 ## The Equal AI chat never has a verified badge
 <a id="2026-12-16-equal-ai-chat-no-badge"></a>
 
-- **Id:** `2026-12-16-equal-ai-chat-no-badge` · **Status:** approved · **Version:** unreleased (patch)
+- **Id:** `2026-12-16-equal-ai-chat-no-badge` · **Status:** applied · **Version:** 2.2.2 (patch)
 - **Why:** Owner's rule: the Equal AI chat in the chat list never has a verified badge, in any version. The DS had one because Chat row (Equal AI), State=Assistant, was copied from the shipped app, which draws checkmark.seal.fill after the name.
 - **From:** repo, repo → figma · **Asked by:** Shubham · **Date:** 2026-12-16T05:34:59Z
 - **Approved by:** Shubham, 2026-12-16T05:34:59Z
+- **Landed:** commit `fd621ad`
 - **Notes:** Seal removed from State=Assistant, light and dark (the Equal AI home phones use those variants). Rule written into the Chat row (Equal AI) and Chat row descriptions and on Cards & banners. The icon DSIcon.verified stays in the library. App work needed, not done here: the Equal AI iOS app still draws the seal in ConversationItemView when callLog.isAssistant, and in the onboarding home prototype (HomeView, row.verified).
 - **Summary:** 2 component describe
 
