@@ -9,7 +9,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-16 | [White trash icon on the Delete chat sheet example](#2026-12-16-delete-sheet-icon-white) | - | proposed | figma | Not known | - |
 | 2026-12-16 | [Saved contacts show a contact icon, not a tick](#2026-12-16-contact-icon-badge) | 2.2.2 | applied | repo | Shubham | Shubham |
 | 2026-12-16 | [The Equal AI chat never has a verified badge](#2026-12-16-equal-ai-chat-no-badge) | 2.2.2 | applied | repo | Shubham | Shubham |
-| 2026-12-16 | [Add the onboarding orb colours (orb-lit, orb-deep) from the Messages build](#2026-12-16-orb-colours) | - | approved | app | Shubham | Shubham |
+| 2026-12-16 | [Add the onboarding orb colours (orb-lit, orb-deep) from the Messages build](#2026-12-16-orb-colours) | 2.3.0 | applied | app | Shubham | Shubham |
 | 2026-12-15 | [AI actions lead with an emoji, not an icon (for now)](#2026-12-15-ai-action-emoji) | 2.2.0 | applied | repo | Shubham | Shubham |
 | 2026-12-15 | [Promote the block icon (DSIcon.block) from draft to the core icon set](#2026-12-15-block-icon) | 2.2.0 | applied | repo | Shubham | Shubham |
 | 2026-12-15 | [Descriptions and doc tables still quote values from before 2.0.0](#2026-12-15-stale-value-text) | 2.2.1 | applied | repo | Shubham | Shubham |
@@ -67,11 +67,11 @@ Every change to the Equal design system, from Figma, this repository or an app b
 ## Add the onboarding orb colours (orb-lit, orb-deep) from the Messages build
 <a id="2026-12-16-orb-colours"></a>
 
-- **Id:** `2026-12-16-orb-colours` · **Status:** approved · **Version:** unreleased (minor)
+- **Id:** `2026-12-16-orb-colours` · **Status:** applied · **Version:** 2.3.0 (minor)
 - **Why:** The orb onboarding added to the Messages app on 14 Dec 2026 draws the orb on the design-system greens, so it ends on the colour of the app's own Equal button. Its two colour roles and gradient exist only in the app; Figma and this repository don't have them.
 - **From:** app, app → figma → repo · **Asked by:** Shubham · **Date:** 2026-12-16T04:15:59Z
 - **Approved by:** Shubham, 2026-12-16T06:59:40Z
-- **Landed:** Figma export 2026-12-16T06:57:50.152Z
+- **Landed:** commit `9ca4a68`, Figma export 2026-12-16T06:57:50.152Z
 - **Notes:** App code: DSColors.component.orbOnboarding.orbLit / orbDeep and DSGradient.orb (orb-lit to orb-deep, start 0.35,0 end 0.62,1) in DSTokens+Messages.swift. Correction to the proposal: orb-lit is not a copy of color.component.ambient.glow. That token is the same greens at 8%, and orb-lit is opaque, so both tokens are needed. Not proposed: the onboarding's feature-art colours (call tiles, confetti, voice tints, celebration), in line with the 8 Dec 2026 decision to keep off-palette colours in the EQAI-iOS file as feature art, and its five motion curves (orbPush, orbEase, orbPop, orbOvershoot, orbSpin), which need a design decision. On apply: the copy of the app in apps/messages-ios was refreshed (the two colours and EQUAL-DS.md), so check 9 now compares them.
 - **Summary:** 2 token add
 

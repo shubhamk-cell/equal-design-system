@@ -2,17 +2,17 @@
   "id": "2026-12-16-orb-colours",
   "title": "Add the onboarding orb colours (orb-lit, orb-deep) from the Messages build",
   "date": "2026-12-16T04:15:59Z",
-  "status": "approved",
+  "status": "applied",
   "source": "app",
   "direction": "app → figma → repo",
   "author": "Shubham",
   "reason": "The orb onboarding added to the Messages app on 14 Dec 2026 draws the orb on the design-system greens, so it ends on the colour of the app's own Equal button. Its two colour roles and gradient exist only in the app; Figma and this repository don't have them.",
   "decision": null,
   "bump": "minor",
-  "version": null,
+  "version": "2.3.0",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-16T06:59:40Z",
-  "commit": null,
+  "commit": "9ca4a68",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-16T06:57:50.152Z",
@@ -54,5 +54,6 @@
         "messages.dark.android": "#1FD661"
       }
     }
-  ]
+  ],
+  "appliedAt": "2026-12-16T07:00:38Z"
 }
