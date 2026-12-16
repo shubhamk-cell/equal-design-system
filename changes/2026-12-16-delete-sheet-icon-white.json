@@ -1,33 +1,58 @@
 {
   "id": "2026-12-16-delete-sheet-icon-white",
-  "title": "White trash icon on the Delete chat sheet example",
+  "title": "Button icons take the label’s colour (white trash icon on Delete chat)",
   "date": "2026-12-16T05:51:17Z",
-  "status": "proposed",
+  "status": "approved",
   "source": "figma",
   "direction": "figma → repo",
   "author": "Not known",
-  "reason": "Reason needed. Found in Figma on 16 Dec 2026; it wasn't there in the export of 15 Dec.",
+  "reason": "Owner’s rule, 16 Dec 2026: the trash icon, or any other icon on a CTA, has the colour of the text it is paired with (on-destructive, on-primary and so on).",
   "decision": null,
   "bump": "patch",
   "version": null,
-  "approvedBy": null,
-  "approvedAt": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-16T07:49:43Z",
   "commit": null,
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
-    "exportedAt": "2026-12-16T05:43:31.789Z",
-    "previousExport": "2026-12-15T08:49:45.807Z"
+    "exportedAt": "2026-12-16T07:47:20.809Z",
+    "previousExport": "2026-12-16T06:57:50.152Z"
   },
-  "base": "ba89dc7",
-  "notes": "Page Bottom sheets, Info sheet · Equal AI (153:221), the two Delete chat examples (153:230 light, 153:287 dark): the trash icon on the red button is now color.component.sheet-action.on-destructive, white like its label. It was color.text.primary, near-black on red in light. Set on the examples only; the component Sheet action · Equal AI, Kind=Destructive still has its icon (hidden by default) in color.text.primary. Until this is approved, the repository and the site show these two icons as in 2.2.1. If approved, fix the component's icon too, so every destructive action gets it.",
+  "base": "d7caf01",
+  "notes": "Found as a hand-made fix on the two Delete chat examples (153:230, 153:287). Fixed at the source instead: the Sheet action inside Info sheet, Kind=Delete chat was replaced (145:202 → 422:1645), so its trash icon inherits color.component.sheet-action.on-destructive from Sheet action, Kind=Destructive, and the hand-made colours were removed. Correction to the proposal: the component’s own (hidden) icon was already white. The colour was lost because the trash had been picked again in Icon glyph, where it is already the default; the description now says to only switch Icon on. Checked after the fix: every Button and Sheet action in the file, 277 of them with variants and examples, hidden icons and spinners included. All match their label. In Drafts, the Sheet action states were fixed too (the Loading spinner, the Disabled icon). The Equal AI iOS app already does this (InfoSheetActionButton, PrimaryButtonStyle). Not changed: the green icon on Action chip, which the app ships and which is off for AI actions (they use an emoji).",
   "summary": {
-    "documentation change": 1
+    "documentation change": 3,
+    "component describe": 2
   },
   "items": [
     {
       "kind": "documentation",
       "name": "Info sheet · Equal AI",
       "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "documentation",
+      "name": "Icons and width",
+      "action": "change",
+      "page": "Buttons"
+    },
+    {
+      "kind": "documentation",
+      "name": "Rules & flags",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Button",
+      "action": "describe",
+      "page": "Buttons"
+    },
+    {
+      "kind": "component",
+      "name": "Sheet action · Equal AI",
+      "action": "describe",
       "page": "Bottom sheets"
     }
   ]

@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-16T06:57:50.152Z"
+  "exportedAt": "2026-12-16T07:47:20.809Z"
  },
  "pages": [
   {
@@ -7644,7 +7644,7 @@
    "documentationFrame": {
     "id": "24:176",
     "width": 1600,
-    "height": 4453
+    "height": 4474
    },
    "intro": [
     "COMPONENTS",
@@ -7726,18 +7726,18 @@
      "title": "Icons and width",
      "tag": "iOS + ANDROID",
      "lead": [
-      "Leading and trailing icons are booleans with an instance swap (20 pt, Icon/*/20). Full-width buttons sit 16 from the screen edges."
+      "Leading and trailing icons are booleans with an instance swap (20 pt, Icon/*/20). Full-width buttons sit 16 from the screen edges. An icon always takes its label’s colour, from the same token: text/on-action on Primary, text/on-danger on Destructive, text/on-action-disabled when disabled. The spinner does too."
      ],
      "frame": {
       "x": 80,
       "y": 2221,
       "width": 1440,
-      "height": 373
+      "height": 394
      },
      "image": {
       "file": "assets/figma/buttons/24-677.png",
       "width": 1100,
-      "height": 373
+      "height": 394
      },
      "usesComponents": [
       "22:1262"
@@ -7753,7 +7753,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2650,
+      "y": 2671,
       "width": 1440,
       "height": 420
      },
@@ -7772,7 +7772,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 3126,
+      "y": 3147,
       "width": 1440,
       "height": 490
      },
@@ -7791,7 +7791,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 3672,
+      "y": 3693,
       "width": 1440,
       "height": 319
      },
@@ -7812,7 +7812,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 4047,
+      "y": 4068,
       "width": 1440,
       "height": 310
      },
@@ -7830,7 +7830,7 @@
      "id": "22:1262",
      "name": "Button",
      "type": "component-set",
-     "description": "Button. One component for both apps; colours, label weight and side padding follow the Product mode (Equal AI or Messages) and Light/Dark.\nKinds — Primary (both; Equal AI PrimaryButtonStyle .primary, 35 direct + 5 via PrimaryActionButton). Primary subtle (Equal AI, 1 use: .primarySubtle, an 8% brand wash). Neutral, Tonal, Text (Messages EqualButton; 3, 3 and 6 uses). Outline (Messages) — Messages’ .secondary (12 uses); Equal AI ships NO outline button kind: its only outline-like buttons are the InfoSheet “Outlined tint” actions (Unmute, Turn off) — see Sheet action on Bottom sheets. Destructive (Messages 4 uses; Equal AI ships it only as the InfoSheet destructive action).\nSizes — Mini · 40 (Equal AI only, 1 use; Primary only), Small · 44, Regular · 48 (default), Large · 56 (Equal AI ≈54, Messages 56). Equal AI heights are padding + DM Sans line height: Mini 10, Small 12, Regular 14, Large 16 vertical. Side padding: Equal AI full width = the vertical padding, fit width = 2× (20/24/28/32, bound here); Messages 16/20/24. Labels: Mini/Small Subhead 15 SemiBold; Regular Equal AI Callout 16 Bold / Messages 15 SemiBold; Large 17 Bold / 17 SemiBold (component/button/label-* variables).\nPressed: Equal AI 80% + scale .95; Messages pressed overlay + .97. Loading: Equal AI system ProgressView before the label (gap 8); Messages spinner replaces the label. Disabled: button/disabled with text/on-action-disabled.\nRemoved (0 uses in both apps): Secondary (lime), Destructive outline, Medium · 56 (duplicate of Large), Mini for kinds other than Primary.\nNot DS kinds (flag for adoption): system .bordered buttons (~9 sites, e.g. ListRowErrorView “Try again”, paywall) → Primary subtle; .primaryCompact (4 uses, padding 4 × 8, font follows size).\niOS: PrimaryButtonStyle(size:) · EqualButton(variant:size:). Android follows iOS: build one EqualButton to this spec.",
+     "description": "Button. One component for both apps; colours, label weight and side padding follow the Product mode (Equal AI or Messages) and Light/Dark.\nKinds — Primary (both; Equal AI PrimaryButtonStyle .primary, 35 direct + 5 via PrimaryActionButton). Primary subtle (Equal AI, 1 use: .primarySubtle, an 8% brand wash). Neutral, Tonal, Text (Messages EqualButton; 3, 3 and 6 uses). Outline (Messages) — Messages’ .secondary (12 uses); Equal AI ships NO outline button kind: its only outline-like buttons are the InfoSheet “Outlined tint” actions (Unmute, Turn off) — see Sheet action on Bottom sheets. Destructive (Messages 4 uses; Equal AI ships it only as the InfoSheet destructive action).\nSizes — Mini · 40 (Equal AI only, 1 use; Primary only), Small · 44, Regular · 48 (default), Large · 56 (Equal AI ≈54, Messages 56). Equal AI heights are padding + DM Sans line height: Mini 10, Small 12, Regular 14, Large 16 vertical. Side padding: Equal AI full width = the vertical padding, fit width = 2× (20/24/28/32, bound here); Messages 16/20/24. Labels: Mini/Small Subhead 15 SemiBold; Regular Equal AI Callout 16 Bold / Messages 15 SemiBold; Large 17 Bold / 17 SemiBold (component/button/label-* variables).\nPressed: Equal AI 80% + scale .95; Messages pressed overlay + .97. Loading: Equal AI system ProgressView before the label (gap 8); Messages spinner replaces the label. Disabled: button/disabled with text/on-action-disabled.\nIcons and spinner: always the label’s colour, from the same token, in every kind and state. Keep that colour when you swap the icon.\nRemoved (0 uses in both apps): Secondary (lime), Destructive outline, Medium · 56 (duplicate of Large), Mini for kinds other than Primary.\nNot DS kinds (flag for adoption): system .bordered buttons (~9 sites, e.g. ListRowErrorView “Try again”, paywall) → Primary subtle; .primaryCompact (4 uses, padding 4 × 8, font follows size).\niOS: PrimaryButtonStyle(size:) · EqualButton(variant:size:). Android follows iOS: build one EqualButton to this spec.",
      "size": {
       "width": 804,
       "height": 1800
@@ -14099,7 +14099,7 @@
    "documentationFrame": {
     "id": "153:139",
     "width": 1600,
-    "height": 9673
+    "height": 9709
    },
    "intro": [
     "COMPONENTS · EQUAL AI + MESSAGES",
@@ -14224,12 +14224,12 @@
       "x": 80,
       "y": 9069,
       "width": 1440,
-      "height": 508
+      "height": 544
      },
      "image": {
       "file": "assets/figma/bottom-sheets/153-1506.png",
       "width": 1440,
-      "height": 508
+      "height": 544
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -14240,7 +14240,7 @@
      "id": "143:226",
      "name": "Sheet action · Equal AI",
      "type": "component-set",
-     "description": "Sheet action · Equal AI (core) · InfoSheetActionButton. Full-width capsule actions inside InfoSheet and its relatives (Callout 16, padding 14, optional 18 leading glyph). Primary — button/primary, Bold label in text/on-action (PrimaryButtonStyle: 80% opacity and 0.95 scale on press). Secondary — pureColor with an 8% edge, SemiBold. Text — underlined Callout SemiBold, no capsule. Outlined (primary) — action 12% fill + action edge (no shipped use; Unmute uses Primary). Outlined (error) — #FF0000 12% + #FF0000 edge (“Revoke consent & log out”). Destructive — #C50000 in both themes with a white Bold label (“Delete” + trash.fill). These are the only outline buttons in Equal AI; there is no generic Outline button. Android follows iOS.",
+     "description": "Sheet action · Equal AI (core) · InfoSheetActionButton. Full-width capsule actions inside InfoSheet and its relatives (Callout 16, padding 14, optional 18 leading glyph). Primary — button/primary, Bold label in text/on-action (PrimaryButtonStyle: 80% opacity and 0.95 scale on press). Secondary — pureColor with an 8% edge, SemiBold. Text — underlined Callout SemiBold, no capsule. Outlined (primary) — action 12% fill + action edge (no shipped use; Unmute uses Primary). Outlined (error) — #FF0000 12% + #FF0000 edge (“Revoke consent & log out”). Destructive — #C50000 in both themes with a white Bold label (“Delete” + trash.fill). Icon and spinner: always the label’s colour, from the same token, in every kind (trash and “Delete” are both white). To show the default trash icon, only switch Icon on: picking trash again in Icon glyph drops the colour. These are the only outline buttons in Equal AI; there is no generic Outline button. Android follows iOS.",
      "size": {
       "width": 425,
       "height": 416
@@ -19902,7 +19902,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 8210
+    "height": 8315
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -19940,12 +19940,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 1797
+      "height": 1902
      },
      "image": {
       "file": "assets/figma/core-to-messages-changelog/157-88.png",
       "width": 1440,
-      "height": 1797
+      "height": 1902
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19959,7 +19959,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2381,
+      "y": 2486,
       "width": 1440,
       "height": 737
      },
@@ -19980,7 +19980,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3174,
+      "y": 3279,
       "width": 1440,
       "height": 752
      },
@@ -20001,7 +20001,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3982,
+      "y": 4087,
       "width": 1440,
       "height": 896
      },
@@ -20022,7 +20022,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4934,
+      "y": 5039,
       "width": 1440,
       "height": 1626
      },
@@ -20043,7 +20043,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6616,
+      "y": 6721,
       "width": 1440,
       "height": 756
      },
@@ -20064,7 +20064,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7428,
+      "y": 7533,
       "width": 1440,
       "height": 686
      },

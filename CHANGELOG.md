@@ -2,6 +2,14 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.3.1 (2026-12-16)
+
+From the Figma export of 2026-12-16T07:47:20Z. A patch: no token changed. 736 tokens, 62 text styles, 310 icons.
+
+- **An icon on a button takes its label's colour** (both brands, both platforms), from the same token, in every kind and state: `color.text.on-action` on Primary, `color.text.on-danger` on Destructive, `color.component.sheet-action.on-destructive` on the Delete sheet action, `color.text.on-action-disabled` when disabled. The loading spinner does the same. The rule is on the Buttons and Bottom sheets pages and in the descriptions of `Button` and `Sheet action · Equal AI`.
+- **The trash icon on Delete chat is white**, like its label. It was near-black on red in light. It was the only button in the system that broke the rule; the app already draws it this way.
+- In Figma, don't pick the trash again in `Icon glyph` on a Sheet action: it's the default there, and picking it drops the colour. Only switch `Icon` on.
+
 ## 2.3.0 (2026-12-16)
 
 Values are those of the Figma export of 2026-12-16T06:57:50Z. A minor version: two tokens added, nothing else changed. 736 tokens, 62 text styles, 310 icons.
