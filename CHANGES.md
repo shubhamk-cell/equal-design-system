@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | [Add the onboarding orb colours (orb-lit, orb-deep) from the Messages build](#2026-12-16-orb-colours) | - | proposed | app | Shubham | - |
 | 2026-12-15 | [AI actions lead with an emoji, not an icon (for now)](#2026-12-15-ai-action-emoji) | 2.2.0 | applied | repo | Shubham | Shubham |
 | 2026-12-15 | [Promote the block icon (DSIcon.block) from draft to the core icon set](#2026-12-15-block-icon) | 2.2.0 | applied | repo | Shubham | Shubham |
 | 2026-12-15 | [Descriptions and doc tables still quote values from before 2.0.0](#2026-12-15-stale-value-text) | 2.2.1 | applied | repo | Shubham | Shubham |
@@ -13,6 +14,21 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## Add the onboarding orb colours (orb-lit, orb-deep) from the Messages build
+<a id="2026-12-16-orb-colours"></a>
+
+- **Id:** `2026-12-16-orb-colours` · **Status:** proposed · **Version:** unreleased (minor)
+- **Why:** The orb onboarding added to the Messages app on 14 Dec 2026 draws the orb on the design-system greens, so it ends on the colour of the app's own Equal button. Its two colour roles and gradient exist only in the app; Figma and this repository don't have them.
+- **From:** app, app → figma → repo · **Asked by:** Shubham · **Date:** 2026-12-16T04:15:59Z
+- **Landed:** Figma export 2026-12-15T08:49:45.807Z
+- **Notes:** App code: DSColors.component.orbOnboarding.orbLit / orbDeep and DSGradient.orb (orb-lit to orb-deep, start 0.35,0 end 0.62,1) in DSTokens+Messages.swift. Items are what is expected; they are recomputed from the export on apply. Check before approving: orb-lit has the same values as color.component.ambient.glow and ambient.wash, so it could reuse ambient.glow and only orb-deep would be new. Not proposed: the onboarding's feature-art colours (call tiles, confetti, voice tints, celebration), in line with the 8 Dec 2026 decision to keep off-palette colours in the EQAI-iOS file as feature art, and its five motion curves (orbPush, orbEase, orbPop, orbOvershoot, orbSpin), which need a design decision. Follow-up: apps/messages-ios is older than the app (EQUAL-DS.md and tokens.json, 14 Dec 12:23) and should be refreshed from the build on apply; until then check 9 cannot see these colours.
+- **Summary:** 2 token add
+
+| What | Name | Before | After |
+|---|---|---|---|
+| add token | `color.component.orb-onboarding.orb-lit` |  | messages.light.ios: #00B140; messages.light.android: #00B140; messages.dark.ios: #1FD661; messages.dark.android: #1FD661 |
+| add token | `color.component.orb-onboarding.orb-deep` |  | messages.light.ios: #007A2C; messages.light.android: #007A2C; messages.dark.ios: #00B140; messages.dark.android: #00B140 |
 
 ## AI actions lead with an emoji, not an icon (for now)
 <a id="2026-12-15-ai-action-emoji"></a>

@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-16-orb-colours",
+  "title": "Add the onboarding orb colours (orb-lit, orb-deep) from the Messages build",
+  "date": "2026-12-16T04:15:59Z",
+  "status": "proposed",
+  "source": "app",
+  "direction": "app → figma → repo",
+  "author": "Shubham",
+  "reason": "The orb onboarding added to the Messages app on 14 Dec 2026 draws the orb on the design-system greens, so it ends on the colour of the app's own Equal button. Its two colour roles and gradient exist only in the app; Figma and this repository don't have them.",
+  "decision": null,
+  "bump": "minor",
+  "version": null,
+  "approvedBy": null,
+  "approvedAt": null,
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-15T08:49:45.807Z",
+    "previousExport": "2026-12-15T08:49:45.807Z"
+  },
+  "base": "main",
+  "notes": "App code: DSColors.component.orbOnboarding.orbLit / orbDeep and DSGradient.orb (orb-lit to orb-deep, start 0.35,0 end 0.62,1) in DSTokens+Messages.swift. Items are what is expected; they are recomputed from the export on apply. Check before approving: orb-lit has the same values as color.component.ambient.glow and ambient.wash, so it could reuse ambient.glow and only orb-deep would be new. Not proposed: the onboarding's feature-art colours (call tiles, confetti, voice tints, celebration), in line with the 8 Dec 2026 decision to keep off-palette colours in the EQAI-iOS file as feature art, and its five motion curves (orbPush, orbEase, orbPop, orbOvershoot, orbSpin), which need a design decision. Follow-up: apps/messages-ios is older than the app (EQUAL-DS.md and tokens.json, 14 Dec 12:23) and should be refreshed from the build on apply; until then check 9 cannot see these colours.",
+  "summary": {
+    "token add": 2
+  },
+  "items": [
+    {
+      "kind": "token",
+      "name": "color.component.orb-onboarding.orb-lit",
+      "action": "add",
+      "after": {
+        "messages.light.ios": "#00B140",
+        "messages.light.android": "#00B140",
+        "messages.dark.ios": "#1FD661",
+        "messages.dark.android": "#1FD661"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.orb-onboarding.orb-deep",
+      "action": "add",
+      "after": {
+        "messages.light.ios": "#007A2C",
+        "messages.light.android": "#007A2C",
+        "messages.dark.ios": "#00B140",
+        "messages.dark.android": "#00B140"
+      }
+    }
+  ]
+}
