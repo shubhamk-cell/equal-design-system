@@ -4138,6 +4138,56 @@
       }
      }
     }
+   },
+   "orb-onboarding": {
+    "orb-lit": {
+     "$type": "color",
+     "$value": "{palette.green.bright}",
+     "$description": "The onboarding orb’s lit side, halo, ripples and sparks. Brand green in light, bright green in dark. With orb-deep it makes the orb’s gradient (DSGradient.orb). Not component/ambient/glow, which is the same greens at 8%.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "414:7",
+       "figmaName": "component/orb-onboarding/orb-lit",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.orbOnboarding.orbLit",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    },
+    "orb-deep": {
+     "$type": "color",
+     "$value": "{palette.brand.green}",
+     "$description": "The onboarding orb’s shaded side, where DSGradient.orb ends (orb-lit to orb-deep, from 0.35, 0 to 0.62, 1). The action green in light, brand green in dark, so the orb ends on the colour of the Equal button in a chat.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "414:26",
+       "figmaName": "component/orb-onboarding/orb-deep",
+       "collection": "Color",
+       "origin": "messages",
+       "tags": [
+        "Messages extension",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.orbOnboarding.orbDeep",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
    }
   }
  }

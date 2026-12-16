@@ -1,4 +1,4 @@
-/* Equal design tokens. Generated from the Figma export of 2026-12-16T05:43:31.789Z by scripts/ingest.py. Do not edit. */
+/* Equal design tokens. Generated from the Figma export of 2026-12-16T06:57:50.152Z by scripts/ingest.py. Do not edit. */
 /* Set data-brand="equal-ai|messages", data-theme="light|dark" and data-platform="ios|android" on any ancestor. */
 /* The default is Equal AI, light, iOS. Lengths are px: 1 px is 1 pt on iOS and 1 dp (or sp for text) on Android. */
 
@@ -476,6 +476,8 @@
   --eq-typography-web-line-height-display-1: 56px;
   --eq-typography-web-size-display-2: 64px;
   --eq-typography-web-line-height-display-2: 72px;
+  --eq-color-component-orb-onboarding-orb-lit: #00B140;
+  --eq-color-component-orb-onboarding-orb-deep: #007A2C;
 }
 
 [data-theme="dark"] {
@@ -649,6 +651,8 @@
   --eq-color-component-answer-yes-text: #000000;
   --eq-color-component-answer-other-fill: #F7F7F7;
   --eq-color-component-answer-other-text: #1A1A1A;
+  --eq-color-component-orb-onboarding-orb-lit: #1FD661;
+  --eq-color-component-orb-onboarding-orb-deep: #00B140;
 }
 
 [data-brand="messages"] {
@@ -822,6 +826,8 @@
   --eq-color-component-answer-yes-text: #FFFFFF;
   --eq-color-component-answer-other-fill: #111111;
   --eq-color-component-answer-other-text: #FFFFFF;
+  --eq-color-component-orb-onboarding-orb-lit: #00B140;
+  --eq-color-component-orb-onboarding-orb-deep: #007A2C;
 }
 
 [data-brand="messages"][data-theme="dark"], [data-theme="dark"] [data-brand="messages"], [data-brand="messages"] [data-theme="dark"] {
@@ -995,6 +1001,8 @@
   --eq-color-component-answer-yes-text: #000000;
   --eq-color-component-answer-other-fill: #F7F7F7;
   --eq-color-component-answer-other-text: #1A1A1A;
+  --eq-color-component-orb-onboarding-orb-lit: #1FD661;
+  --eq-color-component-orb-onboarding-orb-deep: #00B140;
 }
 
 [data-brand="equal-ai"][data-theme="light"], [data-theme="light"] [data-brand="equal-ai"], [data-brand="equal-ai"] [data-theme="light"] {
@@ -1168,6 +1176,8 @@
   --eq-color-component-answer-yes-text: #FFFFFF;
   --eq-color-component-answer-other-fill: #111111;
   --eq-color-component-answer-other-text: #FFFFFF;
+  --eq-color-component-orb-onboarding-orb-lit: #00B140;
+  --eq-color-component-orb-onboarding-orb-deep: #007A2C;
 }
 
 [data-brand="equal-ai"][data-theme="dark"], [data-theme="dark"] [data-brand="equal-ai"], [data-brand="equal-ai"] [data-theme="dark"] {
@@ -1341,6 +1351,8 @@
   --eq-color-component-answer-yes-text: #000000;
   --eq-color-component-answer-other-fill: #F7F7F7;
   --eq-color-component-answer-other-text: #1A1A1A;
+  --eq-color-component-orb-onboarding-orb-lit: #1FD661;
+  --eq-color-component-orb-onboarding-orb-deep: #00B140;
 }
 
 [data-platform="android"] {

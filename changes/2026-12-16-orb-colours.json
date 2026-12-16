@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-16-orb-colours",
+  "title": "Add the onboarding orb colours (orb-lit, orb-deep) from the Messages build",
+  "date": "2026-12-16T04:15:59Z",
+  "status": "approved",
+  "source": "app",
+  "direction": "app → figma → repo",
+  "author": "Shubham",
+  "reason": "The orb onboarding added to the Messages app on 14 Dec 2026 draws the orb on the design-system greens, so it ends on the colour of the app's own Equal button. Its two colour roles and gradient exist only in the app; Figma and this repository don't have them.",
+  "decision": null,
+  "bump": "minor",
+  "version": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-16T06:59:40Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-16T06:57:50.152Z",
+    "previousExport": "2026-12-16T05:43:31.789Z"
+  },
+  "base": "ebb3c2a",
+  "notes": "App code: DSColors.component.orbOnboarding.orbLit / orbDeep and DSGradient.orb (orb-lit to orb-deep, start 0.35,0 end 0.62,1) in DSTokens+Messages.swift. Correction to the proposal: orb-lit is not a copy of color.component.ambient.glow. That token is the same greens at 8%, and orb-lit is opaque, so both tokens are needed. Not proposed: the onboarding's feature-art colours (call tiles, confetti, voice tints, celebration), in line with the 8 Dec 2026 decision to keep off-palette colours in the EQAI-iOS file as feature art, and its five motion curves (orbPush, orbEase, orbPop, orbOvershoot, orbSpin), which need a design decision. On apply: the copy of the app in apps/messages-ios was refreshed (the two colours and EQUAL-DS.md), so check 9 now compares them.",
+  "summary": {
+    "token add": 2
+  },
+  "items": [
+    {
+      "kind": "token",
+      "name": "color.component.orb-onboarding.orb-deep",
+      "action": "add",
+      "after": {
+        "equal-ai.light.ios": "#007A2C",
+        "equal-ai.light.android": "#007A2C",
+        "equal-ai.dark.ios": "#00B140",
+        "equal-ai.dark.android": "#00B140",
+        "messages.light.ios": "#007A2C",
+        "messages.light.android": "#007A2C",
+        "messages.dark.ios": "#00B140",
+        "messages.dark.android": "#00B140"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.orb-onboarding.orb-lit",
+      "action": "add",
+      "after": {
+        "equal-ai.light.ios": "#00B140",
+        "equal-ai.light.android": "#00B140",
+        "equal-ai.dark.ios": "#1FD661",
+        "equal-ai.dark.android": "#1FD661",
+        "messages.light.ios": "#00B140",
+        "messages.light.android": "#00B140",
+        "messages.dark.ios": "#1FD661",
+        "messages.dark.android": "#1FD661"
+      }
+    }
+  ]
+}

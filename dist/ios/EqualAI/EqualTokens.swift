@@ -1,5 +1,5 @@
 // Equal design tokens for Equal AI on iOS.
-// Generated from the Figma export of 2026-12-16T05:43:31.789Z by scripts/ingest.py. Do not edit.
+// Generated from the Figma export of 2026-12-16T06:57:50.152Z by scripts/ingest.py. Do not edit.
 // Lengths are points. Durations are seconds. Colours follow the light or dark appearance.
 // swiftlint:disable all
 
@@ -463,6 +463,10 @@ public enum EqualTokens {
         public static let componentAnswerOtherFill = EqualTokens.color(0x111111, 1, dark: 0xF7F7F7, 1)
         /// color.component.answer.other-text
         public static let componentAnswerOtherText = EqualTokens.color(0xFFFFFF, 1, dark: 0x1A1A1A, 1)
+        /// color.component.orb-onboarding.orb-lit
+        public static let componentOrbOnboardingOrbLit = EqualTokens.color(0x00B140, 1, dark: 0x1FD661, 1)
+        /// color.component.orb-onboarding.orb-deep
+        public static let componentOrbOnboardingOrbDeep = EqualTokens.color(0x007A2C, 1, dark: 0x00B140, 1)
     }
 
     public enum Elevation {

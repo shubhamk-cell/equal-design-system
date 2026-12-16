@@ -7797,5 +7797,31 @@
    "value": 72,
    "unit": "px"
   }
+ },
+ "color.component.orb-onboarding.orb-lit": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0,
+    0.69412,
+    0.25098
+   ],
+   "alpha": 1,
+   "hex": "#00b140"
+  }
+ },
+ "color.component.orb-onboarding.orb-deep": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0,
+    0.47843,
+    0.17255
+   ],
+   "alpha": 1,
+   "hex": "#007a2c"
+  }
  }
 }

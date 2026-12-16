@@ -366,3 +366,53 @@ Brought in from the unified Figma DS the same day, so the build and Figma agree 
 
 These change pixels with "Equal DS changes" on; the off state (originals) is untouched. The toggle track keeps its colour (exempt by decision).
 Red destructive buttons are now the unified rule too: irreversible deletions use the Destructive kind in both brands.
+
+## Orb onboarding (14 Dec 2026)
+
+The Equal AI app's orb onboarding (V9, from that app's local build) runs here in place of `OnboardingView` for a new
+user, in this app's look: `Features/OrbOnboarding/`. Only with "Equal DS changes" on and Demo states › "Orb onboarding"
+on (the default), on iOS 17 or later; otherwise the original onboarding shows. Signing in again keeps the short
+number-and-code steps of `OnboardingView`.
+
+How it wears the Messages look (all through the Messages tokens, `OrbTheme.swift`):
+
+| Part | Equal AI app | Here |
+|---|---|---|
+| Page | white, three drifting pools (green, lime, teal), film grain, doodles fading by mid-screen | `EQ.chatBackground` + `DoodleTexture` (the chat wallpaper), `fill.brandTint` washed down from the top on `DSGradient.softFade` (30% in dark), breathing 5% |
+| The orb's messages | white comic bubble with a pointed tail, two shadows; 20, 18 or 16 pt text by screen | above the big orb: the original bubble with its pointer down at the orb; beside a small orb: an incoming chat bubble with its corner on the orb's side square (`bubbleTailRadius`). Both in `EQ.bubbleIn` + `bubbleInBorder` 1 pt, no shadow. Every line in one style (`OrbLine`): `EqualType.title3` (DS `cardTitle`), 16 / 12 padding. The chat's own `TypingDots` |
+| The person's own message (instruction step) | white bubble, tail right | `EQ.bubbleOut` (oat), top-trailing corner square; its tile `bubbleTile(mine:)` |
+| Main button | 52 pt brand-green capsule with a green shadow | `EqualButtonStyle(.primary)`, full width |
+| Fields, chips, small controls | frosted glass + shadow | `bg/elevated` + `stroke.subtle` (the `elevatedLayer` rule), flat |
+| Answer field | white pill, green rim and glow when typed | the composer: elevated capsule, send disc in `EQ.brandDeep` |
+| Choice cards (gender, voice, picks, languages) | frosted glass, sheen, green glow when picked | `bg/elevated`, `fill.brandTint` + green edge when picked, no lift |
+| Back, Skip, close | 48 pt glass circles, glass capsule | caret / cross in a 44 pt target; Skip a text button in `text.secondary` |
+| Green text and accents | `#00B140`, lime in dark | `text.action` (#007A2C / #1FD661); no lime |
+| The orb | lime-to-green glass, teal-shadowed white marks, lime sparks | `DSGradient.orb` (`orb-lit` to `orb-deep`): brand green to action green in light, bright green to brand green in dark; marks in `text/on-action` (white / black), as on the Equal button in a chat; halo, ripples and sparks in `orb-lit` |
+| Splash | lime to green | brand green to `button/primary-on-dark` (#007A2C) in both modes |
+| Shadows, toast, scrim | card, toast and glow shadows; frosted toast and scrim | flat (sheets keep `DSElevation.sheet`); `component/toast/*`; `EQ.scrim` |
+
+One step this app asks that the Equal AI flow doesn't, asked by the orb (`OrbMessagesSteps.swift`): **should experts
+use your context** after the voice (`onb_consent_*`). (A year-of-birth step was tried and removed, 14 Dec.) The App Tracking Transparency ask after the code is dropped (this app doesn't track
+and has no tracking usage description).
+
+DS pass (14 Dec, round 3): text is all `eqType(EqualType.*)` (the 83 `dsText` calls mapped to the app's roles);
+icons are the app's `Icon(...)` set (no `Image(dsIcon:)` or SF Symbols, except the drawn iPhone's status bar);
+`bg/glass` fills and `.glass` are `bg/elevated` / `elevatedLayer`; white on art and the splash is `EQ.onMedia`;
+dims are `EQ.scrim`; confetti lime is `brand/green-bright`; every control has a 44 pt target
+(`DSSize.control.minimumTapTarget`); every literal string goes through `Strings.get` (`Text(l10n:)`); copy has no "!",
+"Equal AI" or "assistant" outside the recorded call lines; the splash says "The power of AI in every message" under
+the app's own lockup (`EqualLogoLockup`).
+
+Open gaps: Equal's recorded call lines say "assistant" (the audio has to be re-recorded to change them); the
+choreography's 26 delays have no DS sequence-timing token; there are no previous/next-track icons (carets used); the
+splash uses the campaign tagline on a product surface (Brand to confirm).
+
+New in the DS copy (`DSTokens+Messages.swift`):
+- `DSColors.component.orbOnboarding.*`: the onboarding's feature-art colours (call tiles, confetti, voice tints,
+  celebration), ported from the Equal AI build's generated `DSColors+Features.swift`. Art, not interface colours.
+- `DSColors.component.orbOnboarding.orbLit` / `orbDeep` and `DSGradient.orb`: the orb's body, halo and ripples.
+- `DSMotion.orbPush(_:)`, `orbEase(_:)`, `orbPop(_:)`, `orbOvershoot(_:)`, `orbSpin`: the onboarding's own curves.
+
+Also: the Lottie Swift package (airbnb/lottie-spm, 4.5+) is linked to the app target for the voicemail walkthrough; the
+drawn iPhone keypad (`OrbForwardingWalkthrough.swift`) and the orb (`Orb.swift`) are listed as art in
+`tools/check_raw_values.py`.

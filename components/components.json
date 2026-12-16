@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-16T05:43:31.789Z"
+  "exportedAt": "2026-12-16T06:57:50.152Z"
  },
  "pages": [
   {
@@ -191,7 +191,7 @@
    "documentationFrame": {
     "id": "7:2",
     "width": 1600,
-    "height": 13411
+    "height": 13529
    },
    "intro": [
     "FOUNDATIONS · COLOR",
@@ -586,12 +586,12 @@
       "x": 80,
       "y": 10690,
       "width": 1440,
-      "height": 1366
+      "height": 1484
      },
      "image": {
       "file": "assets/figma/color/8-1129.png",
       "width": 1440,
-      "height": 1366
+      "height": 1484
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -605,7 +605,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 12112,
+      "y": 12230,
       "width": 1440,
       "height": 261
      },
@@ -626,7 +626,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 12429,
+      "y": 12547,
       "width": 1440,
       "height": 886
      },
@@ -19902,7 +19902,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 8125
+    "height": 8210
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -19940,12 +19940,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 1712
+      "height": 1797
      },
      "image": {
       "file": "assets/figma/core-to-messages-changelog/157-88.png",
       "width": 1440,
-      "height": 1712
+      "height": 1797
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19959,7 +19959,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2296,
+      "y": 2381,
       "width": 1440,
       "height": 737
      },
@@ -19976,11 +19976,11 @@
      "title": "New tokens in the extension",
      "tag": "MESSAGES · NEW",
      "lead": [
-      "118 variables carry “Messages extension · NEW” in their description: chat bubbles, avatar tones, badges, suggestion pills, poll and answer fills, bg/elevated, bg/fill, bg/split, optical spacing and the bubble radii."
+      "120 variables carry “Messages extension · NEW” in their description: chat bubbles, avatar tones, badges, suggestion pills, poll and answer fills, bg/elevated, bg/fill, bg/split, optical spacing and the bubble radii."
      ],
      "frame": {
       "x": 80,
-      "y": 3089,
+      "y": 3174,
       "width": 1440,
       "height": 752
      },
@@ -20001,7 +20001,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3897,
+      "y": 3982,
       "width": 1440,
       "height": 896
      },
@@ -20022,7 +20022,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4849,
+      "y": 4934,
       "width": 1440,
       "height": 1626
      },
@@ -20043,7 +20043,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6531,
+      "y": 6616,
       "width": 1440,
       "height": 756
      },
@@ -20064,7 +20064,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7343,
+      "y": 7428,
       "width": 1440,
       "height": 686
      },
@@ -20087,7 +20087,7 @@
    "documentationFrame": {
     "id": "79:417",
     "width": 1600,
-    "height": 11912
+    "height": 11944
    },
    "intro": [
     "GUIDE · WHERE EACH TOKEN IS USED",
@@ -20366,18 +20366,18 @@
      "title": "Not drawn in any component",
      "tag": null,
      "lead": [
-      "297 semantic tokens are not bound directly on a component layer. Most are used indirectly: the Typography and Platform type variables feed the Role and Scale text styles, and Size, Motion and Stroke & Opacity tokens are applied in code. The rest serve screens and art the components don’t cover (charts, weather, plan cards, call screens) or are kept for Android parity. Check this list before adding a new token."
+      "299 semantic tokens are not bound directly on a component layer. Most are used indirectly: the Typography and Platform type variables feed the Role and Scale text styles, and Size, Motion and Stroke & Opacity tokens are applied in code. The rest serve screens and art the components don’t cover (charts, weather, plan cards, call screens) or are kept for Android parity. Check this list before adding a new token."
      ],
      "frame": {
       "x": 80,
       "y": 10283,
       "width": 1440,
-      "height": 1533
+      "height": 1565
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-1396.png",
       "width": 1440,
-      "height": 1533
+      "height": 1565
      },
      "usesComponents": [],
      "usesRemovedComponents": []

@@ -2,6 +2,15 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.3.0 (2026-12-16)
+
+Values are those of the Figma export of 2026-12-16T06:57:50Z. A minor version: two tokens added, nothing else changed. 736 tokens, 62 text styles, 310 icons.
+
+- **The onboarding orb's two greens are tokens** (Messages extension), from the orb onboarding in the Messages app. `color.component.orb-onboarding.orb-lit` (#00B140 light, #1FD661 dark) is the lit side, the halo, the ripples and the sparks. `color.component.orb-onboarding.orb-deep` (#007A2C light, #00B140 dark) is the shaded side. The orb's gradient runs from the first to the second, (0.35, 0) to (0.62, 1); it is composed in code (`DSGradient.orb`).
+- `orb-lit` is opaque. `color.component.ambient.glow` is the same greens at 8%: don't swap one for the other.
+- Still not tokens: the onboarding's art colours (call tiles, confetti, voice tints, celebration) and its five motion curves.
+- `apps/messages-ios` is refreshed from the app, so the check against the build now covers both colours.
+
 ## 2.2.2 (2026-12-16)
 
 Values are those of the Figma export of 2026-12-16T05:43:31Z. A patch version: two components look different, with the same keys and variants; no token or icon changed. 734 tokens, 62 text styles, 310 icons.

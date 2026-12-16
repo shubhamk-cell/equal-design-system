@@ -2363,5 +2363,15 @@
   "token": "typography.web.line-height.display-2",
   "ios": null,
   "android": null
+ },
+ {
+  "token": "color.component.orb-onboarding.orb-lit",
+  "ios": "DSColors.component.orbOnboarding.orbLit",
+  "android": null
+ },
+ {
+  "token": "color.component.orb-onboarding.orb-deep",
+  "ios": "DSColors.component.orbOnboarding.orbDeep",
+  "android": null
  }
 ]
