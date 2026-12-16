@@ -2,17 +2,17 @@
   "id": "2026-12-16-delete-sheet-icon-white",
   "title": "Button icons take the label’s colour (white trash icon on Delete chat)",
   "date": "2026-12-16T05:51:17Z",
-  "status": "approved",
+  "status": "applied",
   "source": "figma",
   "direction": "figma → repo",
   "author": "Not known",
   "reason": "Owner’s rule, 16 Dec 2026: the trash icon, or any other icon on a CTA, has the colour of the text it is paired with (on-destructive, on-primary and so on).",
   "decision": null,
   "bump": "patch",
-  "version": null,
+  "version": "2.3.1",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-16T07:49:43Z",
-  "commit": null,
+  "commit": "4f623fc",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-16T07:47:20.809Z",
@@ -55,5 +55,6 @@
       "action": "describe",
       "page": "Bottom sheets"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-16T07:50:25Z"
 }
