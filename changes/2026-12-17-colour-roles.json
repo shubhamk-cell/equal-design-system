@@ -2,17 +2,17 @@
   "id": "2026-12-17-colour-roles",
   "title": "Colour roles: one token per job, rules for every colour family, and the fixes to follow them",
   "date": "2026-12-17T10:02:07Z",
-  "status": "approved",
+  "status": "applied",
   "source": "repo",
   "direction": "repo → figma",
   "author": "Shubham",
   "reason": "Owner, 17 Dec 2026: page backgrounds and other colours are used interchangeably (bg/primary, bg/surface, bg/sheet) in the skill, the repo and Figma; set strict rules on which token is used where and make everything consistent. An audit found 6 tokens on bottom sheets, 4 fills on text fields, background tokens used as text, icons that can't pick text tokens, faded text and no check that enforces any of it.",
   "decision": "D21",
   "bump": "minor",
-  "version": null,
+  "version": "2.4.0",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-17T10:25:09Z",
-  "commit": null,
+  "commit": "e4d4804",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-17T12:05:08.901Z",
@@ -942,5 +942,6 @@
       "action": "describe",
       "page": "Messaging"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-17T12:10:36Z"
 }

@@ -6,7 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
-| 2026-12-17 | [Colour roles: one token per job, rules for every colour family, and the fixes to follow them](#2026-12-17-colour-roles) | - | approved | repo | Shubham | Shubham |
+| 2026-12-17 | [Colour roles: one token per job, rules for every colour family, and the fixes to follow them](#2026-12-17-colour-roles) | 2.4.0 | applied | repo | Shubham | Shubham |
 | 2026-12-16 | [Button icons take the label’s colour (white trash icon on Delete chat)](#2026-12-16-delete-sheet-icon-white) | 2.3.1 | applied | figma | Not known | Shubham |
 | 2026-12-16 | [Saved contacts show a contact icon, not a tick](#2026-12-16-contact-icon-badge) | 2.2.2 | applied | repo | Shubham | Shubham |
 | 2026-12-16 | [The Equal AI chat never has a verified badge](#2026-12-16-equal-ai-chat-no-badge) | 2.2.2 | applied | repo | Shubham | Shubham |
@@ -22,12 +22,12 @@ Every change to the Equal design system, from Figma, this repository or an app b
 ## Colour roles: one token per job, rules for every colour family, and the fixes to follow them
 <a id="2026-12-17-colour-roles"></a>
 
-- **Id:** `2026-12-17-colour-roles` · **Status:** approved · **Version:** unreleased (minor)
+- **Id:** `2026-12-17-colour-roles` · **Status:** applied · **Version:** 2.4.0 (minor)
 - **Why:** Owner, 17 Dec 2026: page backgrounds and other colours are used interchangeably (bg/primary, bg/surface, bg/sheet) in the skill, the repo and Figma; set strict rules on which token is used where and make everything consistent. An audit found 6 tokens on bottom sheets, 4 fills on text fields, background tokens used as text, icons that can't pick text tokens, faded text and no check that enforces any of it.
 - **From:** repo, repo → figma · **Asked by:** Shubham · **Date:** 2026-12-17T10:02:07Z
 - **Approved by:** Shubham, 2026-12-17T10:25:09Z
 - **Decision:** D21
-- **Landed:** Figma export 2026-12-17T12:05:08.901Z
+- **Landed:** commit `e4d4804`, Figma export 2026-12-17T12:05:08.901Z
 - **Notes:** Rules and the full list of visible changes: equal-ds-colour-roles-proposal.md (owner's workspace). Rules: pick by job, never by hex; the family matches what is coloured (areas bg/fill/button, text and icons text/*, edges stroke/*, status feedback/*, component tokens only in their component, brand only art and call surfaces); surfaces stack by what they sit on (page bg/primary; card, settings group, dialog bg/surface; every sheet bg/sheet; anything inside a container and any control on the page bg/raised; on raised bg/elevated); one token for every other job (wells bg/fill, skeleton component/skeleton/fill, tracks fill/medium, pressed fill/subtle, ink pills bg/inverse + text/on-inverse, card and dialog edge stroke/subtle, control edge and divider stroke/medium; every bg/raised and bg/elevated layer has an edge in both themes (stroke/medium on controls, stroke/subtle on option cards and tiles), added at the owner's request on 17 Dec 2026 because elevated on raised is 1.00:1 in light and raised on a sheet or card is 1.09:1 in dark, destructive text feedback/error, no faded text). Per brand only where Messages has its own look: selected wash (Equal AI fill/brand-subtle, Messages bg/fill) and field focus edge (Equal AI text/action, Messages text/primary). Text tokens gain SHAPE_FILL and STROKE_COLOR scopes so icons can use them. Enforcement: a check_sync check on the exported layers and equal-ds lint rules. Apps: neither Equal AI app ships DS names yet; the Messages build follows in the same round. Applied in Figma on 17 Dec 2026 from the restore point "Before DS 2.4.0 colour roles (D21)". The check (scripts/colour_roles.py, run by check_sync) reads layer names, types and components, which export-layers.js writes since this export. Its first allow-list (scripts/colour_roles_allow.json) holds 18 entries with a reason each: the Color page swatches and other specimens, glyph-like bars and carets, the contact avatar knockout, and four open points for the owner (Home header full-width bar with no edge, the plan-card gold on the "Changed in Messages" doc marker, the row chevron and sheet close glyphs on fill/strong, the Message actions dim on component/media/ground). component/sheet/plain was already marked retired; D21 makes it formal.
 - **Summary:** 60 component change, 34 component describe, 4 documentation change, 2 token add, 6 token deprecate, 53 token describe
 
