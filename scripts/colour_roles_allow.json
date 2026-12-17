@@ -1,0 +1,134 @@
+{
+  "about": [
+    "Exceptions to the colour-roles check (scripts/colour_roles.py, decision D21). Each entry lets one reported layer, or a few, keep a binding the rules would refuse.",
+    "An entry: {\"page\": \"<Figma page>\", \"path\": \"<layer path, as the check prints it>\", \"rule\": <number, or a list>, \"variable\": \"<variable name>\", \"reason\": \"<one line: why>\"}. page, path and reason are required; rule and variable narrow it. In path and variable '*' matches anything; nothing else is special.",
+    "An entry that no longer matches anything is reported, so remove it when the layer is fixed. The first entries came with D21 on 17 Dec 2026, from applying it to the file; add new ones only with the owner's yes."
+  ],
+  "allow": [
+    {
+      "page": "Color",
+      "path": "Section · * / Token table / * / Swatch",
+      "reason": "Each swatch on the Color page is filled with the token it shows."
+    },
+    {
+      "page": "Color",
+      "path": "Section · Primitives / Ramp · Brand / *",
+      "rule": 9,
+      "variable": "brand/*",
+      "reason": "The primitive ramp shows the brand colours."
+    },
+    {
+      "page": "Elevation, opacity & motion",
+      "path": "Section · Opacity / Table / *",
+      "rule": 3,
+      "variable": "text/primary",
+      "reason": "Opacity specimens: text/primary at each step of the opacity scale."
+    },
+    {
+      "page": "Radius, stroke & size",
+      "path": "Section · Stroke / Table / *",
+      "rule": 3,
+      "variable": "text/primary",
+      "reason": "Stroke-width specimens, drawn in text/primary."
+    },
+    {
+      "page": "Message types",
+      "path": "Section · Bubble colours / Table / *",
+      "rule": [
+        3,
+        4
+      ],
+      "reason": "The bubble colour table shows each part in the colour it uses."
+    },
+    {
+      "page": "Platform: iOS & Android",
+      "path": "Section · Device skeletons / * / Home indicator / *",
+      "rule": 3,
+      "variable": "text/primary",
+      "reason": "The system home indicator, a glyph drawn in text/primary."
+    },
+    {
+      "page": "Inputs & composer",
+      "path": "* / Field / Caret",
+      "rule": 3,
+      "variable": "text/action",
+      "reason": "The text caret is a 2-pixel glyph in the action colour, as the platforms draw it."
+    },
+    {
+      "page": "Inputs & composer",
+      "path": "* / Assistant composer* / Waveform / *",
+      "rule": 3,
+      "variable": "text/action",
+      "reason": "Waveform bars are glyph strokes in the action colour."
+    },
+    {
+      "page": "Messaging",
+      "path": "* / Voice note / Wave and meta / Waveform / *",
+      "rule": 3,
+      "variable": "text/*",
+      "reason": "Waveform bars are glyph strokes: played in text/primary, still to play in text/secondary."
+    },
+    {
+      "page": "Messag*",
+      "path": "* / Quote / Rule",
+      "rule": 3,
+      "variable": "text/action",
+      "reason": "The quote’s side rule is a 3-pixel glyph stroke in the action colour."
+    },
+    {
+      "page": "*",
+      "path": "* / Contact avatar* / Initials",
+      "rule": 2,
+      "variable": "bg/surface",
+      "reason": "Contact avatar initials are a knockout in the page colour on the avatar’s gradient art (said on the component)."
+    },
+    {
+      "page": "Bottom sheets",
+      "path": "* / Attach sheet · Messages / Photo grid / *",
+      "rule": 2,
+      "variable": "bg/primary",
+      "reason": "Placeholder numbers on the attach sheet’s sample photos."
+    },
+    {
+      "page": "Bottom sheets",
+      "path": "* / Message info sheet · Messages / Preview / Bubble",
+      "rule": 8,
+      "variable": "component/chat-bubble/*",
+      "reason": "The sheet previews your own message in its bubble colour."
+    },
+    {
+      "page": "Cards & banners",
+      "path": "* / Home header (Equal AI)",
+      "rule": 6,
+      "variable": "bg/raised",
+      "reason": "A full-width header bar: the edge rule is for layers on a page, not full-bleed bars. Open point for the owner."
+    },
+    {
+      "page": "Surfaces & layering",
+      "path": "Section · The layers, bottom to top / Ladder / Swatch · * / Frame / Frame*",
+      "rule": 6,
+      "reason": "The ladder swatch shows the fill on its own; the edge is shown with the rule beside it."
+    },
+    {
+      "page": "Getting started",
+      "path": "* / Tag/changed*",
+      "rule": 8,
+      "variable": "component/plan-card/*",
+      "reason": "The documentation marker “Changed in Messages” borrows the plan card’s gold."
+    },
+    {
+      "page": "Core → Messages changelog",
+      "path": "* / Tag/changed*",
+      "rule": 8,
+      "variable": "component/plan-card/*",
+      "reason": "The documentation marker “Changed in Messages” borrows the plan card’s gold."
+    },
+    {
+      "page": "Cover",
+      "path": "Cover / Content / Index / *",
+      "rule": 8,
+      "variable": "component/plan-card/*",
+      "reason": "The documentation marker “Changed in Messages” borrows the plan card’s gold."
+    }
+  ]
+}

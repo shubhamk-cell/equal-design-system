@@ -2,6 +2,9 @@
 // Exports the layer tree of every documentation section (layout, fills, strokes, text, effects, variable bindings),
 // so the website can draw the documentation live from the tokens instead of showing pictures of it.
 // Icons and other vector shapes are exported as SVG; illustrations are referenced by their component id.
+// For the colour-roles check (scripts/colour_roles.py) each layer also carries its name (n), its Figma type when it
+// isn't the usual one for its kind (ty), the component it is an instance or variant of (mc, mi), and, for a layer
+// drawn as one SVG, the colour variables bound inside it (bv). See figma/README.md.
 // Decode every part, then: python3 scripts/ingest.py layers part0.json part1.json ...
 const NAME = 'zz · export channel (temporary, safe to delete)';
 const STAMP = new Date().toISOString();
@@ -48,23 +51,44 @@ function glyph(n) {   // a small frame made only of shapes: draw it as one pictu
   return all.length > 0 && all.every(x => VEC.has(x.type) || x.type === 'ELLIPSE' || x.type === 'RECTANGLE' || x.type === 'GROUP' || x.type === 'FRAME') && all.some(x => VEC.has(x.type));
 }
 function pageName(n) { let p = n; while (p && p.type !== 'PAGE') p = p.parent; return p ? p.name : ''; }
+// the colour variables bound inside a layer drawn as one SVG: [variable, f(ill) or s(troke), layer type, layer name, thickness]
+function bound(n, out = []) {
+  if (n.visible === false) return out;
+  for (const [key, p] of [['fills', 'f'], ['strokes', 's']]) {
+    const ps = n[key];
+    if (!Array.isArray(ps) || (p === 's' && n.strokeWeight === 0)) continue;
+    for (const x of ps) {
+      if (x.visible === false) continue;
+      const ids = x.boundVariables && x.boundVariables.color ? [x.boundVariables.color.id] : [];
+      if (x.gradientStops) for (const s of x.gradientStops) if (s.boundVariables && s.boundVariables.color) ids.push(s.boundVariables.color.id);
+      for (const id of ids) out.push([id.replace('VariableID:', ''), p, n.type, n.name, R2(Math.min(n.width, n.height))]);
+    }
+  }
+  if ('children' in n) for (const c of n.children) bound(c, out);
+  return out;
+}
+const USUAL = { F: 'FRAME', S: 'VECTOR' };   // the Figma type a kind usually is; T, R, E and A always are TEXT, RECTANGLE, ELLIPSE and an illustration
+function typed(n, o, bv) { if (USUAL[o.k] !== n.type) o.ty = n.type; if (bv && bv.length) o.bv = bv; return o; }
 async function enc(n) {
   if (n.visible === false) return null;
   const o = { x: R2(n.x), y: R2(n.y), w: R2(n.width), h: R2(n.height) };
+  if (n.type !== 'TEXT' || n.name !== n.characters) o.n = n.name;   // a text layer still named after its text leaves the name out
   if ('opacity' in n && n.opacity < 1) o.o = R4(n.opacity);
   if (n.layoutPositioning === 'ABSOLUTE') o.ab = 1;
   try { if (n.layoutSizingHorizontal && n.layoutSizingHorizontal !== 'FIXED') o.sh = n.layoutSizingHorizontal[0] === 'H' ? 'H' : 'L'; if (n.layoutSizingVertical && n.layoutSizingVertical !== 'FIXED') o.sv = n.layoutSizingVertical[0] === 'H' ? 'H' : 'L'; } catch (e) {}
   const t = n.type;
   if (t === 'INSTANCE' || t === 'COMPONENT') {
     const m = t === 'INSTANCE' ? await n.getMainComponentAsync() : n;
-    const owner = m && m.parent && m.parent.type === 'COMPONENT_SET' ? m.parent.name : (m ? m.name : '');
+    const set = m && m.parent && m.parent.type === 'COMPONENT_SET' ? m.parent : m;
+    const owner = set ? set.name : '';
     if (/^Illustration/.test(owner) && pageName(m) === 'Illustrations') { o.k = 'A'; o.id = m.id; return o; }   // drawn from assets/illustrations
-    if (/^Icon/.test(owner)) { o.k = 'S'; o.s = await svgOf(n); return o; }
+    if (set) { o.mc = owner; o.mi = set.id; }   // the component this layer is an instance or variant of (a variant: its set)
+    if (/^Icon/.test(owner)) { o.k = 'S'; o.s = await svgOf(n); return typed(n, o, bound(n)); }
   }
   const rotated = 'rotation' in n && Math.abs(n.rotation) > 0.01;
   if (VEC.has(t) || rotated || glyph(n) || (t === 'ELLIPSE' && n.arcData && (n.arcData.innerRadius > 0 || Math.abs(n.arcData.endingAngle - n.arcData.startingAngle) < 6.28))) {
     if (rotated) { const b = n.absoluteBoundingBox, pb = n.parent.absoluteBoundingBox; if (b && pb) { o.x = R2(b.x - pb.x); o.y = R2(b.y - pb.y); o.w = R2(b.width); o.h = R2(b.height); } }
-    o.k = 'S'; o.s = await svgOf(n); return o;
+    o.k = 'S'; o.s = await svgOf(n); return typed(n, o, bound(n));
   }
   if (t === 'TEXT') {
     o.k = 'T'; o.ar = n.textAutoResize[0] === 'W' ? 'W' : n.textAutoResize[0];
@@ -93,7 +117,7 @@ async function enc(n) {
   const em = n.explicitVariableModes || {}; const m = {}; for (const cid in em) { const x = MODE[cid + '|' + em[cid]]; if (x) m[x[0]] = x[1]; } if (Object.keys(m).length) o.m = m;
   const kids = []; if ('children' in n) for (const c of n.children) { const e = await enc(c); if (e) { if (t === 'GROUP') { e.x = R2(e.x - n.x); e.y = R2(e.y - n.y); } kids.push(e); } }
   if (kids.length) o.c = kids;
-  return o;
+  return typed(n, o);
 }
 const res = []; let part = 0, buf = [], size = 0;
 const flush = async () => { if (!buf.length) return; res.push(await emit(JSON.stringify({ kind: 'layers', exportedAt: STAMP, part, items: buf }), 'layers-' + part)); part++; buf = []; size = 0; };

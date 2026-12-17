@@ -15,6 +15,10 @@
   layers      every documentation section has its layer tree, bound only to variables, graphics and images that exist
   manifest    MANIFEST.json lists every generated file with its current hash
   apps        the colours the Messages iOS build uses equal the token values for the Messages brand
+  changes     every entry in changes/ follows changes/SCHEMA.md and CHANGES.md is rendered from them
+  colour-roles  every exported component and documentation example uses each colour token for its job (D21):
+              the 9 rules, the component map and the exceptions are in scripts/colour_roles.py and its two JSON files;
+              python3 scripts/colour_roles.py prints the full list
   live        (with --live) the Figma file has not moved on since the snapshot
 """
 import os, re, shutil, subprocess, sys, xml.dom.minidom
@@ -432,8 +436,17 @@ def check_changes():
             'detail': '%d entries (%d applied, %d waiting for approval)' % (len(es), applied, sum(1 for e in es if e.get('status') in ('proposed', 'approved')))}
 
 
+def check_colour_roles():
+    """D21: the colour token on every exported layer fits the layer's job (scripts/colour_roles.py). Rules that need
+    fields an older layer export lacks are skipped, and the detail says a fresh export is needed."""
+    import colour_roles
+    problems, detail = colour_roles.check()
+    return result('colour-roles', 'Every exported component and example uses each colour token for its job (D21)', problems, detail)
+
+
 def run(live=None):
-    out = [check_generated(), check_figma(), check_tokens(), check_references(), check_outputs(), check_assets(), check_layers(), check_manifest(), check_apps(), check_changes()]
+    out = [check_generated(), check_figma(), check_tokens(), check_references(), check_outputs(), check_assets(), check_layers(), check_manifest(), check_apps(), check_changes(),
+           check_colour_roles()]
     if live:
         out.append(check_live(live))
     return out

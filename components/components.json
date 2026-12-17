@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-16T07:47:20.809Z"
+  "exportedAt": "2026-12-17T12:05:08.901Z"
  },
  "pages": [
   {
@@ -191,7 +191,7 @@
    "documentationFrame": {
     "id": "7:2",
     "width": 1600,
-    "height": 13529
+    "height": 13647
    },
    "intro": [
     "FOUNDATIONS · COLOR",
@@ -252,12 +252,12 @@
       "x": 80,
       "y": 1566,
       "width": 1440,
-      "height": 835
+      "height": 894
      },
      "image": {
       "file": "assets/figma/color/7-214.png",
       "width": 1440,
-      "height": 835
+      "height": 894
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -271,14 +271,14 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2457,
+      "y": 2516,
       "width": 1440,
-      "height": 835
+      "height": 894
      },
      "image": {
       "file": "assets/figma/color/7-461.png",
       "width": 1440,
-      "height": 835
+      "height": 894
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -292,7 +292,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3348,
+      "y": 3466,
       "width": 1440,
       "height": 422
      },
@@ -313,7 +313,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3826,
+      "y": 3944,
       "width": 1440,
       "height": 304
      },
@@ -334,7 +334,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4186,
+      "y": 4304,
       "width": 1440,
       "height": 599
      },
@@ -355,7 +355,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4841,
+      "y": 4959,
       "width": 1440,
       "height": 304
      },
@@ -376,7 +376,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5201,
+      "y": 5319,
       "width": 1440,
       "height": 304
      },
@@ -395,7 +395,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 5561,
+      "y": 5679,
       "width": 1440,
       "height": 145
      },
@@ -416,7 +416,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5762,
+      "y": 5880,
       "width": 1440,
       "height": 422
      },
@@ -437,7 +437,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6240,
+      "y": 6358,
       "width": 1440,
       "height": 464
      },
@@ -458,7 +458,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6760,
+      "y": 6878,
       "width": 1440,
       "height": 835
      },
@@ -479,7 +479,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7651,
+      "y": 7769,
       "width": 1440,
       "height": 245
      },
@@ -500,7 +500,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7952,
+      "y": 8070,
       "width": 1440,
       "height": 540
      },
@@ -521,7 +521,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 8548,
+      "y": 8666,
       "width": 1440,
       "height": 599
      },
@@ -542,7 +542,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 9203,
+      "y": 9321,
       "width": 1440,
       "height": 835
      },
@@ -563,7 +563,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 10094,
+      "y": 10212,
       "width": 1440,
       "height": 540
      },
@@ -584,7 +584,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 10690,
+      "y": 10808,
       "width": 1440,
       "height": 1484
      },
@@ -605,7 +605,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 12230,
+      "y": 12348,
       "width": 1440,
       "height": 261
      },
@@ -626,7 +626,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 12547,
+      "y": 12665,
       "width": 1440,
       "height": 886
      },
@@ -8437,7 +8437,8 @@
       "brand.component.button.pressed-opacity",
       "brand.component.button.pressed-overlay",
       "color.bg.fill",
-      "color.bg.surface",
+      "color.bg.inverse",
+      "color.bg.raised",
       "color.button.danger",
       "color.button.disabled",
       "color.button.primary",
@@ -8449,6 +8450,7 @@
       "color.text.on-action",
       "color.text.on-action-disabled",
       "color.text.on-danger",
+      "color.text.on-inverse",
       "color.text.placeholder",
       "color.text.primary",
       "spacing.scale.small",
@@ -8829,11 +8831,11 @@
       "brand.component.button.pressed-opacity",
       "brand.component.button.pressed-overlay",
       "color.bg.fill",
-      "color.bg.surface",
-      "color.button.primary",
+      "color.bg.raised",
       "color.fill.control",
       "color.fill.subtle",
       "color.stroke.medium",
+      "color.text.action",
       "color.text.primary"
      ],
      "textStyles": [],
@@ -9272,9 +9274,9 @@
       }
      ],
      "tokens": [
-      "color.bg.surface",
+      "color.action.stroke.unread",
+      "color.bg.raised",
       "color.button.primary",
-      "color.fill.brand-medium",
       "color.fill.brand-tint",
       "color.stroke.medium",
       "color.text.action",
@@ -9369,7 +9371,7 @@
       }
      ],
      "tokens": [
-      "color.bg.surface",
+      "color.bg.raised",
       "color.fill.brand-tint",
       "color.stroke.medium",
       "color.text.primary",
@@ -9390,7 +9392,7 @@
      "id": "25:59",
      "name": "Selection chip",
      "type": "component-set",
-     "description": "Selection chip · Equal AI (core) · SelectableChipView. Pick one or many (feedback reasons, languages). Padding 10 × 12 (≈40 tall), no fill. Unselected: 1 stroke/strong (ships Color.gray 30%) with a regular text/primary label. Selected: a 1.1 button/primary stroke and a Medium text/action label. 3 call sites: CallFeedbackSurveyView ×2, DeleteAccFeedbackStepView. Android: Material FilterChip shape with these colours.",
+     "description": "Selection chip · Equal AI (core) · SelectableChipView. Pick one or many (feedback reasons, languages). Padding 10 × 12 (≈40 tall), no fill. Unselected: 1 stroke/strong (ships Color.gray 30%) with a regular text/primary label. Selected: a 1.1 text/action stroke and a Medium text/action label. 3 call sites: CallFeedbackSurveyView ×2, DeleteAccFeedbackStepView. Android: Material FilterChip shape with these colours.",
      "size": {
       "width": 304,
       "height": 88
@@ -9425,7 +9427,6 @@
       }
      ],
      "tokens": [
-      "color.button.primary",
       "color.stroke.strong",
       "color.text.action",
       "color.text.primary",
@@ -9613,9 +9614,9 @@
       }
      ],
      "tokens": [
-      "color.bg.surface",
       "color.stroke.strong",
-      "color.text.primary",
+      "color.text.on-action",
+      "color.text.secondary",
       "typography.family.base",
       "typography.ios.line-height.caption2",
       "typography.ios.size.caption2"
@@ -9628,7 +9629,7 @@
      "id": "119:165",
      "name": "Suggestion pill",
      "type": "component-set",
-     "description": "Suggestion pill · Messages extension · NEW · SuggestionPill (BarSuggestions). Next-step pills in the Equal strip, the suggestion cloud, the Equal pane, the in-app banner and under chat rows. Regular: 40 tall, an emoji (16 art) on a 28 bg/fill disc. Compact (chat list): 32 tall, 24 disc. Padding 4 leading, 14 trailing, 8 gap; the label (rowBody, text/primary) and an optional “· detail” (text/secondary) 4 apart, one line. Surface: Card — bg/surface with a 1 hairline; Glass — Liquid Glass on Equal’s glow (frost on Android). Press scale 0.97 with a selection haptic. Different from the Suggestion chip (44, icon + label, under Equal’s replies).",
+     "description": "Suggestion pill · Messages extension · NEW · SuggestionPill (BarSuggestions). Next-step pills in the Equal strip, the suggestion cloud, the Equal pane, the in-app banner and under chat rows. Regular: 40 tall, an emoji (16 art) on a 28 bg/fill disc. Compact (chat list): 32 tall, 24 disc. Padding 4 leading, 14 trailing, 8 gap; the label (rowBody, text/primary) and an optional “· detail” (text/secondary) 4 apart, one line. Surface: Card — bg/raised with a 1 stroke/medium edge; Glass — Liquid Glass on Equal’s glow (frost on Android). Press scale 0.97 with a selection haptic. Different from the Suggestion chip (44, icon + label, under Equal’s replies).",
      "size": {
       "width": 464,
       "height": 152
@@ -9680,7 +9681,7 @@
      "tokens": [
       "color.bg.fill",
       "color.bg.glass",
-      "color.bg.surface",
+      "color.bg.raised",
       "color.stroke.medium",
       "color.text.primary",
       "color.text.secondary",
@@ -10480,7 +10481,7 @@
      "id": "27:154",
      "name": "Contact avatar",
      "type": "component-set",
-     "description": "Contact avatar · Equal AI (core) · DSContactAvatarView. One disc for every contact: a phonebook photo, or initials (DM Sans Medium at 0.38 of the size) on a raw mint→grey gradient (#E3FFE4 → #898989, feature art); “?” (no usable name) draws person.fill. Initials use the page colour (bg/surface: white in light, dark in dark — ships tokens.colors.background). In contacts: a contact icon, never a tick (owner’s rule, 16 Dec 2026). iOS: SF Symbol person.crop.circle.fill; Android: Material account_circle (Filled). In text/action on a bg/surface disc that shows as a ring of 0.1 of the badge; the badge is 0.36 of the size (max 24) and sits at the bottom-right, inside the avatar’s frame. Sizes: 42 — the home list default (ConversationItemView); 40 — the excluded-contacts picker; 56 — picker header and search recents. Also shipped off-grid: 14, 18, 36 and 120 (caller profile, with its own #C3D7FD / #2A3A57 ground). The assistant row uses its own art (AvatarAssistant).",
+     "description": "Contact avatar · Equal AI (core) · DSContactAvatarView. One disc for every contact: a phonebook photo, or initials (DM Sans Medium at 0.38 of the size) on a raw mint→grey gradient (#E3FFE4 → #898989, feature art); “?” (no usable name) draws person.fill. Initials are a knockout in bg/surface (white in light, dark in dark; ships tokens.colors.background): the one place a bg/* token colours text, allowed for avatars (D21). In contacts: a contact icon, never a tick (owner’s rule, 16 Dec 2026). iOS: SF Symbol person.crop.circle.fill; Android: Material account_circle (Filled). In text/action on a bg/surface disc that shows as a ring of 0.1 of the badge; the badge is 0.36 of the size (max 24) and sits at the bottom-right, inside the avatar’s frame. Sizes: 42 — the home list default (ConversationItemView); 40 — the excluded-contacts picker; 56 — picker header and search recents. Also shipped off-grid: 14, 18, 36 and 120 (caller profile, with its own #C3D7FD / #2A3A57 ground). The assistant row uses its own art (AvatarAssistant).",
      "size": {
       "width": 204,
       "height": 264
@@ -10694,7 +10695,7 @@
    "documentationFrame": {
     "id": "32:22",
     "width": 1600,
-    "height": 5503
+    "height": 5511
    },
    "intro": [
     "COMPONENTS",
@@ -10805,12 +10806,12 @@
       "x": 80,
       "y": 3247,
       "width": 1440,
-      "height": 1467
+      "height": 1475
      },
      "image": {
       "file": "assets/figma/inputs-and-composer/32-244.png",
       "width": 1100,
-      "height": 1467
+      "height": 1475
      },
      "usesComponents": [
       "31:162"
@@ -10824,7 +10825,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 4770,
+      "y": 4778,
       "width": 1440,
       "height": 343
      },
@@ -10843,7 +10844,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 5169,
+      "y": 5177,
       "width": 1440,
       "height": 238
      },
@@ -10861,7 +10862,7 @@
      "id": "31:95",
      "name": "Text field",
      "type": "component-set",
-     "description": "Text field. Pill field (Equal AI · PillField): capsule ~54, 20 × 16 padding, bg/surface on the page (bg/raised inside a surface), component/field/edge 1; focus button/primary 1.5; error feedback/error 1.5; helper 13 centred. Field and Search (Messages · NEW · EqualTextField): capsule 56 / 48, bg/raised, stroke/medium 1; focus text/primary; input 15/20; search has a 20 magnifier. Android follows iOS: the same capsule fields (today stock OutlinedTextField → change).\nCode check (develop): Pill field (PillField · OTP, phone, name) has NO fill, padding 20 × 14 (≈50 tall), stroke #949494 / #666666 at 1, focus primary 1.5, error 1.5; helper: info Caption 12 italic at 70%, error Caption Medium. Address field (Equal AI · AddressFormField): 52 tall, radius 16, bg/surface fill, stroke 1 (1.5 focused), 17 text — the address form. Disabled removed: 0 uses in either app.",
+     "description": "Text field. Pill field (Equal AI · PillField): capsule ~54, 20 × 16 padding, no fill (as shipped), stroke/medium 1; focus text/action 1.5; error feedback/error 1.5; helper 13 centred. Field and Search (Messages · NEW · EqualTextField): capsule 56 / 48, bg/raised, stroke/medium 1; focus text/primary; input 15/20; search has a 20 magnifier. Address field (Equal AI · AddressFormField): bg/raised, stroke/medium 1, focus text/action. A field with a fill takes bg/raised and a stroke/medium edge, on the page, a card or a sheet (D21). Android follows iOS: the same capsule fields (today stock OutlinedTextField → change).\nCode check (develop): Pill field (PillField · OTP, phone, name) has NO fill, padding 20 × 14 (≈50 tall), stroke #949494 / #666666 at 1, focus primary 1.5, error 1.5; helper: info Caption 12 italic at 70%, error Caption Medium. Address field (Equal AI · AddressFormField): 52 tall, radius 16, ships a bg/surface fill (the DS draws bg/raised), stroke 1 (1.5 focused), 17 text — the address form. Disabled removed: 0 uses in either app.",
      "size": {
       "width": 1596,
       "height": 456
@@ -11013,9 +11014,6 @@
      ],
      "tokens": [
       "color.bg.raised",
-      "color.bg.surface",
-      "color.button.primary",
-      "color.component.field.edge",
       "color.feedback.error",
       "color.stroke.medium",
       "color.text.action",
@@ -11045,7 +11043,7 @@
      "id": "31:102",
      "name": "Text area",
      "type": "component-set",
-     "description": "Text area · Equal AI (core · PlaceholderTextEditorView). Radius 12, min 80, Callout text, no fill, 1 stroke/strong (ships Color.gray 30%); Focused: 1.5 button/primary; Over limit: the border in feedback/error at 60% and the counter (Caption 2, 11) in feedback/error. 5 call sites: feedback surveys, address notes, unmute reason, delete-account feedback (the address form overrides it to radius 16 with a white fill). Messages’ multi-line field is radius 8 (1 use).",
+     "description": "Text area · Equal AI (core · PlaceholderTextEditorView). Radius 12, min 80, Callout text, no fill, 1 stroke/strong (ships Color.gray 30%); Focused: 1.5 text/action; Over limit: the border in stroke/error-muted and the counter (Caption 2, 11) in feedback/error. 5 call sites: feedback surveys, address notes, unmute reason, delete-account feedback (the address form overrides it to radius 16 with a white fill). Messages’ multi-line field is radius 8 (1 use).",
      "size": {
       "width": 1205,
       "height": 184
@@ -11092,10 +11090,10 @@
       }
      ],
      "tokens": [
-      "color.button.primary",
       "color.feedback.error",
       "color.stroke.error-muted",
       "color.stroke.strong",
+      "color.text.action",
       "color.text.placeholder",
       "color.text.secondary",
       "platform.type.caption.line-height",
@@ -11115,7 +11113,7 @@
      "id": "31:145",
      "name": "Composer",
      "type": "component-set",
-     "description": "Composer · Messages extension · NEW · V3Bar (the chat bar on iOS 16+). Empty (at rest, inside the chat card, 8 from its edges): a 40 glass + (bg/elevated, 1 stroke/subtle), the field capsule 48 on bg/surface with a 1 stroke/subtle edge, placeholder “Message <name>” at Body 17 in text/placeholder, sticker, ₹ and camera inside the field as 44 targets with 24 glyphs, then the 40 mic in button/primary with a 20 glyph in text/on-action; 4 apart. Expanded (field tapped): one box, radius scale/xl 28, padding 8 / 16 top / 4 bottom, text 12 in, up to 5 lines; tools row + · sticker · camera · ₹ (40 targets) and the mic at the end. Typing: the mic becomes send, a 24 green glyph (text/action) with no background. Hold the mic to record (an 80 green circle with a lock above). The Equal strip sits under the card. Android follows iOS; add imePadding() so it rises with the keyboard.",
+     "description": "Composer · Messages extension · NEW · V3Bar (the chat bar on iOS 16+). Empty (at rest, inside the chat card, 8 from its edges): a 40 + disc (bg/raised, 1 stroke/medium), the field capsule 48 on bg/raised with a 1 stroke/medium edge, placeholder “Message <name>” at Body 17 in text/placeholder, sticker, ₹ and camera inside the field as 44 targets with 24 glyphs, then the 40 mic in button/primary with a 20 glyph in text/on-action; 4 apart. Expanded (field tapped): one box on bg/raised with a 1 stroke/medium edge, radius scale/xl 28, padding 8 / 16 top / 4 bottom, text 12 in, up to 5 lines; tools row + · sticker · camera · ₹ (40 targets) and the mic at the end. Typing: the mic becomes send, a 24 green glyph (text/action) with no background. Hold the mic to record (an 80 green circle with a lock above). The Equal strip sits under the card. Every control here is bg/raised with a stroke/medium edge (D21; the app ships the field on bg/surface with a stroke/subtle edge). Android follows iOS; add imePadding() so it rises with the keyboard.",
      "size": {
       "width": 441,
       "height": 376
@@ -11162,11 +11160,10 @@
       }
      ],
      "tokens": [
-      "color.bg.elevated",
       "color.bg.primary",
-      "color.bg.surface",
+      "color.bg.raised",
       "color.button.primary",
-      "color.stroke.subtle",
+      "color.stroke.medium",
       "color.text.action",
       "color.text.on-action",
       "color.text.placeholder",
@@ -11186,7 +11183,7 @@
      "id": "31:162",
      "name": "Assistant composer",
      "type": "component-set",
-     "description": "Assistant composer · Equal AI (core · AssistantComposer + SendVoiceNoteBar). One bar, two modes; every control is 52 high, 12 apart (spacing/compact).\nVoice (voice first): keyboard disc on bg/raised (Elevation/level1, 20 glyph in text/secondary) and the “Send voice note” pill on the green gradient (mic 20 + Role/button label in bg/surface). Sending: spinner + “Sending…”. Held (press and hold): one full-width pill on bg/surface with a 1 edge of button/primary at opacity/disabled, “Slide left to cancel” and a live waveform (bars 2.5 wide, 2 apart, up to 30 high, button/primary); caption 8 above. Held · cancel (finger in the cancel zone): edge, hint, caption and waveform turn red. Locked: delete disc (bg/surface, red trash) · recording pill with timer and waveform · send disc on the gradient.\nText: field capsule on bg/raised with a 1 stroke/medium edge and Elevation/level2, placeholder “Type a message…” (Role/input, text/placeholder); orb on the gradient with a 20 glyph in bg/surface: mic when empty (switches to voice), send when typed.\nRaw feature art (no tokens): gradient #A3EA56 → #8BD954 (0.288) → #4FAE4F, dark #00B140 → #36C739 → #BAFF29; cancel red #D22F27, dark #FF6B5E. Hosts open in text or voice; the mic and the keyboard disc switch between them on one spring (the orb stretches into the pill, the field shrinks into the disc). 3 call sites: Global MYA sheet, post-call panel, post-call sheet. Not in Messages (see Equal bar · voice first).\nChecked against the core app code (branch design-system/ca127-adoption), not a running build.",
+     "description": "Assistant composer · Equal AI (core · AssistantComposer + SendVoiceNoteBar). One bar, two modes; every control is 52 high, 12 apart (spacing/compact).\nVoice (voice first): keyboard disc on bg/raised with a 1 stroke/medium edge (Elevation/level1, 20 glyph in text/secondary) and the “Send voice note” pill on the green gradient (mic 20 + Role/button label in text/on-action). Sending: spinner + “Sending…”. Held (press and hold): one full-width pill on bg/raised (stroke/medium edge) with a 1 edge of text/action at opacity/disabled, “Slide left to cancel” and a live waveform (bars 2.5 wide, 2 apart, up to 30 high, text/action); caption 8 above. Held · cancel (finger in the cancel zone): edge, hint, caption and waveform turn red. Locked: delete disc (bg/raised, stroke/medium, red trash) · recording pill with timer and waveform · send disc on the gradient.\nText: field capsule on bg/raised with a 1 stroke/medium edge and Elevation/level2, placeholder “Type a message…” (Role/input, text/placeholder); orb on the gradient with a 20 glyph in text/on-action: mic when empty (switches to voice), send when typed.\nRaw feature art (no tokens): gradient #A3EA56 → #8BD954 (0.288) → #4FAE4F, dark #00B140 → #36C739 → #BAFF29; cancel red #D22F27, dark #FF6B5E. Hosts open in text or voice; the mic and the keyboard disc switch between them on one spring (the orb stretches into the pill, the field shrinks into the disc). 3 call sites: Global MYA sheet, post-call panel, post-call sheet. Not in Messages (see Equal bar · voice first).\nChecked against the core app code (branch design-system/ca127-adoption), not a running build.",
      "size": {
       "width": 441,
       "height": 688
@@ -11248,13 +11245,13 @@
        "id": "221:279",
        "name": "Mode=Voice, State=Held",
        "width": 393,
-       "height": 102
+       "height": 104
       },
       {
        "id": "221:314",
        "name": "Mode=Voice, State=Held · cancel",
        "width": 393,
-       "height": 102
+       "height": 104
       },
       {
        "id": "221:350",
@@ -11265,9 +11262,8 @@
      ],
      "tokens": [
       "color.bg.raised",
-      "color.bg.surface",
-      "color.button.primary",
       "color.stroke.medium",
+      "color.text.action",
       "color.text.on-action",
       "color.text.placeholder",
       "color.text.primary",
@@ -11311,7 +11307,7 @@
      "id": "224:520",
      "name": "Equal bar · voice first (Messages)",
      "type": "component-set",
-     "description": "Equal bar · voice first · Messages extension · NEW · VoiceFirstComposer (flavor .equal), the bar at the bottom of every Equal sheet (home and inside a chat). Sits on the sheet, 8 between controls.\nVoice first (at rest): + and keyboard, each a 44 disc (bg/surface, 1 stroke/subtle, 20 glyph in text/primary) in a 48 target, then the “Voice note” pill filling the row, 52 high: button/primary at opacity/soft (16%) over the sheet, mic 20 + Role/button label in text/action. + opens Make a call, photo, document.\nTyping · empty (keyboard tapped): field capsule 44 on bg/surface with a 1 stroke/subtle edge, 16 inside, placeholder “Type a message…” (Role/body, text/placeholder); a flat 44 disc in button/primary with a 20 mic in text/on-action. Typing · text: the disc becomes send. Return sends.\nListening (Voice note tapped): the field shows the words as they are heard; the disc is neutral glass (bg/elevated, 1 stroke/subtle) with a red stop (button/danger). Stopping sends what was heard and puts the bar back to Voice first; if you were typing first it stays the field.\nOn iOS 26 the discs and pill are Liquid Glass; drawn here as flat fills. Not in Equal AI core (see Assistant composer). Android follows iOS.",
+     "description": "Equal bar · voice first · Messages extension · NEW · VoiceFirstComposer (flavor .equal), the bar at the bottom of every Equal sheet (home and inside a chat). Sits on the sheet, 8 between controls.\nVoice first (at rest): + and keyboard, each a 44 disc (bg/raised, 1 stroke/medium, 20 glyph in text/primary) in a 48 target, then the “Voice note” pill filling the row, 52 high: button/primary at opacity/soft (16%) over the sheet, mic 20 + Role/button label in text/action. + opens Make a call, photo, document.\nTyping · empty (keyboard tapped): field capsule 44 on bg/raised with a 1 stroke/medium edge, 16 inside, placeholder “Type a message…” (Role/body, text/placeholder); a flat 44 disc in button/primary with a 20 mic in text/on-action. Typing · text: the disc becomes send. Return sends.\nListening (Voice note tapped): the field shows the words as they are heard; the disc is bg/raised with a 1 stroke/medium edge and a red stop glyph in feedback/error. Stopping sends what was heard and puts the bar back to Voice first; if you were typing first it stays the field.\nOn iOS 26 the discs and pill are Liquid Glass; drawn here as flat fills. Not in Equal AI core (see Assistant composer). Android follows iOS.",
      "size": {
       "width": 441,
       "height": 344
@@ -11355,11 +11351,10 @@
       }
      ],
      "tokens": [
-      "color.bg.elevated",
-      "color.bg.surface",
-      "color.button.danger",
+      "color.bg.raised",
       "color.button.primary",
-      "color.stroke.subtle",
+      "color.feedback.error",
+      "color.stroke.medium",
       "color.text.action",
       "color.text.on-action",
       "color.text.placeholder",
@@ -11605,7 +11600,7 @@
      "id": "34:47",
      "name": "Checkbox",
      "type": "component-set",
-     "description": "Checkbox. Square (Equal AI · DSSelectionCheckbox): 18 default, radius 4, stroke 2 (#949494 / #666666); checked fills button/primary with a check at 0.55 of the size. Ships at 24 (forwarding step) and 20 r6 (unmute reason). Square ink (Messages): 20, radius 4, stroke 1.5 text/secondary; checked text/primary fill with a 16 check (1 use). Removed: Circle (0 uses). Equal AI also ships SF-symbol checkboxes outside the DS (login, forwarding, voicemail, delete-account confirm) — adopt this component there.",
+     "description": "Checkbox. Square (Equal AI · DSSelectionCheckbox): 18 default, radius 4, stroke 2 component/selection/edge (#949494 / #666666); checked fills button/primary with a check at 0.55 of the size. Ships at 24 (forwarding step) and 20 r6 (unmute reason). Square ink (Messages): 20, radius 4, stroke 1.5 component/selection/edge; checked bg/inverse fill with a 16 check in text/on-inverse (1 use). Removed: Circle (0 uses). Equal AI also ships SF-symbol checkboxes outside the DS (login, forwarding, voicemail, delete-account confirm) — adopt this component there.",
      "size": {
       "width": 128,
       "height": 128
@@ -11655,12 +11650,11 @@
       }
      ],
      "tokens": [
-      "color.bg.sheet",
-      "color.bg.surface",
+      "color.bg.inverse",
       "color.button.primary",
       "color.component.selection.edge",
-      "color.text.primary",
-      "color.text.secondary"
+      "color.text.on-action",
+      "color.text.on-inverse"
      ],
      "textStyles": [],
      "elevation": [],
@@ -11670,7 +11664,7 @@
      "id": "34:51",
      "name": "Radio",
      "type": "component-set",
-     "description": "Radio · Messages · EqualRadio (8 uses): 20, ring 2 (text/secondary off, text/primary on), dot 10 text/primary. Equal AI has no DS radio: it ships SF symbols (largecircle.fill.circle in caller-intent feedback and snooze; inset.filled.circle in screening rule cards) — adopt this component there, tinted button/primary.",
+     "description": "Radio · Messages · EqualRadio (8 uses): 20, ring 2 (component/selection/edge off, text/primary on), an ink dot 10 (bg/inverse). Equal AI has no DS radio: it ships SF symbols (largecircle.fill.circle in caller-intent feedback and snooze; inset.filled.circle in screening rule cards) — adopt this component there, tinted button/primary.",
      "size": {
       "width": 144,
       "height": 72
@@ -11700,8 +11694,9 @@
       }
      ],
      "tokens": [
-      "color.text.primary",
-      "color.text.secondary"
+      "color.bg.inverse",
+      "color.component.selection.edge",
+      "color.text.primary"
      ],
      "textStyles": [],
      "elevation": [],
@@ -11817,10 +11812,11 @@
       }
      ],
      "tokens": [
-      "color.bg.sheet",
+      "color.bg.inverse",
+      "color.component.selection.edge",
       "color.stroke.medium",
+      "color.text.on-inverse",
       "color.text.primary",
-      "color.text.secondary",
       "platform.type.helper.line-height",
       "platform.type.helper.size",
       "platform.type.helper.weight",
@@ -11842,7 +11838,7 @@
    "documentationFrame": {
     "id": "57:77",
     "width": 1600,
-    "height": 2581
+    "height": 2583
    },
    "intro": [
     "COMPONENTS",
@@ -11861,12 +11857,12 @@
       "x": 80,
       "y": 263,
       "width": 1440,
-      "height": 604
+      "height": 606
      },
      "image": {
       "file": "assets/figma/lists-rows-and-cards/57-82.png",
       "width": 1290,
-      "height": 604
+      "height": 606
      },
      "usesComponents": [
       "56:18",
@@ -11884,7 +11880,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 923,
+      "y": 925,
       "width": 1440,
       "height": 392
      },
@@ -11907,7 +11903,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1371,
+      "y": 1373,
       "width": 1440,
       "height": 359
      },
@@ -11928,7 +11924,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 1786,
+      "y": 1788,
       "width": 1440,
       "height": 375
      },
@@ -11947,7 +11943,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2217,
+      "y": 2219,
       "width": 1440,
       "height": 268
      },
@@ -11968,7 +11964,7 @@
      "description": "Entry card · Equal AI (core) · DSEntryCard. A card that opens a feature: bg/surface, radius 16, padding 16, a 24 icon slot (glyph 20), 12 to the text; title 14 SemiBold (tracking -0.364) at 80% text/primary, detail Caption 12 at 60%; chevron 12 at 24%. No pressed state (plain button). Only call site (instruction packs) overrides it: icon slot 48 / glyph 36, title 15, raw InstructionsPalette colours. A stacked layout exists in code but no screen uses it.",
      "size": {
       "width": 395,
-      "height": 106
+      "height": 108
      },
      "properties": {
       "Title": {
@@ -12009,14 +12005,16 @@
        "id": "56:2",
        "name": "State=Default",
        "width": 361,
-       "height": 72
+       "height": 74
       }
      ],
      "tokens": [
       "color.bg.surface",
       "color.stroke.medium",
+      "color.stroke.subtle",
       "color.text.action",
       "color.text.primary",
+      "color.text.secondary",
       "platform.type.rowDetail.line-height",
       "platform.type.rowDetail.size",
       "platform.type.rowDetail.weight",
@@ -12038,7 +12036,7 @@
      "id": "56:58",
      "name": "Setting row",
      "type": "component-set",
-     "description": "Setting row · Equal AI (core) · SettingRowView. Only the chevron row ships (toggle rows are their own views). 10 above and below inside the group card; an SF icon at ≈21 in a 36 slot with no tile fill, 12 to the text; title 16 SemiBold (tracking -0.416) at 80% text/primary, optional subtitle Caption 12 at 60%; chevron 13 in a 16 frame. New badge: the Tag/New after the title when remote config sends one. Destructive tone: title and icon in button/danger (ships #C50000 / #FF5A5A) — Delete account. 3 call sites: Settings, Account & data, AI personalisation. Removed: Toggle, Value, None trailing (never shipped).",
+     "description": "Setting row · Equal AI (core) · SettingRowView. Only the chevron row ships (toggle rows are their own views). 10 above and below inside the group card; an SF icon at ≈21 in a 36 slot with no tile fill, 12 to the text; title 16 SemiBold (tracking -0.416) in text/primary (ships at 80%), optional subtitle Caption 12 in text/secondary (ships text/primary at 60%); no faded text (D21); chevron 13 in a 16 frame in fill/strong. New badge: the Tag/New after the title when remote config sends one. Destructive tone: title and icon in feedback/error (ships button/danger #C50000 / #FF5A5A; button/* never colours text, D21) — Delete account. 3 call sites: Settings, Account & data, AI personalisation. Removed: Toggle, Value, None trailing (never shipped).",
      "size": {
       "width": 363,
       "height": 162
@@ -12103,10 +12101,11 @@
       }
      ],
      "tokens": [
-      "color.button.danger",
+      "color.feedback.error",
       "color.fill.strong",
       "color.stroke.medium",
       "color.text.primary",
+      "color.text.secondary",
       "platform.type.rowDetail.line-height",
       "platform.type.rowDetail.size",
       "platform.type.rowDetail.weight",
@@ -12149,6 +12148,7 @@
       "color.fill.strong",
       "color.stroke.medium",
       "color.text.primary",
+      "color.text.secondary",
       "platform.type.rowTitle.line-height",
       "platform.type.rowTitle.weight",
       "platform.type.sectionHeader.line-height",
@@ -12803,6 +12803,7 @@
      "tokens": [
       "color.stroke.medium",
       "color.text.primary",
+      "color.text.secondary",
       "typography.family.base",
       "typography.ios.line-height.body",
       "typography.ios.line-height.caption1",
@@ -12946,6 +12947,7 @@
       "color.bg.raised",
       "color.stroke.medium",
       "color.stroke.subtle",
+      "color.text.placeholder",
       "color.text.primary",
       "spacing.scale.medium",
       "typography.family.base",
@@ -13168,7 +13170,7 @@
      "id": "112:113",
      "name": "Chats header (Messages)",
      "type": "component-set",
-     "description": "Chats header · Messages extension · NEW · ChatsTab header + HomeGreeting. Sits on the page (bg/primary), no band: 16 leading, 13 trailing, 16 top, 12 bottom. Left: the Equal lockup (EqualLockup, mark 22 + wordmark 24, tinted text/action — brandDeep), 12 above the weather line. Weather off: 🌤️ + “See today’s weather” (rowBody SemiBold, text/action, min 32 tap, asks for location) + “· Thu, Dec 10” (rowBody, text/secondary). Weather on: 🌤️ + “24° · Clear · Thu, Dec 10” in rowBody text/secondary, refreshed every minute. Right: New chat, a 38 Liquid Glass circle tinted text/primary with a 20 filled + in bg/primary, in a 44 box (opens the New chat sheet). The Top bar (Messages) Large variant is not used on this screen. Prototype header styles (Sky, Weather) are demo-only and not part of the DS.",
+     "description": "Chats header · Messages extension · NEW · ChatsTab header + HomeGreeting. Sits on the page (bg/primary), no band: 16 leading, 13 trailing, 16 top, 12 bottom. Left: the Equal lockup (EqualLockup, mark 22 + wordmark 24, tinted text/action — brandDeep), 12 above the weather line. Weather off: 🌤️ + “See today’s weather” (rowBody SemiBold, text/action, min 32 tap, asks for location) + “· Thu, Dec 10” (rowBody, text/secondary). Weather on: 🌤️ + “24° · Clear · Thu, Dec 10” in rowBody text/secondary, refreshed every minute. Right: New chat, a 38 Liquid Glass circle tinted bg/inverse with a 20 filled + in text/on-inverse, in a 44 box (opens the New chat sheet). The Top bar (Messages) Large variant is not used on this screen. Prototype header styles (Sky, Weather) are demo-only and not part of the DS.",
      "size": {
       "width": 866,
       "height": 144
@@ -13198,9 +13200,11 @@
       }
      ],
      "tokens": [
+      "color.bg.inverse",
       "color.bg.primary",
       "color.stroke.medium",
       "color.text.action",
+      "color.text.on-inverse",
       "color.text.primary",
       "color.text.secondary",
       "platform.type.rowBody.line-height",
@@ -13218,7 +13222,7 @@
      "id": "112:180",
      "name": "Permission card (Messages)",
      "type": "component-set",
-     "description": "Permission card · Messages extension · NEW · PermissionCard. Above the chat list when contacts, notifications or call screening are missing. 361 wide (16 from the screen edges), bg/surface, radius layout/card 16, 0.5 stroke/subtle hairline; padding 12 on the sides and top (the 44 buttons make the bottom). A 20 filled glyph in text/primary on a 40 bg/elevated disc, 12 to the text. Title rowTitle (bodyStrong) text/primary; body helper (caption) text/secondary; 2 apart. Not asked: “Allow” (rowTitle, text/action — the system prompt) and “Not now” (text/secondary, hides the cards), 16 apart, min 44. Turned off: “Open Settings” only. Glyphs ship as address-book, bell and call-in; drawn with the closest library icons.",
+     "description": "Permission card · Messages extension · NEW · PermissionCard. Above the chat list when contacts, notifications or call screening are missing. 361 wide (16 from the screen edges), bg/surface, radius layout/card 16, 0.5 stroke/subtle hairline; padding 12 on the sides and top (the 44 buttons make the bottom). A 20 filled glyph in text/primary on a 40 bg/fill disc, 12 to the text. Title rowTitle (bodyStrong) text/primary; body helper (caption) text/secondary; 2 apart. Not asked: “Allow” (rowTitle, text/action — the system prompt) and “Not now” (text/secondary, hides the cards), 16 apart, min 44. Turned off: “Open Settings” only. Glyphs ship as address-book, bell and call-in; drawn with the closest library icons.",
      "size": {
       "width": 794,
       "height": 447
@@ -13281,7 +13285,7 @@
       }
      ],
      "tokens": [
-      "color.bg.elevated",
+      "color.bg.fill",
       "color.bg.surface",
       "color.stroke.medium",
       "color.stroke.subtle",
@@ -13505,7 +13509,7 @@
      "id": "202:552",
      "name": "Plan card (Messages)",
      "type": "component-set",
-     "description": "Messages · NEW. The profile's Your plan card. Pro: plan-card/tint to bg/surface and back, a gold foil edge (gold-deep, gold-pale, gold) at stroke/medium, a foil mark and PRO badge, three fine rings and a gold glow in the corner, the renewal date in Role/helper, and “Change plan” with a chevron in plan-card/gold-text. Free (not subscribed): bg/surface with a stroke/subtle edge, the mark on bg/elevated, “See plans” in text/action. A band of light crosses the Pro card every six seconds (not drawn). iOS: HubPlanCard (ProfileHubCards.swift). Android: not built yet (Messages extension).",
+     "description": "Messages · NEW. The profile's Your plan card. Pro: plan-card/tint to bg/surface and back, a gold foil edge (gold-deep, gold-pale, gold) at stroke/medium, a foil mark and PRO badge, three fine rings and a gold glow in the corner, the renewal date in Role/helper, and “Change plan” with a chevron in plan-card/gold-text. Free (not subscribed): bg/surface with a stroke/subtle edge, the mark on bg/raised with a stroke/subtle edge, “See plans” in text/action. A band of light crosses the Pro card every six seconds (not drawn). iOS: HubPlanCard (ProfileHubCards.swift). Android: not built yet (Messages extension).",
      "size": {
       "width": 446,
       "height": 224
@@ -13535,7 +13539,7 @@
       }
      ],
      "tokens": [
-      "color.bg.elevated",
+      "color.bg.raised",
       "color.bg.surface",
       "color.brand.black",
       "color.component.plan-card.gold",
@@ -13710,7 +13714,7 @@
      "title": "Bottom sheets",
      "tag": "CORE",
      "lead": [
-      "Every sheet both apps ship is drawn from code on the Bottom sheets page, with its metrics, copy and call sites. Equal AI: Info sheet (3D illustration, title, body, Sheet actions), Choice sheet (two equal actions), Announcement, Upgrade and Snooze error. Messages: system-radius sheets on bg/sheet or bg/primary — pickers with Radio rows (Mute, Disappearing, Share), Not on Equal, Reactions, Message info, Attach, Pay, Forward, Split and the UPI pay flow."
+      "Every sheet both apps ship is drawn from code on the Bottom sheets page, with its metrics, copy and call sites. Equal AI: Info sheet (3D illustration, title, body, Sheet actions), Choice sheet (two equal actions), Announcement, Upgrade and Snooze error. Messages: system-radius sheets on bg/sheet — pickers with Radio rows (Mute, Disappearing, Share), Not on Equal, Reactions, Message info, Attach, Pay, Forward, Split and the UPI pay flow."
      ],
      "frame": {
       "x": 80,
@@ -13798,7 +13802,7 @@
      "id": "59:28",
      "name": "Snackbar",
      "type": "component-set",
-     "description": "Snackbar · Messages extension · EqualSnackbar (replaces the toast in Messages). An ink bar 16 in from each side: fill text/primary, radius 8, padding 16 × 4, min height 48, gap 12. Message Callout (Role/chip) in bg/primary, filling the width; optional action in Body Strong (Role/rowTitle), bg/primary, 44 tall. No shadow, no icon. Rises from the bottom (16 above the host’s bottom — above the tab bar on tabs, above the composer in a chat); 2.6 s, 4 s with an action, 5 s for Undo. Android follows iOS.",
+     "description": "Snackbar · Messages extension · EqualSnackbar (replaces the toast in Messages). An ink bar 16 in from each side: fill bg/inverse, radius 8, padding 16 × 4, min height 48, gap 12. Message Callout (Role/chip) in text/on-inverse, filling the width; optional action in Body Strong (Role/rowTitle), text/on-inverse, 44 tall. No shadow, no icon. Rises from the bottom (16 above the host’s bottom — above the tab bar on tabs, above the composer in a chat); 2.6 s, 4 s with an action, 5 s for Undo. Android follows iOS.",
      "size": {
       "width": 411,
       "height": 170
@@ -13833,9 +13837,9 @@
       }
      ],
      "tokens": [
-      "color.bg.primary",
+      "color.bg.inverse",
       "color.stroke.medium",
-      "color.text.primary",
+      "color.text.on-inverse",
       "platform.type.chip.line-height",
       "platform.type.chip.size",
       "platform.type.chip.weight",
@@ -13990,7 +13994,7 @@
      "id": "139:202",
      "name": "Copied pill · Messages",
      "type": "component",
-     "description": "Copied pill · Messages extension · CopiedPill. Confirms a copy: an ink capsule (text/primary) 16 above the composer or tab bar, padding 16 × 8, gap 4: a 12 × 9 check drawn on (stroke 1.8, bg/surface) and Callout (Role/chip) in bg/surface. VoiceOver announces it. Labels: Copied · Link copied · Address copied · Number copied. Under Reduce Motion the check appears drawn.",
+     "description": "Copied pill · Messages extension · CopiedPill. Confirms a copy: an ink capsule (bg/inverse) 16 above the composer or tab bar, padding 16 × 8, gap 4: a 12 × 9 check drawn on (stroke 1.8, text/on-inverse) and Callout (Role/chip) in text/on-inverse. VoiceOver announces it. Labels: Copied · Link copied · Address copied · Number copied. Under Reduce Motion the check appears drawn.",
      "size": {
       "width": 97,
       "height": 36
@@ -14004,8 +14008,8 @@
      },
      "variants": [],
      "tokens": [
-      "color.bg.surface",
-      "color.text.primary",
+      "color.bg.inverse",
+      "color.text.on-inverse",
       "platform.type.chip.line-height",
       "platform.type.chip.size",
       "platform.type.chip.weight",
@@ -14056,9 +14060,10 @@
       "color.bg.elevated",
       "color.bg.fill",
       "color.bg.glass",
-      "color.bg.surface",
+      "color.bg.raised",
       "color.component.avatar-tone.green.ground",
       "color.component.avatar-tone.green.ink",
+      "color.fill.strong",
       "color.stroke.medium",
       "color.stroke.subtle",
       "color.text.primary",
@@ -14099,12 +14104,12 @@
    "documentationFrame": {
     "id": "153:139",
     "width": 1600,
-    "height": 9709
+    "height": 9729
    },
    "intro": [
     "COMPONENTS · EQUAL AI + MESSAGES",
     "Bottom sheets",
-    "Every bottom sheet both apps ship, drawn from code (Equal AI: origin/develop; Messages: its own look). Equal AI sheets sit on DSSheetSurface with 28 top corners, a 3D illustration and full-width Sheet actions. Messages sheets use the system sheet shape on bg/sheet or bg/primary, Role type and the shared Button. Android follows iOS for every sheet."
+    "Every bottom sheet both apps ship, drawn from code (Equal AI: origin/develop; Messages: its own look). Equal AI sheets sit on DSSheetSurface with 28 top corners, a 3D illustration and full-width Sheet actions. Messages sheets use the system sheet shape, Role type and the shared Button. Every sheet, in both brands, is bg/sheet (D21). Android follows iOS for every sheet."
    ],
    "sections": [
     {
@@ -14118,12 +14123,12 @@
       "x": 80,
       "y": 284,
       "width": 1440,
-      "height": 757
+      "height": 777
      },
      "image": {
       "file": "assets/figma/bottom-sheets/153-144.png",
       "width": 1440,
-      "height": 757
+      "height": 777
      },
      "usesComponents": [
       "143:226"
@@ -14140,7 +14145,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1097,
+      "y": 1117,
       "width": 1440,
       "height": 1135
      },
@@ -14163,7 +14168,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2288,
+      "y": 2308,
       "width": 1440,
       "height": 1772
      },
@@ -14189,7 +14194,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4116,
+      "y": 4136,
       "width": 1440,
       "height": 4897
      },
@@ -14222,7 +14227,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 9069,
+      "y": 9089,
       "width": 1440,
       "height": 544
      },
@@ -14240,7 +14245,7 @@
      "id": "143:226",
      "name": "Sheet action · Equal AI",
      "type": "component-set",
-     "description": "Sheet action · Equal AI (core) · InfoSheetActionButton. Full-width capsule actions inside InfoSheet and its relatives (Callout 16, padding 14, optional 18 leading glyph). Primary — button/primary, Bold label in text/on-action (PrimaryButtonStyle: 80% opacity and 0.95 scale on press). Secondary — pureColor with an 8% edge, SemiBold. Text — underlined Callout SemiBold, no capsule. Outlined (primary) — action 12% fill + action edge (no shipped use; Unmute uses Primary). Outlined (error) — #FF0000 12% + #FF0000 edge (“Revoke consent & log out”). Destructive — #C50000 in both themes with a white Bold label (“Delete” + trash.fill). Icon and spinner: always the label’s colour, from the same token, in every kind (trash and “Delete” are both white). To show the default trash icon, only switch Icon on: picking trash again in Icon glyph drops the colour. These are the only outline buttons in Equal AI; there is no generic Outline button. Android follows iOS.",
+     "description": "Sheet action · Equal AI (core) · InfoSheetActionButton. Full-width capsule actions inside InfoSheet and its relatives (Callout 16, padding 14, optional 18 leading glyph). Primary — button/primary, Bold label in text/on-action (PrimaryButtonStyle: 80% opacity and 0.95 scale on press). Secondary — bg/raised with a stroke/medium edge, SemiBold label in text/primary (ships pureColor with an 8% edge). Text — underlined Callout SemiBold, no capsule. Outlined (primary) — component/sheet-action/outlined-tint at 12% with a text/action edge and label (no shipped use; Unmute uses Primary). Outlined (error) — component/sheet-action/danger-tint (#FF0000 at 12%) with a component/sheet-action/danger edge and label (#FF0000, as shipped) (“Revoke consent & log out”). Destructive — component/sheet-action/destructive (#C50000 in both themes) with a Bold label in component/sheet-action/on-destructive (white) (“Delete” + trash.fill). Icon and spinner: always the label’s colour, from the same token, in every kind (trash and “Delete” are both white). To show the default trash icon, only switch Icon on: picking trash again in Icon glyph drops the colour. These are the only outline buttons in Equal AI; there is no generic Outline button. Android follows iOS.",
      "size": {
       "width": 425,
       "height": 416
@@ -14313,13 +14318,13 @@
       }
      ],
      "tokens": [
+      "color.bg.raised",
       "color.button.primary",
       "color.component.sheet-action.danger",
       "color.component.sheet-action.danger-tint",
       "color.component.sheet-action.destructive",
       "color.component.sheet-action.on-destructive",
       "color.component.sheet-action.outlined-tint",
-      "color.component.sheet-action.secondary",
       "color.stroke.medium",
       "color.text.action",
       "color.text.on-action",
@@ -14380,15 +14385,15 @@
       }
      ],
      "tokens": [
-      "color.bg.glass",
+      "color.bg.sheet",
       "color.button.primary",
       "color.component.sheet-action.destructive",
       "color.component.sheet-action.on-destructive",
-      "color.component.sheet.plain",
       "color.fill.strong",
       "color.stroke.medium",
       "color.text.on-action",
       "color.text.primary",
+      "color.text.secondary",
       "platform.type.sheetTitle.line-height",
       "platform.type.sheetTitle.size",
       "platform.type.sheetTitle.weight",
@@ -14419,11 +14424,12 @@
       "brand.component.button.label-size-regular",
       "brand.component.button.label-style-regular",
       "brand.component.button.padding-h-regular",
+      "color.bg.sheet",
       "color.button.primary",
-      "color.component.sheet.plain",
       "color.fill.strong",
       "color.text.on-action",
       "color.text.primary",
+      "color.text.secondary",
       "platform.type.cardTitle.line-height",
       "platform.type.cardTitle.size",
       "platform.type.cardTitle.weight",
@@ -14455,8 +14461,8 @@
      "properties": {},
      "variants": [],
      "tokens": [
+      "color.bg.sheet",
       "color.button.primary",
-      "color.component.sheet.plain",
       "color.fill.strong",
       "color.fill.subtle",
       "color.text.action",
@@ -14494,10 +14500,11 @@
      "properties": {},
      "variants": [],
      "tokens": [
+      "color.bg.sheet",
       "color.button.primary",
-      "color.component.sheet.plain",
       "color.text.on-action",
       "color.text.primary",
+      "color.text.secondary",
       "radius.layout.sheet",
       "typography.family.base",
       "typography.ios.line-height.callout",
@@ -14513,7 +14520,7 @@
      "id": "148:37",
      "name": "Choice sheet · Equal AI",
      "type": "component",
-     "description": "Choice sheet · Equal AI (core) · ChoiceSheet (only call site: CallModeSheet “Select how to make this call”). DSSheetSurface.opaque (component/sheet/opaque), radius 28. Header leading 24, trailing 64 when a close button shows (24 without), top 28: Title 3 SemiBold over Footnote at 70%, 4 apart. Two Sheet actions 16 apart, 28 below the header, 24 from the bottom: Primary (sparkles) + Secondary (phone.fill). Close: xmark.circle.fill, 16 in. Android follows iOS.",
+     "description": "Choice sheet · Equal AI (core) · ChoiceSheet (only call site: CallModeSheet “Select how to make this call”). bg/sheet, like every bottom sheet (ships DSSheetSurface.opaque), radius 28. Header leading 24, trailing 64 when a close button shows (24 without), top 28: Title 3 SemiBold in text/primary over Footnote in text/secondary (ships at 70%), 4 apart. Two Sheet actions 16 apart, 28 below the header, 24 from the bottom: Primary (sparkles) + Secondary (phone.fill). Close: xmark.circle.fill, 16 in. Android follows iOS.",
      "size": {
       "width": 393,
       "height": 243
@@ -14521,13 +14528,14 @@
      "properties": {},
      "variants": [],
      "tokens": [
+      "color.bg.raised",
+      "color.bg.sheet",
       "color.button.primary",
-      "color.component.sheet-action.secondary",
-      "color.component.sheet.plain",
       "color.fill.strong",
       "color.stroke.medium",
       "color.text.on-action",
       "color.text.primary",
+      "color.text.secondary",
       "radius.layout.sheet",
       "typography.family.base",
       "typography.ios.line-height.callout",
@@ -14549,7 +14557,7 @@
      "id": "148:93",
      "name": "Choice sheet · Messages",
      "type": "component-set",
-     "description": "Choice sheet · Messages (own look) · MuteSheet (detent 320, no grabber) and TimerChoiceSheet (detent 340). bg/primary, system sheet radius (drawn 28). Title Role/cardTitle (title3) 20 from the top, 8 above the list; Radio rows min 52, Radio + Role/body (bodyLarge) 12 apart; 24 side padding. Mute ends with Text buttons Cancel / OK at the trailing edge (8 apart, 8 above); Disappearing applies on tap. Android follows iOS.",
+     "description": "Choice sheet · Messages (own look) · MuteSheet (detent 320, no grabber) and TimerChoiceSheet (detent 340). bg/sheet, system sheet radius (drawn 28). Title Role/cardTitle (title3) 20 from the top, 8 above the list; Radio rows min 52, Radio + Role/body (bodyLarge) 12 apart; 24 side padding. Mute ends with Text buttons Cancel / OK at the trailing edge (8 apart, 8 above); Disappearing applies on tap. Android follows iOS.",
      "size": {
       "width": 906,
       "height": 357
@@ -14582,10 +14590,11 @@
       "brand.component.button.label-size-regular",
       "brand.component.button.label-style-regular",
       "brand.component.button.padding-h-regular",
-      "color.bg.primary",
+      "color.bg.inverse",
+      "color.bg.sheet",
+      "color.component.selection.edge",
       "color.stroke.medium",
       "color.text.primary",
-      "color.text.secondary",
       "platform.type.body.line-height",
       "platform.type.body.size",
       "platform.type.body.weight",
@@ -14620,8 +14629,8 @@
      "tokens": [
       "brand.component.button.label-style-large",
       "brand.component.button.padding-h-large",
+      "color.bg.raised",
       "color.bg.sheet",
-      "color.bg.surface",
       "color.button.primary",
       "color.fill.strong",
       "color.stroke.medium",
@@ -14658,7 +14667,7 @@
      "id": "148:112",
      "name": "Share sheet · Messages",
      "type": "component",
-     "description": "Share sheet · Messages · AskPickerSheet (answering an Ask: location, address, contact, document, slot or details). bg/surface (bgCard). Role/sheetTitle “Share with %@” 24 from the top, 16 above the options; option rows min 56: Radio + Role/rowTitle over Role/helper (2 apart), 12 gap; optional add row (+ / cloud-arrow-up + Role/rowBody). Primary full width, label follows the choice (“Share location once”, “Share live location for 1 hour”, “Share %@”), 16 above and below. 16 sides.",
+     "description": "Share sheet · Messages · AskPickerSheet (answering an Ask: location, address, contact, document, slot or details). bg/sheet, like every bottom sheet (ships bgCard). Role/sheetTitle “Share with %@” 24 from the top, 16 above the options; option rows min 56: Radio + Role/rowTitle over Role/helper (2 apart), 12 gap; optional add row (+ / cloud-arrow-up + Role/rowBody). Primary full width, label follows the choice (“Share location once”, “Share live location for 1 hour”, “Share %@”), 16 above and below. 16 sides.",
      "size": {
       "width": 393,
       "height": 316
@@ -14669,8 +14678,10 @@
       "brand.component.button.label-size-regular",
       "brand.component.button.label-style-regular",
       "brand.component.button.padding-h-regular",
-      "color.bg.surface",
+      "color.bg.inverse",
+      "color.bg.sheet",
       "color.button.primary",
+      "color.component.selection.edge",
       "color.text.on-action",
       "color.text.primary",
       "color.text.secondary",
@@ -14704,7 +14715,7 @@
      "id": "148:136",
      "name": "Reactions sheet · Messages",
      "type": "component",
-     "description": "Reactions sheet · Messages · ReactionDetailsSheet (medium detent). bg/primary. Role/cardTitle (title3) “Reactions” 20 from the top, 12 above; Filter chips “All %d”, “❤️ 2”… 8 apart; rows min 60: Avatar 40 + Role/rowTitle name (+ “Tap to remove” Role/helper on your own reaction), emoji 28 trailing; 16 sides.",
+     "description": "Reactions sheet · Messages · ReactionDetailsSheet (medium detent). bg/sheet. Role/cardTitle (title3) “Reactions” 20 from the top, 12 above; Filter chips “All %d”, “❤️ 2”… 8 apart; rows min 60: Avatar 40 + Role/rowTitle name (+ “Tap to remove” Role/helper on your own reaction), emoji 28 trailing; 16 sides.",
      "size": {
       "width": 393,
       "height": 293
@@ -14713,7 +14724,7 @@
      "variants": [],
      "tokens": [
       "color.bg.fill",
-      "color.bg.primary",
+      "color.bg.sheet",
       "color.component.avatar-tone.green.ground",
       "color.component.avatar-tone.green.ink",
       "color.stroke.medium",
@@ -14751,7 +14762,7 @@
      "id": "148:171",
      "name": "Message info sheet · Messages",
      "type": "component",
-     "description": "Message info sheet · Messages · MessageInfoSheet (medium detent). bg/primary. Role/cardTitle “Info” (top 20, sides 16, bottom 12); the message as a bubble preview (own or incoming bubble colour, radius 16, padding 8 × 12, Role/body, max 3 lines; bottom 12). Status rows, min 56, padding 16, gap 12: a 20 glyph in text/primary — Read: lc-check-check-dense (Lucide, 1.5 stroke at 20), Delivered: fl-checkmark-20, Sent: fl-send-20 (Fluent filled, the 20 assets, not scaled 24s); incoming messages show one row, Received with arrow_reply 20 — then Role/rowTitle and the time trailing in Role/helper text/secondary (“Today, 6:42 pm”: day word, then the short time). Read is 4 min after Sent, Delivered 4 s after. A stroke/medium divider (hairline, a whole pixel) inset 16 under every row, the last included. These rows use the icon set, not the bubble’s status glyphs (Ticks).",
+     "description": "Message info sheet · Messages · MessageInfoSheet (medium detent). bg/sheet. Role/cardTitle “Info” (top 20, sides 16, bottom 12); the message as a bubble preview (own or incoming bubble colour, radius 16, padding 8 × 12, Role/body, max 3 lines; bottom 12). Status rows, min 56, padding 16, gap 12: a 20 glyph in text/primary — Read: lc-check-check-dense (Lucide, 1.5 stroke at 20), Delivered: fl-checkmark-20, Sent: fl-send-20 (Fluent filled, the 20 assets, not scaled 24s); incoming messages show one row, Received with arrow_reply 20 — then Role/rowTitle and the time trailing in Role/helper text/secondary (“Today, 6:42 pm”: day word, then the short time). Read is 4 min after Sent, Delivered 4 s after. A stroke/medium divider (hairline, a whole pixel) inset 16 under every row, the last included. These rows use the icon set, not the bubble’s status glyphs (Ticks).",
      "size": {
       "width": 393,
       "height": 316
@@ -14759,7 +14770,7 @@
      "properties": {},
      "variants": [],
      "tokens": [
-      "color.bg.primary",
+      "color.bg.sheet",
       "color.component.chat-bubble.user-bg-own",
       "color.stroke.medium",
       "color.text.primary",
@@ -14802,8 +14813,8 @@
      "properties": {},
      "variants": [],
      "tokens": [
-      "color.bg.elevated",
       "color.bg.primary",
+      "color.bg.raised",
       "color.bg.sheet",
       "color.button.primary",
       "color.component.attach.blue",
@@ -14921,8 +14932,8 @@
       "brand.component.button.label-size-regular",
       "brand.component.button.label-style-regular",
       "brand.component.button.padding-h-large",
-      "color.bg.elevated",
-      "color.bg.primary",
+      "color.bg.inverse",
+      "color.bg.raised",
       "color.bg.sheet",
       "color.button.primary",
       "color.component.avatar-tone.green.ground",
@@ -14931,6 +14942,7 @@
       "color.fill.subtle",
       "color.stroke.subtle",
       "color.text.on-action",
+      "color.text.on-inverse",
       "color.text.placeholder",
       "color.text.primary",
       "color.text.secondary",
@@ -14964,7 +14976,7 @@
      "id": "151:240",
      "name": "Split breakdown sheet · Messages",
      "type": "component",
-     "description": "Split breakdown sheet · Messages · SplitBreakdownSheet (medium detent). bg/primary, padding 16, 12 between blocks. “Split · %@” Role/listTitle; “%@ in all · %@ each” Role/rowBody text/secondary; rows min 52: Avatar 32 + name Role/rowBody + share (tabular) + check-circle (feedback/success) when paid or clock (text/secondary) when not.",
+     "description": "Split breakdown sheet · Messages · SplitBreakdownSheet (medium detent). bg/sheet, padding 16, 12 between blocks. “Split · %@” Role/listTitle; “%@ in all · %@ each” Role/rowBody text/secondary; rows min 52: Avatar 32 + name Role/rowBody + share (tabular) + check-circle (feedback/success) when paid or clock (text/secondary) when not.",
      "size": {
       "width": 393,
       "height": 305
@@ -14972,7 +14984,7 @@
      "properties": {},
      "variants": [],
      "tokens": [
-      "color.bg.primary",
+      "color.bg.sheet",
       "color.component.avatar-tone.green.ground",
       "color.component.avatar-tone.green.ink",
       "color.feedback.success",
@@ -15046,7 +15058,7 @@
      "tokens": [
       "brand.component.button.label-style-large",
       "brand.component.button.padding-h-large",
-      "color.bg.elevated",
+      "color.bg.raised",
       "color.bg.sheet",
       "color.button.primary",
       "color.component.avatar-tone.green.ground",
@@ -15142,7 +15154,7 @@
      "id": "154:1356",
      "name": "Poll votes sheet · Messages",
      "type": "component",
-     "description": "Poll votes sheet · Messages · PollVotesSheet (from a poll card). bg/primary, padding 16, 16 between options. Role/cardTitle “Votes” over “question · n votes” Role/caption; each option: Role/rowTitle + count (Role/caption) over a hairline, voters as rows min 48 with Avatar 32 + Role/rowBody; “No votes” in text/placeholder.",
+     "description": "Poll votes sheet · Messages · PollVotesSheet (from a poll card). bg/sheet, padding 16, 16 between options. Role/cardTitle “Votes” over “question · n votes” Role/caption; each option: Role/rowTitle + count (Role/caption) over a hairline, voters as rows min 48 with Avatar 32 + Role/rowBody; “No votes” in text/placeholder.",
      "size": {
       "width": 393,
       "height": 474
@@ -15150,7 +15162,7 @@
      "properties": {},
      "variants": [],
      "tokens": [
-      "color.bg.primary",
+      "color.bg.sheet",
       "color.component.avatar-tone.green.ground",
       "color.component.avatar-tone.green.ink",
       "color.fill.strong",
@@ -15764,7 +15776,7 @@
    "documentationFrame": {
     "id": "71:12",
     "width": 1600,
-    "height": 4330
+    "height": 4334
    },
    "intro": [
     "COMPONENTS · MESSAGES EXTENSION",
@@ -15783,12 +15795,12 @@
       "x": 80,
       "y": 263,
       "width": 1440,
-      "height": 1033
+      "height": 1037
      },
      "image": {
       "file": "assets/figma/messaging/71-17.png",
       "width": 1198,
-      "height": 1033
+      "height": 1037
      },
      "usesComponents": [
       "119:2898",
@@ -15811,7 +15823,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1352,
+      "y": 1356,
       "width": 1440,
       "height": 1115
      },
@@ -15835,7 +15847,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2523,
+      "y": 2527,
       "width": 1440,
       "height": 359
      },
@@ -15860,7 +15872,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2938,
+      "y": 2942,
       "width": 1440,
       "height": 511
      },
@@ -15879,7 +15891,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 3505,
+      "y": 3509,
       "width": 1440,
       "height": 405
      },
@@ -15898,7 +15910,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 3966,
+      "y": 3970,
       "width": 1440,
       "height": 268
      },
@@ -15980,7 +15992,7 @@
      "id": "70:31",
      "name": "Quote",
      "type": "component-set",
-     "description": "Quote · Messages extension · NEW · BubbleQuote. The replied-to message inside a bubble: a 3 rule (stroke/quote-rule) and name in text/action, one-line snippet in text/secondary (Footnote 13), padding 8 + rule / 10 / 4 / 6, radius 8. Fill: component/chat-bubble/user-tile in your own bubble, bg/primary in theirs. Tap jumps to the original. Android follows iOS.",
+     "description": "Quote · Messages extension · NEW · BubbleQuote. The replied-to message inside a bubble: a 3 rule (stroke/quote-rule wide) and the name, both in text/action, one-line snippet in text/secondary (Footnote 13), padding 8 + rule / 10 / 4 / 6, radius 8. Fill: component/chat-bubble/user-tile in your own bubble, bg/primary in theirs. Tap jumps to the original. Android follows iOS.",
      "size": {
       "width": 514,
       "height": 96
@@ -16205,10 +16217,10 @@
      "id": "70:82",
      "name": "Thread marker",
      "type": "component-set",
-     "description": "Thread marker · Messages extension · NEW. Date: a Footnote pill on bg/elevated, radius 8, padding 12 × 4, 10 above and below (DateSeparator). System: a centred line in Caption strong + caption, bg/elevated pill, max 300 (SystemStrip: joins, renames, calls). Unread: a full-width bg/fill band, Footnote text/secondary, “n unread messages” (UnreadDivider). Android follows iOS.",
+     "description": "Thread marker · Messages extension · NEW. Date: a Footnote pill on bg/raised with a stroke/medium edge, radius 8, padding 12 × 4, 10 above and below (DateSeparator). System: a centred line in Caption strong + caption, the same bg/raised pill, max 300 (SystemStrip: joins, renames, calls). Unread: a full-width bg/fill band, Footnote text/secondary, “n unread messages” (UnreadDivider). Android follows iOS.",
      "size": {
       "width": 443,
-      "height": 226
+      "height": 230
      },
      "properties": {
       "Label": {
@@ -16231,13 +16243,13 @@
        "id": "70:73",
        "name": "Type=Date",
        "width": 393,
-       "height": 46
+       "height": 48
       },
       {
        "id": "70:76",
        "name": "Type=System",
        "width": 393,
-       "height": 36
+       "height": 38
       },
       {
        "id": "70:79",
@@ -16247,8 +16259,8 @@
       }
      ],
      "tokens": [
-      "color.bg.elevated",
       "color.bg.fill",
+      "color.bg.raised",
       "color.stroke.medium",
       "color.text.secondary",
       "typography.family.base",
@@ -16268,7 +16280,7 @@
      "id": "70:166",
      "name": "Voice note",
      "type": "component-set",
-     "description": "Voice note · Messages extension · NEW. A 248 bubble: a 34 play disc in text/primary with the glyph in bg/primary, a 28-bar waveform (played bars text/primary, the rest text/secondary at 50%), duration and time in Footnote, and a 1× speed pill on bg/fill. Same fills, corners and tail as the Bubble. Android follows iOS.",
+     "description": "Voice note · Messages extension · NEW. A 248 bubble: a 34 ink play disc (bg/inverse) with the glyph in text/on-inverse, a 28-bar waveform (played bars text/primary, the rest text/secondary at 50%), duration and time in Footnote, and a 1× speed pill on bg/fill. Same fills, corners and tail as the Bubble. Android follows iOS.",
      "size": {
       "width": 570,
       "height": 112
@@ -16304,12 +16316,13 @@
      ],
      "tokens": [
       "color.bg.fill",
-      "color.bg.primary",
+      "color.bg.inverse",
       "color.component.chat-bubble.other-bg",
       "color.component.chat-bubble.user-bg-own",
       "color.stroke.medium",
       "color.stroke.subtle",
       "color.text.action",
+      "color.text.on-inverse",
       "color.text.primary",
       "color.text.secondary",
       "radius.layout.bubble-own",
@@ -16361,7 +16374,7 @@
       }
      ],
      "tokens": [
-      "color.bg.elevated",
+      "color.bg.fill",
       "color.bg.glass",
       "color.bg.primary",
       "color.button.primary",
@@ -16458,7 +16471,7 @@
    "documentationFrame": {
     "id": "102:109",
     "width": 1600,
-    "height": 4516
+    "height": 4518
    },
    "intro": [
     "MESSAGING · MESSAGES EXTENSION",
@@ -16500,12 +16513,12 @@
       "x": 80,
       "y": 1464,
       "width": 1440,
-      "height": 793
+      "height": 795
      },
      "image": {
       "file": "assets/figma/message-types/102-257.png",
       "width": 1426,
-      "height": 793
+      "height": 795
      },
      "usesComponents": [
       "70:72",
@@ -16524,7 +16537,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2313,
+      "y": 2315,
       "width": 1440,
       "height": 572
      },
@@ -16545,7 +16558,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2941,
+      "y": 2943,
       "width": 1440,
       "height": 947
      },
@@ -16566,7 +16579,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3944,
+      "y": 3946,
       "width": 1440,
       "height": 476
      },
@@ -16674,7 +16687,7 @@
      "id": "92:81",
      "name": "Reactions",
      "type": "component-set",
-     "description": "Reactions · Messages extension · NEW. Hangs off the bottom of a bubble: x ±12 from the sender-side edge, 16 below; the bubble gets 16 extra bottom padding. 26 high, 8 side padding, bg/surface capsule with a 2 ring in the chat background (bg/sheet). Emoji 16; a count in Footnote text/secondary when more than one person reacted; a 4 text/primary dot when one of them is you. Tap opens Reactions details; the touch area is 44.",
+     "description": "Reactions · Messages extension · NEW. Hangs off the bottom of a bubble: x ±12 from the sender-side edge, 16 below; the bubble gets 16 extra bottom padding. 26 high, 8 side padding, bg/raised capsule with a 2 ring in the chat background (bg/sheet), which is its edge. Emoji 16; a count in Footnote text/secondary when more than one person reacted; a 4 text/primary dot when one of them is you. Tap opens Reactions details; the touch area is 44.",
      "size": {
       "width": 183,
       "height": 132
@@ -16724,8 +16737,8 @@
       }
      ],
      "tokens": [
+      "color.bg.raised",
       "color.bg.sheet",
-      "color.bg.surface",
       "color.stroke.medium",
       "color.text.primary",
       "color.text.secondary",
@@ -16745,7 +16758,7 @@
      "id": "92:108",
      "name": "Message · Emoji",
      "type": "component-set",
-     "description": "Message · Emoji · Messages extension · NEW · BigEmojiMessage. A message that is only emoji drops the bubble: one emoji at 56, two or three at 40 (more go in a normal bubble); a sticker is 104. Time and ticks follow in a pill (h20, 8 padding, bg/surface capsule, Footnote) on the sender’s side.",
+     "description": "Message · Emoji · Messages extension · NEW · BigEmojiMessage. A message that is only emoji drops the bubble: one emoji at 56, two or three at 40 (more go in a normal bubble); a sticker is 104. Time and ticks follow in a pill (h20, 8 padding, bg/raised capsule with a stroke/medium edge, Footnote) on the sender’s side.",
      "size": {
       "width": 316,
       "height": 240
@@ -16772,7 +16785,7 @@
       {
        "id": "92:82",
        "name": "Kind=One emoji, Side=Mine",
-       "width": 57,
+       "width": 59,
        "height": 88
       },
       {
@@ -16795,7 +16808,7 @@
       }
      ],
      "tokens": [
-      "color.bg.surface",
+      "color.bg.raised",
       "color.stroke.medium",
       "color.text.primary",
       "color.text.secondary",
@@ -16953,6 +16966,7 @@
       }
      ],
      "tokens": [
+      "color.bg.raised",
       "color.bg.sheet",
       "color.bg.surface",
       "color.brand.white",
@@ -17476,6 +17490,7 @@
       }
      ],
      "tokens": [
+      "color.bg.inverse",
       "color.bg.surface",
       "color.component.chat-bubble.other-bg",
       "color.component.chat-bubble.user-tile",
@@ -17535,8 +17550,8 @@
       {
        "id": "97:339",
        "name": "Kind=Banner",
-       "width": 233,
-       "height": 84
+       "width": 235,
+       "height": 86
       },
       {
        "id": "97:345",
@@ -17549,6 +17564,7 @@
       "color.bg.elevated",
       "color.component.chat-bubble.user-bg-own",
       "color.stroke.medium",
+      "color.stroke.subtle",
       "color.text.action",
       "color.text.primary",
       "color.text.secondary",
@@ -18547,7 +18563,7 @@
      "id": "67:20",
      "name": "Skeleton",
      "type": "component-set",
-     "description": "Skeleton · placeholder shapes while content loads. Messages (EqualSkeleton): Bar (capsule), Circle and Block (radius 8) in bg/fill that PULSE to 60% opacity — no shimmer; only used inside Skeleton row. Equal AI: #E6E6E6 / #323232 shapes (capsule bars and radius-16 blocks) with a white SHIMMER band (85% in light, 14% in dark), 0.7 of the width, sweeping every 1.3 s (GlobalMYASkeletonView, ConversationSkeletonView, TimelineSkeletonView). Merged: Line and Pill were the same capsule bar.",
+     "description": "Skeleton · placeholder shapes while content loads. Messages (EqualSkeleton): Bar (capsule), Circle and Block (radius 8) in component/skeleton/fill (one skeleton token for both brands, D21) that PULSE to 60% opacity — no shimmer; only used inside Skeleton row. Equal AI: #E6E6E6 / #323232 shapes (capsule bars and radius-16 blocks) with a white SHIMMER band (85% in light, 14% in dark), 0.7 of the width, sweeping every 1.3 s (GlobalMYASkeletonView, ConversationSkeletonView, TimelineSkeletonView). Merged: Line and Pill were the same capsule bar.",
      "size": {
       "width": 714,
       "height": 146
@@ -18591,7 +18607,7 @@
       }
      ],
      "tokens": [
-      "color.bg.fill",
+      "color.component.skeleton.fill",
       "color.stroke.medium",
       "radius.scale.m"
      ],
@@ -18617,7 +18633,7 @@
      },
      "variants": [],
      "tokens": [
-      "color.bg.fill"
+      "color.component.skeleton.fill"
      ],
      "textStyles": [],
      "elevation": [],
@@ -18629,7 +18645,7 @@
      "id": "67:44",
      "name": "Progress bar",
      "type": "component-set",
-     "description": "Progress bar · Equal AI (core) · MultiStepProgressBar, through MultiStepProgressLayout on 6 onboarding screens. One 4-tall capsule per step, 4 apart, padding 16 × 8; track button/disabled; done steps full and the active step filled to its percentage in button/primary (animates 0.3 s). Options: Finish later — Caption Medium (labelMedium) at 70%; Trailing action — a small system .bordered button (e.g. “Tutorial”), tinted, after it. Android: LinearProgressIndicator segments with the same values.",
+     "description": "Progress bar · Equal AI (core) · MultiStepProgressBar, through MultiStepProgressLayout on 6 onboarding screens. One 4-tall capsule per step, 4 apart, padding 16 × 8; track fill/medium; done steps full and the active step filled to its percentage in button/primary (animates 0.3 s). Options: Finish later — Caption Medium (labelMedium) at 70%; Trailing action — a small system .bordered button (e.g. “Tutorial”), tinted, after it. Android: LinearProgressIndicator segments with the same values.",
      "size": {
       "width": 411,
       "height": 158
@@ -18676,11 +18692,11 @@
       }
      ],
      "tokens": [
-      "color.button.disabled",
       "color.button.primary",
+      "color.fill.medium",
       "color.stroke.medium",
       "color.text.action",
-      "color.text.primary",
+      "color.text.secondary",
       "spacing.scale.medium",
       "spacing.scale.xs",
       "typography.family.base",
@@ -18890,7 +18906,7 @@
      "title": "Equal AI · Error screen",
      "tag": "CORE",
      "lead": [
-      "ErrorStateScreen: the full-screen error when a main screen fails its first load (Chats, Timeline). 3D art 192 — ErrorStateNoInternet when offline, else ErrorStateGeneric, each with light and dark art; title Title 2 SemiBold; message Body in text/muted (onButtonDisabled); a full-width green “Try again” pinned in a 16-padded area; a lime glow (#BAFF29 28%, 272, blur 150) rising from the bottom. VoiceOver announces the title."
+      "ErrorStateScreen: the full-screen error when a main screen fails its first load (Chats, Timeline). 3D art 192 — ErrorStateNoInternet when offline, else ErrorStateGeneric, each with light and dark art; title Title 2 SemiBold; message Body in text/secondary (the app draws onButtonDisabled); a full-width green “Try again” pinned in a 16-padded area; a lime glow (#BAFF29 28%, 272, blur 150) rising from the bottom. VoiceOver announces the title."
      ],
      "frame": {
       "x": 80,
@@ -18913,7 +18929,7 @@
      "title": "Equal AI · Error view (other screens)",
      "tag": "CORE",
      "lead": [
-      "The DS ErrorView families still in use. Legacy: older list screens (Instructions, Muted contacts, Addresses, Caller profile, Assistant voice, Onboarding) — SF warning 60 in text/muted at 60%, a default “Error” title and a red Retry capsule. Prominent: account removal failures and onboarding dead ends — BackgroundErrorPattern at 40% behind the 3D IconErrorExclamation 180, green button, underlined Email Support. Search: inline in ConversationSearchView. Consent denied: AI data-sharing consent."
+      "The DS ErrorView families still in use. Legacy: older list screens (Instructions, Muted contacts, Addresses, Caller profile, Assistant voice, Onboarding) — SF warning 60 in text/secondary (the app draws it faded, at 60%), a default “Error” title and a red Retry capsule. Prominent: account removal failures and onboarding dead ends — BackgroundErrorPattern at 40% behind the 3D IconErrorExclamation 180, green button, underlined Email Support. Search: inline in ConversationSearchView. Consent denied: AI data-sharing consent."
      ],
      "frame": {
       "x": 80,
@@ -19021,7 +19037,7 @@
      "id": "124:245",
      "name": "Empty state · Equal AI",
      "type": "component-set",
-     "description": "Empty state · Equal AI (core) · DS EmptyStateView (wraps ContentUnavailableView). Art at its image size, 10 above the title; title Title 3 SemiBold (20) text/primary; description Subhead 15 in text/muted (onButtonDisabled #5E5E5E / #D1D3D9), centred; optional CTA: PrimaryActionButton full width, 8 above. SF-symbol art is tinted onButtonDisabled at 60%. 3D art comes from Illustrations (light/dark art swaps with the Theme variant). Kinds as shipped: Chats (ChatsEmptyMascot 194, “Meet Your Assistant”), Addresses (306), Instructions and Collection (182, gated off), Muted contacts and Call history (no art), No results (magnifyingglass 60), Content not found (deep link, 80), and the RemoveAccount results at 180 (Logged out, Account deleted, Consent revoked). Android: the same layout in Compose with the Material equivalents.",
+     "description": "Empty state · Equal AI (core) · DS EmptyStateView (wraps ContentUnavailableView). Art at its image size, 10 above the title; title Title 3 SemiBold (20) text/primary; description Subhead 15 in text/secondary (ships onButtonDisabled #5E5E5E / #D1D3D9), centred; optional CTA: PrimaryActionButton full width, 8 above. SF-symbol art is tinted text/secondary (ships onButtonDisabled at 60%). 3D art comes from Illustrations (light/dark art swaps with the Theme variant). Kinds as shipped: Chats (ChatsEmptyMascot 194, “Meet Your Assistant”), Addresses (306), Instructions and Collection (182, gated off), Muted contacts and Call history (no art), No results (magnifyingglass 60), Content not found (deep link, 80), and the RemoveAccount results at 180 (Logged out, Account deleted, Consent revoked). Android: the same layout in Compose with the Material equivalents.",
      "size": {
       "width": 1644,
       "height": 1076
@@ -19119,9 +19135,9 @@
       "brand.component.button.padding-h-regular",
       "color.button.primary",
       "color.stroke.medium",
-      "color.text.muted",
       "color.text.on-action",
       "color.text.primary",
+      "color.text.secondary",
       "spacing.scale.small",
       "typography.family.base",
       "typography.ios.line-height.subhead",
@@ -19289,7 +19305,7 @@
      "id": "128:127",
      "name": "Error screen · Equal AI",
      "type": "component-set",
-     "description": "Error screen · Equal AI (core) · ErrorStateScreen (ErrorStatePresentation) — the flagship full-screen error on Chats and Timeline first load. 3D art 192 (ErrorStateNoInternet when offline, else ErrorStateGeneric; light/dark art; capped at 120 at accessibility sizes), 10 to the text; title Title 2 SemiBold (22) text/primary, message Body 17 text/muted, 8 apart, 16 sides; a full-width green PrimaryActionButton “Try again” in a 16-padded area; a #BAFF29 28% glow (272 circle, blur 150) rising from the bottom. VoiceOver announces the title. Copy from ErrorStatesConfig.",
+     "description": "Error screen · Equal AI (core) · ErrorStateScreen (ErrorStatePresentation) — the flagship full-screen error on Chats and Timeline first load. 3D art 192 (ErrorStateNoInternet when offline, else ErrorStateGeneric; light/dark art; capped at 120 at accessibility sizes), 10 to the text; title Title 2 SemiBold (22) text/primary, message Body 17 text/secondary (ships onButtonDisabled), 8 apart, 16 sides; a full-width green PrimaryActionButton “Try again” in a 16-padded area; a #BAFF29 28% glow (272 circle, blur 150) rising from the bottom. VoiceOver announces the title. Copy from ErrorStatesConfig.",
      "size": {
       "width": 906,
       "height": 780
@@ -19324,9 +19340,9 @@
       "brand.component.button.padding-h-regular",
       "color.button.primary",
       "color.stroke.medium",
-      "color.text.muted",
       "color.text.on-action",
       "color.text.primary",
+      "color.text.secondary",
       "spacing.scale.small",
       "typography.family.base",
       "typography.ios.line-height.body",
@@ -19347,7 +19363,7 @@
      "id": "128:362",
      "name": "Error view · Equal AI",
      "type": "component-set",
-     "description": "Error view · Equal AI (core) · DS ErrorView. Legacy (errorMessage:) — Instructions, MutedContacts, Addresses, CallerProfile, AssistantVoice, Onboarding: SF exclamationmark.triangle 60 in text/muted at 60%, default title “Error”, message, and a full-width Retry capsule (arrow.clockwise + Callout SemiBold, padding 12) in raw system red 12% with a #FF0000 1 edge and label — off-token, flagged to move to the Error screen pattern. Prominent — RemoveAccount failures and onboarding dead ends: BackgroundErrorPattern at 40% behind IconErrorExclamation 180, title/message, ≤32 gap, primary button, then the underlined “Email Support” (callout SemiBold, padding 20). Search — ConversationSearchView: SF triangle 30 light (#858484 / #B8B8B8), Body message, a Small primary “Retry” at hug width; 32 sides, 60 top. Consent denied — AI consent: the pattern behind AiConsentShield 220, Title 1 Bold, Callout at 70%, “Allow Access” (24 sides, 32 above), underlined “Need help?” 20 below.",
+     "description": "Error view · Equal AI (core) · DS ErrorView. Legacy (errorMessage:) — Instructions, MutedContacts, Addresses, CallerProfile, AssistantVoice, Onboarding: SF exclamationmark.triangle 60 in text/secondary (ships the old muted grey at 60%), default title “Error”, message, and a full-width Retry capsule (arrow.clockwise + Callout SemiBold, padding 12) in raw system red 12% with a #FF0000 1 edge and label — off-token, flagged to move to the Error screen pattern. Prominent — RemoveAccount failures and onboarding dead ends: BackgroundErrorPattern at 40% behind IconErrorExclamation 180, title/message, ≤32 gap, primary button, then the underlined “Email Support” (callout SemiBold, padding 20). Search — ConversationSearchView: SF triangle 30 light (#858484 / #B8B8B8), Body message, a Small primary “Retry” at hug width; 32 sides, 60 top. Consent denied — AI consent: the pattern behind AiConsentShield 220, Title 1 Bold, Callout in text/secondary (ships at 70%), “Allow Access” (24 sides, 32 above), underlined “Need help?” 20 below.",
      "size": {
       "width": 1740,
       "height": 780
@@ -19397,9 +19413,9 @@
       "brand.component.button.padding-h-small",
       "color.button.primary",
       "color.stroke.medium",
-      "color.text.muted",
       "color.text.on-action",
       "color.text.primary",
+      "color.text.secondary",
       "spacing.scale.small",
       "typography.family.base",
       "typography.ios.line-height.body",
@@ -19515,7 +19531,7 @@
       "brand.component.button.label-size-regular",
       "brand.component.button.label-style-regular",
       "brand.component.button.padding-h-regular",
-      "color.bg.surface",
+      "color.bg.raised",
       "color.button.primary",
       "color.stroke.medium",
       "color.text.on-action",
@@ -19803,12 +19819,12 @@
    "documentationFrame": {
     "id": "77:2",
     "width": 1600,
-    "height": 2776
+    "height": 2960
    },
    "intro": [
     "GUIDE · BOTH APPS",
     "Surfaces & layering",
-    "How a screen is stacked: the page, cards and sheets on it, raised and elevated layers inside them, glass chrome floating over content, and the scrims under modals. One background token per layer. Each layer up is lighter; light mode, where white can’t get lighter, separates layers with a stroke/subtle edge instead."
+    "How a screen is stacked: the page, cards and sheets on it, raised and elevated layers inside them, glass chrome floating over content, and the dim under modals. One background token per layer. Each layer up is lighter, and every raised or elevated layer has an edge in both themes."
    ],
    "sections": [
     {
@@ -19820,7 +19836,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 284,
+      "y": 263,
       "width": 1440,
       "height": 815
      },
@@ -19841,7 +19857,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1155,
+      "y": 1134,
       "width": 1440,
       "height": 495
      },
@@ -19860,14 +19876,14 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 1706,
+      "y": 1685,
       "width": 1440,
-      "height": 600
+      "height": 705
      },
      "image": {
       "file": "assets/figma/surfaces-and-layering/77-183.png",
       "width": 1440,
-      "height": 600
+      "height": 705
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19879,14 +19895,14 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2362,
+      "y": 2446,
       "width": 1440,
-      "height": 318
+      "height": 418
      },
      "image": {
       "file": "assets/figma/surfaces-and-layering/77-259.png",
       "width": 1440,
-      "height": 318
+      "height": 418
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19902,7 +19918,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 8315
+    "height": 8600
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -19940,12 +19956,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 1902
+      "height": 2187
      },
      "image": {
       "file": "assets/figma/core-to-messages-changelog/157-88.png",
       "width": 1440,
-      "height": 1902
+      "height": 2187
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19959,7 +19975,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2486,
+      "y": 2771,
       "width": 1440,
       "height": 737
      },
@@ -19980,7 +19996,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3279,
+      "y": 3564,
       "width": 1440,
       "height": 752
      },
@@ -20001,7 +20017,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4087,
+      "y": 4372,
       "width": 1440,
       "height": 896
      },
@@ -20022,7 +20038,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5039,
+      "y": 5324,
       "width": 1440,
       "height": 1626
      },
@@ -20043,7 +20059,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6721,
+      "y": 7006,
       "width": 1440,
       "height": 756
      },
@@ -20064,7 +20080,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7533,
+      "y": 7818,
       "width": 1440,
       "height": 686
      },
@@ -20087,29 +20103,48 @@
    "documentationFrame": {
     "id": "79:417",
     "width": 1600,
-    "height": 11944
+    "height": 14148
    },
    "intro": [
     "GUIDE · WHERE EACH TOKEN IS USED",
     "Token usage map",
-    "Which component uses which variable, text style and effect style, read from the live bindings in this file. Colour values are Equal AI (core), Light / Dark; Messages re-values only the action ramp (see the changelog). The app tag says who uses the token: Equal AI, Messages or both. Android uses the same tokens (Android follows iOS; type styles differ per platform, see Typography)."
+    "Which component uses which variable, text style and effect style, read from the live bindings in this file. Colour values are Equal AI (core), Light / Dark; Messages re-values only the action ramp (see the changelog). The app tag says who uses the token: Equal AI, Messages or both. Android uses the same tokens (Android follows iOS; type styles differ per platform, see Typography). Colour rows refreshed 17 Dec 2026 from the live bindings, after the colour roles (D21). Retired tokens are left out; the Color page says what replaces each."
    ],
    "sections": [
     {
-     "id": "79:430",
-     "title": "Color · bg",
-     "tag": "7 used",
+     "id": "482:7",
+     "title": "Color · action",
+     "tag": "1 used",
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 318,
+      "y": 339,
       "width": 1440,
-      "height": 459
+      "height": 125
+     },
+     "image": {
+      "file": "assets/figma/token-usage-map/482-7.png",
+      "width": 1440,
+      "height": 125
+     },
+     "usesComponents": [],
+     "usesRemovedComponents": []
+    },
+    {
+     "id": "79:430",
+     "title": "Color · bg",
+     "tag": "8 used",
+     "lead": [],
+     "frame": {
+      "x": 80,
+      "y": 520,
+      "width": 1440,
+      "height": 752
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-430.png",
       "width": 1440,
-      "height": 459
+      "height": 752
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20117,18 +20152,18 @@
     {
      "id": "79:489",
      "title": "Color · brand",
-     "tag": "1 used",
+     "tag": "3 used",
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 833,
+      "y": 1328,
       "width": 1440,
-      "height": 125
+      "height": 211
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-489.png",
       "width": 1440,
-      "height": 125
+      "height": 211
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20140,14 +20175,14 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 1014,
+      "y": 1595,
       "width": 1440,
-      "height": 315
+      "height": 392
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-506.png",
       "width": 1440,
-      "height": 315
+      "height": 392
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20155,18 +20190,18 @@
     {
      "id": "79:544",
      "title": "Color · component",
-     "tag": "26 used",
+     "tag": "89 used",
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 1385,
+      "y": 2043,
       "width": 1440,
-      "height": 3436
+      "height": 4003
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-544.png",
       "width": 1440,
-      "height": 3436
+      "height": 4003
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20178,14 +20213,14 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 4877,
+      "y": 6102,
       "width": 1440,
-      "height": 168
+      "height": 186
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-736.png",
       "width": 1440,
-      "height": 168
+      "height": 186
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20197,14 +20232,14 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 5101,
+      "y": 6344,
       "width": 1440,
-      "height": 444
+      "height": 540
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-760.png",
       "width": 1440,
-      "height": 444
+      "height": 540
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20212,18 +20247,18 @@
     {
      "id": "79:826",
      "title": "Color · stroke",
-     "tag": "3 used",
+     "tag": "4 used",
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 5601,
+      "y": 6940,
       "width": 1440,
-      "height": 290
+      "height": 630
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-826.png",
       "width": 1440,
-      "height": 290
+      "height": 630
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20235,14 +20270,14 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 5947,
+      "y": 7626,
       "width": 1440,
-      "height": 585
+      "height": 1174
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-857.png",
       "width": 1440,
-      "height": 585
+      "height": 1174
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20254,7 +20289,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 6588,
+      "y": 8856,
       "width": 1440,
       "height": 211
      },
@@ -20273,7 +20308,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 6855,
+      "y": 9123,
       "width": 1440,
       "height": 168
      },
@@ -20292,7 +20327,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 7079,
+      "y": 9347,
       "width": 1440,
       "height": 469
      },
@@ -20311,7 +20346,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 7604,
+      "y": 9872,
       "width": 1440,
       "height": 684
      },
@@ -20330,7 +20365,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 8344,
+      "y": 10612,
       "width": 1440,
       "height": 1530
      },
@@ -20349,7 +20384,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 9930,
+      "y": 12198,
       "width": 1440,
       "height": 297
      },
@@ -20366,18 +20401,18 @@
      "title": "Not drawn in any component",
      "tag": null,
      "lead": [
-      "299 semantic tokens are not bound directly on a component layer. Most are used indirectly: the Typography and Platform type variables feed the Role and Scale text styles, and Size, Motion and Stroke & Opacity tokens are applied in code. The rest serve screens and art the components don’t cover (charts, weather, plan cards, call screens) or are kept for Android parity. Check this list before adding a new token."
+      "290 semantic tokens are not bound directly on a component layer. Most are used indirectly: the Typography and Platform type variables feed the Role and Scale text styles, and Size, Motion and Stroke & Opacity tokens are applied in code. The rest serve screens and art the components don’t cover (charts, weather, plan cards, call screens) or are kept for Android parity. Check this list before adding a new token."
      ],
      "frame": {
       "x": 80,
-      "y": 10283,
+      "y": 12551,
       "width": 1440,
-      "height": 1565
+      "height": 1501
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-1396.png",
       "width": 1440,
-      "height": 1565
+      "height": 1501
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20412,7 +20447,7 @@
      },
      "variants": [],
      "tokens": [
-      "color.bg.fill"
+      "color.component.skeleton.fill"
      ],
      "textStyles": [],
      "elevation": [],

@@ -17,7 +17,7 @@ python3 scripts/decode_channel.py screenshot.png figma/snapshot/variables.raw.js
 | `_channel.js` | The `emit()` helper. Paste it above `export.js` or `export-vectors.js`. |
 | `export.js` | One run, one time stamp, three channel images: the variables and styles (decode into `figma/snapshot/variables.raw.json`), Figma's own resolved values (`resolved-by-figma.json`) and the pages, sections and components (`structure.raw.json`). |
 | `export-vectors.js` | Every icon and illustration as SVG, in parts of about 1.2 MB. Decode each part into a temporary file. |
-| `export-layers.js` | The layer tree of every documentation section, in parts, plus its vector graphics. The website draws the documentation from these. Decode each part into a temporary file. |
+| `export-layers.js` | The layer tree of every documentation section, in parts, plus its vector graphics. The website draws the documentation from these, and `check_sync.py` checks their colours (see below). Decode each part into a temporary file. |
 | `set-web-names.js` | Gives every variable its token name as the Web code syntax, so Dev Mode shows the name this repository uses. Run it after adding or renaming variables. |
 | `fingerprint.js` | A small fingerprint of every variable and text style, for `check_sync.py --live`. It returns its result directly; no channel. |
 
@@ -50,6 +50,31 @@ The three files from `export.js` must come from the same run. `ingest.py` refuse
 6. `python3 scripts/ingest.py all`, then `python3 scripts/check_sync.py`.
 
 Steps 2 and 3 use macOS `sips`.
+
+## What the layer export holds for the colour-roles check
+
+`check_sync.py` check `colour-roles` (decision D21, `scripts/colour_roles.py`) reads the layer trees in
+`figma/snapshot/layers/` to see which colour variable each layer is bound to, and where. Since 17 Dec 2026
+`export-layers.js` adds these fields to every layer, next to the ones the website draws from (the format is otherwise
+unchanged, and `ingest.py layers` stores them as they come):
+
+| Field | On | What it is |
+|---|---|---|
+| `n` | every layer | The layer name. Left out on a text layer whose name is still its text. |
+| `ty` | a layer whose Figma type isn't the usual one for its kind | `INSTANCE`, `COMPONENT`, `GROUP`, `BOOLEAN_OPERATION`, … A frame-like layer (`k: "F"`) is otherwise a `FRAME`, an SVG layer (`k: "S"`) a `VECTOR`; text, rectangles and ellipses are always their kind. |
+| `mc`, `mi` | an instance or a component | The name and id of the component it is (for a variant: its component set). |
+| `bv` | a layer drawn as one SVG (`k: "S"`: icons, vectors, small glyph frames) | The colour variables bound inside it: `[variable id, "f" (fill) or "s" (stroke), layer type, layer name, thickness]`. |
+
+A snapshot from an older export has none of these. The check then runs the rules it can (text, fills, strokes,
+opacity, edges, deprecated and brand variables), says **needs a fresh export**, and skips the rest: rule 1 (sheets are
+`bg/sheet`), rule 8 (component tokens only in their component), divider names, Brand/ and Illustration/ components and
+the variables inside SVG layers. It also shows each layer by its position in its section instead of its path. Run
+step 4 (`_channel.js` + `export-layers.js`, decode, `ingest.py layers`) to give it the full picture.
+
+The check's own files: `scripts/colour_roles_map.json` (which components each `component/<group>/*` colour belongs
+to, where `brand/*` may be used, what counts as a bottom sheet) and `scripts/colour_roles_allow.json` (exceptions,
+each with its layer path and a reason; empty to start with). `python3 scripts/colour_roles.py` prints every violation
+with its page, component, layer path, property and variable.
 
 ## Has Figma changed since the export?
 

@@ -2,6 +2,19 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.4.0 (2026-12-17)
+
+From the Figma export of 2026-12-17T12:05:08Z. A minor release: two tokens added, six deprecated (removed in 3.0.0). 738 tokens, 62 text styles, 310 icons. Decision D21, approved by the owner on 17 Dec 2026.
+
+- **One token per job.** Every colour family now has rules for what it may colour: areas take `bg/*`, `fill/*` or `button/*`; text and icons take `text/*`; edges take `stroke/*`; status takes `feedback/*`; a `component/*` token stays in its component; `brand/*` is for art and the call surfaces. Every semantic colour token says "Use for / Never for" in its description.
+- **Surfaces stack by what they sit on.** The page is `color.bg.primary`; cards, settings groups and dialogs are `color.bg.surface` with a `color.stroke.subtle` edge; every bottom sheet, in both brands, is `color.bg.sheet`; controls on the page and anything inside a card or sheet is `color.bg.raised`; anything on that is `color.bg.elevated`.
+- **Every raised or elevated layer has an edge**, in both themes: `color.stroke.medium` on controls (fields, search, chips, outline buttons, the composer), `color.stroke.subtle` on option cards and tiles.
+- **New:** `color.bg.inverse` and `color.text.on-inverse`, for ink pills (Snackbar, Copied, the Neutral button, the voice pill).
+- **Deprecated:** `color.component.sheet.opaque` (use `color.bg.sheet`; `color.component.sheet.plain` was already retired and goes the same way), `color.component.sheet-action.secondary` (use `color.bg.raised`), `color.component.field.edge` (use `color.stroke.medium`), `color.bg.nav-bottom` (use `color.bg.glass`), `color.state.chat-pressed` (use `color.fill.subtle`), `color.text.muted` (use `color.text.secondary`, or `color.text.placeholder` for disabled text).
+- **What you'll see:** Messages sheets move to `color.bg.sheet` (dark #000000 becomes #1A1A1A); layers on sheets and controls on the page become `color.bg.raised` (dark #222222), the Messages composer field, the Equal bar field, the time pill on emoji-only messages and the date and system pills in a thread included, with `color.stroke.medium` edges; the Equal AI sheet secondary button is #222222 in dark; the skeleton is `color.component.skeleton.fill`; the progress track is `color.fill.medium`; empty and error descriptions are `color.text.secondary`; text faded by hand is solid; the Setting row title stays `color.text.primary`.
+- **A new check** in `check_sync.py` fails the sync when an exported component breaks a rule (`scripts/colour_roles.py`). Exceptions sit in `scripts/colour_roles_allow.json`, each with a reason.
+- The Color page, Surfaces & layering and the Token usage map are redrawn around the rules.
+
 ## 2.3.1 (2026-12-16)
 
 From the Figma export of 2026-12-16T07:47:20Z. A patch: no token changed. 736 tokens, 62 text styles, 310 icons.

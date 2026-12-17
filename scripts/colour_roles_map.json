@@ -1,0 +1,46 @@
+{
+  "about": [
+    "Where the colour-roles check (scripts/colour_roles.py, check_sync check 'colour-roles', decision D21) lets a layer use a component's or the brand's own colours.",
+    "componentGroups: for each component/<group>/* colour variable, the components it belongs to (rule 8). 'components' are component names (a variant counts as its component set; '*' matches anything, nothing else is special); 'componentPages' lets every component on those pages use it. A layer belongs to every component instance it sits inside, so the layers of an Avatar inside a Forward sheet may use avatar tones. On the pages where a group's components live (those pages document them) any layer may use the group.",
+    "Built on 17 Dec 2026 from figma/snapshot/structure.raw.json: each group lists the components it was made for. Components that bind a group only because they hold an instance of one of those (the sheets that show an Avatar) are not listed: the instance makes their layers allowed. Groups with no component are feature art the DS file doesn't draw yet: every use in the file is reported.",
+    "Every component/<group> colour variable must have an entry here; the check reports a missing one.",
+    "brand: where brand/* may be bound (rule 9): on these pages, and inside these components wherever they are placed.",
+    "sheets: what is a bottom sheet (rule 1): every component on these pages, and any component whose name contains 'nameContains', except names matching 'except'."
+  ],
+  "componentGroups": {
+    "action-card": {"components": [], "note": "no component in the DS file draws it yet"},
+    "ai-gradient": {"components": [], "note": "feature art; no component in the DS file draws it yet"},
+    "ambient": {"components": [], "note": "feature art; no component in the DS file draws it yet"},
+    "answer": {"components": ["Message card"]},
+    "attach": {"components": ["Attach sheet · Messages"]},
+    "avatar-tone": {"components": ["Avatar", "Avatar group", "Chat row", "Chat header"]},
+    "badge": {"components": ["Badge"]},
+    "call": {"componentPages": ["Call surfaces"]},
+    "chat-bubble": {"components": ["Bubble", "Quote", "Voice note", "Typing indicator"], "componentPages": ["Message types"]},
+    "field": {"components": ["Text field", "Text area"]},
+    "glass-button": {"components": ["Glass button"]},
+    "media": {"components": ["Message · Media"]},
+    "message-card": {"components": ["Message card"]},
+    "noticed-card": {"components": [], "note": "feature art; no component in the DS file draws it yet"},
+    "orb-onboarding": {"components": [], "note": "the Messages orb onboarding; not a DS component yet"},
+    "plan-card": {"components": ["Plan card (Messages)"]},
+    "selection": {"components": ["Checkbox", "Radio"]},
+    "sheet": {"componentPages": ["Bottom sheets"]},
+    "sheet-action": {"components": ["Sheet action · Equal AI*"]},
+    "skeleton": {"components": ["Skeleton", "Skeleton row*"]},
+    "suggestion-pill": {"components": ["Suggestion pill", "Row pill"]},
+    "timeline": {"componentPages": ["Chat timeline · Equal AI"]},
+    "toast": {"components": ["Toast · Equal AI"]},
+    "toggle": {"components": ["Toggle"]},
+    "weather": {"components": [], "note": "feature art; no component in the DS file draws it yet"}
+  },
+  "brand": {
+    "pages": ["Call surfaces", "Illustrations", "Iconography"],
+    "components": ["Brand/*", "Illustration/*"]
+  },
+  "sheets": {
+    "pages": ["Bottom sheets"],
+    "nameContains": "sheet",
+    "except": ["Sheet action*"]
+  }
+}

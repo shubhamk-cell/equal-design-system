@@ -1,0 +1,946 @@
+{
+  "id": "2026-12-17-colour-roles",
+  "title": "Colour roles: one token per job, rules for every colour family, and the fixes to follow them",
+  "date": "2026-12-17T10:02:07Z",
+  "status": "approved",
+  "source": "repo",
+  "direction": "repo → figma",
+  "author": "Shubham",
+  "reason": "Owner, 17 Dec 2026: page backgrounds and other colours are used interchangeably (bg/primary, bg/surface, bg/sheet) in the skill, the repo and Figma; set strict rules on which token is used where and make everything consistent. An audit found 6 tokens on bottom sheets, 4 fills on text fields, background tokens used as text, icons that can't pick text tokens, faded text and no check that enforces any of it.",
+  "decision": "D21",
+  "bump": "minor",
+  "version": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-17T10:25:09Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-17T12:05:08.901Z",
+    "previousExport": "2026-12-16T07:47:20.809Z"
+  },
+  "base": "4eab19b",
+  "notes": "Rules and the full list of visible changes: equal-ds-colour-roles-proposal.md (owner's workspace). Rules: pick by job, never by hex; the family matches what is coloured (areas bg/fill/button, text and icons text/*, edges stroke/*, status feedback/*, component tokens only in their component, brand only art and call surfaces); surfaces stack by what they sit on (page bg/primary; card, settings group, dialog bg/surface; every sheet bg/sheet; anything inside a container and any control on the page bg/raised; on raised bg/elevated); one token for every other job (wells bg/fill, skeleton component/skeleton/fill, tracks fill/medium, pressed fill/subtle, ink pills bg/inverse + text/on-inverse, card and dialog edge stroke/subtle, control edge and divider stroke/medium; every bg/raised and bg/elevated layer has an edge in both themes (stroke/medium on controls, stroke/subtle on option cards and tiles), added at the owner's request on 17 Dec 2026 because elevated on raised is 1.00:1 in light and raised on a sheet or card is 1.09:1 in dark, destructive text feedback/error, no faded text). Per brand only where Messages has its own look: selected wash (Equal AI fill/brand-subtle, Messages bg/fill) and field focus edge (Equal AI text/action, Messages text/primary). Text tokens gain SHAPE_FILL and STROKE_COLOR scopes so icons can use them. Enforcement: a check_sync check on the exported layers and equal-ds lint rules. Apps: neither Equal AI app ships DS names yet; the Messages build follows in the same round. Applied in Figma on 17 Dec 2026 from the restore point \"Before DS 2.4.0 colour roles (D21)\". The check (scripts/colour_roles.py, run by check_sync) reads layer names, types and components, which export-layers.js writes since this export. Its first allow-list (scripts/colour_roles_allow.json) holds 18 entries with a reason each: the Color page swatches and other specimens, glyph-like bars and carets, the contact avatar knockout, and four open points for the owner (Home header full-width bar with no edge, the plan-card gold on the \"Changed in Messages\" doc marker, the row chevron and sheet close glyphs on fill/strong, the Message actions dim on component/media/ground). component/sheet/plain was already marked retired; D21 makes it formal.",
+  "summary": {
+    "component change": 60,
+    "component describe": 34,
+    "documentation change": 4,
+    "token add": 2,
+    "token deprecate": 6,
+    "token describe": 53
+  },
+  "items": [
+    {
+      "kind": "token",
+      "name": "color.bg.inverse",
+      "action": "add",
+      "after": {
+        "equal-ai.light.ios": "#111111",
+        "equal-ai.light.android": "#111111",
+        "equal-ai.dark.ios": "#F7F7F7",
+        "equal-ai.dark.android": "#F7F7F7",
+        "messages.light.ios": "#111111",
+        "messages.light.android": "#111111",
+        "messages.dark.ios": "#F7F7F7",
+        "messages.dark.android": "#F7F7F7"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.text.on-inverse",
+      "action": "add",
+      "after": {
+        "equal-ai.light.ios": "#FFFFFF",
+        "equal-ai.light.android": "#FFFFFF",
+        "equal-ai.dark.ios": "#1A1A1A",
+        "equal-ai.dark.android": "#1A1A1A",
+        "messages.light.ios": "#FFFFFF",
+        "messages.light.android": "#FFFFFF",
+        "messages.dark.ios": "#1A1A1A",
+        "messages.dark.android": "#1A1A1A"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.sheet.opaque",
+      "action": "deprecate"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.sheet-action.secondary",
+      "action": "deprecate"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.field.edge",
+      "action": "deprecate"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.nav-bottom",
+      "action": "deprecate"
+    },
+    {
+      "kind": "token",
+      "name": "color.state.chat-pressed",
+      "action": "deprecate"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.muted",
+      "action": "deprecate"
+    },
+    {
+      "kind": "component",
+      "name": "Choice sheet · Messages",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Reactions sheet · Messages",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Message info sheet · Messages",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Split breakdown sheet · Messages",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Poll votes sheet · Messages",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Share sheet · Messages",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Info sheet · Equal AI",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Snooze error sheet · Equal AI",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Announcement sheet · Equal AI",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Upgrade sheet · Equal AI",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Choice sheet · Equal AI",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Sheet action · Equal AI",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Attach sheet · Messages",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Forward sheet · Messages",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "UPI pay sheet · Messages",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Pay sheet · Messages",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Not on Equal sheet · Messages",
+      "action": "change",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Text field",
+      "action": "change",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Text area",
+      "action": "change",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Composer",
+      "action": "change",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Assistant composer",
+      "action": "change",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Equal bar · voice first (Messages)",
+      "action": "change",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Button",
+      "action": "change",
+      "page": "Buttons"
+    },
+    {
+      "kind": "component",
+      "name": "Icon button",
+      "action": "change",
+      "page": "Buttons"
+    },
+    {
+      "kind": "component",
+      "name": "Suggestion chip",
+      "action": "change",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Action chip",
+      "action": "change",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Tag",
+      "action": "change",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Suggestion pill",
+      "action": "change",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Entry card",
+      "action": "change",
+      "page": "Lists, rows & cards"
+    },
+    {
+      "kind": "component",
+      "name": "Setting row",
+      "action": "change",
+      "page": "Lists, rows & cards"
+    },
+    {
+      "kind": "component",
+      "name": "Home header (Equal AI)",
+      "action": "change",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Search row (Equal AI)",
+      "action": "change",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Permission card (Messages)",
+      "action": "change",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Equal on calls card (Messages)",
+      "action": "change",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Row pill",
+      "action": "change",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Snackbar",
+      "action": "change",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Copied pill · Messages",
+      "action": "change",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "In-app banner · Messages",
+      "action": "change",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Checkbox",
+      "action": "change",
+      "page": "Selection controls"
+    },
+    {
+      "kind": "component",
+      "name": "Radio",
+      "action": "change",
+      "page": "Selection controls"
+    },
+    {
+      "kind": "component",
+      "name": "Promise row",
+      "action": "change",
+      "page": "Selection controls"
+    },
+    {
+      "kind": "component",
+      "name": "Skeleton",
+      "action": "change",
+      "page": "Feedback & loading"
+    },
+    {
+      "kind": "component",
+      "name": "Skeleton row",
+      "action": "change",
+      "page": "Feedback & loading"
+    },
+    {
+      "kind": "component",
+      "name": "Progress bar",
+      "action": "change",
+      "page": "Feedback & loading"
+    },
+    {
+      "kind": "component",
+      "name": "Thread marker",
+      "action": "change",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "Voice note",
+      "action": "change",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "Equal strip",
+      "action": "change",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "Quote",
+      "action": "change",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "Reactions",
+      "action": "change",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Message · Emoji",
+      "action": "change",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Message card",
+      "action": "change",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Call card",
+      "action": "change",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Off-Equal notice",
+      "action": "change",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Empty state · Equal AI",
+      "action": "change",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Error screen · Equal AI",
+      "action": "change",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Error view · Equal AI",
+      "action": "change",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Empty state · Messages",
+      "action": "change",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Avatar",
+      "action": "change",
+      "page": "Avatars"
+    },
+    {
+      "kind": "component",
+      "name": "Contact avatar",
+      "action": "change",
+      "page": "Avatars"
+    },
+    {
+      "kind": "component",
+      "name": "Tab bar (Equal AI)",
+      "action": "change",
+      "page": "Navigation"
+    },
+    {
+      "kind": "documentation",
+      "name": "Every colour token: Use for / Never for",
+      "action": "change",
+      "page": "Color"
+    },
+    {
+      "kind": "documentation",
+      "name": "The layers, bottom to top; the edge rule",
+      "action": "change",
+      "page": "Surfaces & layering"
+    },
+    {
+      "kind": "documentation",
+      "name": "Colour rows redrawn from the live bindings",
+      "action": "change",
+      "page": "Token usage map"
+    },
+    {
+      "kind": "documentation",
+      "name": "Colour roles row",
+      "action": "change",
+      "page": "Core → Messages changelog"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.elevated",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.fill",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.glass",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.glass-soft",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.nav-bottom",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.overlay",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.primary",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.raised",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.scrim",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.sheet",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.split",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.surface",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.brand.black",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.brand.green",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.brand.lime",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.brand.white",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.button.danger",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.button.disabled",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.button.primary",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.field.edge",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.media.scrim",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.selection.edge",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.sheet-action.secondary",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.sheet.opaque",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.sheet.plain",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.skeleton.fill",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.toggle.track",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.feedback.error",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.feedback.success",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.feedback.warning",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.fill.brand-subtle",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.fill.brand-tint",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.fill.control",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.fill.danger-subtle",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.fill.medium",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.fill.strong",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.fill.subtle",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.state.chat-pressed",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.stroke.medium",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.stroke.strong",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.stroke.subtle",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.action",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.action-disabled",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.action-on-dark",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.muted",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.on-action",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.on-action-disabled",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.on-action-secondary",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.on-danger",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.on-overlay",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.placeholder",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.primary",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.secondary",
+      "action": "describe"
+    },
+    {
+      "kind": "component",
+      "name": "Assistant composer",
+      "action": "describe",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Chats header (Messages)",
+      "action": "describe",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Checkbox",
+      "action": "describe",
+      "page": "Selection controls"
+    },
+    {
+      "kind": "component",
+      "name": "Choice sheet · Equal AI",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Choice sheet · Messages",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Composer",
+      "action": "describe",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Contact avatar",
+      "action": "describe",
+      "page": "Avatars"
+    },
+    {
+      "kind": "component",
+      "name": "Copied pill · Messages",
+      "action": "describe",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Empty state · Equal AI",
+      "action": "describe",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Equal bar · voice first (Messages)",
+      "action": "describe",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Error screen · Equal AI",
+      "action": "describe",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Error view · Equal AI",
+      "action": "describe",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Message info sheet · Messages",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Message · Emoji",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Permission card (Messages)",
+      "action": "describe",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Plan card (Messages)",
+      "action": "describe",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Poll votes sheet · Messages",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Progress bar",
+      "action": "describe",
+      "page": "Feedback & loading"
+    },
+    {
+      "kind": "component",
+      "name": "Quote",
+      "action": "describe",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "Radio",
+      "action": "describe",
+      "page": "Selection controls"
+    },
+    {
+      "kind": "component",
+      "name": "Reactions",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Reactions sheet · Messages",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Selection chip",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Setting row",
+      "action": "describe",
+      "page": "Lists, rows & cards"
+    },
+    {
+      "kind": "component",
+      "name": "Share sheet · Messages",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Sheet action · Equal AI",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Skeleton",
+      "action": "describe",
+      "page": "Feedback & loading"
+    },
+    {
+      "kind": "component",
+      "name": "Snackbar",
+      "action": "describe",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Split breakdown sheet · Messages",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Suggestion pill",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Text area",
+      "action": "describe",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Text field",
+      "action": "describe",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Thread marker",
+      "action": "describe",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "Voice note",
+      "action": "describe",
+      "page": "Messaging"
+    }
+  ]
+}

@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | [Colour roles: one token per job, rules for every colour family, and the fixes to follow them](#2026-12-17-colour-roles) | - | approved | repo | Shubham | Shubham |
 | 2026-12-16 | [Button icons take the label’s colour (white trash icon on Delete chat)](#2026-12-16-delete-sheet-icon-white) | 2.3.1 | applied | figma | Not known | Shubham |
 | 2026-12-16 | [Saved contacts show a contact icon, not a tick](#2026-12-16-contact-icon-badge) | 2.2.2 | applied | repo | Shubham | Shubham |
 | 2026-12-16 | [The Equal AI chat never has a verified badge](#2026-12-16-equal-ai-chat-no-badge) | 2.2.2 | applied | repo | Shubham | Shubham |
@@ -17,6 +18,180 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## Colour roles: one token per job, rules for every colour family, and the fixes to follow them
+<a id="2026-12-17-colour-roles"></a>
+
+- **Id:** `2026-12-17-colour-roles` · **Status:** approved · **Version:** unreleased (minor)
+- **Why:** Owner, 17 Dec 2026: page backgrounds and other colours are used interchangeably (bg/primary, bg/surface, bg/sheet) in the skill, the repo and Figma; set strict rules on which token is used where and make everything consistent. An audit found 6 tokens on bottom sheets, 4 fills on text fields, background tokens used as text, icons that can't pick text tokens, faded text and no check that enforces any of it.
+- **From:** repo, repo → figma · **Asked by:** Shubham · **Date:** 2026-12-17T10:02:07Z
+- **Approved by:** Shubham, 2026-12-17T10:25:09Z
+- **Decision:** D21
+- **Landed:** Figma export 2026-12-17T12:05:08.901Z
+- **Notes:** Rules and the full list of visible changes: equal-ds-colour-roles-proposal.md (owner's workspace). Rules: pick by job, never by hex; the family matches what is coloured (areas bg/fill/button, text and icons text/*, edges stroke/*, status feedback/*, component tokens only in their component, brand only art and call surfaces); surfaces stack by what they sit on (page bg/primary; card, settings group, dialog bg/surface; every sheet bg/sheet; anything inside a container and any control on the page bg/raised; on raised bg/elevated); one token for every other job (wells bg/fill, skeleton component/skeleton/fill, tracks fill/medium, pressed fill/subtle, ink pills bg/inverse + text/on-inverse, card and dialog edge stroke/subtle, control edge and divider stroke/medium; every bg/raised and bg/elevated layer has an edge in both themes (stroke/medium on controls, stroke/subtle on option cards and tiles), added at the owner's request on 17 Dec 2026 because elevated on raised is 1.00:1 in light and raised on a sheet or card is 1.09:1 in dark, destructive text feedback/error, no faded text). Per brand only where Messages has its own look: selected wash (Equal AI fill/brand-subtle, Messages bg/fill) and field focus edge (Equal AI text/action, Messages text/primary). Text tokens gain SHAPE_FILL and STROKE_COLOR scopes so icons can use them. Enforcement: a check_sync check on the exported layers and equal-ds lint rules. Apps: neither Equal AI app ships DS names yet; the Messages build follows in the same round. Applied in Figma on 17 Dec 2026 from the restore point "Before DS 2.4.0 colour roles (D21)". The check (scripts/colour_roles.py, run by check_sync) reads layer names, types and components, which export-layers.js writes since this export. Its first allow-list (scripts/colour_roles_allow.json) holds 18 entries with a reason each: the Color page swatches and other specimens, glyph-like bars and carets, the contact avatar knockout, and four open points for the owner (Home header full-width bar with no edge, the plan-card gold on the "Changed in Messages" doc marker, the row chevron and sheet close glyphs on fill/strong, the Message actions dim on component/media/ground). component/sheet/plain was already marked retired; D21 makes it formal.
+- **Summary:** 60 component change, 34 component describe, 4 documentation change, 2 token add, 6 token deprecate, 53 token describe
+
+| What | Name | Before | After |
+|---|---|---|---|
+| add token | `color.bg.inverse` |  | equal-ai.light.ios: #111111; equal-ai.light.android: #111111; equal-ai.dark.ios: #F7F7F7; equal-ai.dark.android: #F7F7F7; messages.light.ios: #111111; messages.light.android: #111111; messages.dark.ios: #F7F7F7; messages.dark.android: #F7F7F7 |
+| add token | `color.text.on-inverse` |  | equal-ai.light.ios: #FFFFFF; equal-ai.light.android: #FFFFFF; equal-ai.dark.ios: #1A1A1A; equal-ai.dark.android: #1A1A1A; messages.light.ios: #FFFFFF; messages.light.android: #FFFFFF; messages.dark.ios: #1A1A1A; messages.dark.android: #1A1A1A |
+| deprecate token | `color.component.sheet.opaque` |  |  |
+| deprecate token | `color.component.sheet-action.secondary` |  |  |
+| deprecate token | `color.component.field.edge` |  |  |
+| deprecate token | `color.bg.nav-bottom` |  |  |
+| deprecate token | `color.state.chat-pressed` |  |  |
+| deprecate token | `color.text.muted` |  |  |
+| change component | `Choice sheet · Messages` |  |  |
+| change component | `Reactions sheet · Messages` |  |  |
+| change component | `Message info sheet · Messages` |  |  |
+| change component | `Split breakdown sheet · Messages` |  |  |
+| change component | `Poll votes sheet · Messages` |  |  |
+| change component | `Share sheet · Messages` |  |  |
+| change component | `Info sheet · Equal AI` |  |  |
+| change component | `Snooze error sheet · Equal AI` |  |  |
+| change component | `Announcement sheet · Equal AI` |  |  |
+| change component | `Upgrade sheet · Equal AI` |  |  |
+| change component | `Choice sheet · Equal AI` |  |  |
+| change component | `Sheet action · Equal AI` |  |  |
+| change component | `Attach sheet · Messages` |  |  |
+| change component | `Forward sheet · Messages` |  |  |
+| change component | `UPI pay sheet · Messages` |  |  |
+| change component | `Pay sheet · Messages` |  |  |
+| change component | `Not on Equal sheet · Messages` |  |  |
+| change component | `Text field` |  |  |
+| change component | `Text area` |  |  |
+| change component | `Composer` |  |  |
+| change component | `Assistant composer` |  |  |
+| change component | `Equal bar · voice first (Messages)` |  |  |
+| change component | `Button` |  |  |
+| change component | `Icon button` |  |  |
+| change component | `Suggestion chip` |  |  |
+| change component | `Action chip` |  |  |
+| change component | `Tag` |  |  |
+| change component | `Suggestion pill` |  |  |
+| change component | `Entry card` |  |  |
+| change component | `Setting row` |  |  |
+| change component | `Home header (Equal AI)` |  |  |
+| change component | `Search row (Equal AI)` |  |  |
+| change component | `Permission card (Messages)` |  |  |
+| change component | `Equal on calls card (Messages)` |  |  |
+| change component | `Row pill` |  |  |
+| change component | `Snackbar` |  |  |
+| change component | `Copied pill · Messages` |  |  |
+| change component | `In-app banner · Messages` |  |  |
+| change component | `Checkbox` |  |  |
+| change component | `Radio` |  |  |
+| change component | `Promise row` |  |  |
+| change component | `Skeleton` |  |  |
+| change component | `Skeleton row` |  |  |
+| change component | `Progress bar` |  |  |
+| change component | `Thread marker` |  |  |
+| change component | `Voice note` |  |  |
+| change component | `Equal strip` |  |  |
+| change component | `Quote` |  |  |
+| change component | `Reactions` |  |  |
+| change component | `Message · Emoji` |  |  |
+| change component | `Message card` |  |  |
+| change component | `Call card` |  |  |
+| change component | `Off-Equal notice` |  |  |
+| change component | `Empty state · Equal AI` |  |  |
+| change component | `Error screen · Equal AI` |  |  |
+| change component | `Error view · Equal AI` |  |  |
+| change component | `Empty state · Messages` |  |  |
+| change component | `Avatar` |  |  |
+| change component | `Contact avatar` |  |  |
+| change component | `Tab bar (Equal AI)` |  |  |
+| change documentation | `Every colour token: Use for / Never for` |  |  |
+| change documentation | `The layers, bottom to top; the edge rule` |  |  |
+| change documentation | `Colour rows redrawn from the live bindings` |  |  |
+| change documentation | `Colour roles row` |  |  |
+| describe token | `color.bg.elevated` |  |  |
+| describe token | `color.bg.fill` |  |  |
+| describe token | `color.bg.glass` |  |  |
+| describe token | `color.bg.glass-soft` |  |  |
+| describe token | `color.bg.nav-bottom` |  |  |
+| describe token | `color.bg.overlay` |  |  |
+| describe token | `color.bg.primary` |  |  |
+| describe token | `color.bg.raised` |  |  |
+| describe token | `color.bg.scrim` |  |  |
+| describe token | `color.bg.sheet` |  |  |
+| describe token | `color.bg.split` |  |  |
+| describe token | `color.bg.surface` |  |  |
+| describe token | `color.brand.black` |  |  |
+| describe token | `color.brand.green` |  |  |
+| describe token | `color.brand.lime` |  |  |
+| describe token | `color.brand.white` |  |  |
+| describe token | `color.button.danger` |  |  |
+| describe token | `color.button.disabled` |  |  |
+| describe token | `color.button.primary` |  |  |
+| describe token | `color.component.field.edge` |  |  |
+| describe token | `color.component.media.scrim` |  |  |
+| describe token | `color.component.selection.edge` |  |  |
+| describe token | `color.component.sheet-action.secondary` |  |  |
+| describe token | `color.component.sheet.opaque` |  |  |
+| describe token | `color.component.sheet.plain` |  |  |
+| describe token | `color.component.skeleton.fill` |  |  |
+| describe token | `color.component.toggle.track` |  |  |
+| describe token | `color.feedback.error` |  |  |
+| describe token | `color.feedback.success` |  |  |
+| describe token | `color.feedback.warning` |  |  |
+| describe token | `color.fill.brand-subtle` |  |  |
+| describe token | `color.fill.brand-tint` |  |  |
+| describe token | `color.fill.control` |  |  |
+| describe token | `color.fill.danger-subtle` |  |  |
+| describe token | `color.fill.medium` |  |  |
+| describe token | `color.fill.strong` |  |  |
+| describe token | `color.fill.subtle` |  |  |
+| describe token | `color.state.chat-pressed` |  |  |
+| describe token | `color.stroke.medium` |  |  |
+| describe token | `color.stroke.strong` |  |  |
+| describe token | `color.stroke.subtle` |  |  |
+| describe token | `color.text.action` |  |  |
+| describe token | `color.text.action-disabled` |  |  |
+| describe token | `color.text.action-on-dark` |  |  |
+| describe token | `color.text.muted` |  |  |
+| describe token | `color.text.on-action` |  |  |
+| describe token | `color.text.on-action-disabled` |  |  |
+| describe token | `color.text.on-action-secondary` |  |  |
+| describe token | `color.text.on-danger` |  |  |
+| describe token | `color.text.on-overlay` |  |  |
+| describe token | `color.text.placeholder` |  |  |
+| describe token | `color.text.primary` |  |  |
+| describe token | `color.text.secondary` |  |  |
+| describe component | `Assistant composer` |  |  |
+| describe component | `Chats header (Messages)` |  |  |
+| describe component | `Checkbox` |  |  |
+| describe component | `Choice sheet · Equal AI` |  |  |
+| describe component | `Choice sheet · Messages` |  |  |
+| describe component | `Composer` |  |  |
+| describe component | `Contact avatar` |  |  |
+| describe component | `Copied pill · Messages` |  |  |
+| describe component | `Empty state · Equal AI` |  |  |
+| describe component | `Equal bar · voice first (Messages)` |  |  |
+| describe component | `Error screen · Equal AI` |  |  |
+| describe component | `Error view · Equal AI` |  |  |
+| describe component | `Message info sheet · Messages` |  |  |
+| describe component | `Message · Emoji` |  |  |
+| describe component | `Permission card (Messages)` |  |  |
+| describe component | `Plan card (Messages)` |  |  |
+| describe component | `Poll votes sheet · Messages` |  |  |
+| describe component | `Progress bar` |  |  |
+| describe component | `Quote` |  |  |
+| describe component | `Radio` |  |  |
+| describe component | `Reactions` |  |  |
+| describe component | `Reactions sheet · Messages` |  |  |
+| describe component | `Selection chip` |  |  |
+| describe component | `Setting row` |  |  |
+| describe component | `Share sheet · Messages` |  |  |
+| describe component | `Sheet action · Equal AI` |  |  |
+| describe component | `Skeleton` |  |  |
+| describe component | `Snackbar` |  |  |
+| describe component | `Split breakdown sheet · Messages` |  |  |
+| describe component | `Suggestion pill` |  |  |
+| describe component | `Text area` |  |  |
+| describe component | `Text field` |  |  |
+| describe component | `Thread marker` |  |  |
+| describe component | `Voice note` |  |  |
 
 ## Button icons take the label’s colour (white trash icon on Delete chat)
 <a id="2026-12-16-delete-sheet-icon-white"></a>

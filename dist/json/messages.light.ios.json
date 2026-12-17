@@ -7823,5 +7823,31 @@
    "alpha": 1,
    "hex": "#007a2c"
   }
+ },
+ "color.bg.inverse": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.06667,
+    0.06667,
+    0.06667
+   ],
+   "alpha": 1,
+   "hex": "#111111"
+  }
+ },
+ "color.text.on-inverse": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    1,
+    1,
+    1
+   ],
+   "alpha": 1,
+   "hex": "#ffffff"
+  }
  }
 }

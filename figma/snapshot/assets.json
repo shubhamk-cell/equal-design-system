@@ -6,16 +6,30 @@
   "takenFromFigmaOn": "2026-12-14",
   "pagesRetakenLater": {
    "avatars": "2026-12-16",
-   "bottom-sheets": "2026-12-16",
-   "buttons": "2026-12-16",
+   "bottom-sheets": "2026-12-17",
+   "buttons": "2026-12-17",
    "call-surfaces": "2026-12-16",
-   "cards-and-banners": "2026-12-16",
-   "chips-badges-and-tags": "2026-12-15",
-   "color": "2026-12-16",
-   "core-to-messages-changelog": "2026-12-16",
+   "cards-and-banners": "2026-12-17",
+   "chips-badges-and-tags": "2026-12-17",
+   "color": "2026-12-17",
+   "core-to-messages-changelog": "2026-12-17",
    "cover": "2026-12-16",
+   "elevation-opacity-and-motion": "2026-12-17",
+   "empty-and-error-states": "2026-12-17",
+   "feedback-and-loading": "2026-12-17",
    "iconography": "2026-12-15",
-   "token-usage-map": "2026-12-16"
+   "inputs-and-composer": "2026-12-17",
+   "lists-rows-and-cards": "2026-12-17",
+   "message-types": "2026-12-17",
+   "messaging": "2026-12-17",
+   "navigation": "2026-12-17",
+   "radius-stroke-and-size": "2026-12-17",
+   "selection-controls": "2026-12-17",
+   "sheets-dialogs-and-toasts": "2026-12-17",
+   "spacing-and-layout": "2026-12-17",
+   "surfaces-and-layering": "2026-12-17",
+   "token-usage-map": "2026-12-17",
+   "typography": "2026-12-17"
   }
  }
 }

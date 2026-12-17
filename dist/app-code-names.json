@@ -2373,5 +2373,15 @@
   "token": "color.component.orb-onboarding.orb-deep",
   "ios": "DSColors.component.orbOnboarding.orbDeep",
   "android": null
+ },
+ {
+  "token": "color.bg.inverse",
+  "ios": "DSColors.background.inverse",
+  "android": "EqualTheme.colors.background.inverse"
+ },
+ {
+  "token": "color.text.on-inverse",
+  "ios": "DSColors.text.onInverse",
+  "android": "EqualTheme.colors.text.onInverse"
  }
 ]
