@@ -1,6 +1,6 @@
 # Status
 
-Generated from the Figma export of 2026-12-17T12:05:08.901Z by `scripts/ingest.py`. Do not edit by hand.
+Generated from the Figma export of 2026-12-17T12:13:06.768Z by `scripts/ingest.py`. Do not edit by hand.
 
 ## What the export contains
 

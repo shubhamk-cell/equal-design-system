@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-17T12:05:08.901Z"
+  "exportedAt": "2026-12-17T12:13:06.768Z"
  },
  "pages": [
   {
@@ -14117,7 +14117,7 @@
      "title": "Sheet surfaces & actions · Equal AI",
      "tag": "CORE",
      "lead": [
-      "Two opaque surfaces and the default sheet material. Actions inside sheets are Sheet actions (InfoSheetActionButton) — capsules in Callout with 14 padding — not the Button component."
+      "Every Equal AI sheet is bg/sheet (D21); the rows show how each code path sets it. Actions inside sheets are Sheet actions (InfoSheetActionButton) — capsules in Callout with 14 padding — not the Button component."
      ],
      "frame": {
       "x": 80,
