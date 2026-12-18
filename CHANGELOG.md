@@ -2,6 +2,21 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.5.0 (2026-12-18)
+
+From the Figma export of 2026-12-18T09:25:17Z. A minor release: six tokens added, none removed or deprecated; Button and Sheet action lose the kinds the rule retires. 744 tokens, 62 text styles, 310 icons. Decision D22, approved by the owner on 18 Dec 2026.
+
+- **The button kind follows the action's job, everywhere** (both brands, iOS and Android). Primary is the main action: one per screen, sheet, dialog or card that asks for an action, reversible confirmations and upsells included (log out, mute, turn off, Join). Outline is only the middle action of three. Tonal is an action on one row or card. Text is the way out (Not now, Cancel, Keep, Maybe later, help, links). Destructive is only for what can't be undone, with a Text Cancel under it.
+- **Two actions are always Primary + Text**, never Outline (the owner's rule): Call myself under Let Equal call, Don't allow under Allow, Cancel under Save. Never two filled buttons in one stack; a sheet that asks for a choice always has a Text way out.
+- **Order and layout:** stacked full width, Primary, then Outline, then Text centred; side by side only in native system dialogs. A one-line irreversible confirmation uses the native dialog (iOS `confirmationDialog`, Android `AlertDialog`); when the user needs to know what's lost, an Info sheet with Destructive and a Text Cancel.
+- **Size by place:** Large 56 full width at the bottom of a screen and for every stacked sheet action; Regular 48 fit, centred, in content (empty and error states, custom dialogs); Small 44 fit in rows, cards and banners. Touch targets stay 44 pt (48 dp; Messages 48).
+- **States and labels:** Default, Pressed, Disabled and Loading for every kind. Loading keeps the width and shows the progress verb ("Unmuting…"); Disabled only with a visible reason. Labels are outcome verbs in sentence case, 20 characters at most, no "!".
+- **Button:** five kinds, Primary, Outline, Tonal, Text and Destructive. Outline (Messages) is now Outline, for both apps. Tonal takes Equal AI's 8% action wash through the new `color.component.button.tonal` and `color.component.button.on-tonal` (Messages keeps its neutral fill and `text.primary`). Removed: Primary subtle (use Tonal), Neutral (use Primary, or Text for a way out), Mini · 40 (use Small).
+- **Sheet action · Equal AI:** Primary, Outline (was Secondary), Text and Destructive, all 56 tall. Primary gains Loading and Disabled (the §9 #34 draft, merged). Removed: Outlined (primary) and Outlined (error); use Primary for reversible actions and Destructive for ones that can't be undone.
+- **Library examples follow the rule:** Choice sheet "Call myself" and Not on Equal "Call with Equal" are Text; the Delete chat and Revoke consent sheets get a Text Cancel; the Messages Mute sheet is Primary "Mute" + Text "Cancel", stacked; the Messages Load failed retry is Primary; the Share and Snooze error sheet actions are Large.
+- In Figma, files that use the removed variants keep them until they accept the library update; then swap them as above.
+- The apps change on their own schedule; the list per app is in the D22 proposal. Paywall and plan screens follow once monetization is final.
+
 ## 2.4.0 (2026-12-17)
 
 From the Figma export of 2026-12-17T12:05:08Z. A minor release: two tokens added, six deprecated (removed in 3.0.0). 738 tokens, 62 text styles, 310 icons. Decision D21, approved by the owner on 17 Dec 2026.

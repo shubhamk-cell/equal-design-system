@@ -12,6 +12,7 @@
     "ai-gradient": {"components": [], "note": "feature art; no component in the DS file draws it yet"},
     "ambient": {"components": [], "note": "feature art; no component in the DS file draws it yet"},
     "answer": {"components": ["Message card"]},
+    "button": {"components": ["Button"], "note": "the Tonal kind (D22)"},
     "attach": {"components": ["Attach sheet · Messages"]},
     "avatar-tone": {"components": ["Avatar", "Avatar group", "Chat row", "Chat header"]},
     "badge": {"components": ["Badge"]},

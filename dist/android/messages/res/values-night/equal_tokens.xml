@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Equal design tokens for Messages on Android. -->
-<!-- Generated from the Figma export of 2026-12-17T12:13:06.768Z by scripts/ingest.py. Do not edit. -->
+<!-- Generated from the Figma export of 2026-12-18T09:25:17.685Z by scripts/ingest.py. Do not edit. -->
 <!-- Lengths are dp, text sizes sp, durations milliseconds, opacity 0 to 1. A colour's alpha is rounded to 1/255, as Android resources require. -->
 <resources>
     <color name="eq_color_bg_primary">#FF000000</color>
@@ -153,4 +153,6 @@
     <color name="eq_color_component_orb_onboarding_orb_deep">#FF00B140</color>
     <color name="eq_color_bg_inverse">#FFF7F7F7</color>
     <color name="eq_color_text_on_inverse">#FF1A1A1A</color>
+    <color name="eq_color_component_button_tonal">#FF333333</color>
+    <color name="eq_color_component_button_on_tonal">#FFF7F7F7</color>
 </resources>

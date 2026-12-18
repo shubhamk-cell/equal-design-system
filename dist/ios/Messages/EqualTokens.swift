@@ -1,5 +1,5 @@
 // Equal design tokens for Messages on iOS.
-// Generated from the Figma export of 2026-12-17T12:13:06.768Z by scripts/ingest.py. Do not edit.
+// Generated from the Figma export of 2026-12-18T09:25:17.685Z by scripts/ingest.py. Do not edit.
 // Lengths are points. Durations are seconds. Colours follow the light or dark appearance.
 // swiftlint:disable all
 
@@ -84,6 +84,14 @@ public enum EqualTokens {
         public static let actionLight12 = EqualTokens.color(0x007A2C, 0.12, dark: 0x007A2C, 0.12)
         /// brand.action.dark-12
         public static let actionDark12 = EqualTokens.color(0x1FD661, 0.12, dark: 0x1FD661, 0.12)
+        /// brand.component.button.tonal-light
+        public static let componentButtonTonalLight = EqualTokens.color(0xEBEBEB, 1, dark: 0xEBEBEB, 1)
+        /// brand.component.button.tonal-dark
+        public static let componentButtonTonalDark = EqualTokens.color(0x333333, 1, dark: 0x333333, 1)
+        /// brand.component.button.on-tonal-light
+        public static let componentButtonOnTonalLight = EqualTokens.color(0x111111, 1, dark: 0x111111, 1)
+        /// brand.component.button.on-tonal-dark
+        public static let componentButtonOnTonalDark = EqualTokens.color(0xF7F7F7, 1, dark: 0xF7F7F7, 1)
     }
 
     public enum Color {
@@ -471,6 +479,10 @@ public enum EqualTokens {
         public static let bgInverse = EqualTokens.color(0x111111, 1, dark: 0xF7F7F7, 1)
         /// color.text.on-inverse
         public static let textOnInverse = EqualTokens.color(0xFFFFFF, 1, dark: 0x1A1A1A, 1)
+        /// color.component.button.tonal
+        public static let componentButtonTonal = EqualTokens.color(0xEBEBEB, 1, dark: 0x333333, 1)
+        /// color.component.button.on-tonal
+        public static let componentButtonOnTonal = EqualTokens.color(0x111111, 1, dark: 0xF7F7F7, 1)
     }
 
     public enum Elevation {

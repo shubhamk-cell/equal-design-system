@@ -1,0 +1,169 @@
+{
+  "id": "2026-12-17-cta-rule",
+  "title": "CTA rule: the button kind follows the action's job, everywhere",
+  "date": "2026-12-18T09:30:44Z",
+  "status": "approved",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Owner, 17 Dec 2026: have a fixed rule for the kind of CTAs used everywhere; wherever there are only two CTAs, use Primary and Text, no Outline. A read-only audit of both iOS apps found five looks for Not now in each app, seven retry looks in Equal AI and three in Messages, destructive actions in green, the main CTA in five heights and about 13 custom CTAs that bypass the DS. Approved by the owner on 18 Dec 2026 (D22).",
+  "decision": "D22",
+  "bump": "minor",
+  "version": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-18T09:31:09Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-18T09:25:17.685Z",
+    "previousExport": "2026-12-17T12:13:06.768Z"
+  },
+  "base": "1fe9972",
+  "notes": "Rule (equal-ds-cta-rules-proposal.md, owner's workspace): Primary is the main action, one per screen, sheet, dialog or card that asks for an action (reversible confirmations, upsells, log out, mute and turn off too); two actions are always Primary + Text, never Outline; Outline only sits in the middle of three; Tonal is an action on one row or card; Text is the way out; Destructive only for what can't be undone, with a Text Cancel. Stacked full width, Primary then Outline then Text; side by side only in native system dialogs. Sizes by place: Large 56 full width at the bottom of a screen and for every stacked sheet action, Regular 48 fit in content, Small 44 fit in rows and cards. Loading keeps the width and shows the progress verb; Disabled only with a visible reason; labels are outcome verbs in sentence case, 20 characters at most, no exclamation mark. Android follows iOS. Figma, from the restore point \"Before D22: CTA rule (DS 2.4.0)\" (version 2433938145907680753): Button keeps five kinds; Outline (Messages) is renamed Outline and is for both apps; Tonal takes Equal AI's 8% action wash through the new component/button/tonal and component/button/on-tonal (Messages keeps its neutral fill and text/primary); Primary subtle, Neutral and Mini · 40 are removed (they had no instances outside the doc page). Sheet action · Equal AI: Secondary is renamed Outline; Outlined (primary) and Outlined (error) are removed; every kind is 56 tall; a State property adds Loading and Disabled to Primary (the §9 #34 draft, merged). Library examples fixed to follow the rule: Choice sheet Call myself and Not on Equal sheet Call with Equal are Text, Delete chat and Revoke consent info sheets get a Text Cancel, the Messages Mute choice sheet is Primary Mute + Text Cancel stacked, the Messages Load failed retry is Primary, the Share sheet and Snooze error sheet actions are Large. Buttons page: header, kinds, sizes table with where each size goes, which-kind-where table with the rule, four rule cards. Unused after this: component/sheet-action/outlined-tint, danger-tint and danger (kept; deprecate later). Revoke consent stays Destructive pending the owner's call (it can be granted again). Apps are not changed by the DS: the per-app list is in the proposal. Bump: minor (2.5.0) as approved in the proposal. The tool reads the merged draft (Sheet action · Equal AI · states [DRAFT], never shipped) as a removed component; its two states now live in Sheet action. No token is removed. In Figma, files that use Button Primary subtle, Neutral or Mini, or Sheet action Outlined (primary) or Outlined (error), lose those variants when they accept the library update: swap them to Tonal, Primary or Text, Small, and Primary or Destructive.",
+  "summary": {
+    "component change": 2,
+    "component describe": 2,
+    "component remove": 1,
+    "token add": 6,
+    "token describe": 1
+  },
+  "items": [
+    {
+      "kind": "token",
+      "name": "brand.component.button.on-tonal-dark",
+      "action": "add",
+      "after": {
+        "equal-ai.light.ios": "#BAFF29",
+        "equal-ai.light.android": "#BAFF29",
+        "equal-ai.dark.ios": "#BAFF29",
+        "equal-ai.dark.android": "#BAFF29",
+        "messages.light.ios": "#F7F7F7",
+        "messages.light.android": "#F7F7F7",
+        "messages.dark.ios": "#F7F7F7",
+        "messages.dark.android": "#F7F7F7"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "brand.component.button.on-tonal-light",
+      "action": "add",
+      "after": {
+        "equal-ai.light.ios": "#00B140",
+        "equal-ai.light.android": "#00B140",
+        "equal-ai.dark.ios": "#00B140",
+        "equal-ai.dark.android": "#00B140",
+        "messages.light.ios": "#111111",
+        "messages.light.android": "#111111",
+        "messages.dark.ios": "#111111",
+        "messages.dark.android": "#111111"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "brand.component.button.tonal-dark",
+      "action": "add",
+      "after": {
+        "equal-ai.light.ios": "#BAFF29 @0.08",
+        "equal-ai.light.android": "#BAFF29 @0.08",
+        "equal-ai.dark.ios": "#BAFF29 @0.08",
+        "equal-ai.dark.android": "#BAFF29 @0.08",
+        "messages.light.ios": "#333333",
+        "messages.light.android": "#333333",
+        "messages.dark.ios": "#333333",
+        "messages.dark.android": "#333333"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "brand.component.button.tonal-light",
+      "action": "add",
+      "after": {
+        "equal-ai.light.ios": "#00B140 @0.08",
+        "equal-ai.light.android": "#00B140 @0.08",
+        "equal-ai.dark.ios": "#00B140 @0.08",
+        "equal-ai.dark.android": "#00B140 @0.08",
+        "messages.light.ios": "#EBEBEB",
+        "messages.light.android": "#EBEBEB",
+        "messages.dark.ios": "#EBEBEB",
+        "messages.dark.android": "#EBEBEB"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.button.on-tonal",
+      "action": "add",
+      "after": {
+        "equal-ai.light.ios": "#00B140",
+        "equal-ai.light.android": "#00B140",
+        "equal-ai.dark.ios": "#BAFF29",
+        "equal-ai.dark.android": "#BAFF29",
+        "messages.light.ios": "#111111",
+        "messages.light.android": "#111111",
+        "messages.dark.ios": "#F7F7F7",
+        "messages.dark.android": "#F7F7F7"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.button.tonal",
+      "action": "add",
+      "after": {
+        "equal-ai.light.ios": "#00B140 @0.08",
+        "equal-ai.light.android": "#00B140 @0.08",
+        "equal-ai.dark.ios": "#BAFF29 @0.08",
+        "equal-ai.dark.android": "#BAFF29 @0.08",
+        "messages.light.ios": "#EBEBEB",
+        "messages.light.android": "#EBEBEB",
+        "messages.dark.ios": "#333333",
+        "messages.dark.android": "#333333"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.inverse",
+      "action": "describe"
+    },
+    {
+      "kind": "component",
+      "name": "Sheet action · Equal AI · states [DRAFT]",
+      "action": "remove",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Button",
+      "action": "change",
+      "page": "Buttons",
+      "before": {
+        "variants": 88
+      },
+      "after": {
+        "variants": 60
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Choice sheet · Equal AI",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Error state · Messages",
+      "action": "describe",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Sheet action · Equal AI",
+      "action": "change",
+      "page": "Bottom sheets",
+      "before": {
+        "variants": 6
+      },
+      "after": {
+        "variants": 6
+      }
+    }
+  ]
+}

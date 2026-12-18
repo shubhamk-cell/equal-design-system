@@ -7849,5 +7849,83 @@
    "alpha": 1,
    "hex": "#ffffff"
   }
+ },
+ "brand.component.button.tonal-light": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.92157,
+    0.92157,
+    0.92157
+   ],
+   "alpha": 1,
+   "hex": "#ebebeb"
+  }
+ },
+ "brand.component.button.tonal-dark": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.2,
+    0.2,
+    0.2
+   ],
+   "alpha": 1,
+   "hex": "#333333"
+  }
+ },
+ "brand.component.button.on-tonal-light": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.06667,
+    0.06667,
+    0.06667
+   ],
+   "alpha": 1,
+   "hex": "#111111"
+  }
+ },
+ "brand.component.button.on-tonal-dark": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.96863,
+    0.96863,
+    0.96863
+   ],
+   "alpha": 1,
+   "hex": "#f7f7f7"
+  }
+ },
+ "color.component.button.tonal": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.92157,
+    0.92157,
+    0.92157
+   ],
+   "alpha": 1,
+   "hex": "#ebebeb"
+  }
+ },
+ "color.component.button.on-tonal": {
+  "$type": "color",
+  "$value": {
+   "colorSpace": "srgb",
+   "components": [
+    0.06667,
+    0.06667,
+    0.06667
+   ],
+   "alpha": 1,
+   "hex": "#111111"
+  }
  }
 }

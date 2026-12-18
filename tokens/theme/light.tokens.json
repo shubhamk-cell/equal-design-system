@@ -258,7 +258,7 @@
    "inverse": {
     "$type": "color",
     "$value": "{color.text.primary}",
-    "$description": "Use for: ink pills that flip with the theme: Snackbar, Copied pill, Neutral button, voice pill, ink checkbox and radio. Same value as text/primary (#111111 / #F7F7F7). Labels and icons on it use text/on-inverse. Never for: text, or any other surface. (D21)",
+    "$description": "Use for: ink pills that flip with the theme: Snackbar, Copied pill, voice pill, ink checkbox and radio. Same value as text/primary (#111111 / #F7F7F7). Labels and icons on it use text/on-inverse. Never for: text, or any other surface. (D21)",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "446:7",
@@ -4241,6 +4241,60 @@
        },
        "appCodeNote": {
         "android": "not built yet (Messages extension)"
+       }
+      }
+     }
+    }
+   },
+   "button": {
+    "tonal": {
+     "$type": "color",
+     "$value": "{brand.component.button.tonal-light}",
+     "$description": "Use for: the Tonal button fill only (D22). Equal AI: the 8% action wash (was Primary subtle). Messages: the neutral fill. Never for: anything but the Tonal button.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "520:6144",
+       "figmaName": "component/button/tonal",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not built yet",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "on-tonal": {
+     "$type": "color",
+     "$value": "{brand.component.button.on-tonal-light}",
+     "$description": "Use for: the Tonal button label, icon and spinner (D20, D22). Equal AI: the action colour. Messages: text/primary. Never for: anything but the Tonal button.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "520:6145",
+       "figmaName": "component/button/on-tonal",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not built yet",
+        "android": "not built yet"
        }
       }
      }

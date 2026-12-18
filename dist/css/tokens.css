@@ -1,4 +1,4 @@
-/* Equal design tokens. Generated from the Figma export of 2026-12-17T12:13:06.768Z by scripts/ingest.py. Do not edit. */
+/* Equal design tokens. Generated from the Figma export of 2026-12-18T09:25:17.685Z by scripts/ingest.py. Do not edit. */
 /* Set data-brand="equal-ai|messages", data-theme="light|dark" and data-platform="ios|android" on any ancestor. */
 /* The default is Equal AI, light, iOS. Lengths are px: 1 px is 1 pt on iOS and 1 dp (or sp for text) on Android. */
 
@@ -480,6 +480,12 @@
   --eq-color-component-orb-onboarding-orb-deep: #007A2C;
   --eq-color-bg-inverse: #111111;
   --eq-color-text-on-inverse: #FFFFFF;
+  --eq-brand-component-button-tonal-light: rgba(0, 177, 64, 0.08);
+  --eq-brand-component-button-tonal-dark: rgba(186, 255, 41, 0.08);
+  --eq-brand-component-button-on-tonal-light: #00B140;
+  --eq-brand-component-button-on-tonal-dark: #BAFF29;
+  --eq-color-component-button-tonal: rgba(0, 177, 64, 0.08);
+  --eq-color-component-button-on-tonal: #00B140;
 }
 
 [data-theme="dark"] {
@@ -657,6 +663,12 @@
   --eq-color-component-orb-onboarding-orb-deep: #00B140;
   --eq-color-bg-inverse: #F7F7F7;
   --eq-color-text-on-inverse: #1A1A1A;
+  --eq-brand-component-button-tonal-light: rgba(0, 177, 64, 0.08);
+  --eq-brand-component-button-tonal-dark: rgba(186, 255, 41, 0.08);
+  --eq-brand-component-button-on-tonal-light: #00B140;
+  --eq-brand-component-button-on-tonal-dark: #BAFF29;
+  --eq-color-component-button-tonal: rgba(186, 255, 41, 0.08);
+  --eq-color-component-button-on-tonal: #BAFF29;
 }
 
 [data-brand="messages"] {
@@ -834,6 +846,12 @@
   --eq-color-component-orb-onboarding-orb-deep: #007A2C;
   --eq-color-bg-inverse: #111111;
   --eq-color-text-on-inverse: #FFFFFF;
+  --eq-brand-component-button-tonal-light: #EBEBEB;
+  --eq-brand-component-button-tonal-dark: #333333;
+  --eq-brand-component-button-on-tonal-light: #111111;
+  --eq-brand-component-button-on-tonal-dark: #F7F7F7;
+  --eq-color-component-button-tonal: #EBEBEB;
+  --eq-color-component-button-on-tonal: #111111;
 }
 
 [data-brand="messages"][data-theme="dark"], [data-theme="dark"] [data-brand="messages"], [data-brand="messages"] [data-theme="dark"] {
@@ -1011,6 +1029,12 @@
   --eq-color-component-orb-onboarding-orb-deep: #00B140;
   --eq-color-bg-inverse: #F7F7F7;
   --eq-color-text-on-inverse: #1A1A1A;
+  --eq-brand-component-button-tonal-light: #EBEBEB;
+  --eq-brand-component-button-tonal-dark: #333333;
+  --eq-brand-component-button-on-tonal-light: #111111;
+  --eq-brand-component-button-on-tonal-dark: #F7F7F7;
+  --eq-color-component-button-tonal: #333333;
+  --eq-color-component-button-on-tonal: #F7F7F7;
 }
 
 [data-brand="equal-ai"][data-theme="light"], [data-theme="light"] [data-brand="equal-ai"], [data-brand="equal-ai"] [data-theme="light"] {
@@ -1188,6 +1212,12 @@
   --eq-color-component-orb-onboarding-orb-deep: #007A2C;
   --eq-color-bg-inverse: #111111;
   --eq-color-text-on-inverse: #FFFFFF;
+  --eq-brand-component-button-tonal-light: rgba(0, 177, 64, 0.08);
+  --eq-brand-component-button-tonal-dark: rgba(186, 255, 41, 0.08);
+  --eq-brand-component-button-on-tonal-light: #00B140;
+  --eq-brand-component-button-on-tonal-dark: #BAFF29;
+  --eq-color-component-button-tonal: rgba(0, 177, 64, 0.08);
+  --eq-color-component-button-on-tonal: #00B140;
 }
 
 [data-brand="equal-ai"][data-theme="dark"], [data-theme="dark"] [data-brand="equal-ai"], [data-brand="equal-ai"] [data-theme="dark"] {
@@ -1365,6 +1395,12 @@
   --eq-color-component-orb-onboarding-orb-deep: #00B140;
   --eq-color-bg-inverse: #F7F7F7;
   --eq-color-text-on-inverse: #1A1A1A;
+  --eq-brand-component-button-tonal-light: rgba(0, 177, 64, 0.08);
+  --eq-brand-component-button-tonal-dark: rgba(186, 255, 41, 0.08);
+  --eq-brand-component-button-on-tonal-light: #00B140;
+  --eq-brand-component-button-on-tonal-dark: #BAFF29;
+  --eq-color-component-button-tonal: rgba(186, 255, 41, 0.08);
+  --eq-color-component-button-on-tonal: #BAFF29;
 }
 
 [data-platform="android"] {

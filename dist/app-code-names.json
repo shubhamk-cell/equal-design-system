@@ -2383,5 +2383,35 @@
   "token": "color.text.on-inverse",
   "ios": "DSColors.text.onInverse",
   "android": "EqualTheme.colors.text.onInverse"
+ },
+ {
+  "token": "brand.component.button.tonal-light",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "brand.component.button.tonal-dark",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "brand.component.button.on-tonal-light",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "brand.component.button.on-tonal-dark",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.button.tonal",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.button.on-tonal",
+  "ios": null,
+  "android": null
  }
 ]

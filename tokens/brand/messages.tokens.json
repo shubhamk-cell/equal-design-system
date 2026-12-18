@@ -529,6 +529,90 @@
        }
       }
      }
+    },
+    "tonal-light": {
+     "$type": "color",
+     "$value": "{palette.direct.action-bottom-light}",
+     "$description": "Tonal button fill in light mode (D22). Core: the 8% action wash. Messages: the neutral fill (bg/fill).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "520:6140",
+       "figmaName": "component/button/tonal-light",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "tonal-dark": {
+     "$type": "color",
+     "$value": "{palette.grey.03}",
+     "$description": "Tonal button fill in dark mode (D22).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "520:6141",
+       "figmaName": "component/button/tonal-dark",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "on-tonal-light": {
+     "$type": "color",
+     "$value": "{palette.grey.01}",
+     "$description": "Tonal button label and icon in light mode (D22). Core: the action green. Messages: text/primary.",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "520:6142",
+       "figmaName": "component/button/on-tonal-light",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
+    },
+    "on-tonal-dark": {
+     "$type": "color",
+     "$value": "{palette.grey.14}",
+     "$description": "Tonal button label and icon in dark mode (D22).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "520:6143",
+       "figmaName": "component/button/on-tonal-dark",
+       "collection": "Product",
+       "origin": "equal-ai",
+       "tags": [
+        "Core",
+        "re-valued in Messages"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       }
+      }
+     }
     }
    }
   }

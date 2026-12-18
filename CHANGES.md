@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | [CTA rule: the button kind follows the action's job, everywhere](#2026-12-17-cta-rule) | - | approved | figma | Shubham | Shubham |
 | 2026-12-17 | [Colour roles: one token per job, rules for every colour family, and the fixes to follow them](#2026-12-17-colour-roles) | 2.4.0 | applied | repo | Shubham | Shubham |
 | 2026-12-16 | [Button icons take the label’s colour (white trash icon on Delete chat)](#2026-12-16-delete-sheet-icon-white) | 2.3.1 | applied | figma | Not known | Shubham |
 | 2026-12-16 | [Saved contacts show a contact icon, not a tick](#2026-12-16-contact-icon-badge) | 2.2.2 | applied | repo | Shubham | Shubham |
@@ -18,6 +19,33 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## CTA rule: the button kind follows the action's job, everywhere
+<a id="2026-12-17-cta-rule"></a>
+
+- **Id:** `2026-12-17-cta-rule` · **Status:** approved · **Version:** unreleased (minor)
+- **Why:** Owner, 17 Dec 2026: have a fixed rule for the kind of CTAs used everywhere; wherever there are only two CTAs, use Primary and Text, no Outline. A read-only audit of both iOS apps found five looks for Not now in each app, seven retry looks in Equal AI and three in Messages, destructive actions in green, the main CTA in five heights and about 13 custom CTAs that bypass the DS. Approved by the owner on 18 Dec 2026 (D22).
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-18T09:30:44Z
+- **Approved by:** Shubham, 2026-12-18T09:31:09Z
+- **Decision:** D22
+- **Landed:** Figma export 2026-12-18T09:25:17.685Z
+- **Notes:** Rule (equal-ds-cta-rules-proposal.md, owner's workspace): Primary is the main action, one per screen, sheet, dialog or card that asks for an action (reversible confirmations, upsells, log out, mute and turn off too); two actions are always Primary + Text, never Outline; Outline only sits in the middle of three; Tonal is an action on one row or card; Text is the way out; Destructive only for what can't be undone, with a Text Cancel. Stacked full width, Primary then Outline then Text; side by side only in native system dialogs. Sizes by place: Large 56 full width at the bottom of a screen and for every stacked sheet action, Regular 48 fit in content, Small 44 fit in rows and cards. Loading keeps the width and shows the progress verb; Disabled only with a visible reason; labels are outcome verbs in sentence case, 20 characters at most, no exclamation mark. Android follows iOS. Figma, from the restore point "Before D22: CTA rule (DS 2.4.0)" (version 2433938145907680753): Button keeps five kinds; Outline (Messages) is renamed Outline and is for both apps; Tonal takes Equal AI's 8% action wash through the new component/button/tonal and component/button/on-tonal (Messages keeps its neutral fill and text/primary); Primary subtle, Neutral and Mini · 40 are removed (they had no instances outside the doc page). Sheet action · Equal AI: Secondary is renamed Outline; Outlined (primary) and Outlined (error) are removed; every kind is 56 tall; a State property adds Loading and Disabled to Primary (the §9 #34 draft, merged). Library examples fixed to follow the rule: Choice sheet Call myself and Not on Equal sheet Call with Equal are Text, Delete chat and Revoke consent info sheets get a Text Cancel, the Messages Mute choice sheet is Primary Mute + Text Cancel stacked, the Messages Load failed retry is Primary, the Share sheet and Snooze error sheet actions are Large. Buttons page: header, kinds, sizes table with where each size goes, which-kind-where table with the rule, four rule cards. Unused after this: component/sheet-action/outlined-tint, danger-tint and danger (kept; deprecate later). Revoke consent stays Destructive pending the owner's call (it can be granted again). Apps are not changed by the DS: the per-app list is in the proposal. Bump: minor (2.5.0) as approved in the proposal. The tool reads the merged draft (Sheet action · Equal AI · states [DRAFT], never shipped) as a removed component; its two states now live in Sheet action. No token is removed. In Figma, files that use Button Primary subtle, Neutral or Mini, or Sheet action Outlined (primary) or Outlined (error), lose those variants when they accept the library update: swap them to Tonal, Primary or Text, Small, and Primary or Destructive.
+- **Summary:** 2 component change, 2 component describe, 1 component remove, 6 token add, 1 token describe
+
+| What | Name | Before | After |
+|---|---|---|---|
+| add token | `brand.component.button.on-tonal-dark` |  | equal-ai.light.ios: #BAFF29; equal-ai.light.android: #BAFF29; equal-ai.dark.ios: #BAFF29; equal-ai.dark.android: #BAFF29; messages.light.ios: #F7F7F7; messages.light.android: #F7F7F7; messages.dark.ios: #F7F7F7; messages.dark.android: #F7F7F7 |
+| add token | `brand.component.button.on-tonal-light` |  | equal-ai.light.ios: #00B140; equal-ai.light.android: #00B140; equal-ai.dark.ios: #00B140; equal-ai.dark.android: #00B140; messages.light.ios: #111111; messages.light.android: #111111; messages.dark.ios: #111111; messages.dark.android: #111111 |
+| add token | `brand.component.button.tonal-dark` |  | equal-ai.light.ios: #BAFF29 @0.08; equal-ai.light.android: #BAFF29 @0.08; equal-ai.dark.ios: #BAFF29 @0.08; equal-ai.dark.android: #BAFF29 @0.08; messages.light.ios: #333333; messages.light.android: #333333; messages.dark.ios: #333333; messages.dark.android: #333333 |
+| add token | `brand.component.button.tonal-light` |  | equal-ai.light.ios: #00B140 @0.08; equal-ai.light.android: #00B140 @0.08; equal-ai.dark.ios: #00B140 @0.08; equal-ai.dark.android: #00B140 @0.08; messages.light.ios: #EBEBEB; messages.light.android: #EBEBEB; messages.dark.ios: #EBEBEB; messages.dark.android: #EBEBEB |
+| add token | `color.component.button.on-tonal` |  | equal-ai.light.ios: #00B140; equal-ai.light.android: #00B140; equal-ai.dark.ios: #BAFF29; equal-ai.dark.android: #BAFF29; messages.light.ios: #111111; messages.light.android: #111111; messages.dark.ios: #F7F7F7; messages.dark.android: #F7F7F7 |
+| add token | `color.component.button.tonal` |  | equal-ai.light.ios: #00B140 @0.08; equal-ai.light.android: #00B140 @0.08; equal-ai.dark.ios: #BAFF29 @0.08; equal-ai.dark.android: #BAFF29 @0.08; messages.light.ios: #EBEBEB; messages.light.android: #EBEBEB; messages.dark.ios: #333333; messages.dark.android: #333333 |
+| describe token | `color.bg.inverse` |  |  |
+| remove component | `Sheet action · Equal AI · states [DRAFT]` |  |  |
+| change component | `Button` | variants: 88 | variants: 60 |
+| describe component | `Choice sheet · Equal AI` |  |  |
+| describe component | `Error state · Messages` |  |  |
+| change component | `Sheet action · Equal AI` | variants: 6 | variants: 6 |
 
 ## Colour roles: one token per job, rules for every colour family, and the fixes to follow them
 <a id="2026-12-17-colour-roles"></a>

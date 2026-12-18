@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-17T12:13:06.768Z"
+  "exportedAt": "2026-12-18T09:25:17.685Z"
  },
  "pages": [
   {
@@ -7644,12 +7644,12 @@
    "documentationFrame": {
     "id": "24:176",
     "width": 1600,
-    "height": 4474
+    "height": 4354
    },
    "intro": [
     "COMPONENTS",
     "Buttons",
-    "One Button for both apps. Kind, size and state are variants; label and icons are properties. Colour, pressed and loading behaviour come from the Product mode, so the same instance is correct in Equal AI and in Messages. Kinds and sizes that only one app uses are marked."
+    "One Button for both apps, with five kinds picked by the action's job (D22): Primary, Outline, Tonal, Text, Destructive. Kind, size and state are variants; label and icons are properties. Colour, pressed and loading behaviour come from the Product mode, so the same instance is correct in Equal AI and in Messages."
    ],
    "sections": [
     {
@@ -7661,14 +7661,14 @@
      ],
      "frame": {
       "x": 80,
-      "y": 263,
+      "y": 284,
       "width": 1440,
-      "height": 873
+      "height": 657
      },
      "image": {
       "file": "assets/figma/buttons/24-181.png",
       "width": 1440,
-      "height": 873
+      "height": 657
      },
      "usesComponents": [
       "22:1262"
@@ -7684,14 +7684,14 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1192,
+      "y": 997,
       "width": 1440,
-      "height": 564
+      "height": 599
      },
      "image": {
       "file": "assets/figma/buttons/24-511.png",
       "width": 1440,
-      "height": 564
+      "height": 599
      },
      "usesComponents": [
       "22:1262"
@@ -7707,7 +7707,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1812,
+      "y": 1652,
       "width": 1440,
       "height": 353
      },
@@ -7730,14 +7730,14 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2221,
+      "y": 2061,
       "width": 1440,
-      "height": 394
+      "height": 360
      },
      "image": {
       "file": "assets/figma/buttons/24-677.png",
       "width": 1100,
-      "height": 394
+      "height": 360
      },
      "usesComponents": [
       "22:1262"
@@ -7753,7 +7753,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2671,
+      "y": 2477,
       "width": 1440,
       "height": 420
      },
@@ -7769,17 +7769,19 @@
      "id": "24:850",
      "title": "Which kind, where",
      "tag": "CORE",
-     "lead": [],
+     "lead": [
+      "Pick the kind by the action's job, never by the look (D22). Per screen, sheet, dialog or card: one Primary when it asks for an action. Two actions are always Primary + Text, never Outline. Outline only as the middle of three. Never two filled buttons in one stack, and a sheet that asks for a choice always has a Text way out. Stack them full width: Primary, then Outline, then Text centred; side by side only in native system dialogs. Something that can't be undone: a native confirmation when one line is enough, otherwise an Info sheet with Destructive and a Text Cancel. Android follows iOS."
+     ],
      "frame": {
       "x": 80,
-      "y": 3147,
+      "y": 2953,
       "width": 1440,
-      "height": 490
+      "height": 564
      },
      "image": {
       "file": "assets/figma/buttons/24-850.png",
       "width": 1440,
-      "height": 490
+      "height": 564
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -7791,7 +7793,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 3693,
+      "y": 3573,
       "width": 1440,
       "height": 319
      },
@@ -7812,7 +7814,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 4068,
+      "y": 3948,
       "width": 1440,
       "height": 310
      },
@@ -7830,10 +7832,10 @@
      "id": "22:1262",
      "name": "Button",
      "type": "component-set",
-     "description": "Button. One component for both apps; colours, label weight and side padding follow the Product mode (Equal AI or Messages) and Light/Dark.\nKinds — Primary (both; Equal AI PrimaryButtonStyle .primary, 35 direct + 5 via PrimaryActionButton). Primary subtle (Equal AI, 1 use: .primarySubtle, an 8% brand wash). Neutral, Tonal, Text (Messages EqualButton; 3, 3 and 6 uses). Outline (Messages) — Messages’ .secondary (12 uses); Equal AI ships NO outline button kind: its only outline-like buttons are the InfoSheet “Outlined tint” actions (Unmute, Turn off) — see Sheet action on Bottom sheets. Destructive (Messages 4 uses; Equal AI ships it only as the InfoSheet destructive action).\nSizes — Mini · 40 (Equal AI only, 1 use; Primary only), Small · 44, Regular · 48 (default), Large · 56 (Equal AI ≈54, Messages 56). Equal AI heights are padding + DM Sans line height: Mini 10, Small 12, Regular 14, Large 16 vertical. Side padding: Equal AI full width = the vertical padding, fit width = 2× (20/24/28/32, bound here); Messages 16/20/24. Labels: Mini/Small Subhead 15 SemiBold; Regular Equal AI Callout 16 Bold / Messages 15 SemiBold; Large 17 Bold / 17 SemiBold (component/button/label-* variables).\nPressed: Equal AI 80% + scale .95; Messages pressed overlay + .97. Loading: Equal AI system ProgressView before the label (gap 8); Messages spinner replaces the label. Disabled: button/disabled with text/on-action-disabled.\nIcons and spinner: always the label’s colour, from the same token, in every kind and state. Keep that colour when you swap the icon.\nRemoved (0 uses in both apps): Secondary (lime), Destructive outline, Medium · 56 (duplicate of Large), Mini for kinds other than Primary.\nNot DS kinds (flag for adoption): system .bordered buttons (~9 sites, e.g. ListRowErrorView “Try again”, paywall) → Primary subtle; .primaryCompact (4 uses, padding 4 × 8, font follows size).\niOS: PrimaryButtonStyle(size:) · EqualButton(variant:size:). Android follows iOS: build one EqualButton to this spec.",
+     "description": "Button. One component for both apps; colours, label weight and side padding follow the Product mode (Equal AI or Messages) and Light/Dark.\nPick the kind by the action's job (D22). Primary: the main action, one per screen, sheet, dialog or card that asks for an action (reversible confirmations, upsells, log out, mute and turn off too). Outline: only the middle action of three (Primary, Outline, Text). Tonal: an action on one row or card (Equal AI: the 8% action wash, component/button/tonal; Messages: the neutral fill). Text: the way out (Not now, Cancel, Keep, Maybe later, help, links); with two actions the second is always Text, never Outline. Destructive: can't be undone; takes the Primary's place with a Text Cancel under it.\nStacks: full width, Primary then Outline then Text, never two filled buttons in one stack; side by side only in native system dialogs. A one-line irreversible confirmation uses the native dialog (iOS confirmationDialog, Android AlertDialog).\nSizes by place — Large · 56 full width: the bottom of a screen and every stacked sheet action. Regular · 48 fit, centred: empty and error states, in content, custom dialogs. Small · 44 fit: rows, cards, banners. Touch target 44 pt (Android 48 dp; Messages 48). Equal AI heights are padding + DM Sans line height (Small 12, Regular 14, Large 16 vertical); side padding 24/28/32 fit, Messages 16/20/24. Labels: Small Subhead 15 SemiBold; Regular Equal AI Callout 16 Bold / Messages 15 SemiBold; Large 17 Bold / 17 SemiBold.\nStates: Default, Pressed (Equal AI 80% + scale .95; Messages overlay + .97), Disabled (button/disabled with text/on-action-disabled; only with a visible reason), Loading (keeps the width; shows the progress verb, e.g. \"Unmuting…\"; Equal AI spinner before the label, Messages spinner replaces it).\nIcons and spinner: always the label’s colour, from the same token, in every kind and state (D20). Labels: an outcome verb, sentence case, 20 characters at most, no \"!\".\nRemoved: Primary subtle (merged into Tonal), Neutral (use Primary, or Text for a way out), Mini · 40 (use Small) in D22; earlier Secondary (lime), Destructive outline, Medium · 56.\niOS: PrimaryButtonStyle(size:) · EqualButton(variant:size:) — a bare EqualButton is Primary. Android follows iOS: Button, OutlinedButton, FilledTonalButton, TextButton and a danger-filled Button.",
      "size": {
       "width": 804,
-      "height": 1800
+      "height": 1054
      },
      "properties": {
       "Label": {
@@ -7866,22 +7868,19 @@
        "default": "Primary",
        "options": [
         "Primary",
-        "Primary subtle",
-        "Neutral",
         "Tonal",
         "Text",
         "Destructive",
-        "Outline (Messages)"
+        "Outline"
        ]
       },
       "Size": {
        "type": "variant",
-       "default": "Mini · 40",
+       "default": "Small · 44",
        "options": [
         "Small · 44",
         "Regular · 48",
-        "Large · 56",
-        "Mini · 40"
+        "Large · 56"
        ]
       },
       "State": {
@@ -7896,30 +7895,6 @@
       }
      },
      "variants": [
-      {
-       "id": "22:2",
-       "name": "Kind=Primary, Size=Mini · 40, State=Default",
-       "width": 104,
-       "height": 40
-      },
-      {
-       "id": "22:8",
-       "name": "Kind=Primary, Size=Mini · 40, State=Pressed",
-       "width": 104,
-       "height": 40
-      },
-      {
-       "id": "22:15",
-       "name": "Kind=Primary, Size=Mini · 40, State=Disabled",
-       "width": 104,
-       "height": 40
-      },
-      {
-       "id": "22:21",
-       "name": "Kind=Primary, Size=Mini · 40, State=Loading",
-       "width": 132,
-       "height": 40
-      },
       {
        "id": "22:30",
        "name": "Kind=Primary, Size=Small · 44, State=Default",
@@ -7989,150 +7964,6 @@
       {
        "id": "22:133",
        "name": "Kind=Primary, Size=Large · 56, State=Loading",
-       "width": 165,
-       "height": 56
-      },
-      {
-       "id": "22:170",
-       "name": "Kind=Primary subtle, Size=Small · 44, State=Default",
-       "width": 112,
-       "height": 44
-      },
-      {
-       "id": "22:176",
-       "name": "Kind=Primary subtle, Size=Small · 44, State=Pressed",
-       "width": 112,
-       "height": 44
-      },
-      {
-       "id": "22:183",
-       "name": "Kind=Primary subtle, Size=Small · 44, State=Disabled",
-       "width": 112,
-       "height": 44
-      },
-      {
-       "id": "22:189",
-       "name": "Kind=Primary subtle, Size=Small · 44, State=Loading",
-       "width": 140,
-       "height": 44
-      },
-      {
-       "id": "22:198",
-       "name": "Kind=Primary subtle, Size=Regular · 48, State=Default",
-       "width": 120,
-       "height": 48
-      },
-      {
-       "id": "22:204",
-       "name": "Kind=Primary subtle, Size=Regular · 48, State=Pressed",
-       "width": 120,
-       "height": 48
-      },
-      {
-       "id": "22:211",
-       "name": "Kind=Primary subtle, Size=Regular · 48, State=Disabled",
-       "width": 120,
-       "height": 48
-      },
-      {
-       "id": "22:217",
-       "name": "Kind=Primary subtle, Size=Regular · 48, State=Loading",
-       "width": 148,
-       "height": 48
-      },
-      {
-       "id": "22:254",
-       "name": "Kind=Primary subtle, Size=Large · 56, State=Default",
-       "width": 137,
-       "height": 56
-      },
-      {
-       "id": "22:260",
-       "name": "Kind=Primary subtle, Size=Large · 56, State=Pressed",
-       "width": 137,
-       "height": 56
-      },
-      {
-       "id": "22:267",
-       "name": "Kind=Primary subtle, Size=Large · 56, State=Disabled",
-       "width": 137,
-       "height": 56
-      },
-      {
-       "id": "22:273",
-       "name": "Kind=Primary subtle, Size=Large · 56, State=Loading",
-       "width": 165,
-       "height": 56
-      },
-      {
-       "id": "22:450",
-       "name": "Kind=Neutral, Size=Small · 44, State=Default",
-       "width": 112,
-       "height": 44
-      },
-      {
-       "id": "22:456",
-       "name": "Kind=Neutral, Size=Small · 44, State=Pressed",
-       "width": 112,
-       "height": 44
-      },
-      {
-       "id": "22:463",
-       "name": "Kind=Neutral, Size=Small · 44, State=Disabled",
-       "width": 112,
-       "height": 44
-      },
-      {
-       "id": "22:469",
-       "name": "Kind=Neutral, Size=Small · 44, State=Loading",
-       "width": 140,
-       "height": 44
-      },
-      {
-       "id": "22:478",
-       "name": "Kind=Neutral, Size=Regular · 48, State=Default",
-       "width": 120,
-       "height": 48
-      },
-      {
-       "id": "22:484",
-       "name": "Kind=Neutral, Size=Regular · 48, State=Pressed",
-       "width": 120,
-       "height": 48
-      },
-      {
-       "id": "22:491",
-       "name": "Kind=Neutral, Size=Regular · 48, State=Disabled",
-       "width": 120,
-       "height": 48
-      },
-      {
-       "id": "22:497",
-       "name": "Kind=Neutral, Size=Regular · 48, State=Loading",
-       "width": 148,
-       "height": 48
-      },
-      {
-       "id": "22:534",
-       "name": "Kind=Neutral, Size=Large · 56, State=Default",
-       "width": 137,
-       "height": 56
-      },
-      {
-       "id": "22:540",
-       "name": "Kind=Neutral, Size=Large · 56, State=Pressed",
-       "width": 137,
-       "height": 56
-      },
-      {
-       "id": "22:547",
-       "name": "Kind=Neutral, Size=Large · 56, State=Disabled",
-       "width": 137,
-       "height": 56
-      },
-      {
-       "id": "22:553",
-       "name": "Kind=Neutral, Size=Large · 56, State=Loading",
        "width": 165,
        "height": 56
       },
@@ -8210,73 +8041,73 @@
       },
       {
        "id": "22:730",
-       "name": "Kind=Outline (Messages), Size=Small · 44, State=Default",
+       "name": "Kind=Outline, Size=Small · 44, State=Default",
        "width": 114,
        "height": 44
       },
       {
        "id": "22:736",
-       "name": "Kind=Outline (Messages), Size=Small · 44, State=Pressed",
+       "name": "Kind=Outline, Size=Small · 44, State=Pressed",
        "width": 114,
        "height": 44
       },
       {
        "id": "22:743",
-       "name": "Kind=Outline (Messages), Size=Small · 44, State=Disabled",
+       "name": "Kind=Outline, Size=Small · 44, State=Disabled",
        "width": 114,
        "height": 44
       },
       {
        "id": "22:749",
-       "name": "Kind=Outline (Messages), Size=Small · 44, State=Loading",
+       "name": "Kind=Outline, Size=Small · 44, State=Loading",
        "width": 142,
        "height": 44
       },
       {
        "id": "22:758",
-       "name": "Kind=Outline (Messages), Size=Regular · 48, State=Default",
+       "name": "Kind=Outline, Size=Regular · 48, State=Default",
        "width": 122,
        "height": 48
       },
       {
        "id": "22:764",
-       "name": "Kind=Outline (Messages), Size=Regular · 48, State=Pressed",
+       "name": "Kind=Outline, Size=Regular · 48, State=Pressed",
        "width": 122,
        "height": 48
       },
       {
        "id": "22:771",
-       "name": "Kind=Outline (Messages), Size=Regular · 48, State=Disabled",
+       "name": "Kind=Outline, Size=Regular · 48, State=Disabled",
        "width": 122,
        "height": 48
       },
       {
        "id": "22:777",
-       "name": "Kind=Outline (Messages), Size=Regular · 48, State=Loading",
+       "name": "Kind=Outline, Size=Regular · 48, State=Loading",
        "width": 150,
        "height": 48
       },
       {
        "id": "22:814",
-       "name": "Kind=Outline (Messages), Size=Large · 56, State=Default",
+       "name": "Kind=Outline, Size=Large · 56, State=Default",
        "width": 139,
        "height": 56
       },
       {
        "id": "22:820",
-       "name": "Kind=Outline (Messages), Size=Large · 56, State=Pressed",
+       "name": "Kind=Outline, Size=Large · 56, State=Pressed",
        "width": 139,
        "height": 56
       },
       {
        "id": "22:827",
-       "name": "Kind=Outline (Messages), Size=Large · 56, State=Disabled",
+       "name": "Kind=Outline, Size=Large · 56, State=Disabled",
        "width": 139,
        "height": 56
       },
       {
        "id": "22:833",
-       "name": "Kind=Outline (Messages), Size=Large · 56, State=Loading",
+       "name": "Kind=Outline, Size=Large · 56, State=Loading",
        "width": 167,
        "height": 56
       },
@@ -8431,26 +8262,22 @@
       "brand.component.button.label-style-regular",
       "brand.component.button.loading-shows-label",
       "brand.component.button.padding-h-large",
-      "brand.component.button.padding-h-mini",
       "brand.component.button.padding-h-regular",
       "brand.component.button.padding-h-small",
       "brand.component.button.pressed-opacity",
       "brand.component.button.pressed-overlay",
-      "color.bg.fill",
-      "color.bg.inverse",
       "color.bg.raised",
       "color.button.danger",
       "color.button.disabled",
       "color.button.primary",
-      "color.fill.brand-subtle",
+      "color.component.button.on-tonal",
+      "color.component.button.tonal",
       "color.fill.subtle",
       "color.stroke.medium",
       "color.stroke.subtle",
-      "color.text.action",
       "color.text.on-action",
       "color.text.on-action-disabled",
       "color.text.on-danger",
-      "color.text.on-inverse",
       "color.text.placeholder",
       "color.text.primary",
       "spacing.scale.small",
@@ -13590,7 +13417,7 @@
    "documentationFrame": {
     "id": "60:41",
     "width": 1600,
-    "height": 7275
+    "height": 7309
    },
    "intro": [
     "COMPONENTS",
@@ -13720,12 +13547,12 @@
       "x": 80,
       "y": 5015,
       "width": 1440,
-      "height": 799
+      "height": 833
      },
      "image": {
       "file": "assets/figma/sheets-dialogs-and-toasts/60-130.png",
       "width": 1440,
-      "height": 799
+      "height": 833
      },
      "usesComponents": [
       "145:259",
@@ -13744,7 +13571,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5870,
+      "y": 5904,
       "width": 1440,
       "height": 509
      },
@@ -13765,7 +13592,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 6435,
+      "y": 6469,
       "width": 1440,
       "height": 420
      },
@@ -13784,7 +13611,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 6911,
+      "y": 6945,
       "width": 1440,
       "height": 268
      },
@@ -14104,7 +13931,7 @@
    "documentationFrame": {
     "id": "153:139",
     "width": 1600,
-    "height": 9729
+    "height": 9792
    },
    "intro": [
     "COMPONENTS · EQUAL AI + MESSAGES",
@@ -14117,18 +13944,18 @@
      "title": "Sheet surfaces & actions · Equal AI",
      "tag": "CORE",
      "lead": [
-      "Every Equal AI sheet is bg/sheet (D21); the rows show how each code path sets it. Actions inside sheets are Sheet actions (InfoSheetActionButton) — capsules in Callout with 14 padding — not the Button component."
+      "Every Equal AI sheet is bg/sheet (D21); the rows show how each code path sets it. Actions inside sheets are Sheet actions (InfoSheetActionButton), capsules in Callout, 56 tall, not the Button component. They follow the CTA rule (D22): the main action is Primary, the way out is Text, Outline only sits in the middle of three, and something that can't be undone is Destructive with a Text Cancel."
      ],
      "frame": {
       "x": 80,
       "y": 284,
       "width": 1440,
-      "height": 777
+      "height": 798
      },
      "image": {
       "file": "assets/figma/bottom-sheets/153-144.png",
       "width": 1440,
-      "height": 777
+      "height": 798
      },
      "usesComponents": [
       "143:226"
@@ -14145,14 +13972,14 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1117,
+      "y": 1138,
       "width": 1440,
-      "height": 1135
+      "height": 1217
      },
      "image": {
       "file": "assets/figma/bottom-sheets/153-221.png",
       "width": 1440,
-      "height": 1135
+      "height": 1217
      },
      "usesComponents": [
       "145:259"
@@ -14168,14 +13995,14 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2308,
+      "y": 2411,
       "width": 1440,
-      "height": 1772
+      "height": 1782
      },
      "image": {
       "file": "assets/figma/bottom-sheets/153-369.png",
       "width": 1440,
-      "height": 1772
+      "height": 1782
      },
      "usesComponents": [
       "145:260",
@@ -14194,14 +14021,14 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4136,
+      "y": 4249,
       "width": 1440,
-      "height": 4897
+      "height": 4847
      },
      "image": {
       "file": "assets/figma/bottom-sheets/153-517.png",
       "width": 1440,
-      "height": 4897
+      "height": 4847
      },
      "usesComponents": [
       "148:112",
@@ -14227,7 +14054,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 9089,
+      "y": 9152,
       "width": 1440,
       "height": 544
      },
@@ -14245,10 +14072,10 @@
      "id": "143:226",
      "name": "Sheet action · Equal AI",
      "type": "component-set",
-     "description": "Sheet action · Equal AI (core) · InfoSheetActionButton. Full-width capsule actions inside InfoSheet and its relatives (Callout 16, padding 14, optional 18 leading glyph). Primary — button/primary, Bold label in text/on-action (PrimaryButtonStyle: 80% opacity and 0.95 scale on press). Secondary — bg/raised with a stroke/medium edge, SemiBold label in text/primary (ships pureColor with an 8% edge). Text — underlined Callout SemiBold, no capsule. Outlined (primary) — component/sheet-action/outlined-tint at 12% with a text/action edge and label (no shipped use; Unmute uses Primary). Outlined (error) — component/sheet-action/danger-tint (#FF0000 at 12%) with a component/sheet-action/danger edge and label (#FF0000, as shipped) (“Revoke consent & log out”). Destructive — component/sheet-action/destructive (#C50000 in both themes) with a Bold label in component/sheet-action/on-destructive (white) (“Delete” + trash.fill). Icon and spinner: always the label’s colour, from the same token, in every kind (trash and “Delete” are both white). To show the default trash icon, only switch Icon on: picking trash again in Icon glyph drops the colour. These are the only outline buttons in Equal AI; there is no generic Outline button. Android follows iOS.",
+     "description": "Sheet action · Equal AI (core) · InfoSheetActionButton. Full-width capsule actions inside InfoSheet and its relatives, all 56 tall (Callout 16, optional 18 leading glyph). Kinds follow the action's job (D22). Primary — button/primary, Bold label in text/on-action (80% opacity and 0.95 scale on press): the sheet's main action, including reversible ones (Unmute, Turn off, Log out). Outline — bg/raised with a stroke/medium edge, SemiBold label in text/primary: only the middle action of three. Text — underlined Callout SemiBold, no capsule: the way out (Cancel, Not now, Maybe later); with two actions the second is always Text. Destructive — component/sheet-action/destructive (#C50000 in both themes) with a Bold white label (component/sheet-action/on-destructive): can't be undone (\"Delete\" + trash.fill), with a Text Cancel under it when there is a way out. States: Default; Primary also has Loading (20 spinner before the label, progress verb such as \"Unmuting…\", same width, not tappable) and Disabled (button/disabled with text/on-action-disabled). Icon and spinner: always the label's colour, from the same token (D20). To show the default trash icon, only switch Icon on. Removed in D22: Outlined (primary), Outlined (error) — use Primary for reversible actions and Destructive for ones that can't be undone. Android follows iOS.",
      "size": {
-      "width": 425,
-      "height": 416
+      "width": 1115,
+      "height": 324
      },
      "properties": {
       "Label": {
@@ -14271,63 +14098,68 @@
        "default": "Primary",
        "options": [
         "Primary",
-        "Secondary",
+        "Outline",
         "Text",
-        "Destructive",
-        "Outlined (primary)",
-        "Outlined (error)"
+        "Destructive"
+       ]
+      },
+      "State": {
+       "type": "variant",
+       "default": "Default",
+       "options": [
+        "Default",
+        "Disabled",
+        "Loading"
        ]
       }
      },
      "variants": [
       {
        "id": "143:202",
-       "name": "Kind=Primary",
+       "name": "Kind=Primary, State=Default",
        "width": 345,
-       "height": 49
+       "height": 56
       },
       {
        "id": "143:206",
-       "name": "Kind=Secondary",
+       "name": "Kind=Outline, State=Default",
        "width": 345,
-       "height": 51
+       "height": 56
       },
       {
        "id": "143:210",
-       "name": "Kind=Text",
+       "name": "Kind=Text, State=Default",
        "width": 345,
-       "height": 37
+       "height": 56
       },
       {
        "id": "143:222",
-       "name": "Kind=Destructive",
+       "name": "Kind=Destructive, State=Default",
        "width": 345,
-       "height": 49
+       "height": 56
       },
       {
-       "id": "143:214",
-       "name": "Kind=Outlined (primary)",
+       "id": "523:1950",
+       "name": "Kind=Primary, State=Disabled",
        "width": 345,
-       "height": 51
+       "height": 56
       },
       {
-       "id": "143:218",
-       "name": "Kind=Outlined (error)",
+       "id": "523:1953",
+       "name": "Kind=Primary, State=Loading",
        "width": 345,
-       "height": 51
+       "height": 56
       }
      ],
      "tokens": [
       "color.bg.raised",
+      "color.button.disabled",
       "color.button.primary",
-      "color.component.sheet-action.danger",
-      "color.component.sheet-action.danger-tint",
       "color.component.sheet-action.destructive",
       "color.component.sheet-action.on-destructive",
-      "color.component.sheet-action.outlined-tint",
       "color.stroke.medium",
-      "color.text.action",
       "color.text.on-action",
+      "color.text.on-action-disabled",
       "color.text.primary",
       "typography.family.base",
       "typography.ios.line-height.callout",
@@ -14363,25 +14195,25 @@
        "id": "145:193",
        "name": "Kind=Delete chat",
        "width": 393,
-       "height": 340
+       "height": 411
       },
       {
        "id": "145:210",
        "name": "Kind=Permission",
        "width": 393,
-       "height": 360
+       "height": 386
       },
       {
        "id": "145:231",
        "name": "Kind=Unmute",
        "width": 393,
-       "height": 334
+       "height": 341
       },
       {
        "id": "145:245",
        "name": "Kind=Revoke consent",
        "width": 393,
-       "height": 336
+       "height": 407
       }
      ],
      "tokens": [
@@ -14416,14 +14248,13 @@
      "description": "Snooze error sheet · Equal AI (core). The one Equal AI sheet with a grabber; it also shows the close button (every other Equal AI sheet shows only the close button). Title in Title 3, body in Callout. Android follows iOS.",
      "size": {
       "width": 393,
-      "height": 323
+      "height": 331
      },
      "properties": {},
      "variants": [],
      "tokens": [
-      "brand.component.button.label-size-regular",
-      "brand.component.button.label-style-regular",
-      "brand.component.button.padding-h-regular",
+      "brand.component.button.label-style-large",
+      "brand.component.button.padding-h-large",
       "color.bg.sheet",
       "color.button.primary",
       "color.fill.strong",
@@ -14436,12 +14267,14 @@
       "radius.layout.sheet",
       "spacing.scale.small",
       "typography.family.base",
+      "typography.ios.line-height.body",
       "typography.ios.line-height.subhead",
+      "typography.ios.size.body",
       "typography.ios.size.subhead"
      ],
      "textStyles": [
       "text.role.cardTitle",
-      "text.scale-ios.subhead.emphasized",
+      "text.scale-ios.body.emphasized",
       "text.scale-ios.subhead.regular"
      ],
      "elevation": [],
@@ -14456,7 +14289,7 @@
      "description": "Announcement sheet · Equal AI (core). Introduces a feature: title, body and a content slot, then Sheet actions. Android follows iOS.",
      "size": {
       "width": 393,
-      "height": 538
+      "height": 545
      },
      "properties": {},
      "variants": [],
@@ -14520,19 +14353,17 @@
      "id": "148:37",
      "name": "Choice sheet · Equal AI",
      "type": "component",
-     "description": "Choice sheet · Equal AI (core) · ChoiceSheet (only call site: CallModeSheet “Select how to make this call”). bg/sheet, like every bottom sheet (ships DSSheetSurface.opaque), radius 28. Header leading 24, trailing 64 when a close button shows (24 without), top 28: Title 3 SemiBold in text/primary over Footnote in text/secondary (ships at 70%), 4 apart. Two Sheet actions 16 apart, 28 below the header, 24 from the bottom: Primary (sparkles) + Secondary (phone.fill). Close: xmark.circle.fill, 16 in. Android follows iOS.",
+     "description": "Choice sheet · Equal AI (core) · ChoiceSheet (only call site: CallModeSheet “Select how to make this call”). bg/sheet, like every bottom sheet (ships DSSheetSurface.opaque), radius 28. Header leading 24, trailing 64 when a close button shows (24 without), top 28: Title 3 SemiBold in text/primary over Footnote in text/secondary (ships at 70%), 4 apart. Two Sheet actions 16 apart, 28 below the header, 24 from the bottom: Primary (sparkles) “Let Equal call” + Text “Call myself” (D22: two actions are Primary + Text; ships today as a Secondary capsule). Close: xmark.circle.fill, 16 in. Android follows iOS.",
      "size": {
       "width": 393,
-      "height": 243
+      "height": 255
      },
      "properties": {},
      "variants": [],
      "tokens": [
-      "color.bg.raised",
       "color.bg.sheet",
       "color.button.primary",
       "color.fill.strong",
-      "color.stroke.medium",
       "color.text.on-action",
       "color.text.primary",
       "color.text.secondary",
@@ -14577,7 +14408,7 @@
        "id": "148:55",
        "name": "Kind=Mute",
        "width": 393,
-       "height": 253
+       "height": 319
       },
       {
        "id": "148:77",
@@ -14587,13 +14418,14 @@
       }
      ],
      "tokens": [
-      "brand.component.button.label-size-regular",
-      "brand.component.button.label-style-regular",
-      "brand.component.button.padding-h-regular",
+      "brand.component.button.label-style-large",
+      "brand.component.button.padding-h-large",
       "color.bg.inverse",
       "color.bg.sheet",
+      "color.button.primary",
       "color.component.selection.edge",
       "color.stroke.medium",
+      "color.text.on-action",
       "color.text.primary",
       "platform.type.body.line-height",
       "platform.type.body.size",
@@ -14604,13 +14436,13 @@
       "radius.layout.sheet",
       "spacing.scale.small",
       "typography.family.base",
-      "typography.ios.line-height.subhead",
-      "typography.ios.size.subhead"
+      "typography.ios.line-height.body",
+      "typography.ios.size.body"
      ],
      "textStyles": [
       "text.role.body",
       "text.role.cardTitle",
-      "text.scale-ios.subhead.emphasized"
+      "text.scale-ios.body.emphasized"
      ],
      "elevation": [],
      "brands": []
@@ -14622,18 +14454,16 @@
      "description": "Not on Equal sheet · Messages · NotOnEqualView (detent 440, grabber). bg/sheet. illo notonequal at 120, cropped to 84; Role/sheetTitle (title2) over Role/rowBody (body) in text/secondary, 8 apart; Primary Large “Invite %@” (→ “Invited”, disabled) + Outline Large “Call with Equal”, 12 apart; Role/caption (footnote) note 12 below. Padding 20 sides, 24 top, 16 bottom, 16 between blocks.",
      "size": {
       "width": 393,
-      "height": 364
+      "height": 330
      },
      "properties": {},
      "variants": [],
      "tokens": [
       "brand.component.button.label-style-large",
       "brand.component.button.padding-h-large",
-      "color.bg.raised",
       "color.bg.sheet",
       "color.button.primary",
       "color.fill.strong",
-      "color.stroke.medium",
       "color.text.on-action",
       "color.text.primary",
       "color.text.secondary",
@@ -14670,14 +14500,13 @@
      "description": "Share sheet · Messages · AskPickerSheet (answering an Ask: location, address, contact, document, slot or details). bg/sheet, like every bottom sheet (ships bgCard). Role/sheetTitle “Share with %@” 24 from the top, 16 above the options; option rows min 56: Radio + Role/rowTitle over Role/helper (2 apart), 12 gap; optional add row (+ / cloud-arrow-up + Role/rowBody). Primary full width, label follows the choice (“Share location once”, “Share live location for 1 hour”, “Share %@”), 16 above and below. 16 sides.",
      "size": {
       "width": 393,
-      "height": 316
+      "height": 324
      },
      "properties": {},
      "variants": [],
      "tokens": [
-      "brand.component.button.label-size-regular",
-      "brand.component.button.label-style-regular",
-      "brand.component.button.padding-h-regular",
+      "brand.component.button.label-style-large",
+      "brand.component.button.padding-h-large",
       "color.bg.inverse",
       "color.bg.sheet",
       "color.button.primary",
@@ -14697,14 +14526,14 @@
       "radius.layout.sheet",
       "spacing.scale.small",
       "typography.family.base",
-      "typography.ios.line-height.subhead",
-      "typography.ios.size.subhead"
+      "typography.ios.line-height.body",
+      "typography.ios.size.body"
      ],
      "textStyles": [
       "text.role.helper",
       "text.role.rowTitle",
       "text.role.sheetTitle",
-      "text.scale-ios.subhead.emphasized"
+      "text.scale-ios.body.emphasized"
      ],
      "elevation": [],
      "brands": [
@@ -19491,7 +19320,7 @@
      "id": "128:420",
      "name": "Error state · Messages",
      "type": "component-set",
-     "description": "Error state · Messages extension · StateLayout: 148 ink illustration, title (headline → Role/listTitle), message (body → Role/rowBody) in text/secondary, 4 apart, max 320, 12 between blocks, 24 padding; the action 4 lower. ErrorState: illo_error + Outline (Messages) “Try again” — LoadErrorView over any screen whose data failed (the top bar stays). Signed out and Update needed are full screens (EmptyState with a Primary action). Payment declined is a stage of the UPI pay sheet (title 2, full-width Primary + Ink) — see Bottom sheets. Never colour alone; no apologies.",
+     "description": "Error state · Messages extension · StateLayout: 148 ink illustration, title (headline → Role/listTitle), message (body → Role/rowBody) in text/secondary, 4 apart, max 320, 12 between blocks, 24 padding; the action 4 lower. ErrorState: illo_error + Primary Regular “Try again” (D22; ships as .secondary) — LoadErrorView over any screen whose data failed (the top bar stays). Signed out and Update needed are full screens (EmptyState with a Primary action). Payment declined is a stage of the UPI pay sheet (title 2, full-width Primary + Text Cancel) — see Bottom sheets. Never colour alone; no apologies.",
      "size": {
       "width": 1339,
       "height": 417
@@ -19531,7 +19360,6 @@
       "brand.component.button.label-size-regular",
       "brand.component.button.label-style-regular",
       "brand.component.button.padding-h-regular",
-      "color.bg.raised",
       "color.button.primary",
       "color.stroke.medium",
       "color.text.on-action",
@@ -19918,7 +19746,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 8600
+    "height": 8865
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -19956,12 +19784,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 2187
+      "height": 2452
      },
      "image": {
       "file": "assets/figma/core-to-messages-changelog/157-88.png",
       "width": 1440,
-      "height": 2187
+      "height": 2452
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19975,7 +19803,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2771,
+      "y": 3036,
       "width": 1440,
       "height": 737
      },
@@ -19996,7 +19824,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3564,
+      "y": 3829,
       "width": 1440,
       "height": 752
      },
@@ -20017,7 +19845,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4372,
+      "y": 4637,
       "width": 1440,
       "height": 896
      },
@@ -20038,7 +19866,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5324,
+      "y": 5589,
       "width": 1440,
       "height": 1626
      },
@@ -20059,7 +19887,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7006,
+      "y": 7271,
       "width": 1440,
       "height": 756
      },
@@ -20080,7 +19908,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7818,
+      "y": 8083,
       "width": 1440,
       "height": 686
      },
@@ -20454,52 +20282,6 @@
      "brands": [
       "messages"
      ]
-    },
-    {
-     "id": "278:35",
-     "name": "Sheet action · Equal AI · states [DRAFT]",
-     "type": "component-set",
-     "description": "Sheet action · Equal AI states. Loading: the Primary capsule with a 20 spinner before the label in progress form (\"Unmute\" → \"Unmuting…\"), not tappable, same width. Disabled: button/disabled fill with text/on-action-disabled label. Merge into Sheet action · Equal AI as a State property after review. DRAFT for design review (14 Dec 2026, RECONCILIATION §9 #34). Not shipped; don't build from it until design signs off.",
-     "size": {
-      "width": 738,
-      "height": 81
-     },
-     "properties": {
-      "State": {
-       "type": "variant",
-       "default": "Loading",
-       "options": [
-        "Loading",
-        "Disabled"
-       ]
-      }
-     },
-     "variants": [
-      {
-       "id": "278:26",
-       "name": "State=Loading",
-       "width": 345,
-       "height": 49
-      },
-      {
-       "id": "278:29",
-       "name": "State=Disabled",
-       "width": 345,
-       "height": 49
-      }
-     ],
-     "tokens": [
-      "color.button.disabled",
-      "color.button.primary",
-      "color.text.on-action",
-      "color.text.on-action-disabled",
-      "typography.family.base",
-      "typography.ios.line-height.callout",
-      "typography.ios.size.callout"
-     ],
-     "textStyles": [],
-     "elevation": [],
-     "brands": []
     },
     {
      "id": "279:42",

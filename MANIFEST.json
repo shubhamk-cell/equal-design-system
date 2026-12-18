@@ -2,7 +2,7 @@
  "files": {
   "STATUS.md": {
    "bytes": 1550,
-   "sha256": "930e9ae1e7f9e165aa0c4389ecce30875176d8e4fabf18ee5189e289396c5332"
+   "sha256": "ac1a4f48eb4df0001e36cc212cac146829ca913d0c850f57420f3f87ae5891db"
   },
   "assets/brand/equal-ai-logo-dark.png": {
    "bytes": 10090,
@@ -49,56 +49,56 @@
    "sha256": "a9df4768a66c312d4aec185d53484b53b681f76d5880ed73fd84d4bec898e9a8"
   },
   "assets/figma/bottom-sheets/153-144.png": {
-   "bytes": 130262,
-   "sha256": "8bc8ce62bcdd810959e40def53d78bc5745f55e3852b0f730a81d84de4cecc20"
+   "bytes": 126968,
+   "sha256": "bdfca5a07698b6fb65575613b6448fe9883bc5d3967ed86c2af6f425dccd616e"
   },
   "assets/figma/bottom-sheets/153-1506.png": {
-   "bytes": 124043,
-   "sha256": "0941692922867111222d15787ef425a15ab18c3a8ff6363120ae5ec334fd0ae6"
+   "bytes": 121571,
+   "sha256": "6e8213fc5c12cbf2be5b176befa5d3efcac273888581e13800f83b274b13805d"
   },
   "assets/figma/bottom-sheets/153-221.png": {
-   "bytes": 268564,
-   "sha256": "303b1bf6e384ffd104d078443b5a8ed2c75dae74fc6b7eba8399f2e77bf08886"
+   "bytes": 276265,
+   "sha256": "5f5028b3b79820d101dbd746155daa7cb48c80cdc89a93f333defe5df9e9b18d"
   },
   "assets/figma/bottom-sheets/153-369.png": {
-   "bytes": 294504,
-   "sha256": "37f0cbebb51cd4b0d12eef1ddbde81e015078f4622fe4e63b57081ae6548e817"
+   "bytes": 289318,
+   "sha256": "6b75c7214cc03ae6aeee284fd39ffd06de589c9493a4530fae02cec071f818cd"
   },
   "assets/figma/bottom-sheets/153-517.png": {
-   "bytes": 790073,
-   "sha256": "a81e4df17a906416ef731ead8790ac2c307a675bf7443d0af0280773f7045c1f"
+   "bytes": 786660,
+   "sha256": "eb6e9f56c63c628ccb972a506a620035b6864393f13625df9ff8eee09d5ebadc"
   },
   "assets/figma/buttons/24-1008.png": {
-   "bytes": 55258,
-   "sha256": "76cf5040ac2dc588623c2bb28a40e79cf6ba1434c789216e8c2e2b6e77574455"
+   "bytes": 55260,
+   "sha256": "1283acb0e3eb00054dd1b34bd645d2c6117e582c464dd8aeeb9814fea3de1b9a"
   },
   "assets/figma/buttons/24-181.png": {
-   "bytes": 118889,
-   "sha256": "158f5752c37981b9a44182c3a5905cf2e34dd46667a96e786cf38c57527939b8"
+   "bytes": 88559,
+   "sha256": "01b5e391d7e0dc54e07fdc09d449c722af5a8398f6587a64d172a9429ba5fd4a"
   },
   "assets/figma/buttons/24-511.png": {
-   "bytes": 88256,
-   "sha256": "7402aa7a4b3b4db25942f9e621d69af0341a3c08900f358587b27b8df747632e"
+   "bytes": 93708,
+   "sha256": "1d27cf52d28751640474ab21a53d87fccd54552e919601f6c06796988654657e"
   },
   "assets/figma/buttons/24-609.png": {
-   "bytes": 53984,
-   "sha256": "8be4e35b8852e6aafe1906f3b8768690cfa7265f5ee995615e585b9d52ff413d"
+   "bytes": 53981,
+   "sha256": "8b801c0fe21e7d0208a0cd0696910899ae0b4fb727f765175079113b2d7f2857"
   },
   "assets/figma/buttons/24-677.png": {
-   "bytes": 54482,
-   "sha256": "eb40905b47a26faa8bff646f5fa6d57221dbf0d9076c595f3c448b85e752f815"
+   "bytes": 51584,
+   "sha256": "0573ec8d85247fbbb28c2fd5308a413e2c07a84ec63bd1992e21d80329c6f9a0"
   },
   "assets/figma/buttons/24-746.png": {
    "bytes": 46078,
    "sha256": "9f68565b0a1d61644a2f91739f63caf6d8b2c4a83ed433129407628418ccf6c1"
   },
   "assets/figma/buttons/24-850.png": {
-   "bytes": 75489,
-   "sha256": "ea5cfebb4a95ee7fb623362f928b18c43d6fc35ff47682f8927d079d4a69eea9"
+   "bytes": 125401,
+   "sha256": "86f74122f3da7b3ac1878a63a8742b13ef3155c46b00724c774ecfccb5412220"
   },
   "assets/figma/buttons/24-942.png": {
-   "bytes": 46562,
-   "sha256": "225e97317d7efbd9005d95a5c249feff21a35d0fa10978eb1dbc34b7f576d4c8"
+   "bytes": 53999,
+   "sha256": "ee913fa9b9f5847275d5f230b6bf9a5a7005c6433b8f6595ffe073456e74ba5f"
   },
   "assets/figma/call-surfaces/308-143.png": {
    "bytes": 249348,
@@ -193,8 +193,8 @@
    "sha256": "e076af2fd3072f981b073ee9beef2c89ec79a2cf95431989cbed0dac20a320b9"
   },
   "assets/figma/color/7-214.png": {
-   "bytes": 156314,
-   "sha256": "a624e9a6918af34cae8ce01cce8c809e479e01ffacc16d9196f9e854bc8afe2a"
+   "bytes": 155521,
+   "sha256": "cbae434f16d9335de5229271364e2f83f86f99714d84c98c12086723324ed75f"
   },
   "assets/figma/color/7-46.png": {
    "bytes": 81860,
@@ -261,32 +261,32 @@
    "sha256": "caaa4213b32422d8e97ecbebad471b01aae25e8a4914ed77a8b62370b130bd9f"
   },
   "assets/figma/core-to-messages-changelog/157-88.png": {
-   "bytes": 525041,
-   "sha256": "1057f345fde2a944d65b4652f7984c844aa55a72953c0d1c85b29706a2439af6"
+   "bytes": 602129,
+   "sha256": "274ae35d9b5bebf6d747a8342fa91cf51e69a21d9875ba6f7332ca1d8886ba19"
   },
   "assets/figma/core-to-messages-changelog/78-118.png": {
-   "bytes": 152567,
-   "sha256": "edd7b8a5da0cc2443c5a35abbac1d44e7a81b76da7055ff54facd49e158b2a41"
+   "bytes": 152565,
+   "sha256": "7dbce03929f2506be68817b4344155d03b78f2250a52929434c75ef772bd559d"
   },
   "assets/figma/core-to-messages-changelog/78-343.png": {
-   "bytes": 149989,
-   "sha256": "686002da3ea9745ec95668b0038f027f4234ce0b8de2e30d30724e10aa76631b"
+   "bytes": 149983,
+   "sha256": "004228d285ada37560623d3f43bdd881f5cce9ff39c6497f0d14034e2d7210fa"
   },
   "assets/figma/core-to-messages-changelog/78-41.png": {
-   "bytes": 111854,
-   "sha256": "dde34d055014d8ba776018c7807ce1c3d1c745675e5ab8edf429ed3ead48c5b4"
+   "bytes": 111874,
+   "sha256": "93508ea90a986a6a0d5ebe0c75f7833998235338dc44eef4fff29edcb5c173fb"
   },
   "assets/figma/core-to-messages-changelog/78-424.png": {
-   "bytes": 320590,
-   "sha256": "7523e1d50d465e845d48c006af168958624d0d88ce1b4c23652fd0cfde0023ac"
+   "bytes": 320595,
+   "sha256": "a9fdf82de224c6523a43c1a20e2c2ec04f8d478f8556455d82bdb850df0ef550"
   },
   "assets/figma/core-to-messages-changelog/78-508.png": {
-   "bytes": 114468,
-   "sha256": "5b2ab4c6049aaef4b1a31d339d23225cbefcf3beaf94420d90878470ab7c4a5d"
+   "bytes": 114467,
+   "sha256": "e5341198d1097a8bca7824aaa7e84a37ce820f3fc67dfad272948a5b6525291f"
   },
   "assets/figma/core-to-messages-changelog/78-559.png": {
-   "bytes": 117208,
-   "sha256": "a922d51bc504fec548e18c49d97112388f10562a70968afa9e084aa5c194b20f"
+   "bytes": 117191,
+   "sha256": "559e73575583dd63fb63245bcedcc75e1bd6848b199bd8002d6d08e1cb4697a0"
   },
   "assets/figma/core-to-messages-changelog/78-7.png": {
    "bytes": 36393,
@@ -345,8 +345,8 @@
    "sha256": "65d6737c7b01d632ce71642af7fefefc60a0c4cf7b4fb368c981200076e9665b"
   },
   "assets/figma/empty-and-error-states/131-309.png": {
-   "bytes": 111739,
-   "sha256": "6836e7c926ca250ba7f86ec1e646a1957a19383ede3f401306f4692acd6682d4"
+   "bytes": 111746,
+   "sha256": "8b77343760f0645b6c921954a02683b481a830382a8a9c20c9c05ce7d11294b8"
   },
   "assets/figma/empty-and-error-states/131-372.png": {
    "bytes": 159344,
@@ -637,40 +637,40 @@
    "sha256": "1d160e26fd8cff76563a534103be8529bee0108d0ca278f57f65d553cba5d2f3"
   },
   "assets/figma/sheets-dialogs-and-toasts/140-222.png": {
-   "bytes": 254647,
-   "sha256": "4caf024d7ceca76aa496b60b1a7e16b54643b2c24f51213f44eaa4dabb8704ea"
+   "bytes": 257263,
+   "sha256": "6d125e0659f813485d17e08bef6dd087095c4c2e047f1243a65e503d8b144d72"
   },
   "assets/figma/sheets-dialogs-and-toasts/140-525.png": {
-   "bytes": 108528,
-   "sha256": "84fa41ff7a3ce380f4e10dfa27a1608985a71b5b479db5a644b1c40f895fe0a6"
+   "bytes": 112085,
+   "sha256": "436fa3843715d63e7a8606760202fe97b124e55a0b736d68521d0769b4f0a6e1"
   },
   "assets/figma/sheets-dialogs-and-toasts/140-590.png": {
-   "bytes": 43306,
-   "sha256": "e031f52aa453f383797b3e6112da1333a5e2a58fd705157bc39dc5df46740e29"
+   "bytes": 44018,
+   "sha256": "b77d5729c9fc5dd189b2dca6d0c30967be2fa1944688cd1177d98466901815fb"
   },
   "assets/figma/sheets-dialogs-and-toasts/140-625.png": {
-   "bytes": 147557,
-   "sha256": "c558e71b9ece021f70cca73d2ca722fd2f832b021b6effa0aacaf4c8a806dce3"
+   "bytes": 149294,
+   "sha256": "81820ae92a38352d42d3f9712dd67dffa16e977c89f8b6b7f61913b74ee608d0"
   },
   "assets/figma/sheets-dialogs-and-toasts/140-738.png": {
-   "bytes": 53460,
-   "sha256": "8dca80adce0329f796a03cb75cb4eaaa6a603292809c163696504f73d9eceb85"
+   "bytes": 52619,
+   "sha256": "7aa782e85532e005eaac26c8df0fa1b8e16b08e6b17812906e115397d97d741e"
   },
   "assets/figma/sheets-dialogs-and-toasts/60-130.png": {
-   "bytes": 158192,
-   "sha256": "f538d22b8996b64dec9e2ef122cdc84fe96d908723d2258a9ab7049b7a394203"
+   "bytes": 158446,
+   "sha256": "5667f36be7819769d38fe10d91f18cd86e2c28565f35afe2e24dd5a80e115a61"
   },
   "assets/figma/sheets-dialogs-and-toasts/60-274.png": {
-   "bytes": 106621,
-   "sha256": "0d052ee52d239049d143200c37aa78c7457f445880a2f3308c9b95204192aa88"
+   "bytes": 106404,
+   "sha256": "ea8ec7851b054143fc4edf796b6f0ad6c013c06c3b833817a637a8fc2202506f"
   },
   "assets/figma/sheets-dialogs-and-toasts/60-345.png": {
-   "bytes": 78655,
-   "sha256": "e745ae44f9ff1d8412d37bf0cce82c83880e52d49702fab466273e863dd574fa"
+   "bytes": 78785,
+   "sha256": "234831ce0464464d2940968ce56a2e89e66efe1fc8ee22ebe145fce0c573804c"
   },
   "assets/figma/sheets-dialogs-and-toasts/60-384.png": {
-   "bytes": 46672,
-   "sha256": "59b765d7d427bba70adbc7689affaedee6d00e825229f0c690c3478615a64cab"
+   "bytes": 46584,
+   "sha256": "87a93367ae14fd668572978d2ccd55a5b4969947ed09d1c921b238ac24aed5bc"
   },
   "assets/figma/spacing-and-layout/16-166.png": {
    "bytes": 154666,
@@ -689,8 +689,8 @@
    "sha256": "42aa448a5e7d87b33c3bd5fd10b97934b147952079ae5dd4108700fe6fb9a94a"
   },
   "assets/figma/surfaces-and-layering/77-183.png": {
-   "bytes": 125591,
-   "sha256": "58ce4f4515d80bd31bcd31715a8bd3a1f85e3fef7e866243e84a7f119e1f7e0a"
+   "bytes": 124896,
+   "sha256": "4883cf8ac5de752afcc7a684fbdf0fbcac09ca23513b99d00d543d78c34b72d4"
   },
   "assets/figma/surfaces-and-layering/77-259.png": {
    "bytes": 99614,
@@ -2401,228 +2401,228 @@
    "sha256": "e029c9cf192235a6f378178e858821e0fd1075567ecb51d62ae36ba641ba7c9a"
   },
   "components/components.json": {
-   "bytes": 586903,
-   "sha256": "eb400bb640bd05cc83bb6b9a8f456011fc8576aa855c3c95ef6249fd0405843e"
+   "bytes": 582285,
+   "sha256": "7e32b179420fddd49db02d9a620d8e0e9462114431d1d98e6bb987b74aadbbb3"
   },
   "dist/android/equal-ai/res/values-night/equal_tokens.xml": {
-   "bytes": 10812,
-   "sha256": "f31dc99c7a464ac3e750b2596794d71be7d3aa8cff72421190e442f76e3c0c8f"
+   "bytes": 10951,
+   "sha256": "4c6700d53b21f97a185397f4ddd27f56891d32b257e9637ecd84f5be19bdf0fc"
   },
   "dist/android/equal-ai/res/values/equal_tokens.xml": {
-   "bytes": 32005,
-   "sha256": "f124d23bb106843b332723b49fd35ab858cb81d494a9a686b92de7392bb6c00d"
+   "bytes": 32444,
+   "sha256": "c2fa72a16e703b03721e212165f46be693830ee6cde8cdf9652e58d72fe1950e"
   },
   "dist/android/messages/res/values-night/equal_tokens.xml": {
-   "bytes": 10876,
-   "sha256": "a6d9c93947c5001684710140de5e943467f1805aadb2c33ad6843a5dcdbf7226"
+   "bytes": 11015,
+   "sha256": "7b7a37ea886fbd0077fac01f0c31e2402f9202c905a9a03a435a73f007200e72"
   },
   "dist/android/messages/res/values/equal_tokens.xml": {
-   "bytes": 32004,
-   "sha256": "6795b667e374fc2dce46ab761a3c90463d10abdf49fd7c4a2a8e0c95dab3ca0d"
+   "bytes": 32443,
+   "sha256": "2aa3e14b579427f5c1eccd5ce0d54a5ed71ed3f0c004cbd684f1e1be0755e66f"
   },
   "dist/app-code-names.json": {
-   "bytes": 54748,
-   "sha256": "41fbd276232ac5965834bc8688ae3be3684fc595316450a1dec9aaf3ba20dec8"
+   "bytes": 55277,
+   "sha256": "326b09c486339e9ec2632c66be426cd3ed61c02011539b9b87264dfa2c509baf"
   },
   "dist/css/tokens.css": {
-   "bytes": 70096,
-   "sha256": "7e56744b4f9bd491203c9928c8bf6e072b9c59bb3ab7568915ca0d884c11973a"
+   "bytes": 72130,
+   "sha256": "07784038d9a88274de07634e3fb9be9b6be099e040ba36d3742363c83f123b89"
   },
   "dist/ios/EqualAI/EqualTokens.swift": {
-   "bytes": 72412,
-   "sha256": "b84fdeadaddf7ddb500f13ef4de2f8d5b3cb8301b7fd82d96a0eefd0d1fa5b18"
+   "bytes": 73325,
+   "sha256": "5f15ea7dbc8d38f671373b872df3bf4f82a57ec68d4bb65bea08084370f8ce1b"
   },
   "dist/ios/Messages/EqualTokens.swift": {
-   "bytes": 72427,
-   "sha256": "2b03cc75db7ad8d01d11cd7fbaa67c61a0a7c93b6be4d7322824e769903895ba"
+   "bytes": 73322,
+   "sha256": "9a5f07d3699c8c59beb5341247f8dd762badff124e8003490ea3abb138920564"
   },
   "dist/json/equal-ai.dark.android.json": {
-   "bytes": 120915,
-   "sha256": "c3983471af81917502979e718fcaee21ab17f748be81b51967790a9dbd89fdcc"
+   "bytes": 122119,
+   "sha256": "49fc3128c3f992b0b8750238bca385ad178a41824963ea3b456f8862e75e0ee7"
   },
   "dist/json/equal-ai.dark.ios.json": {
-   "bytes": 120915,
-   "sha256": "a3761524852234f7c25a39b90907cb0068d3bde09dda97bb289e4556b6b8c175"
+   "bytes": 122119,
+   "sha256": "eaf9afa452006ebfbbe3a9a13ed608ab97ea96b008c711e86f9b39ab04d9628b"
   },
   "dist/json/equal-ai.light.android.json": {
-   "bytes": 120639,
-   "sha256": "20ee437e53ac8bfe99c368961999cb8c338e783d6d62cd0d53851d45db39fa67"
+   "bytes": 121843,
+   "sha256": "e355fb32fe3cb46c1919f4d9585bf7541713b62e7bbaae596a973e21e7bbdb19"
   },
   "dist/json/equal-ai.light.ios.json": {
-   "bytes": 120639,
-   "sha256": "8c136dae81bef9c97b29fb6b62bd6e8b899996b45664a0970a318ed59b4ce8d3"
+   "bytes": 121843,
+   "sha256": "4faf67a10bfbb2e88ca9e098c8e7ba1e5f2a5e242ee26da491330d6360bd8141"
   },
   "dist/json/messages.dark.android.json": {
-   "bytes": 121028,
-   "sha256": "b567cd5223c3f72e8bc17a3ee29e76f891ea5674a60cbf6ac68d70935e05e940"
+   "bytes": 122235,
+   "sha256": "d79d527f73832facfbfad8c81c9d68c3c3419f82eb367d497c2ef1dbc833f3dc"
   },
   "dist/json/messages.dark.ios.json": {
-   "bytes": 121028,
-   "sha256": "2827c6f23faf16f90675b3fccfb55c28336fe7d3fa806ccee589b0735777599a"
+   "bytes": 122235,
+   "sha256": "d30af8dd514e3a8537bf6b3b018367f359a11e280ac2914493490b2e3289cca3"
   },
   "dist/json/messages.light.android.json": {
-   "bytes": 120680,
-   "sha256": "e12c6f8f5f535ee62ef727c4045ea5f541c96f69c756025b1fb4a75f01cbe35c"
+   "bytes": 121899,
+   "sha256": "8c0eda8ff672ff6f40d3bd2fc8fc6616dcf70fdd1a69b89026740710a3c22346"
   },
   "dist/json/messages.light.ios.json": {
-   "bytes": 120680,
-   "sha256": "799ea858aeb1897960285bf7290747ba70009991d110f95722615221bb1bdf8d"
+   "bytes": 121899,
+   "sha256": "a6441727c8ad2c7b14a28c5be4da2835e8dc4263e1a2cf65e9d56ae74ecd0935"
   },
   "dist/tokens.json": {
-   "bytes": 1643257,
-   "sha256": "d0a9b8bd91a33acb6062c20080fd0c06af5196fcacf892a36ee13fdb78f644ad"
+   "bytes": 1658723,
+   "sha256": "80516aca096890ec63f46d20e419c9e14193a3ce843f42ae6b84bd9f97ea4c93"
   },
   "figma/snapshot/assets.json": {
    "bytes": 1070,
-   "sha256": "2f2df869b2c8d9f9dfa27f84c41b4bb3e6f007e6a32965e8c2e0acb27579cc7a"
+   "sha256": "fb98fbc8144b4bec0c42e6bbd4b899a520b32c54c679a11d19de8b20edc9a2ea"
   },
   "figma/snapshot/fingerprint.json": {
-   "bytes": 11768,
-   "sha256": "3850daf5a282793789d3e36fc643403b07b63d9142b22f4e7451d75086dc8a16"
+   "bytes": 11915,
+   "sha256": "1758c447b89915a31fbe968ae8ad4ab24a2257e30c4f6c4ff9584ff739e2b31f"
   },
   "figma/snapshot/layers/_illustration-inks.json": {
    "bytes": 271,
-   "sha256": "3ea6b1c403700ad32eb20cc0ac9620a337c829223fde3b947efa15d941311b29"
+   "sha256": "174fa178a7b78067739ffa01e6693be06b8d3bf993f05c0b701a986fd3516090"
   },
   "figma/snapshot/layers/_svgs.json": {
    "bytes": 805946,
-   "sha256": "2d3580f406317f107544d9e6e397525c7520cce2824ec7f0f36a6aca70d8b2b5"
+   "sha256": "61806a5d20d3191675ddc90de94f3d1d0bd83517712eec3462049db9f1c651aa"
   },
   "figma/snapshot/layers/avatars.json": {
    "bytes": 38325,
-   "sha256": "5e0f3ec4b7beaa560414234e1bb236ce95baaaa6e6aac78cae1cc112672360cc"
+   "sha256": "e2f825269898c732525dd476853206be2eddffd3d255c3a89aa021173706b5ab"
   },
   "figma/snapshot/layers/bottom-sheets.json": {
-   "bytes": 273142,
-   "sha256": "4b837ab774334a61d3632300d57761bcd1cd62123191331800f065589ddd3cc5"
+   "bytes": 272877,
+   "sha256": "3506fefd4341fa2c5b27bbe22ac455bccc532f88766e4c02b9689a1f374f142a"
   },
   "figma/snapshot/layers/buttons.json": {
-   "bytes": 82033,
-   "sha256": "e0fcee367cbf8b5d6f382c1b97c800cb7fed333959dc798603c28575fa405bd5"
+   "bytes": 73630,
+   "sha256": "02887f58df23b148dad3190563c753019642c4aa462a4d20285fe1f4389c4bc8"
   },
   "figma/snapshot/layers/call-surfaces.json": {
    "bytes": 27434,
-   "sha256": "1ed4bdd332b56fbee4c61ba8a4f0da0cba5245af34b7ec2a1f7efb585fdd9045"
+   "sha256": "081259b6f67def333b8482842b1adedf07fdcd58d68cb1abc6deeb852880b801"
   },
   "figma/snapshot/layers/cards-and-banners.json": {
    "bytes": 86963,
-   "sha256": "04e00e2653e2a24694ec8cf1ca5f6059cf093f0d78aa4ef7debec6e26e57b4a1"
+   "sha256": "acbc81a39cc358ece5b9b17bbbce241018c278a7cb57346314edf017d96ea8f1"
   },
   "figma/snapshot/layers/chat-timeline-equal-ai.json": {
    "bytes": 72301,
-   "sha256": "12c47caa1264a534d91e9e1d1d1b9d2d1e17a1e353c4be35b6485c4e9a17ac01"
+   "sha256": "32cf5e00c660404edc3b24beb312d8bc234267681cf6a866b8f70a2e1716520c"
   },
   "figma/snapshot/layers/chips-badges-and-tags.json": {
    "bytes": 56716,
-   "sha256": "1f4a491beb03679697efb48e10817dc0a6c8e65766652bb1fe676da2175ad6f4"
+   "sha256": "f46392ea56b89db11756886a3f783541b62228444b25b5dc4678e123f31807d2"
   },
   "figma/snapshot/layers/color.json": {
-   "bytes": 461136,
-   "sha256": "a4a8f87539daa73570720828ad1259e8c8b701bdddb0ff6a6bf865719be9b82f"
+   "bytes": 461120,
+   "sha256": "513f9c973eec20978b0f82c33d369cbbb490848969d7c473a1e9d7eca446fa01"
   },
   "figma/snapshot/layers/core-to-messages-changelog.json": {
-   "bytes": 150768,
-   "sha256": "3f3e873a6525339caf5add6e688c7189d3873877497c25fe4b1d2ffc0e0bef01"
+   "bytes": 152725,
+   "sha256": "d31af9ec14142d82ce8164d3b268985b467330f25ecdc3a2bb27aa6e73a055cb"
   },
   "figma/snapshot/layers/cover.json": {
    "bytes": 11442,
-   "sha256": "49a358c8e442e695f4d9ce143196a16be20f11c5b34c99d5f68049765d8a152d"
+   "sha256": "397522b71298ea59a5f12834e5db7e389772c86ce31536400f4a7032f55c8d03"
   },
   "figma/snapshot/layers/elevation-opacity-and-motion.json": {
    "bytes": 60617,
-   "sha256": "b4bb7f9186293eff9c121aa8e5d25b1dc8119654184fc4e8edacb7635a07b103"
+   "sha256": "db3729f17e56fbcf8a5cce3c609e80aee361d244d5e4200411c6b914dfe48a1e"
   },
   "figma/snapshot/layers/empty-and-error-states.json": {
-   "bytes": 94803,
-   "sha256": "d15405095a3f7cb5d13a6c125546f32048bc29858ee2422c040c436bf590e7df"
+   "bytes": 94677,
+   "sha256": "bb2f4ef17bedbd47170788694404e0f9434fffc553d73aedcd51f2b178a2a3ed"
   },
   "figma/snapshot/layers/feedback-and-loading.json": {
-   "bytes": 53399,
-   "sha256": "2312ab758de8c462c7b676c1f87dee97d01c279e623927bedeb8b33ad4206c97"
+   "bytes": 53273,
+   "sha256": "e467fa243a4e95c101cf0a4841c7c124917380762f962d672d2f85688153a18d"
   },
   "figma/snapshot/layers/getting-started.json": {
    "bytes": 33891,
-   "sha256": "28bc634107089c8ab881ae675f2eedc68309e0c80b4615f146197e57ca284adc"
+   "sha256": "18f5707d8dc7e8b2f3d2e9f74543b1c36c618419352e6608543e649ce1698628"
   },
   "figma/snapshot/layers/iconography.json": {
    "bytes": 183952,
-   "sha256": "3e0c90a8a2fe9db2b84723ba458dd81bd13b0d486a640f5ac30335960fa789d3"
+   "sha256": "fe74e7e8293ae39dd950fb81dce5bc223e8eea643277d3b952e676b1b7ee60e7"
   },
   "figma/snapshot/layers/illustrations.json": {
    "bytes": 59171,
-   "sha256": "c0905968abda01ba5a0dc1bc5bfcb5f0d2585b0be30a30dfa5d3070315f2d5c6"
+   "sha256": "8beee3e218b09b55d44155db609c3f75f19d1d0198732e5c1bb31666267ec27f"
   },
   "figma/snapshot/layers/inputs-and-composer.json": {
    "bytes": 90819,
-   "sha256": "00431171de52f3ea7d6c53cb38284b97c2d7b8235526804446925d8abc35fd1c"
+   "sha256": "9e4138f0eb390b072b6a003fbeceb64991bc9cf21cbf7a835d5afc512003a2b3"
   },
   "figma/snapshot/layers/lists-rows-and-cards.json": {
    "bytes": 50996,
-   "sha256": "30929070f976be667644b12df640e5296f2e1f4beded65297b106ef9937dffa7"
+   "sha256": "6cbba9473940035b450717b7b67e0525c999dee89d6beb2221884064ae7624cb"
   },
   "figma/snapshot/layers/message-types.json": {
    "bytes": 80279,
-   "sha256": "046d43bd73177b315b30bce2a4f6924d2f6326d853eb084e73ac3633c24d18bc"
+   "sha256": "b24ff9f053544cefa5517b6a6d7a253a6abdb84b71c58d4bd24d9ccd2606d9aa"
   },
   "figma/snapshot/layers/messaging.json": {
    "bytes": 108403,
-   "sha256": "0a9f540428abd86ab6e6bd2fd16555cb4efe54e13592b550483c71af7fda41d2"
+   "sha256": "ca5c60192e46784df7bc20e8e13da1fbd4f36a93ab434b47b9daed7a4bc8b004"
   },
   "figma/snapshot/layers/navigation.json": {
    "bytes": 48407,
-   "sha256": "820c2f593e79a9e5c4ceea4e9e86e85f5d97789f842ba2e6a46063e8e93ab43d"
+   "sha256": "edb07f22d749e12e1cfbee1e6e74de9d01c07ea52d54b6acb455f9d762f7df3d"
   },
   "figma/snapshot/layers/platform-ios-and-android.json": {
    "bytes": 34770,
-   "sha256": "ee2986eedaaac704cfad60fe729cd595c25cb81c11240ed38d4c7e5d09c113d6"
+   "sha256": "50a3ad18c1a4329c81675555f03c2c37796b7808d426ab2c759e6f127db483d2"
   },
   "figma/snapshot/layers/radius-stroke-and-size.json": {
    "bytes": 100636,
-   "sha256": "2a045dc316f08e2877c0ee1ffb9d702f8050edcba1396477376c5c510341b28c"
+   "sha256": "13e49442ecd4ea300ca5aa63f6a83794da56869d3416d0832707d76c2d91a405"
   },
   "figma/snapshot/layers/selection-controls.json": {
    "bytes": 34060,
-   "sha256": "873d1c191626c3a5eab61d450215fb03ac1bf391e5f4a9d4e704d4c850daaa18"
+   "sha256": "5951ae25361896b1dcd8a2c7a1329a9ef2f9c870a75e1d8e5f37a61f70a7399d"
   },
   "figma/snapshot/layers/sheets-dialogs-and-toasts.json": {
-   "bytes": 104697,
-   "sha256": "52517b03c6c8b1b084dfef329961986fcc6e633e29cdf1bb6616bf968c6f1240"
+   "bytes": 104368,
+   "sha256": "5b426ac6651e639309b77c298c5900be3502133797ce0643e9834f697d95db33"
   },
   "figma/snapshot/layers/spacing-and-layout.json": {
    "bytes": 62699,
-   "sha256": "2c51a800418ea611fdbcbc94fb0845b24d4d4aaea929a4d52df62f6de859c16b"
+   "sha256": "8d1132720e8642b158c4ce4e52e7be0b73f0d03fc07247283133d43c8d2acc1c"
   },
   "figma/snapshot/layers/surfaces-and-layering.json": {
-   "bytes": 48073,
-   "sha256": "8574440aa94d850f6d7f776d089552a204492dc2f3ca39cb5b29fc2538cbf7cc"
+   "bytes": 48057,
+   "sha256": "c9bc60b43659da3b0a6aa21b14fdde2842b61e1a499f6c8502bbaaeb69a3525f"
   },
   "figma/snapshot/layers/token-usage-map.json": {
    "bytes": 358303,
-   "sha256": "4b3abedc1f58c77426d0dbc0a771d49b67d1ea0b03a3dcb39b26c5092deec73d"
+   "sha256": "31ad314760c376974b284dcd2889a1cf7bb07a908ce5f661868b99b55f7a4177"
   },
   "figma/snapshot/layers/typography.json": {
    "bytes": 76578,
-   "sha256": "6acfa78cffcae44074fdac836a45377b7012c669a40dab4f2887615e17bd3f6b"
+   "sha256": "a9ac64dddd100387cd9312c67244637b94b7deab0ba3d5a5d9f7151b7546bdab"
   },
   "figma/snapshot/resolved-by-figma.json": {
-   "bytes": 100497,
-   "sha256": "d643d7b280034a8a2ba25ce53914118d82162c624d55f2e31e01422b05d625e7"
+   "bytes": 101601,
+   "sha256": "6db8e740b52d66a782885c6bc48a6ecd9982c6a7636ea5c648ea436a21967658"
   },
   "figma/snapshot/structure.raw.json": {
-   "bytes": 328530,
-   "sha256": "f203f254a23ef73c86d518d5aed03dcab8d617a60ef849941dd9da8f69df7475"
+   "bytes": 326828,
+   "sha256": "87d193c56c71da56112f5203b6837097eb56fd656c64438076f55b485578ed6b"
   },
   "figma/snapshot/variables.raw.json": {
-   "bytes": 204565,
-   "sha256": "93dd734966dbcee90281ad26104cfc79681a1a74048a1e11ec9cfc31f2fd0246"
+   "bytes": 206422,
+   "sha256": "5f5b5ced743fb2eae541b98d29b466fa3247310da0f17b63527116ed36dd2e58"
   },
   "tokens/brand/equal-ai.tokens.json": {
-   "bytes": 11824,
-   "sha256": "5dad1b64caa422473bb1c25cbad4fe1812b37a11fe0ea33f9c88b33806ecb9cc"
+   "bytes": 13990,
+   "sha256": "0ab44807aa8ba8b5977abf0ef65793ed7f1ebde08ae76fd117151c15276f4d92"
   },
   "tokens/brand/messages.tokens.json": {
-   "bytes": 11831,
-   "sha256": "4fa715ef4cc804ca0759b739360616463ca870e04da12e47faa9014fc0fc4d0f"
+   "bytes": 13996,
+   "sha256": "35a273ccd5d437d00c928693a29f5cd97418c237458eba245d4ac906742e8558"
   },
   "tokens/core/elevation.tokens.json": {
    "bytes": 7010,
@@ -2673,12 +2673,12 @@
    "sha256": "297981ec9f7eebdc3b0c0bc50181b7bad247b342fc4716d129dc9a8191782ad1"
   },
   "tokens/theme/dark.tokens.json": {
-   "bytes": 112624,
-   "sha256": "9ed91acce28c3ced38a6420cf3cdee2ef9705025ca1f29dad9eeee34395ac810"
+   "bytes": 114124,
+   "sha256": "3dfba3adbd209070cca0b315e1cd3fb629ffeb5f22da40c84c76c35059eba196"
   },
   "tokens/theme/light.tokens.json": {
-   "bytes": 112702,
-   "sha256": "837014fc599dcc200553eddd9a63327fcde2660d368055a23842147ccc812bc8"
+   "bytes": 114204,
+   "sha256": "f5e5a1b2a0d99f224cd9935abfe429361cc754f4b57d7cea7feeb1ff00a2ee8e"
   }
  }
 }
