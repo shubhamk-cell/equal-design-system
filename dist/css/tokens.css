@@ -1,4 +1,4 @@
-/* Equal design tokens. Generated from the Figma export of 2026-12-18T09:25:17.685Z by scripts/ingest.py. Do not edit. */
+/* Equal design tokens. Generated from the Figma export of 2026-12-21T09:24:12.537Z by scripts/ingest.py. Do not edit. */
 /* Set data-brand="equal-ai|messages", data-theme="light|dark" and data-platform="ios|android" on any ancestor. */
 /* The default is Equal AI, light, iOS. Lengths are px: 1 px is 1 pt on iOS and 1 dp (or sp for text) on Android. */
 
@@ -486,6 +486,12 @@
   --eq-brand-component-button-on-tonal-dark: #BAFF29;
   --eq-color-component-button-tonal: rgba(0, 177, 64, 0.08);
   --eq-color-component-button-on-tonal: #00B140;
+  --eq-spacing-layout-sheet-top: 24px;
+  --eq-spacing-layout-block-gap: 24px;
+  --eq-size-layout-state-art: 160px;
+  --eq-size-layout-state-text-width: 320px;
+  --eq-size-layout-tag-height: 20px;
+  --eq-size-layout-field-height: 48px;
 }
 
 [data-theme="dark"] {

@@ -1,5 +1,5 @@
 // Equal design tokens for Equal AI on iOS.
-// Generated from the Figma export of 2026-12-18T09:25:17.685Z by scripts/ingest.py. Do not edit.
+// Generated from the Figma export of 2026-12-21T09:24:12.537Z by scripts/ingest.py. Do not edit.
 // Lengths are points. Durations are seconds. Colours follow the light or dark appearance.
 // swiftlint:disable all
 
@@ -839,6 +839,14 @@ public enum EqualTokens {
         public static let webBreakpointXl: CGFloat = 1280
         /// size.web.content-width
         public static let webContentWidth: CGFloat = 1200
+        /// size.layout.state-art
+        public static let layoutStateArt: CGFloat = 160
+        /// size.layout.state-text-width
+        public static let layoutStateTextWidth: CGFloat = 320
+        /// size.layout.tag-height
+        public static let layoutTagHeight: CGFloat = 20
+        /// size.layout.field-height
+        public static let layoutFieldHeight: CGFloat = 48
     }
 
     public enum Spacing {
@@ -908,6 +916,10 @@ public enum EqualTokens {
         public static let layoutBubbleRunGap: CGFloat = 2
         /// spacing.layout.bubble-turn-gap
         public static let layoutBubbleTurnGap: CGFloat = 16
+        /// spacing.layout.sheet-top
+        public static let layoutSheetTop: CGFloat = 24
+        /// spacing.layout.block-gap
+        public static let layoutBlockGap: CGFloat = 24
     }
 
     public enum Stroke {

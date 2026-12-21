@@ -2,6 +2,17 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.6.0 (2026-12-21)
+
+From the Figma export of 2026-12-21T09:24:12Z. A minor release: six tokens and two components added, nothing removed or renamed. 750 tokens, 62 text styles, 310 icons. Decision D23, approved by the owner on 21 Dec 2026.
+
+- **One look per element** (both apps, iOS and Android). The new guide page *Element contract & placement* gives each element one text role, one spacing set and one size: top bar title, screen title, section header, row, card, sheet, sheet close, state, chip, tag and badge, field, small text, icons by place and chat. Every text is a role (no raw type steps, no weight or bold on a role); DM Sans only through the DS font cascade; each app reaches the DS through one token layer.
+- **Placement rules:** a fixed order per surface (screen, sheet, row, card, state); gaps by how related things are (4, 8, 12, 16, 24, 32; a gap inside a group is smaller than the gap between groups); leading alignment unless the surface leads with art; one focal point; actions by job (a decision step pins its action at the bottom, a content screen puts actions after what they act on, the top bar is for navigation only, with no text buttons); back leading, close trailing.
+- **New tokens:** `spacing.layout.sheet-top` (24) and `spacing.layout.block-gap` (24); `size.layout.state-art` (160), `size.layout.state-text-width` (320), `size.layout.tag-height` (20) and `size.layout.field-height` (48).
+- **New components:** *State* (Kind: Empty, Error, No internet, Permission × Size: Full, Inline), the one look for empty and error states; *Sheet close* (iOS, Android), the one close control for content sheets. The seven earlier empty and error sets stay as records of what the apps ship, tagged Retired by D23.
+- **Fixed:** `text.role.appBarTitle` is the top bar title on both platforms (iOS sets it on the navigation bar, so bar titles are DM Sans). Section headers are `color.text.secondary` (the Settings group header was text/primary at 80%, which no token gives). Settings rows take the 24 row icon like every row.
+- Not in this release: the orb (dark lime orb, Orb component, glyph contrast; D24) and the iOS 26 bar heights, which wait for a measurement.
+
 ## 2.5.0 (2026-12-18)
 
 From the Figma export of 2026-12-18T09:25:17Z. A minor release: six tokens added, none removed or deprecated; Button and Sheet action lose the kinds the rule retires. 744 tokens, 62 text styles, 310 icons. Decision D22, approved by the owner on 18 Dec 2026.

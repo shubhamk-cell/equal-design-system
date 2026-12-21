@@ -42,6 +42,6 @@
   "sheets": {
     "pages": ["Bottom sheets"],
     "nameContains": "sheet",
-    "except": ["Sheet action*"]
+    "except": ["Sheet action*", "Sheet close*"]
   }
 }

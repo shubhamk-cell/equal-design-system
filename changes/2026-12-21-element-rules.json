@@ -1,0 +1,164 @@
+{
+  "id": "2026-12-21-element-rules",
+  "title": "Strict element rules: one look per element, placed by rule",
+  "date": "2026-12-21T09:28:30Z",
+  "status": "approved",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Owner, 21 Dec 2026: everything should have a strict rule; the same element must never use different DS tokens, and the plugin has to be smart in placing things. A read-only audit of both iOS apps found the same element picking different tokens: sheet titles in three styles and tops from 4 to 40, five and six section-header looks, 14 chevron sizings, eight error layouts, chips in seven heights and nine fonts, fields in five heights. Approved by the owner on 21 Dec 2026 (D23) with the recommended choices: state art 160, chips 36, fields 48, each brand keeps its main-list avatar, Orb onboarding adopts the DS.",
+  "decision": "D23",
+  "bump": "minor",
+  "version": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-21T09:28:40Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-21T09:24:12.537Z",
+    "previousExport": "2026-12-18T09:25:17.685Z"
+  },
+  "base": "c51061e",
+  "notes": "Rule (equal-ds-element-rules-proposal.md, owner's workspace). A, one look per element: a contract table gives each element (top bar title, screen title, section header, row, card, sheet, sheet close, state, chip, tag and badge, field, small text, icons by place, chat) one text role, one spacing set and one size, in both apps and on both platforms; every text is a role (no raw steps, no weight overrides); DM Sans only through the DS cascade; one token layer per app. B, placement: a fixed order per surface; gaps by relationship (4, 8, 12, 16, 24, 32; inside a group smaller than between groups); leading unless art-led; one focal point; actions by job (decision steps pinned at the bottom, content screens inline, one item on its row or card, the top bar for navigation only, no text buttons there); back leading, close trailing; groups of at least two rows; text wraps. C, checks: lint look rules and a looks inventory in the skill. Figma, from the restore point Before D23 (version 2435337342668532175): new layout roles spacing layout/sheet-top 24 and layout/block-gap 24, size layout/state-art (illustration/xl 160), layout/state-text-width 320, layout/tag-height 20, layout/field-height (control/height-regular 48); descriptions of pill-height, row-avatar, row-icon, section-spacing and sheet-margin name their D23 job. New components: State (Kind Empty, Error, No internet, Permission x Size Full, Inline) and Sheet close (iOS, Android). The seven empty and error sets stay as records of what the apps ship, tagged Retired by D23. Role/appBarTitle is the top bar title on both platforms (iOS sets it on the navigation bar). Settings group header is Role/sectionHeader in text/secondary, 12 above the card (closes the section-header colour gap). Iconography: settings rows take 24 like every row. New guide page Element contract & placement. Bottom sheets and Empty & error states intros, Changelog row. Apps are not changed by the DS; the per-app list is in the proposal. Open, separate: D24 (orb: dark lime orb, Orb component, glyph contrast) and the iOS 26 bar measurement. Bump: minor (2.6.0), additions only.",
+  "summary": {
+    "component add": 2,
+    "component describe": 8,
+    "token add": 6,
+    "token describe": 5
+  },
+  "items": [
+    {
+      "kind": "token",
+      "name": "size.layout.field-height",
+      "action": "add",
+      "after": {
+        "*": "48px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "size.layout.state-art",
+      "action": "add",
+      "after": {
+        "*": "160px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "size.layout.state-text-width",
+      "action": "add",
+      "after": {
+        "*": "320px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "size.layout.tag-height",
+      "action": "add",
+      "after": {
+        "*": "20px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "spacing.layout.block-gap",
+      "action": "add",
+      "after": {
+        "*": "24px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "spacing.layout.sheet-top",
+      "action": "add",
+      "after": {
+        "*": "24px"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "size.layout.pill-height",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "size.layout.row-avatar",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "size.layout.row-icon",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "spacing.layout.section-spacing",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "spacing.layout.sheet-margin",
+      "action": "describe"
+    },
+    {
+      "kind": "component",
+      "name": "Sheet close",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "State",
+      "action": "add",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Empty state · Equal AI",
+      "action": "describe",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Empty state · Messages",
+      "action": "describe",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Error screen · Equal AI",
+      "action": "describe",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Error state · Messages",
+      "action": "describe",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Error view · Equal AI",
+      "action": "describe",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "List row error · Equal AI",
+      "action": "describe",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Search empty · Equal AI",
+      "action": "describe",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Settings group",
+      "action": "describe",
+      "page": "Lists, rows & cards"
+    }
+  ]
+}

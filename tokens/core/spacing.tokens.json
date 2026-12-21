@@ -471,7 +471,7 @@
    "section-spacing": {
     "$type": "dimension",
     "$value": "{spacing.scale.xl}",
-    "$description": "Between sections (32).",
+    "$description": "Between sections (32); 16 when a section header is the first thing under the top bar (D23).",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "5:20",
@@ -657,6 +657,7 @@
    "sheet-margin": {
     "$type": "dimension",
     "$value": "{spacing.scale.large}",
+    "$description": "Every side of every sheet, actions included (D23).",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "5:28",
@@ -860,6 +861,56 @@
       },
       "appCodeNote": {
        "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "sheet-top": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.large}",
+    "$description": "Space under the grabber to a sheet's first element (24). Use for: every bottom sheet, both apps. Never for: screens (the top bar sets that). · Not in app code yet.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "554:7",
+      "figmaName": "layout/sheet-top",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "D23"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "block-gap": {
+    "$type": "dimension",
+    "$value": "{spacing.scale.large}",
+    "$description": "From a block to what it leads to (24): art to its title, body or content to its actions. Use for: sheets, states, forms. Never for: gaps inside a group (title-gap, row-text-gap) or between sections (section-spacing). · Not in app code yet.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "554:8",
+      "figmaName": "layout/block-gap",
+      "collection": "Spacing",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "D23"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
       },
       "units": {
        "ios": "pt",

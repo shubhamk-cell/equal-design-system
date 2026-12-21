@@ -3548,7 +3548,7 @@
      },
      "lineHeight": 1.272727
     },
-    "$description": "Title in the Material top app bar. iOS has no role: the system navigation bar draws the title (Apple inline title 17/22 shown for reference).\niOS: — (system navigation bar) — n/a\nAndroid: EqualTheme.typography.appBarTitle — TitleLarge 22/28sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Title in the top bar of every pushed screen, both platforms.\niOS: set on the navigation bar appearance (UINavigationBarAppearance titleTextAttributes) at 17/22 SemiBold, the Apple inline title, so bar titles are DM Sans, never SF Pro.\nAndroid: EqualTheme.typography.appBarTitle — TitleLarge 22/28sp SemiBold\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/appBarTitle",
@@ -3556,7 +3556,7 @@
       "origin": "equal-ai",
       "tags": [
        "Core",
-       "Android only"
+       "D23"
       ],
       "lineHeightPx": 28,
       "letterSpacing": {

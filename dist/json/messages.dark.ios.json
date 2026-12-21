@@ -7927,5 +7927,47 @@
    "alpha": 1,
    "hex": "#f7f7f7"
   }
+ },
+ "spacing.layout.sheet-top": {
+  "$type": "dimension",
+  "$value": {
+   "value": 24,
+   "unit": "px"
+  }
+ },
+ "spacing.layout.block-gap": {
+  "$type": "dimension",
+  "$value": {
+   "value": 24,
+   "unit": "px"
+  }
+ },
+ "size.layout.state-art": {
+  "$type": "dimension",
+  "$value": {
+   "value": 160,
+   "unit": "px"
+  }
+ },
+ "size.layout.state-text-width": {
+  "$type": "dimension",
+  "$value": {
+   "value": 320,
+   "unit": "px"
+  }
+ },
+ "size.layout.tag-height": {
+  "$type": "dimension",
+  "$value": {
+   "value": 20,
+   "unit": "px"
+  }
+ },
+ "size.layout.field-height": {
+  "$type": "dimension",
+  "$value": {
+   "value": 48,
+   "unit": "px"
+  }
  }
 }

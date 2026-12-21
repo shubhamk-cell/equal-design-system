@@ -590,6 +590,7 @@
    "row-icon": {
     "$type": "dimension",
     "$value": "{size.icon.large}",
+    "$description": "Leading icon of every row, settings rows included (D23).",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "5:74",
@@ -613,6 +614,7 @@
    "row-avatar": {
     "$type": "dimension",
     "$value": "{size.avatar.medium}",
+    "$description": "Person avatar in every row except the main conversation list (D23), which uses the brand's list avatar (avatar/list 52 Equal AI, avatar/chat-list 60 Messages).",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "5:75",
@@ -639,6 +641,7 @@
      "value": 36,
      "unit": "px"
     },
+    "$description": "Chip height, both apps (D23): filter and choice chips. Never for tags (tag-height 20).",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "5:76",
@@ -748,6 +751,112 @@
       },
       "appCodeNote": {
        "android": "not built yet (Messages extension)"
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "state-art": {
+    "$type": "dimension",
+    "$value": "{size.illustration.xl}",
+    "$description": "Art of a full empty, error, no-internet or permission state (160). Use for: the State component, Size=Full. Never for: inline states (illustration/small 64 tile) or onboarding art. · Not in app code yet.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "554:9",
+      "figmaName": "layout/state-art",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "D23"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "state-text-width": {
+    "$type": "dimension",
+    "$value": {
+     "value": 320,
+     "unit": "px"
+    },
+    "$description": "Widest a centred text block runs (320). Use for: titles and bodies of states and art-led sheets. Never for: leading-aligned text (it runs between the margins). · Not in app code yet.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "554:10",
+      "figmaName": "layout/state-text-width",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "D23"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "tag-height": {
+    "$type": "dimension",
+    "$value": {
+     "value": 20,
+     "unit": "px"
+    },
+    "$description": "Height of a tag and a count badge (20). Use for: New, Pro, Outgoing tags and unread counts, both apps. Never for: chips (pill-height 36). · Not in app code yet.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "554:11",
+      "figmaName": "layout/tag-height",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "D23"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
+      },
+      "units": {
+       "ios": "pt",
+       "android": "dp"
+      }
+     }
+    }
+   },
+   "field-height": {
+    "$type": "dimension",
+    "$value": "{size.control.height-regular}",
+    "$description": "Height of a single-line text field and search field (48). Use for: every field, both apps; the composer starts here and grows. Never for: code and amount entry (Code field). · Not in app code yet.",
+    "$extensions": {
+     "in.equal.ds": {
+      "figmaId": "554:12",
+      "figmaName": "layout/field-height",
+      "collection": "Size",
+      "origin": "equal-ai",
+      "tags": [
+       "Core",
+       "D23"
+      ],
+      "appCode": {
+       "ios": null,
+       "android": null
       },
       "units": {
        "ios": "pt",

@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-18T09:25:17.685Z"
+  "exportedAt": "2026-12-21T09:24:12.537Z"
  },
  "pages": [
   {
@@ -1201,7 +1201,7 @@
    "documentationFrame": {
     "id": "13:26",
     "width": 1600,
-    "height": 4224
+    "height": 4244
    },
    "intro": [
     "FOUNDATIONS",
@@ -1220,12 +1220,12 @@
       "x": 80,
       "y": 305,
       "width": 1440,
-      "height": 352
+      "height": 372
      },
      "image": {
       "file": "assets/figma/iconography/13-31.png",
       "width": 1100,
-      "height": 352
+      "height": 372
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -1239,7 +1239,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 713,
+      "y": 733,
       "width": 1440,
       "height": 541
      },
@@ -1260,7 +1260,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1310,
+      "y": 1330,
       "width": 1440,
       "height": 1927
      },
@@ -1281,7 +1281,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3293,
+      "y": 3313,
       "width": 1440,
       "height": 835
      },
@@ -11665,7 +11665,7 @@
    "documentationFrame": {
     "id": "57:77",
     "width": 1600,
-    "height": 2583
+    "height": 2579
    },
    "intro": [
     "COMPONENTS",
@@ -11684,12 +11684,12 @@
       "x": 80,
       "y": 263,
       "width": 1440,
-      "height": 606
+      "height": 602
      },
      "image": {
       "file": "assets/figma/lists-rows-and-cards/57-82.png",
       "width": 1290,
-      "height": 606
+      "height": 602
      },
      "usesComponents": [
       "56:18",
@@ -11707,7 +11707,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 925,
+      "y": 921,
       "width": 1440,
       "height": 392
      },
@@ -11730,7 +11730,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1373,
+      "y": 1369,
       "width": 1440,
       "height": 359
      },
@@ -11751,7 +11751,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 1788,
+      "y": 1784,
       "width": 1440,
       "height": 375
      },
@@ -11770,7 +11770,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2219,
+      "y": 2215,
       "width": 1440,
       "height": 268
      },
@@ -11952,10 +11952,10 @@
      "id": "56:59",
      "name": "Settings group",
      "type": "component",
-     "description": "Settings group · Equal AI (core) · SettingsGroupCard. An UPPERCASE header (14 SemiBold, tracking 0.84, text/primary at 80%), 16 above a card: page-colour fill (ships tokens.colors.background), radius 16, padding 20 × 8 on the Settings root (16 × 12 on detail screens), rows split by a 1 divider (stroke/medium, ships onBackground 8%). 4 call sites: Settings, Account & data, AI personalisation, addresses.",
+     "description": "Settings group · Equal AI (core) · SettingsGroupCard. An UPPERCASE Role/sectionHeader in text/secondary, section-header-gap 12 above the card (D23; ships 14 SemiBold, tracking 0.84, text/primary at 80%, 16 gap): page-colour fill (ships tokens.colors.background), radius 16, padding 20 × 8 on the Settings root (16 × 12 on detail screens), rows split by a 1 divider (stroke/medium, ships onBackground 8%). 4 call sites: Settings, Account & data, AI personalisation, addresses.",
      "size": {
       "width": 361,
-      "height": 222
+      "height": 218
      },
      "properties": {
       "Header": {
@@ -11979,13 +11979,17 @@
       "platform.type.rowTitle.line-height",
       "platform.type.rowTitle.weight",
       "platform.type.sectionHeader.line-height",
+      "platform.type.sectionHeader.size",
       "platform.type.sectionHeader.weight",
       "radius.layout.card",
       "radius.layout.inner",
       "spacing.layout.row-gap",
+      "spacing.layout.section-header-gap",
       "typography.family.base"
      ],
-     "textStyles": [],
+     "textStyles": [
+      "text.role.sectionHeader"
+     ],
      "elevation": [],
      "brands": [
       "equal-ai"
@@ -13931,12 +13935,12 @@
    "documentationFrame": {
     "id": "153:139",
     "width": 1600,
-    "height": 9792
+    "height": 9834
    },
    "intro": [
     "COMPONENTS · EQUAL AI + MESSAGES",
     "Bottom sheets",
-    "Every bottom sheet both apps ship, drawn from code (Equal AI: origin/develop; Messages: its own look). Equal AI sheets sit on DSSheetSurface with 28 top corners, a 3D illustration and full-width Sheet actions. Messages sheets use the system sheet shape, Role type and the shared Button. Every sheet, in both brands, is bg/sheet (D21). Android follows iOS for every sheet."
+    "Every bottom sheet both apps ship, drawn from code (Equal AI: origin/develop; Messages: its own look). Equal AI sheets sit on DSSheetSurface with 28 top corners, a 3D illustration and full-width Sheet actions. Messages sheets use the system sheet shape, Role type and the shared Button. Every sheet, in both brands, is bg/sheet (D21). Android follows iOS for every sheet. Every sheet has the same anatomy (D23): grabber always, sheetTitle, sheet-margin 24 on every side, sheet-top 24 under the grabber, block-gap 24 before the actions, leading-aligned unless it leads with art. Content sheets close with the Sheet close button, top trailing; decision sheets close by swipe and their Text way-out."
    ],
    "sections": [
     {
@@ -13948,7 +13952,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 284,
+      "y": 326,
       "width": 1440,
       "height": 798
      },
@@ -13972,7 +13976,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1138,
+      "y": 1180,
       "width": 1440,
       "height": 1217
      },
@@ -13995,7 +13999,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2411,
+      "y": 2453,
       "width": 1440,
       "height": 1782
      },
@@ -14021,7 +14025,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4249,
+      "y": 4291,
       "width": 1440,
       "height": 4847
      },
@@ -14054,7 +14058,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 9152,
+      "y": 9194,
       "width": 1440,
       "height": 544
      },
@@ -15084,6 +15088,50 @@
      "brands": [
       "messages"
      ]
+    },
+    {
+     "id": "556:2231",
+     "name": "Sheet close",
+     "type": "component-set",
+     "description": "Sheet close · both apps (D23). The one close control for a sheet: a 16 glyph (SF xmark on iOS, Material close on Android) in text/primary, in a 32 circle of bg/raised with its stroke/medium edge, inside the 44 tap area. Top trailing, 16 from the top and side. Only on content sheets (lists, pickers, share, info without actions). Decision sheets have none: they close by swipe and their Text way-out (D22). Never a \"Cancel\" or \"Done\" text button in a sheet toolbar, never on the leading side.",
+     "size": {
+      "width": 160,
+      "height": 92
+     },
+     "properties": {
+      "Platform": {
+       "type": "variant",
+       "default": "iOS",
+       "options": [
+        "iOS",
+        "Android"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "556:2223",
+       "name": "Platform=iOS",
+       "width": 44,
+       "height": 44
+      },
+      {
+       "id": "556:2227",
+       "name": "Platform=Android",
+       "width": 44,
+       "height": 44
+      }
+     ],
+     "tokens": [
+      "color.bg.raised",
+      "color.stroke.medium",
+      "size.control.height-small",
+      "size.control.min-tap-target",
+      "stroke.border"
+     ],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
     }
    ]
   },
@@ -18613,12 +18661,12 @@
    "documentationFrame": {
     "id": "125:21",
     "width": 1800,
-    "height": 8658
+    "height": 8679
    },
    "intro": [
     "COMPONENTS · EQUAL AI + MESSAGES",
     "Empty & error states",
-    "What a screen shows when it has nothing to list yet, and when something failed. Equal AI uses the DS EmptyStateView and ErrorStateScreen with its own 3D art; search and older screens have their own layouts. Messages uses its ink illustrations in StateLayout. Every example is an instance of the components to the right; copy is what ships."
+    "What a screen shows when it has nothing to list yet, and when something failed. Equal AI uses the DS EmptyStateView and ErrorStateScreen with its own 3D art; search and older screens have their own layouts. Messages uses its ink illustrations in StateLayout. Every example is an instance of the components to the right; copy is what ships. New screens use the State component (D23): one look for empty, error, no-internet and permission states, Full or Inline. The sets below record what each app ships today."
    ],
    "sections": [
     {
@@ -18630,7 +18678,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 284,
+      "y": 305,
       "width": 1640,
       "height": 1382
      },
@@ -18653,7 +18701,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1722,
+      "y": 1743,
       "width": 1640,
       "height": 736
      },
@@ -18676,7 +18724,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2514,
+      "y": 2535,
       "width": 1640,
       "height": 736
      },
@@ -18699,7 +18747,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3306,
+      "y": 3327,
       "width": 1640,
       "height": 626
      },
@@ -18718,7 +18766,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 3988,
+      "y": 4009,
       "width": 1640,
       "height": 270
      },
@@ -18739,7 +18787,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4314,
+      "y": 4335,
       "width": 1640,
       "height": 857
      },
@@ -18762,7 +18810,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5227,
+      "y": 5248,
       "width": 1640,
       "height": 878
      },
@@ -18785,7 +18833,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6161,
+      "y": 6182,
       "width": 1640,
       "height": 336
      },
@@ -18808,7 +18856,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6553,
+      "y": 6574,
       "width": 1640,
       "height": 757
      },
@@ -18829,7 +18877,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 7366,
+      "y": 7387,
       "width": 1640,
       "height": 765
      },
@@ -18848,7 +18896,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 8187,
+      "y": 8208,
       "width": 1640,
       "height": 375
      },
@@ -18866,7 +18914,7 @@
      "id": "124:245",
      "name": "Empty state · Equal AI",
      "type": "component-set",
-     "description": "Empty state · Equal AI (core) · DS EmptyStateView (wraps ContentUnavailableView). Art at its image size, 10 above the title; title Title 3 SemiBold (20) text/primary; description Subhead 15 in text/secondary (ships onButtonDisabled #5E5E5E / #D1D3D9), centred; optional CTA: PrimaryActionButton full width, 8 above. SF-symbol art is tinted text/secondary (ships onButtonDisabled at 60%). 3D art comes from Illustrations (light/dark art swaps with the Theme variant). Kinds as shipped: Chats (ChatsEmptyMascot 194, “Meet Your Assistant”), Addresses (306), Instructions and Collection (182, gated off), Muted contacts and Call history (no art), No results (magnifyingglass 60), Content not found (deep link, 80), and the RemoveAccount results at 180 (Logged out, Account deleted, Consent revoked). Android: the same layout in Compose with the Material equivalents.",
+     "description": "Retired by D23: new screens use State (Kind × Size). This set records what the app ships today. Empty state · Equal AI (core) · DS EmptyStateView (wraps ContentUnavailableView). Art at its image size, 10 above the title; title Title 3 SemiBold (20) text/primary; description Subhead 15 in text/secondary (ships onButtonDisabled #5E5E5E / #D1D3D9), centred; optional CTA: PrimaryActionButton full width, 8 above. SF-symbol art is tinted text/secondary (ships onButtonDisabled at 60%). 3D art comes from Illustrations (light/dark art swaps with the Theme variant). Kinds as shipped: Chats (ChatsEmptyMascot 194, “Meet Your Assistant”), Addresses (306), Instructions and Collection (182, gated off), Muted contacts and Call history (no art), No results (magnifyingglass 60), Content not found (deep link, 80), and the RemoveAccount results at 180 (Logged out, Account deleted, Consent revoked). Android: the same layout in Compose with the Material equivalents.",
      "size": {
       "width": 1644,
       "height": 1076
@@ -18986,7 +19034,7 @@
      "id": "124:256",
      "name": "Search empty · Equal AI",
      "type": "component-set",
-     "description": "Search empty · Equal AI (core) · custom in ConversationSearchView (not the DS view). Insets 57 sides, 74 top; mascot 160 tall, 2 above the copy; title DM Sans 18 SemiBold (tracking -0.468) text/primary 80%; body 12 (tracking -0.312) at 60%, 12 apart, centred. Idle: SearchEmptyMascot; No results: SearchNoResultsMascot. Flag: off-scale type — map to Role/listTitle + Role/caption when the screen moves onto the DS.",
+     "description": "Retired by D23: new screens use State (Kind × Size). This set records what the app ships today. Search empty · Equal AI (core) · custom in ConversationSearchView (not the DS view). Insets 57 sides, 74 top; mascot 160 tall, 2 above the copy; title DM Sans 18 SemiBold (tracking -0.468) text/primary 80%; body 12 (tracking -0.312) at 60%, 12 apart, centred. Idle: SearchEmptyMascot; No results: SearchNoResultsMascot. Flag: off-scale type — map to Role/listTitle + Role/caption when the screen moves onto the DS.",
      "size": {
       "width": 906,
       "height": 407
@@ -19027,7 +19075,7 @@
      "id": "124:307",
      "name": "Empty state · Messages",
      "type": "component-set",
-     "description": "Empty state · Messages extension. Chats list: VStack 12 apart, padding 48 top/bottom and 24 sides; the 148 ink illustration (EqualIllustration, text/primary); title headline (Role/listTitle 16 SemiBold); body caption (Role/helper 13) in text/secondary, centred (title and body 6 apart for filter empties). First run (No chats) adds Primary “New chat” and Text “Invite a friend”, 8 apart. Filters: searching → illo_search “No results for “…””; Needs you and Unread → illo_caughtup; Circle, Promotions and other filters have no art. New chat (StateLayout in an empty thread): illo_wave, 12 apart, 24 padding, body in body type, max 320.",
+     "description": "Retired by D23: new screens use State (Kind × Size). This set records what the app ships today. Empty state · Messages extension. Chats list: VStack 12 apart, padding 48 top/bottom and 24 sides; the 148 ink illustration (EqualIllustration, text/primary); title headline (Role/listTitle 16 SemiBold); body caption (Role/helper 13) in text/secondary, centred (title and body 6 apart for filter empties). First run (No chats) adds Primary “New chat” and Text “Invite a friend”, 8 apart. Filters: searching → illo_search “No results for “…””; Needs you and Unread → illo_caughtup; Circle, Promotions and other filters have no art. New chat (StateLayout in an empty thread): illo_wave, 12 apart, 24 padding, body in body type, max 320.",
      "size": {
       "width": 1772,
       "height": 764
@@ -19134,7 +19182,7 @@
      "id": "128:127",
      "name": "Error screen · Equal AI",
      "type": "component-set",
-     "description": "Error screen · Equal AI (core) · ErrorStateScreen (ErrorStatePresentation) — the flagship full-screen error on Chats and Timeline first load. 3D art 192 (ErrorStateNoInternet when offline, else ErrorStateGeneric; light/dark art; capped at 120 at accessibility sizes), 10 to the text; title Title 2 SemiBold (22) text/primary, message Body 17 text/secondary (ships onButtonDisabled), 8 apart, 16 sides; a full-width green PrimaryActionButton “Try again” in a 16-padded area; a #BAFF29 28% glow (272 circle, blur 150) rising from the bottom. VoiceOver announces the title. Copy from ErrorStatesConfig.",
+     "description": "Retired by D23: new screens use State (Kind × Size). This set records what the app ships today. Error screen · Equal AI (core) · ErrorStateScreen (ErrorStatePresentation) — the flagship full-screen error on Chats and Timeline first load. 3D art 192 (ErrorStateNoInternet when offline, else ErrorStateGeneric; light/dark art; capped at 120 at accessibility sizes), 10 to the text; title Title 2 SemiBold (22) text/primary, message Body 17 text/secondary (ships onButtonDisabled), 8 apart, 16 sides; a full-width green PrimaryActionButton “Try again” in a 16-padded area; a #BAFF29 28% glow (272 circle, blur 150) rising from the bottom. VoiceOver announces the title. Copy from ErrorStatesConfig.",
      "size": {
       "width": 906,
       "height": 780
@@ -19192,7 +19240,7 @@
      "id": "128:362",
      "name": "Error view · Equal AI",
      "type": "component-set",
-     "description": "Error view · Equal AI (core) · DS ErrorView. Legacy (errorMessage:) — Instructions, MutedContacts, Addresses, CallerProfile, AssistantVoice, Onboarding: SF exclamationmark.triangle 60 in text/secondary (ships the old muted grey at 60%), default title “Error”, message, and a full-width Retry capsule (arrow.clockwise + Callout SemiBold, padding 12) in raw system red 12% with a #FF0000 1 edge and label — off-token, flagged to move to the Error screen pattern. Prominent — RemoveAccount failures and onboarding dead ends: BackgroundErrorPattern at 40% behind IconErrorExclamation 180, title/message, ≤32 gap, primary button, then the underlined “Email Support” (callout SemiBold, padding 20). Search — ConversationSearchView: SF triangle 30 light (#858484 / #B8B8B8), Body message, a Small primary “Retry” at hug width; 32 sides, 60 top. Consent denied — AI consent: the pattern behind AiConsentShield 220, Title 1 Bold, Callout in text/secondary (ships at 70%), “Allow Access” (24 sides, 32 above), underlined “Need help?” 20 below.",
+     "description": "Retired by D23: new screens use State (Kind × Size). This set records what the app ships today. Error view · Equal AI (core) · DS ErrorView. Legacy (errorMessage:) — Instructions, MutedContacts, Addresses, CallerProfile, AssistantVoice, Onboarding: SF exclamationmark.triangle 60 in text/secondary (ships the old muted grey at 60%), default title “Error”, message, and a full-width Retry capsule (arrow.clockwise + Callout SemiBold, padding 12) in raw system red 12% with a #FF0000 1 edge and label — off-token, flagged to move to the Error screen pattern. Prominent — RemoveAccount failures and onboarding dead ends: BackgroundErrorPattern at 40% behind IconErrorExclamation 180, title/message, ≤32 gap, primary button, then the underlined “Email Support” (callout SemiBold, padding 20). Search — ConversationSearchView: SF triangle 30 light (#858484 / #B8B8B8), Body message, a Small primary “Retry” at hug width; 32 sides, 60 top. Consent denied — AI consent: the pattern behind AiConsentShield 220, Title 1 Bold, Callout in text/secondary (ships at 70%), “Allow Access” (24 sides, 32 above), underlined “Need help?” 20 below.",
      "size": {
       "width": 1740,
       "height": 780
@@ -19270,7 +19318,7 @@
      "id": "128:371",
      "name": "List row error · Equal AI",
      "type": "component-set",
-     "description": "List row error · Equal AI (core) · ListRowErrorView via ErrorStateRow — pagination failures in Chats and Timeline, and CallerProfile. A centred VStack: Subhead 15 message, then a system .bordered button (Footnote Bold, padding 6 × 12, tinted button/primary); padding 8; row insets 5 / 16; clear background. Copy: “Something went wrong” / “No internet connection”, button “Try again”.",
+     "description": "Retired by D23: new screens use State (Kind × Size). This set records what the app ships today. List row error · Equal AI (core) · ListRowErrorView via ErrorStateRow — pagination failures in Chats and Timeline, and CallerProfile. A centred VStack: Subhead 15 message, then a system .bordered button (Footnote Bold, padding 6 × 12, tinted button/primary); padding 8; row insets 5 / 16; clear background. Copy: “Something went wrong” / “No internet connection”, button “Try again”.",
      "size": {
       "width": 842,
       "height": 168
@@ -19320,7 +19368,7 @@
      "id": "128:420",
      "name": "Error state · Messages",
      "type": "component-set",
-     "description": "Error state · Messages extension · StateLayout: 148 ink illustration, title (headline → Role/listTitle), message (body → Role/rowBody) in text/secondary, 4 apart, max 320, 12 between blocks, 24 padding; the action 4 lower. ErrorState: illo_error + Primary Regular “Try again” (D22; ships as .secondary) — LoadErrorView over any screen whose data failed (the top bar stays). Signed out and Update needed are full screens (EmptyState with a Primary action). Payment declined is a stage of the UPI pay sheet (title 2, full-width Primary + Text Cancel) — see Bottom sheets. Never colour alone; no apologies.",
+     "description": "Retired by D23: new screens use State (Kind × Size). This set records what the app ships today. Error state · Messages extension · StateLayout: 148 ink illustration, title (headline → Role/listTitle), message (body → Role/rowBody) in text/secondary, 4 apart, max 320, 12 between blocks, 24 padding; the action 4 lower. ErrorState: illo_error + Primary Regular “Try again” (D22; ships as .secondary) — LoadErrorView over any screen whose data failed (the top bar stays). Signed out and Update needed are full screens (EmptyState with a Primary action). Payment declined is a stage of the UPI pay sheet (title 2, full-width Primary + Text Cancel) — see Bottom sheets. Never colour alone; no apologies.",
      "size": {
       "width": 1339,
       "height": 417
@@ -19380,6 +19428,121 @@
       "text.role.listTitle",
       "text.role.rowBody",
       "text.scale-ios.subhead.emphasized"
+     ],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "556:568",
+     "name": "State",
+     "type": "component-set",
+     "description": "State · both apps (D23). The one look for an empty, error, no-internet or permission state. Kind × Size. Full: art at layout/state-art (160), block-gap 24 to the text, sheetTitle title and description body in text/secondary, title-gap 8, text no wider than layout/state-text-width (320), block-gap 24 to a Primary Regular fit-width action (D22; retry is Primary, never red, never pinned). Inline (inside a section or list): the art is a 24 icon in a 64 tile (illustration/small, bg/fill, radius card), card-padding 16 above and below. Centred; placed in the middle of the free content area. Swap the art for the brand's own (Messages: its ink illustration). Replaces Empty state · Equal AI, Search empty, Empty state · Messages, Error screen, Error view, List row error and Error state · Messages, which stay as records of what the apps ship.",
+     "size": {
+      "width": 1772,
+      "height": 746
+     },
+     "properties": {
+      "Action": {
+       "type": "boolean",
+       "default": true,
+       "options": null
+      },
+      "Kind": {
+       "type": "variant",
+       "default": "Empty",
+       "options": [
+        "Empty",
+        "Error",
+        "No internet",
+        "Permission"
+       ]
+      },
+      "Size": {
+       "type": "variant",
+       "default": "Full",
+       "options": [
+        "Full",
+        "Inline"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "556:282",
+       "name": "Kind=Empty, Size=Full",
+       "width": 393,
+       "height": 377
+      },
+      {
+       "id": "556:296",
+       "name": "Kind=Empty, Size=Inline",
+       "width": 361,
+       "height": 249
+      },
+      {
+       "id": "556:492",
+       "name": "Kind=Error, Size=Full",
+       "width": 393,
+       "height": 377
+      },
+      {
+       "id": "556:504",
+       "name": "Kind=Error, Size=Inline",
+       "width": 361,
+       "height": 249
+      },
+      {
+       "id": "556:517",
+       "name": "Kind=No internet, Size=Full",
+       "width": 393,
+       "height": 377
+      },
+      {
+       "id": "556:529",
+       "name": "Kind=No internet, Size=Inline",
+       "width": 361,
+       "height": 249
+      },
+      {
+       "id": "556:542",
+       "name": "Kind=Permission, Size=Full",
+       "width": 393,
+       "height": 398
+      },
+      {
+       "id": "556:555",
+       "name": "Kind=Permission, Size=Inline",
+       "width": 361,
+       "height": 270
+      }
+     ],
+     "tokens": [
+      "brand.component.button.padding-h-regular",
+      "color.bg.fill",
+      "color.button.primary",
+      "color.text.primary",
+      "color.text.secondary",
+      "platform.type.description.line-height",
+      "platform.type.description.size",
+      "platform.type.description.weight",
+      "platform.type.sheetTitle.line-height",
+      "platform.type.sheetTitle.size",
+      "platform.type.sheetTitle.weight",
+      "radius.layout.card",
+      "size.illustration.small",
+      "size.layout.state-art",
+      "size.layout.state-text-width",
+      "spacing.layout.block-gap",
+      "spacing.layout.card-padding",
+      "spacing.layout.screen-margin",
+      "spacing.layout.section-spacing",
+      "spacing.layout.title-gap",
+      "spacing.scale.small",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.description",
+      "text.role.sheetTitle"
      ],
      "elevation": [],
      "brands": []
@@ -19739,6 +19902,85 @@
    "components": []
   },
   {
+   "id": "557:7",
+   "name": "Element contract & placement",
+   "slug": "element-contract-and-placement",
+   "group": "Guides",
+   "documentationFrame": {
+    "id": "557:8",
+    "width": 1600,
+    "height": 2574
+   },
+   "intro": [
+    "GUIDE · BOTH APPS · D23",
+    "Element contract & placement",
+    "Every element has one look, in both apps and on both platforms, and every surface is placed by the same rules. An element that needs something this page doesn't give is a DS gap, never a local pick. Colours follow D21 (Surfaces & layering, Color); buttons follow D22 (Buttons)."
+   ],
+   "sections": [
+    {
+     "id": "557:189",
+     "title": "One look per element",
+     "tag": "CORE",
+     "lead": [],
+     "frame": {
+      "x": 80,
+      "y": 263,
+      "width": 1440,
+      "height": 1140
+     },
+     "image": {
+      "file": "assets/figma/element-contract-and-placement/557-189.png",
+      "width": 1440,
+      "height": 1140
+     },
+     "usesComponents": [],
+     "usesRemovedComponents": []
+    },
+    {
+     "id": "557:271",
+     "title": "Where things go",
+     "tag": "iOS + ANDROID",
+     "lead": [],
+     "frame": {
+      "x": 80,
+      "y": 1459,
+      "width": 1440,
+      "height": 488
+     },
+     "image": {
+      "file": "assets/figma/element-contract-and-placement/557-271.png",
+      "width": 1440,
+      "height": 488
+     },
+     "usesComponents": [],
+     "usesRemovedComponents": []
+    },
+    {
+     "id": "557:380",
+     "title": "The two components it adds",
+     "tag": "iOS + ANDROID",
+     "lead": [],
+     "frame": {
+      "x": 80,
+      "y": 2003,
+      "width": 1440,
+      "height": 475
+     },
+     "image": {
+      "file": "assets/figma/element-contract-and-placement/557-380.png",
+      "width": 1440,
+      "height": 475
+     },
+     "usesComponents": [
+      "556:2231",
+      "556:568"
+     ],
+     "usesRemovedComponents": []
+    }
+   ],
+   "components": []
+  },
+  {
    "id": "5:234",
    "name": "Core → Messages changelog",
    "slug": "core-to-messages-changelog",
@@ -19746,7 +19988,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 8865
+    "height": 9010
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -19784,12 +20026,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 2452
+      "height": 2597
      },
      "image": {
       "file": "assets/figma/core-to-messages-changelog/157-88.png",
       "width": 1440,
-      "height": 2452
+      "height": 2597
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19803,7 +20045,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3036,
+      "y": 3181,
       "width": 1440,
       "height": 737
      },
@@ -19824,7 +20066,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3829,
+      "y": 3974,
       "width": 1440,
       "height": 752
      },
@@ -19845,7 +20087,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4637,
+      "y": 4782,
       "width": 1440,
       "height": 896
      },
@@ -19866,7 +20108,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5589,
+      "y": 5734,
       "width": 1440,
       "height": 1626
      },
@@ -19887,7 +20129,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7271,
+      "y": 7416,
       "width": 1440,
       "height": 756
      },
@@ -19908,7 +20150,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 8083,
+      "y": 8228,
       "width": 1440,
       "height": 686
      },
