@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-21T09:24:12.537Z"
+  "exportedAt": "2026-12-21T09:45:05.635Z"
  },
  "pages": [
   {
@@ -15093,7 +15093,7 @@
      "id": "556:2231",
      "name": "Sheet close",
      "type": "component-set",
-     "description": "Sheet close · both apps (D23). The one close control for a sheet: a 16 glyph (SF xmark on iOS, Material close on Android) in text/primary, in a 32 circle of bg/raised with its stroke/medium edge, inside the 44 tap area. Top trailing, 16 from the top and side. Only on content sheets (lists, pickers, share, info without actions). Decision sheets have none: they close by swipe and their Text way-out (D22). Never a \"Cancel\" or \"Done\" text button in a sheet toolbar, never on the leading side.",
+     "description": "Sheet close · both apps (D23). The one close control for a sheet: a 16 glyph (SF xmark on iOS, Material close on Android) in text/primary, in a 32 circle of bg/raised with its stroke/medium edge, inside the 44 tap area. Top trailing, 16 from the top and side. Only on content sheets (lists, pickers, share, info without actions). Decision sheets have none: they close by swipe and their Text way-out (D22). Never a \"Cancel\" or \"Done\" text button in a sheet toolbar, never on the leading side.\niOS: EqualSheetClose (kit, not in app code yet)\nAndroid: EqualSheetClose (kit, not in app code yet)",
      "size": {
       "width": 160,
       "height": 92
@@ -19436,7 +19436,7 @@
      "id": "556:568",
      "name": "State",
      "type": "component-set",
-     "description": "State · both apps (D23). The one look for an empty, error, no-internet or permission state. Kind × Size. Full: art at layout/state-art (160), block-gap 24 to the text, sheetTitle title and description body in text/secondary, title-gap 8, text no wider than layout/state-text-width (320), block-gap 24 to a Primary Regular fit-width action (D22; retry is Primary, never red, never pinned). Inline (inside a section or list): the art is a 24 icon in a 64 tile (illustration/small, bg/fill, radius card), card-padding 16 above and below. Centred; placed in the middle of the free content area. Swap the art for the brand's own (Messages: its ink illustration). Replaces Empty state · Equal AI, Search empty, Empty state · Messages, Error screen, Error view, List row error and Error state · Messages, which stay as records of what the apps ship.",
+     "description": "State · both apps (D23). The one look for an empty, error, no-internet or permission state. Kind × Size. Full: art at layout/state-art (160), block-gap 24 to the text, sheetTitle title and description body in text/secondary, title-gap 8, text no wider than layout/state-text-width (320), block-gap 24 to a Primary Regular fit-width action (D22; retry is Primary, never red, never pinned). Inline (inside a section or list): the art is a 24 icon in a 64 tile (illustration/small, bg/fill, radius card), card-padding 16 above and below. Centred; placed in the middle of the free content area. Swap the art for the brand's own (Messages: its ink illustration). Replaces Empty state · Equal AI, Search empty, Empty state · Messages, Error screen, Error view, List row error and Error state · Messages, which stay as records of what the apps ship.\niOS: EqualStateView (kit, not in app code yet)\nAndroid: EqualState (kit, not in app code yet)",
      "size": {
       "width": 1772,
       "height": 746

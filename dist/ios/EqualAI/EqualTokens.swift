@@ -1,5 +1,5 @@
 // Equal design tokens for Equal AI on iOS.
-// Generated from the Figma export of 2026-12-21T09:24:12.537Z by scripts/ingest.py. Do not edit.
+// Generated from the Figma export of 2026-12-21T09:45:05.635Z by scripts/ingest.py. Do not edit.
 // Lengths are points. Durations are seconds. Colours follow the light or dark appearance.
 // swiftlint:disable all
 
