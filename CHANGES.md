@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | [Strict element rules: one look per element, placed by rule](#2026-12-21-element-rules) | 2.6.0 | applied | figma | Shubham | Shubham |
 | 2026-12-18 | [CTA rule: the button kind follows the action's job, everywhere](#2026-12-17-cta-rule) | 2.5.0 | applied | figma | Shubham | Shubham |
 | 2026-12-17 | [Colour roles: one token per job, rules for every colour family, and the fixes to follow them](#2026-12-17-colour-roles) | 2.4.0 | applied | repo | Shubham | Shubham |
 | 2026-12-16 | [Button icons take the label’s colour (white trash icon on Delete chat)](#2026-12-16-delete-sheet-icon-white) | 2.3.1 | applied | figma | Not known | Shubham |
@@ -19,6 +20,42 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## Strict element rules: one look per element, placed by rule
+<a id="2026-12-21-element-rules"></a>
+
+- **Id:** `2026-12-21-element-rules` · **Status:** applied · **Version:** 2.6.0 (minor)
+- **Why:** Owner, 21 Dec 2026: everything should have a strict rule; the same element must never use different DS tokens, and the plugin has to be smart in placing things. A read-only audit of both iOS apps found the same element picking different tokens: sheet titles in three styles and tops from 4 to 40, five and six section-header looks, 14 chevron sizings, eight error layouts, chips in seven heights and nine fonts, fields in five heights. Approved by the owner on 21 Dec 2026 (D23) with the recommended choices: state art 160, chips 36, fields 48, each brand keeps its main-list avatar, Orb onboarding adopts the DS.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-21T09:28:30Z
+- **Approved by:** Shubham, 2026-12-21T09:28:40Z
+- **Decision:** D23
+- **Landed:** commit `d9c4b73`, Figma export 2026-12-21T09:24:12.537Z
+- **Notes:** Rule (equal-ds-element-rules-proposal.md, owner's workspace). A, one look per element: a contract table gives each element (top bar title, screen title, section header, row, card, sheet, sheet close, state, chip, tag and badge, field, small text, icons by place, chat) one text role, one spacing set and one size, in both apps and on both platforms; every text is a role (no raw steps, no weight overrides); DM Sans only through the DS cascade; one token layer per app. B, placement: a fixed order per surface; gaps by relationship (4, 8, 12, 16, 24, 32; inside a group smaller than between groups); leading unless art-led; one focal point; actions by job (decision steps pinned at the bottom, content screens inline, one item on its row or card, the top bar for navigation only, no text buttons there); back leading, close trailing; groups of at least two rows; text wraps. C, checks: lint look rules and a looks inventory in the skill. Figma, from the restore point Before D23 (version 2435337342668532175): new layout roles spacing layout/sheet-top 24 and layout/block-gap 24, size layout/state-art (illustration/xl 160), layout/state-text-width 320, layout/tag-height 20, layout/field-height (control/height-regular 48); descriptions of pill-height, row-avatar, row-icon, section-spacing and sheet-margin name their D23 job. New components: State (Kind Empty, Error, No internet, Permission x Size Full, Inline) and Sheet close (iOS, Android). The seven empty and error sets stay as records of what the apps ship, tagged Retired by D23. Role/appBarTitle is the top bar title on both platforms (iOS sets it on the navigation bar). Settings group header is Role/sectionHeader in text/secondary, 12 above the card (closes the section-header colour gap). Iconography: settings rows take 24 like every row. New guide page Element contract & placement. Bottom sheets and Empty & error states intros, Changelog row. Apps are not changed by the DS; the per-app list is in the proposal. Open, separate: D24 (orb: dark lime orb, Orb component, glyph contrast) and the iOS 26 bar measurement. Bump: minor (2.6.0), additions only.
+- **Summary:** 2 component add, 8 component describe, 6 token add, 5 token describe
+
+| What | Name | Before | After |
+|---|---|---|---|
+| add token | `size.layout.field-height` |  | *: 48px |
+| add token | `size.layout.state-art` |  | *: 160px |
+| add token | `size.layout.state-text-width` |  | *: 320px |
+| add token | `size.layout.tag-height` |  | *: 20px |
+| add token | `spacing.layout.block-gap` |  | *: 24px |
+| add token | `spacing.layout.sheet-top` |  | *: 24px |
+| describe token | `size.layout.pill-height` |  |  |
+| describe token | `size.layout.row-avatar` |  |  |
+| describe token | `size.layout.row-icon` |  |  |
+| describe token | `spacing.layout.section-spacing` |  |  |
+| describe token | `spacing.layout.sheet-margin` |  |  |
+| add component | `Sheet close` |  |  |
+| add component | `State` |  |  |
+| describe component | `Empty state · Equal AI` |  |  |
+| describe component | `Empty state · Messages` |  |  |
+| describe component | `Error screen · Equal AI` |  |  |
+| describe component | `Error state · Messages` |  |  |
+| describe component | `Error view · Equal AI` |  |  |
+| describe component | `List row error · Equal AI` |  |  |
+| describe component | `Search empty · Equal AI` |  |  |
+| describe component | `Settings group` |  |  |
 
 ## CTA rule: the button kind follows the action's job, everywhere
 <a id="2026-12-17-cta-rule"></a>

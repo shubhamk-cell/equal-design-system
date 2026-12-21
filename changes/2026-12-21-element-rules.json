@@ -2,17 +2,17 @@
   "id": "2026-12-21-element-rules",
   "title": "Strict element rules: one look per element, placed by rule",
   "date": "2026-12-21T09:28:30Z",
-  "status": "approved",
+  "status": "applied",
   "source": "figma",
   "direction": "figma → repo",
   "author": "Shubham",
   "reason": "Owner, 21 Dec 2026: everything should have a strict rule; the same element must never use different DS tokens, and the plugin has to be smart in placing things. A read-only audit of both iOS apps found the same element picking different tokens: sheet titles in three styles and tops from 4 to 40, five and six section-header looks, 14 chevron sizings, eight error layouts, chips in seven heights and nine fonts, fields in five heights. Approved by the owner on 21 Dec 2026 (D23) with the recommended choices: state art 160, chips 36, fields 48, each brand keeps its main-list avatar, Orb onboarding adopts the DS.",
   "decision": "D23",
   "bump": "minor",
-  "version": null,
+  "version": "2.6.0",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-21T09:28:40Z",
-  "commit": null,
+  "commit": "d9c4b73",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-21T09:24:12.537Z",
@@ -160,5 +160,6 @@
       "action": "describe",
       "page": "Lists, rows & cards"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-21T09:28:53Z"
 }
