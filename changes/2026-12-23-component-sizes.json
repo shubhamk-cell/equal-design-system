@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-23-component-sizes",
+  "title": "Component sizes match the element rules",
+  "date": "2026-12-23T07:03:00Z",
+  "status": "proposed",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Owner, 23 Dec 2026: fix the Figma library mismatches. Setting row icons, the filter chip and the text field differed in size from the element rules (D23), and Tag had two looks, so a designer using the official component could still be off-system.",
+  "decision": "D23",
+  "bump": "patch",
+  "version": null,
+  "approvedBy": null,
+  "approvedAt": null,
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-23T07:00:45.353Z",
+    "previousExport": "2026-12-21T09:45:05.635Z"
+  },
+  "base": "main",
+  "notes": "Figma restore point: version 2435748393583912494. Setting row (inside Settings group): icon 21 to 24 (size.layout.row-icon), chevron 13 to 16. Filter chip: 32 to 36, sides 12 to 16, icon 16 to 20, one Role/chip label in both states (the selected label was SemiBold). Text field: all four types are a capsule 48 high (were 50, 52 with radius 16, 56 and 48), input in Role/input, helper in Role/helper. Tag and Badge Label: one shape, 20 high, 6 at the sides, radius 8, Role/micro; colours stay. No token changes. The apps follow on their own schedule.",
+  "summary": {
+    "component describe": 6
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Badge",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Filter chip",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Filter row",
+      "action": "describe",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Setting row",
+      "action": "describe",
+      "page": "Lists, rows & cards"
+    },
+    {
+      "kind": "component",
+      "name": "Tag",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Text field",
+      "action": "describe",
+      "page": "Inputs & composer"
+    }
+  ]
+}

@@ -2,6 +2,16 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.6.1 (2026-12-23)
+
+From the Figma export of 2026-12-23T07:00:45Z. A patch release: four components change size to match the element rules (D23). No token added, changed or removed; 750 tokens, 62 text styles, 310 icons.
+
+- **Setting row** (and the Settings group built from it): the leading icon is 24 (`size.layout.row-icon`; it drew 21) and the chevron 16 (`size.icon.small`; it drew 13).
+- **Filter chip:** 36 high (was 32), 16 at the sides (was 12), icon 20 (was 16), 6 between icon and label. The label is Role/chip whether the chip is selected or not (selected was SemiBold), so selecting a chip never changes its width. The Filter row is taller to fit.
+- **Text field:** all four types are a capsule 48 high (Pill was 50, Field 56, Address 52 with radius 16), input in Role/input, helper and error in Role/helper, 8 below the field. The page no longer lists a Disabled state, which the component never had.
+- **Tag and Badge · Label:** one shape, 20 high, 6 at the sides, radius 8, Role/micro. Tag · Outline and Tag · New keep their colours.
+- In Figma, files that use these components get the new sizes when they accept the library update. The apps change on their own schedule.
+
 ## 2.6.0 (2026-12-21)
 
 From the Figma export of 2026-12-21T09:24:12Z. A minor release: six tokens and two components added, nothing removed or renamed. 750 tokens, 62 text styles, 310 icons. Decision D23, approved by the owner on 21 Dec 2026.
