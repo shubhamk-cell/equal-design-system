@@ -2,17 +2,17 @@
   "id": "2026-12-23-component-sizes",
   "title": "Component sizes match the element rules",
   "date": "2026-12-23T07:03:00Z",
-  "status": "proposed",
+  "status": "applied",
   "source": "figma",
   "direction": "figma → repo",
   "author": "Shubham",
   "reason": "Owner, 23 Dec 2026: fix the Figma library mismatches. Setting row icons, the filter chip and the text field differed in size from the element rules (D23), and Tag had two looks, so a designer using the official component could still be off-system.",
   "decision": "D23",
   "bump": "patch",
-  "version": null,
-  "approvedBy": null,
-  "approvedAt": null,
-  "commit": null,
+  "version": "2.6.1",
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-23T09:08:56Z",
+  "commit": "85430b3",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-23T07:00:45.353Z",
@@ -60,5 +60,6 @@
       "action": "describe",
       "page": "Inputs & composer"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-23T09:08:56Z"
 }

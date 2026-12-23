@@ -6,7 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
-| 2026-12-23 | [Component sizes match the element rules](#2026-12-23-component-sizes) | - | proposed | figma | Shubham | - |
+| 2026-12-23 | [Component sizes match the element rules](#2026-12-23-component-sizes) | 2.6.1 | applied | figma | Shubham | Shubham |
 | 2026-12-21 | [Strict element rules: one look per element, placed by rule](#2026-12-21-element-rules) | 2.6.0 | applied | figma | Shubham | Shubham |
 | 2026-12-18 | [CTA rule: the button kind follows the action's job, everywhere](#2026-12-17-cta-rule) | 2.5.0 | applied | figma | Shubham | Shubham |
 | 2026-12-17 | [Colour roles: one token per job, rules for every colour family, and the fixes to follow them](#2026-12-17-colour-roles) | 2.4.0 | applied | repo | Shubham | Shubham |
@@ -25,11 +25,12 @@ Every change to the Equal design system, from Figma, this repository or an app b
 ## Component sizes match the element rules
 <a id="2026-12-23-component-sizes"></a>
 
-- **Id:** `2026-12-23-component-sizes` · **Status:** proposed · **Version:** unreleased (patch)
+- **Id:** `2026-12-23-component-sizes` · **Status:** applied · **Version:** 2.6.1 (patch)
 - **Why:** Owner, 23 Dec 2026: fix the Figma library mismatches. Setting row icons, the filter chip and the text field differed in size from the element rules (D23), and Tag had two looks, so a designer using the official component could still be off-system.
 - **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-23T07:03:00Z
+- **Approved by:** Shubham, 2026-12-23T09:08:56Z
 - **Decision:** D23
-- **Landed:** Figma export 2026-12-23T07:00:45.353Z
+- **Landed:** commit `85430b3`, Figma export 2026-12-23T07:00:45.353Z
 - **Notes:** Figma restore point: version 2435748393583912494. Setting row (inside Settings group): icon 21 to 24 (size.layout.row-icon), chevron 13 to 16. Filter chip: 32 to 36, sides 12 to 16, icon 16 to 20, one Role/chip label in both states (the selected label was SemiBold). Text field: all four types are a capsule 48 high (were 50, 52 with radius 16, 56 and 48), input in Role/input, helper in Role/helper. Tag and Badge Label: one shape, 20 high, 6 at the sides, radius 8, Role/micro; colours stay. No token changes. The apps follow on their own schedule.
 - **Summary:** 6 component describe
 
