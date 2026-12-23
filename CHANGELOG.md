@@ -2,6 +2,17 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 2.7.0 (2026-12-23)
+
+From the Figma export of 2026-12-23T10:39:52Z. A minor release: Action chip and Suggestion chip become one component (D25). Three variants added, one component retired. No token added, changed or removed; 750 tokens, 62 text styles, 310 icons.
+
+- **Action chip** is the one chip for a next step Equal offers, in both apps, each in its own style. Both are 44 high, a capsule, emoji first with 8 to the label, in Role/chip. Its Highlight on/off setting is now Style.
+- **Equal AI:** raised, with a 1.5 edge and the card shadow. Neutral and Suggested (was Highlight on); labels in `color.text.primary`. The drawing was 40 high; the app already builds 44.
+- **Messages:** flat, with a 1 edge. Neutral, Suggested, Highlight and Commit, exactly as the Suggestion chip looked.
+- **Suggestion chip** is retired: use Action chip with App=Messages. It stays in the Figma file so existing copies keep working.
+- **The 32 high outlined Messages chip is gone.** Under a chat row use Row pill; on a row in a sheet use a small Tonal button (D22). Copies of it in other files take the new 44 high look when they accept the library update.
+- Row pill and Suggestion pill are unchanged. The apps change on their own schedule.
+
 ## 2.6.1 (2026-12-23)
 
 From the Figma export of 2026-12-23T07:00:45Z. A patch release: four components change size to match the element rules (D23). No token added, changed or removed; 750 tokens, 62 text styles, 310 icons.

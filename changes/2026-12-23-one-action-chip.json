@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-23-one-action-chip",
+  "title": "Action chip and Suggestion chip are one component",
+  "date": "2026-12-23T10:43:19Z",
+  "status": "proposed",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Owner, 23 Dec 2026: suggestion chips and action chips are the same, just as different app style, core and messaging. Asked whether to merge them, the owner said yes.",
+  "decision": "D25",
+  "bump": "minor",
+  "version": null,
+  "approvedBy": null,
+  "approvedAt": null,
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-23T10:39:52.189Z",
+    "previousExport": "2026-12-23T07:00:45.353Z"
+  },
+  "base": "main",
+  "notes": "Figma restore point: version 2436084108623911366. Action chip keeps its key; its Highlight on/off setting is now Style. Equal AI: Neutral and Suggested, 44 high as the app builds it (the drawing was 40), 8 between emoji and label. Messages: Neutral, Suggested, Highlight and Commit, with the look of the Suggestion chip. The 32 high outlined Messages chip is gone: Row pill under a chat row, a small Tonal button on a row in a sheet (D22). Suggestion chip stays in the file, marked retired, so existing copies keep working. Row pill and Suggestion pill are unchanged. No token changes. The apps follow on their own schedule.",
+  "summary": {
+    "component change": 1,
+    "component describe": 2
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Action chip",
+      "action": "change",
+      "page": "Chips, badges & tags",
+      "before": {
+        "variants": 3
+      },
+      "after": {
+        "variants": 6
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Suggestion chip",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Suggestion pill",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    }
+  ]
+}

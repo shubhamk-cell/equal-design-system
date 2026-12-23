@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-23T07:00:45.353Z"
+  "exportedAt": "2026-12-23T10:39:52.189Z"
  },
  "pages": [
   {
@@ -8755,12 +8755,12 @@
    "documentationFrame": {
     "id": "26:10",
     "width": 1600,
-    "height": 3333
+    "height": 2973
    },
    "intro": [
     "COMPONENTS",
     "Chips, badges & tags",
-    "Small capsule controls. Messages brings its own set (filter chips, suggestion chips, row pills, badges); Equal AI keeps its action and selection chips and its tags. All are token-bound and switch with the Product and Color modes."
+    "Small capsule controls. Both apps share the Action chip, each in its own style. Messages adds filter chips, row pills and badges; Equal AI keeps its selection chips and tags. All are token-bound and switch with the Product and Color modes."
    ],
    "sections": [
     {
@@ -8787,29 +8787,6 @@
      "usesRemovedComponents": []
     },
     {
-     "id": "26:84",
-     "title": "Suggestion chips",
-     "tag": "MESSAGES · NEW",
-     "lead": [
-      "Next steps under Equal's replies and in the composer tray. Commit is the action green and appears once per row. They lead with an emoji, not an icon: the DS rule for AI actions, for now."
-     ],
-     "frame": {
-      "x": 80,
-      "y": 584,
-      "width": 1440,
-      "height": 302
-     },
-     "image": {
-      "file": "assets/figma/chips-badges-and-tags/26-84.png",
-      "width": 1100,
-      "height": 302
-     },
-     "usesComponents": [
-      "25:37"
-     ],
-     "usesRemovedComponents": []
-    },
-    {
      "id": "26:124",
      "title": "Row pills",
      "tag": "MESSAGES · NEW",
@@ -8818,7 +8795,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 942,
+      "y": 584,
       "width": 1440,
       "height": 265
      },
@@ -8837,18 +8814,18 @@
      "title": "Action chips",
      "tag": "CORE",
      "lead": [
-      "Equal AI's ActionChipView (44, card shadow) and Messages' 32 action chip. They lead with an emoji, not an icon: the DS rule for AI actions, for now."
+      "The next step Equal offers, one tap. One component, two app styles: Equal AI is raised with a soft shadow, Messages is flat. Both are 44 high. Commit is the action green and appears once per row. They lead with an emoji, not an icon: the DS rule for AI actions, for now."
      ],
      "frame": {
       "x": 80,
-      "y": 1263,
+      "y": 905,
       "width": 1440,
-      "height": 469
+      "height": 514
      },
      "image": {
       "file": "assets/figma/chips-badges-and-tags/26-158.png",
       "width": 1100,
-      "height": 469
+      "height": 514
      },
      "usesComponents": [
       "25:54"
@@ -8864,7 +8841,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1788,
+      "y": 1475,
       "width": 1440,
       "height": 273
      },
@@ -8887,7 +8864,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2117,
+      "y": 1804,
       "width": 1440,
       "height": 315
      },
@@ -8909,14 +8886,14 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2488,
+      "y": 2175,
       "width": 1440,
-      "height": 455
+      "height": 408
      },
      "image": {
       "file": "assets/figma/chips-badges-and-tags/26-272.png",
       "width": 1440,
-      "height": 455
+      "height": 408
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -8928,7 +8905,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2999,
+      "y": 2639,
       "width": 1440,
       "height": 238
      },
@@ -9034,7 +9011,7 @@
      "id": "25:37",
      "name": "Suggestion chip",
      "type": "component-set",
-     "description": "Messages · NEW. Next-step suggestions under Equal's replies and in the composer tray. 44 high, 16 padding, capsule, icon 20. Neutral (surface + stroke/medium), Suggested (brand tint, green label), Highlight (surface, green edge and label), Commit (the action green: one per row). iOS: EqualChip(.suggestion(style)). Lead (DS rule for AI actions, for now): an emoji, not an icon. Emoji lead on, Icon off: the emoji 13 in the 16 slot; system emoji font, no tint, the same emoji on iOS and Android. Hidden from VoiceOver and TalkBack when the label says the same.",
+     "description": "Retired by D25: use Action chip with App=Messages, which has the same four styles (Neutral, Suggested, Highlight, Commit) and the same look. Kept only so existing copies don't break. iOS: EqualChip(.suggestion(style)).",
      "size": {
       "width": 904,
       "height": 88
@@ -9126,10 +9103,10 @@
      "id": "25:54",
      "name": "Action chip",
      "type": "component-set",
-     "description": "Action chip. Equal AI (core): ActionChipView, 44 high, 20 × 12 padding, green icon 20, surface→sheet gradient with a 1.5 grey edge and the card shadow (gradient drawn here as surface + stroke/medium). Highlight uses the brand tint. Messages (NEW): 32 high, 12 padding, text/primary edge, icon 16. Lead (DS rule for AI actions, for now): an emoji, not an icon. Emoji lead on, Icon off: the emoji 14 in the 18 slot on Equal AI, 13 in 16 on Messages; system emoji font, no tint, the same emoji on iOS and Android. One emoji per meaning: call back 📞, add to calendar 🗓️, mute 🔕, add to DND 🛑, update or add instruction ✏️, set reminder 🔔, reply on WhatsApp 💬. Hidden from VoiceOver and TalkBack when the label says the same. Icon stays for chips that are not AI actions.",
+     "description": "Action chip: the next step Equal offers, one tap. One component for both apps, each in its own style (D25). Also known as the Suggestion chip in Messages, which is retired. Both: 44 high (control/height-medium), capsule, emoji first, 8 to the label, Role/chip, one line, sentence case. Equal AI (core), ActionChipView: raised, 20 at the sides, a 1.5 stroke/medium edge and the card shadow. Neutral (bg/raised) for read, Suggested (fill/brand-tint) for unread; labels in text/primary. The app draws a soft surface to sheet gradient, shown here as one fill. Messages, EqualChip(.suggestion): flat, 16 at the sides, a 1 edge. Neutral (bg/raised, stroke/medium), Suggested (fill/brand-tint, text/action label), Highlight (text/action edge and label), Commit (button/primary, text/on-action, no edge: it acts at once, one per row). Under a chat row use Row pill, not a smaller chip. Lead (DS rule for AI actions, for now): an emoji, not an icon. Emoji lead on, Icon off: the emoji 14 in the 18 slot on Equal AI, 13 in 16 on Messages; system emoji font, no tint, the same emoji on iOS and Android. One emoji per meaning: call back 📞, add to calendar 🗓️, mute 🔕, add to DND 🛑, update or add instruction ✏️, set reminder 🔔, reply on WhatsApp 💬. Hidden from VoiceOver and TalkBack when the label says the same. Icon stays for chips that are not AI actions, in the label's colour on Commit (D20).",
      "size": {
-      "width": 246,
-      "height": 216
+      "width": 704,
+      "height": 160
      },
      "properties": {
       "Label": {
@@ -9164,49 +9141,77 @@
       },
       "App": {
        "type": "variant",
-       "default": "Messages",
+       "default": "Equal AI",
        "options": [
         "Messages",
         "Equal AI"
        ]
       },
-      "Highlight": {
+      "Style": {
        "type": "variant",
-       "default": "false",
+       "default": "Neutral",
        "options": [
-        "false",
-        "true"
+        "Neutral",
+        "Suggested",
+        "Highlight",
+        "Commit"
        ]
       }
      },
      "variants": [
       {
-       "id": "25:38",
-       "name": "App=Messages, Highlight=false",
-       "width": 140,
-       "height": 32
-      },
-      {
        "id": "25:46",
-       "name": "App=Equal AI, Highlight=false",
-       "width": 157,
-       "height": 40
+       "name": "App=Equal AI, Style=Neutral",
+       "width": 156,
+       "height": 44
       },
       {
        "id": "25:50",
-       "name": "App=Equal AI, Highlight=true",
-       "width": 157,
-       "height": 40
+       "name": "App=Equal AI, Style=Suggested",
+       "width": 156,
+       "height": 44
+      },
+      {
+       "id": "25:38",
+       "name": "App=Messages, Style=Neutral",
+       "width": 146,
+       "height": 44
+      },
+      {
+       "id": "609:140",
+       "name": "App=Messages, Style=Suggested",
+       "width": 146,
+       "height": 44
+      },
+      {
+       "id": "609:145",
+       "name": "App=Messages, Style=Highlight",
+       "width": 146,
+       "height": 44
+      },
+      {
+       "id": "609:150",
+       "name": "App=Messages, Style=Commit",
+       "width": 146,
+       "height": 44
       }
      ],
      "tokens": [
+      "color.action.stroke.unread",
       "color.bg.raised",
+      "color.button.primary",
       "color.fill.brand-tint",
       "color.stroke.medium",
+      "color.text.action",
+      "color.text.on-action",
       "color.text.primary",
       "platform.type.chip.line-height",
       "platform.type.chip.size",
       "platform.type.chip.weight",
+      "size.control.height-medium",
+      "spacing.scale.comfortable",
+      "spacing.scale.medium",
+      "spacing.scale.small",
       "typography.family.base"
      ],
      "textStyles": [
@@ -9467,7 +9472,7 @@
      "id": "119:165",
      "name": "Suggestion pill",
      "type": "component-set",
-     "description": "Suggestion pill · Messages extension · NEW · SuggestionPill (BarSuggestions). Next-step pills in the Equal strip, the suggestion cloud, the Equal pane, the in-app banner and under chat rows. Regular: 40 tall, an emoji (16 art) on a 28 bg/fill disc. Compact (chat list): 32 tall, 24 disc. Padding 4 leading, 14 trailing, 8 gap; the label (rowBody, text/primary) and an optional “· detail” (text/secondary) 4 apart, one line. Surface: Card — bg/raised with a 1 stroke/medium edge; Glass — Liquid Glass on Equal’s glow (frost on Android). Press scale 0.97 with a selection haptic. Different from the Suggestion chip (44, icon + label, under Equal’s replies).",
+     "description": "Suggestion pill · Messages extension · NEW · SuggestionPill (BarSuggestions). Next-step pills in the Equal strip, the suggestion cloud, the Equal pane, the in-app banner and under chat rows. Regular: 40 tall, an emoji (16 art) on a 28 bg/fill disc. Compact (chat list): 32 tall, 24 disc. Padding 4 leading, 14 trailing, 8 gap; the label (rowBody, text/primary) and an optional “· detail” (text/secondary) 4 apart, one line. Surface: Card — bg/raised with a 1 stroke/medium edge; Glass — Liquid Glass on Equal’s glow (frost on Android). Press scale 0.97 with a selection haptic. Different from the Action chip (44, emoji + label, under Equal’s replies).",
      "size": {
       "width": 464,
       "height": 152
@@ -12991,6 +12996,9 @@
       "color.text.on-action",
       "color.text.primary",
       "color.text.secondary",
+      "size.control.height-medium",
+      "spacing.scale.comfortable",
+      "spacing.scale.small",
       "typography.family.base",
       "typography.ios.line-height.body",
       "typography.ios.line-height.caption1",
@@ -19933,7 +19941,7 @@
    "documentationFrame": {
     "id": "557:8",
     "width": 1600,
-    "height": 2574
+    "height": 2594
    },
    "intro": [
     "GUIDE · BOTH APPS · D23",
@@ -19950,12 +19958,12 @@
       "x": 80,
       "y": 263,
       "width": 1440,
-      "height": 1140
+      "height": 1160
      },
      "image": {
       "file": "assets/figma/element-contract-and-placement/557-189.png",
       "width": 1440,
-      "height": 1140
+      "height": 1160
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -19967,7 +19975,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 1459,
+      "y": 1479,
       "width": 1440,
       "height": 488
      },
@@ -19986,7 +19994,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2003,
+      "y": 2023,
       "width": 1440,
       "height": 475
      },
@@ -20012,7 +20020,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 9095
+    "height": 9220
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -20113,12 +20121,12 @@
       "x": 80,
       "y": 4782,
       "width": 1440,
-      "height": 896
+      "height": 916
      },
      "image": {
       "file": "assets/figma/core-to-messages-changelog/78-343.png",
       "width": 1440,
-      "height": 896
+      "height": 916
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20132,14 +20140,14 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5734,
+      "y": 5754,
       "width": 1440,
-      "height": 1711
+      "height": 1816
      },
      "image": {
       "file": "assets/figma/core-to-messages-changelog/78-424.png",
       "width": 1440,
-      "height": 1711
+      "height": 1816
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20153,7 +20161,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7501,
+      "y": 7626,
       "width": 1440,
       "height": 756
      },
@@ -20174,7 +20182,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 8313,
+      "y": 8438,
       "width": 1440,
       "height": 686
      },
