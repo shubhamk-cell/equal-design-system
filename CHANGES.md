@@ -6,7 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
-| 2026-12-23 | [Action chip and Suggestion chip are one component](#2026-12-23-one-action-chip) | - | proposed | figma | Shubham | - |
+| 2026-12-23 | [Action chip and Suggestion chip are one component](#2026-12-23-one-action-chip) | 2.7.0 | applied | figma | Shubham | Shubham |
 | 2026-12-23 | [Component sizes match the element rules](#2026-12-23-component-sizes) | 2.6.1 | applied | figma | Shubham | Shubham |
 | 2026-12-21 | [Strict element rules: one look per element, placed by rule](#2026-12-21-element-rules) | 2.6.0 | applied | figma | Shubham | Shubham |
 | 2026-12-18 | [CTA rule: the button kind follows the action's job, everywhere](#2026-12-17-cta-rule) | 2.5.0 | applied | figma | Shubham | Shubham |
@@ -26,11 +26,12 @@ Every change to the Equal design system, from Figma, this repository or an app b
 ## Action chip and Suggestion chip are one component
 <a id="2026-12-23-one-action-chip"></a>
 
-- **Id:** `2026-12-23-one-action-chip` · **Status:** proposed · **Version:** unreleased (minor)
+- **Id:** `2026-12-23-one-action-chip` · **Status:** applied · **Version:** 2.7.0 (minor)
 - **Why:** Owner, 23 Dec 2026: suggestion chips and action chips are the same, just as different app style, core and messaging. Asked whether to merge them, the owner said yes.
 - **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-23T10:43:19Z
+- **Approved by:** Shubham, 2026-12-23T10:55:08Z
 - **Decision:** D25
-- **Landed:** Figma export 2026-12-23T10:39:52.189Z
+- **Landed:** commit `6ee1268`, Figma export 2026-12-23T10:39:52.189Z
 - **Notes:** Figma restore point: version 2436084108623911366. Action chip keeps its key; its Highlight on/off setting is now Style. Equal AI: Neutral and Suggested, 44 high as the app builds it (the drawing was 40), 8 between emoji and label. Messages: Neutral, Suggested, Highlight and Commit, with the look of the Suggestion chip. The 32 high outlined Messages chip is gone: Row pill under a chat row, a small Tonal button on a row in a sheet (D22). Suggestion chip stays in the file, marked retired, so existing copies keep working. Row pill and Suggestion pill are unchanged. No token changes. The apps follow on their own schedule.
 - **Summary:** 1 component change, 2 component describe
 

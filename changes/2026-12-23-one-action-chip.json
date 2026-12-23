@@ -2,17 +2,17 @@
   "id": "2026-12-23-one-action-chip",
   "title": "Action chip and Suggestion chip are one component",
   "date": "2026-12-23T10:43:19Z",
-  "status": "proposed",
+  "status": "applied",
   "source": "figma",
   "direction": "figma → repo",
   "author": "Shubham",
   "reason": "Owner, 23 Dec 2026: suggestion chips and action chips are the same, just as different app style, core and messaging. Asked whether to merge them, the owner said yes.",
   "decision": "D25",
   "bump": "minor",
-  "version": null,
-  "approvedBy": null,
-  "approvedAt": null,
-  "commit": null,
+  "version": "2.7.0",
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-23T10:55:08Z",
+  "commit": "6ee1268",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-23T10:39:52.189Z",
@@ -49,5 +49,6 @@
       "action": "describe",
       "page": "Chips, badges & tags"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-23T10:55:08Z"
 }
