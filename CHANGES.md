@@ -6,7 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
-| 2026-12-24 | [The two styles are named Old UI and Messages+revamp](#2026-12-24-style-names) | - | proposed | figma | Shubham | - |
+| 2026-12-24 | [The two styles are named Old UI and Messages+revamp](#2026-12-24-style-names) | 3.0.0 | applied | figma | Shubham | Shubham |
 | 2026-12-23 | [Action chip and Suggestion chip are one component](#2026-12-23-one-action-chip) | 2.7.0 | applied | figma | Shubham | Shubham |
 | 2026-12-23 | [Component sizes match the element rules](#2026-12-23-component-sizes) | 2.6.1 | applied | figma | Shubham | Shubham |
 | 2026-12-21 | [Strict element rules: one look per element, placed by rule](#2026-12-21-element-rules) | 2.6.0 | applied | figma | Shubham | Shubham |
@@ -27,11 +27,12 @@ Every change to the Equal design system, from Figma, this repository or an app b
 ## The two styles are named Old UI and Messages+revamp
 <a id="2026-12-24-style-names"></a>
 
-- **Id:** `2026-12-24-style-names` · **Status:** proposed · **Version:** unreleased (major)
+- **Id:** `2026-12-24-style-names` · **Status:** applied · **Version:** 3.0.0 (major)
 - **Why:** Owner, 24 Dec 2026: "lets stop calling both Equal AI and Messages. Better names would be Equal AI with Old UI and Equal AI with Messages+revamp". Asked whether to rename in Figma and on the site as well, the owner said yes.
 - **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-24T12:04:30Z
+- **Approved by:** Shubham, 2026-12-24T12:07:48Z
 - **Decision:** D27
-- **Landed:** Figma export 2026-12-24T11:51:38.845Z
+- **Landed:** commit `bd62906`, Figma export 2026-12-24T11:51:38.845Z
 - **Notes:** Figma restore point: version 2436141937136923732. The Product modes are Equal AI with Old UI and Equal AI with Messages+revamp. 62 components, 2 pages and the style values of 8 variant properties carry the short names Old UI and Messages+revamp; component keys and node ids are unchanged, so existing copies keep working. Descriptions of 744 variables, 66 styles and about 220 components, and 1,191 documentation texts, use the new names. Left as they are: Brand/Equal AI logo, the Equal AI chat, sender labels and app copy inside example components, and code names. A few documentation columns are wider so the longer names fit. No value changed: ids stay equal-ai and messages, token names, code names and output folders are the same.
 - **Summary:** 61 component add, 161 component describe, 61 component remove, 42 token describe
 

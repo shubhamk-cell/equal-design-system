@@ -2,17 +2,17 @@
   "id": "2026-12-24-style-names",
   "title": "The two styles are named Old UI and Messages+revamp",
   "date": "2026-12-24T12:04:30Z",
-  "status": "proposed",
+  "status": "applied",
   "source": "figma",
   "direction": "figma → repo",
   "author": "Shubham",
   "reason": "Owner, 24 Dec 2026: \"lets stop calling both Equal AI and Messages. Better names would be Equal AI with Old UI and Equal AI with Messages+revamp\". Asked whether to rename in Figma and on the site as well, the owner said yes.",
   "decision": "D27",
   "bump": "major",
-  "version": null,
-  "approvedBy": null,
-  "approvedAt": null,
-  "commit": null,
+  "version": "3.0.0",
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-24T12:07:48Z",
+  "commit": "bd62906",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-24T11:51:38.845Z",
@@ -1935,5 +1935,6 @@
       "action": "describe",
       "page": "Lists, rows & cards"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-24T12:07:48Z"
 }
