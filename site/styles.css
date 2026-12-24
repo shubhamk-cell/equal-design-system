@@ -220,6 +220,52 @@ details.more > summary { cursor: pointer; color: var(--accent); font-weight: 500
 .preview-frame { width: 100%; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
 .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
 
+/* change log: each change from and to */
+.chg { display: flex; flex-direction: column; gap: 14px; padding-top: 28px; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--top) + 16px); min-width: 0; }
+.chg .prose h3 { margin-top: 0; }
+.vc { display: flex; flex-direction: column; gap: 28px; min-width: 0; }
+.vc[hidden] { display: none; }
+.vc-group { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.vc-kind { margin: 0; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+.vc-kind + .sub { margin-top: -8px; }
+.vc-sec { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.vc-sec + .vc-sec { padding-top: 18px; border-top: 1px solid var(--line); }
+.vc-sec header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.vc-sec h4 { margin: 0; font-size: 16px; line-height: 1.35; font-weight: 600; }
+.vc-tools { margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.vc-link { border: 0; background: none; padding: 0; color: var(--accent); font-size: 14px; font-weight: 500; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; text-align: left; }
+.vc-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; align-items: start; }
+.vc-fig { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.vc-fig figcaption { display: flex; gap: 8px; align-items: baseline; }
+.vc-shot { position: relative; }
+.vc-shot img { width: 100%; }
+.vc-empty { min-height: 96px; display: grid; place-items: center; text-align: center; padding: 20px; border: 1px dashed var(--line); border-radius: 16px; color: var(--ink-2); font-size: 14px; }
+/* an outline sits just outside the place that differs. The pictures are the same in both themes, so its two colours are fixed: dark dashes with a white edge show on light and on dark parts of a picture */
+.vc-marks i { position: absolute; box-sizing: content-box; padding: 3px; margin: -5px; border: 2px dashed #111111; border-radius: 8px; box-shadow: 0 0 0 1px #FFFFFF, inset 0 0 0 1px #FFFFFF; pointer-events: none; }
+.vc-sec.plain .vc-marks { display: none; }
+.vc-wipe { position: relative; --pos: 50%; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: #F7F7F7; }
+.vc-wipe img { display: block; width: 100%; height: auto; }
+.vc-wipe .vc-before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.vc-line { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; margin-left: -1px; background: var(--accent); box-shadow: 0 0 0 1px var(--surface); pointer-events: none; }
+.vc-line::after { content: ""; position: absolute; top: 50%; left: 50%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50%; background: var(--surface); border: 2px solid var(--accent); }
+.vc-tag { position: absolute; top: 10px; padding: 2px 9px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); font-size: 12px; font-weight: 600; pointer-events: none; }
+.vc-tag.from { left: 10px; } .vc-tag.to { right: 10px; }
+.vc-wipe input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
+.vc-wipe:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.vc-under { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; margin-top: 8px; }
+.vc-list .cmp { align-items: start; }
+.vc-list .cmp.cont { border-top: 0; padding-top: 0; }
+.vc-list .side { align-items: center; min-height: 36px; }
+.vc-name { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; max-width: 100%; }
+.vc-name code { overflow-wrap: anywhere; }
+.vc-type { display: flex; flex-direction: column; gap: 4px; min-width: 0; font-family: var(--font); }
+.vc-type .sample { overflow-wrap: anywhere; color: var(--ink); }
+.vc-type small { color: var(--ink-2); font-size: 12.5px; }
+.vc-icon { width: 46px; height: 36px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); flex: none; }
+.vc-icon.multi { background: #FFFFFF; color: #111111; }
+.vc-icon svg { width: 24px; height: 24px; }
+@media (max-width: 1000px) { .vc-pair { grid-template-columns: minmax(0, 1fr); } }
+
 /* full-size image */
 .lightbox { position: fixed; inset: 0; z-index: 60; background: rgba(0, 0, 0, .78); display: flex; flex-direction: column; }
 .lightbox[hidden] { display: none; }

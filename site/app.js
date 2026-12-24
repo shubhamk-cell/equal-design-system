@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var T = window.DS_TOKENS, C = window.DS_COMPONENTS, ICONS = window.DS_ICONS || [], ILLS = window.DS_ILLUSTRATIONS || [],
-    G = window.DS_GUIDES, PREVIEWS = window.DS_PREVIEWS || [], META = window.DS_META;
+    G = window.DS_GUIDES, PREVIEWS = window.DS_PREVIEWS || [], META = window.DS_META, CHANGES = (window.DS_CHANGES || {}).entries || [];
   var root = document.documentElement, main = document.getElementById('main'), nav = document.getElementById('nav');
 
   // ---- helpers ------------------------------------------------------------------------------------------------
@@ -189,11 +189,19 @@
   // ---- pages from the Figma file ------------------------------------------------------------------------------
   var pageBySlug = {};
   C.pages.forEach(function (p) { pageBySlug[p.slug] = p; });
+  var imageOpener = null;   // what had the focus when a picture was opened full size, so closing gives it back
   function openImage(src, alt) {
     var box = document.getElementById('lightbox'), img = document.getElementById('lightbox-img');
+    if (box.hidden) imageOpener = document.activeElement;
     img.src = src; img.alt = alt; box.hidden = false; document.getElementById('lightbox-close').focus();
   }
-  function closeImage() { document.getElementById('lightbox').hidden = true; }
+  function closeImage() {
+    var box = document.getElementById('lightbox');
+    if (box.hidden) return;
+    box.hidden = true;
+    if (imageOpener && document.contains(imageOpener)) imageOpener.focus();
+    imageOpener = null;
+  }
   // The layer trees of a page's documentation, loaded when the page is first opened.
   var layerWaiters = {};
   function loadLayers(slug, done) {
@@ -569,6 +577,161 @@
     return page;
   }
 
+  // ---- change log: what each change looked like, from and to --------------------------------------------------
+  // Everything drawn here is worked out at build time by scripts/change_visuals.py (data/changes.js).
+  var openChanges = {};
+  function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
+  function sideOf(e, side) { return side + ' ' + (e.version || 'this change'); }
+  function linkBtn(label, fn) { return h('button', { class: 'vc-link', type: 'button', onclick: fn }, label); }
+  function marksOver(s) {
+    var pic = s.after || s.before;
+    if (!s.marks) return null;
+    return h('span', { class: 'vc-marks', 'aria-hidden': 'true' }, s.marks.map(function (m) {
+      return h('i', { style: 'left:' + (m[0] / pic.w * 100) + '%;top:' + (m[1] / pic.h * 100) + '%;width:' + ((m[2] - m[0]) / pic.w * 100) + '%;height:' + ((m[3] - m[1]) / pic.h * 100) + '%' });
+    }));
+  }
+  function changeShot(pic, alt, s) {
+    return h('button', { class: 'shot vc-shot', type: 'button', 'aria-label': 'Open full size: ' + alt, onclick: function () { openImage(pic.src, alt); } },
+      h('img', { src: pic.src, width: pic.w, height: pic.h, alt: alt, loading: 'lazy' }), marksOver(s));
+  }
+  function changeSection(s, e) {
+    var both = s.before && s.after, sameSize = both && s.before.w === s.after.w && s.before.h === s.after.h;
+    var altFrom = s.title + ', ' + sideOf(e, 'before'), altTo = s.title + ', ' + sideOf(e, 'after');
+    var body = h('div', {}), mode = 'side', box;
+    var seg = sameSize ? h('div', { class: 'seg', role: 'group', 'aria-label': 'How to compare ' + s.title },
+      h('button', { type: 'button', 'data-v': 'side', onclick: function () { mode = 'side'; draw(); } }, 'Side by side'),
+      h('button', { type: 'button', 'data-v': 'wipe', onclick: function () { mode = 'wipe'; draw(); } }, 'Slider')) : null;
+    var outline = s.marks ? h('button', { class: 'chip', type: 'button', onclick: function () {
+      var off = box.classList.toggle('plain');
+      outline.textContent = off ? 'Show outlines' : 'Hide outlines';
+    } }, 'Hide outlines') : null;
+    function fig(label, when, pic, alt, gone) {
+      return h('figure', { class: 'vc-fig' }, h('figcaption', {}, h('strong', {}, label), h('span', { class: 'count' }, when)),
+        pic ? changeShot(pic, alt, s) : h('div', { class: 'vc-empty' }, gone));
+    }
+    function pair() {
+      return h('div', { class: 'vc-pair' },
+        fig('From', sideOf(e, 'before'), s.before, altFrom, 'This section is new. There is no picture ' + sideOf(e, 'before') + '.'),
+        fig('To', e.version || 'after this change', s.after, altTo, 'This section was removed. There is no picture ' + sideOf(e, 'after') + '.'));
+    }
+    function wipe() {
+      var range = h('input', { type: 'range', min: '0', max: '100', step: '1', value: '50', 'aria-label': 'Wipe between from and to: ' + s.title });
+      var view = h('div', { class: 'vc-wipe', style: 'aspect-ratio:' + s.after.w + '/' + s.after.h },
+        h('img', { src: s.after.src, width: s.after.w, height: s.after.h, alt: altTo, loading: 'lazy' }),
+        h('img', { class: 'vc-before', src: s.before.src, width: s.before.w, height: s.before.h, alt: altFrom, loading: 'lazy' }),
+        marksOver(s), h('span', { class: 'vc-tag from', 'aria-hidden': 'true' }, 'From'), h('span', { class: 'vc-tag to', 'aria-hidden': 'true' }, 'To'),
+        h('span', { class: 'vc-line', 'aria-hidden': 'true' }), range);
+      function set() {
+        view.style.setProperty('--pos', range.value + '%');
+        range.setAttribute('aria-valuetext', 'From covers ' + range.value + '% of the picture, to covers ' + (100 - range.value) + '%');
+      }
+      range.addEventListener('input', set); set();
+      return [view, h('div', { class: 'vc-under' }, h('span', { class: 'count' }, 'Drag, or use the arrow keys. From is left of the line, to is right of it.'),
+        linkBtn('Open from full size', function () { openImage(s.before.src, altFrom); }), linkBtn('Open to full size', function () { openImage(s.after.src, altTo); }))];
+    }
+    function draw() {
+      body.textContent = ''; add(body, mode === 'wipe' ? wipe() : pair());
+      if (seg) Array.prototype.forEach.call(seg.children, function (b) { b.setAttribute('aria-pressed', b.dataset.v === mode ? 'true' : 'false'); });
+    }
+    draw();
+    var about = s.page + (s.shows.length ? ' · shows ' + s.shows.join(', ') : s.documentation ? ' · documentation' : '');
+    box = h('section', { class: 'vc-sec' },
+      h('header', {}, h('h4', {}, s.title), h('span', { class: 'badge' }, { changed: 'Changed', 'new': 'New', removed: 'Removed' }[s.state]), h('span', { class: 'count' }, about),
+        h('span', { class: 'vc-tools' }, seg, outline, s.slug && routes[s.slug] ? linkBtn('Open the section', function () { go(s.slug, 's-' + s.id); }) : null)),
+      s.before && s.before.fw || s.after && s.after.fw ? h('p', { class: 'sub' }, 'Earlier pictures are kept at a reduced size.') : null, body);
+    return box;
+  }
+  var ACTION = { add: 'New', change: 'Changed', remove: 'Removed', deprecate: 'Retired' };
+  function fromToList(first, rows) {
+    return h('div', { class: 'tokens vc-list', role: 'table' },
+      h('div', { class: 'cmp head', role: 'row' }, h('span', { role: 'columnheader' }, first), h('span', { role: 'columnheader' }, 'From'), h('span', { role: 'columnheader' }, 'To')), rows);
+  }
+  // one row of a from and to list: what it is, then the two sides
+  function fromToRow(name, more, from, to, again) {
+    return h('div', { class: 'cmp' + (again ? ' cont' : ''), role: 'row' }, h('div', { role: 'cell' }, name, more ? h('span', { class: 'tok-desc' }, more) : null),
+      h('div', { class: 'side', role: 'cell' }, from), h('div', { class: 'side', role: 'cell' }, to));
+  }
+  function word(text) { return h('span', { class: 'badge' }, text); }
+  var BAR = 240;   // the longest bar, in pixels; every bar of one list is shortened by the same share, so they compare
+  function barScale(tokens) {
+    var top = 0;
+    tokens.forEach(function (t) { if (t.draw === 'bar') t.rows.forEach(function (r) { [r.from, r.to].forEach(function (v) { if (v && v.n > top) top = v.n; }); }); });
+    return top > BAR ? BAR / top : 1;
+  }
+  function tokenRows(t, scale) {
+    var known = byName[t.name], top = 0;
+    t.rows.forEach(function (r) { [r.from, r.to].forEach(function (v) { if (v && v.n > top) top = v.n; }); });
+    function side(v, r, absent) {
+      if (!v) return word(absent);
+      var art = null;
+      if (t.draw === 'colour') art = h('span', { class: 'chipc ' + (r.theme === 'dark' ? 'd' : 'l') }, h('i', { style: 'background:' + css(v) }));
+      else if (t.draw === 'bar') art = h('span', { class: 'bar', style: 'width:' + Math.max(2, Math.round(v.n * scale)) + 'px' });
+      else if (t.draw === 'radius' && top <= 18) art = h('span', { class: 'shape', style: 'border-radius:' + v.n + 'px' });
+      else if (t.draw === 'rule' && top <= 8) art = h('span', { class: 'rule', style: 'height:' + Math.max(v.n, 0.5) + 'px' });
+      else if (t.draw === 'opacity') art = h('span', { class: 'opq', style: 'opacity:' + v.n });
+      return [art, h('span', {}, v.text)];
+    }
+    return t.rows.map(function (r, n) {
+      var name = h('span', { class: 'vc-name' }, known ? h('button', { class: 'chip', type: 'button', onclick: function () { goToken(t.name); } }, t.name) : h('code', {}, t.name), ' ', word(ACTION[t.action]));
+      return fromToRow(n ? h('span', { class: 'sr' }, t.name) : name, r.label,
+        side(r.from, r, 'New'), side(r.to, r, t.action === 'deprecate' ? 'Retired' : 'Removed'), n > 0);
+    });
+  }
+  function styleRows(t) {
+    function side(v, absent) { return v ? h('span', { class: 'vc-type' }, h('span', { class: 'sample', style: v.css }, 'Call screening is on'), h('small', {}, v.text)) : word(absent); }
+    return t.rows.map(function (r, n) {
+      return fromToRow(n ? h('span', { class: 'sr' }, t.name) : h('span', { class: 'vc-name' }, h('button', { class: 'chip', type: 'button', onclick: function () { go('typography', 'ts-' + t.name); } }, t.name), ' ', word(ACTION[t.action])),
+        r.label, side(r.from, 'New'), side(r.to, 'Removed'), n > 0);
+    });
+  }
+  function iconRow(i) {
+    var art = h('span', { class: 'vc-icon' + (i.svg.indexOf('currentColor') < 0 ? ' multi' : ''), html: i.svg, role: 'img', 'aria-label': i.name + ' icon' });
+    return fromToRow(h('span', { class: 'vc-name' }, h('code', {}, i.name), ' ', word(ACTION[i.action])), i.family, i.action === 'add' ? word('New') : art, i.action === 'add' ? art : word('Removed'));
+  }
+  function changeView(e) {
+    var v = e.visual, out = [];
+    function group(label, sub, kids) { out.push(h('div', { class: 'vc-group' }, h('h4', { class: 'vc-kind' }, label), sub ? h('p', { class: 'sub' }, sub) : null, kids)); }
+    if (v.sections.length) group('Pictures', 'Each documentation section this change touched, as Figma drew it ' + sideOf(e, 'before') + ' and ' + sideOf(e, 'after') + '. Select a picture to open it full size.' +
+      (v.sections.some(function (s) { return s.marks; }) ? ' Where two pictures have the same size, the places that differ are outlined.' : ''),
+      v.sections.map(function (s) { return changeSection(s, e); }));
+    var scale = barScale(v.tokens);
+    if (v.tokens.length) group('Tokens', scale < 1 ? 'Bars are drawn at ' + Math.round(scale * 100) + '% of their length, all by the same share, so the longest fits.' : null,
+      fromToList('Token', v.tokens.map(function (t) { return tokenRows(t, scale); })));
+    if (v.textStyles.length) group('Text styles', null, fromToList('Text style', v.textStyles.map(styleRows)));
+    if (v.icons.length) group('Icons', null, fromToList('Icon', v.icons.map(iconRow)));
+    v.notes.forEach(function (n) { out.push(h('p', { class: 'sub' }, n)); });
+    return out;
+  }
+  function changeEntry(e) {
+    var v = e.visual, panel = h('div', { class: 'vc', id: 'vc-' + e.id, hidden: true }), drawn = false;
+    var has = v && (v.sections.length || v.tokens.length || v.textStyles.length || v.icons.length);
+    var prose = h('div', { class: 'prose', html: e.html });
+    prose.insertBefore(h('h3', {}, e.title), prose.firstChild);
+    var btn = h('button', { class: 'btn', type: 'button', 'aria-expanded': 'false', 'aria-controls': panel.id }, 'See what changed');
+    function set(open) {
+      if (open && !drawn) { add(panel, changeView(e)); drawn = true; }
+      panel.hidden = !open; openChanges[e.id] = open;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false'); btn.textContent = open ? 'Hide what changed' : 'See what changed';
+    }
+    btn.addEventListener('click', function () { set(panel.hidden); });
+    var counts = has ? [v.sections.length && plural(v.sections.length, 'picture pair', 'picture pairs'), v.tokens.length && plural(v.tokens.length, 'token', 'tokens'),
+      v.textStyles.length && plural(v.textStyles.length, 'text style', 'text styles'), v.icons.length && plural(v.icons.length, 'icon', 'icons')].filter(Boolean).join(', ') : '';
+    if (has && openChanges[e.id]) set(true);
+    return h('section', { class: 'chg', id: 'chg-' + e.id }, prose,
+      has ? [h('div', { class: 'toolbar' }, btn, h('span', { class: 'count' }, counts)), panel] : h('p', { class: 'sub' }, (v && v.none) || 'No picture is available for this change.'));
+  }
+  function changeLogPage(g) {
+    var intro = h('div', { class: 'prose', html: g.html }), byTitle = {};
+    CHANGES.forEach(function (e) { byTitle[e.title] = e; });
+    // the table of every change: its title takes you to the entry
+    Array.prototype.forEach.call(intro.querySelectorAll('td'), function (td) {
+      var e = byTitle[td.textContent];
+      if (e && td.children.length === 0) { td.textContent = ''; td.appendChild(linkBtn(e.title, function () { var el = document.getElementById('chg-' + e.id); if (el) { el.scrollIntoView({ block: 'start' }); var b = el.querySelector('.btn'); if (b) b.focus({ preventScroll: true }); } })); }
+    });
+    return h('div', { class: 'page' }, head(g.group, g.title, 'What changed in the design system, why, and who approved it. Where a change can be seen, See what changed shows it from and to.'),
+      intro, CHANGES.map(changeEntry));
+  }
+
   // ---- routes -------------------------------------------------------------------------------------------------
   var routes = {}, navModel = [];
   function route(groupName, slug, label, render) {
@@ -605,7 +768,7 @@
   });
   route('Resources', 'messages-app-guides', 'Messages app guides', messagesGuides);
   if (PREVIEWS.length) route('Resources', 'messages-app-previews', 'Messages app previews', previewsPage);
-  G.pages.forEach(function (g) { route('Resources', g.slug, g.title, function () { return guidePage(g); }); });
+  G.pages.forEach(function (g) { route('Resources', g.slug, g.title, function () { return g.slug === 'change-log' && CHANGES.length ? changeLogPage(g) : guidePage(g); }); });
   route('Resources', 'status', 'Status', statusPage);
 
   function drawNav(current) {

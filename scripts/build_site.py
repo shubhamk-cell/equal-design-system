@@ -8,7 +8,7 @@ The site is a visual reference. It shows the repository's files and adds nothing
 import datetime, hashlib, html, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import ingest_core as core, check_sync  # noqa: E402
+import ingest_core as core, check_sync, change_visuals, ds_changes  # noqa: E402
 
 P = core.P
 OUT = P('_site')
@@ -100,6 +100,20 @@ def slim(v):
     if isinstance(v, dict) and 'colorSpace' in v:
         return {'hex': v['hex'].upper(), 'alpha': v['alpha']}
     return v
+
+
+def change_log(src):
+    """CHANGES.md as the page's opening text (with the table of every change) and the text of each entry by its id."""
+    head, *parts = re.split(r'(?m)^## ', src)
+    texts = {}
+    for part in parts:
+        body = part.partition('\n')[2]
+        m = re.search(r'(?m)^<a id="([^"]+)"></a>\n?', body)
+        if m:
+            texts[m.group(1)] = markdown(body[:m.start()] + body[m.end():])
+        else:
+            head += '## ' + part
+    return markdown(head), texts
 
 
 def main():
@@ -228,8 +242,19 @@ def main():
 
     guides = []
     for path, slug, title, group in (('TOKENS.md', 'token-format', 'Token format', 'Resources'), ('CONTRIBUTING.md', 'contributing', 'Contributing', 'Resources'),
-                                     ('CHANGELOG.md', 'changelog', 'Changelog', 'Resources'), ('CHANGES.md', 'change-log', 'Change log', 'Resources')):
+                                     ('CHANGELOG.md', 'changelog', 'Changelog', 'Resources')):
         guides.append({'slug': slug, 'title': title, 'group': group, 'html': markdown(text(P(path))), 'source': path})
+    # The change log: the words come from CHANGES.md as before; what each change looked like before and after is worked
+    # out from git history by change_visuals.py, which also copies the earlier pictures into _site/changes/.
+    log_intro, log_texts = change_log(text(P('CHANGES.md')))
+    guides.append({'slug': 'change-log', 'title': 'Change log', 'group': 'Resources', 'html': log_intro, 'source': 'CHANGES.md'})
+    log_entries = ds_changes.entries()
+    try:
+        visuals, log_lines = change_visuals.build(OUT, log_entries, mono_svg)
+    except Exception as err:    # the pictures are an extra: without them the change log reads as it always did
+        visuals, log_lines = {}, ['change log: no pictures (%s: %s)' % (type(err).__name__, err)]
+    js('changes', {'entries': [{'id': e['id'], 'title': e['title'], 'version': e.get('version'), 'status': e['status'], 'date': e['date'][:10],
+                                'html': log_texts.get(e['id'], ''), 'visual': visuals.get(e['id'])} for e in log_entries]})
     gdir = P('apps/messages-ios/guides')
     titles = {'0-foundations': 'Foundations', '1-chats-and-messages': 'Chats and messages', '2-profile-settings-and-sheets': 'Profile, settings and sheets',
               '3-the-two-looks': 'The two looks', '4-sizes': 'Sizes', '5-component-contracts': 'Component contracts', '6-motion': 'Motion'}
@@ -306,6 +331,8 @@ def main():
     n = sum(len(f) for _, _, f in os.walk(OUT))
     size = sum(os.path.getsize(os.path.join(d, x)) for d, _, f in os.walk(OUT) for x in f)
     print('site: %d files, %.1f MB -> %s' % (n, size / 1e6, OUT))
+    for line in log_lines:
+        print('  ' + line)
     for c in checks:
         print('  %s %s: %s' % ('ok  ' if c['ok'] else 'FAIL', c['title'], c['detail'][:110]))
     return 0 if all(c['ok'] for c in checks) else 1
