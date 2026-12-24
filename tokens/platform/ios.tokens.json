@@ -42,7 +42,7 @@
       "collection": "Platform",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": null,
@@ -71,7 +71,7 @@
       "collection": "Platform",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": null,
@@ -100,7 +100,7 @@
       "collection": "Platform",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": null,
@@ -129,7 +129,7 @@
       "collection": "Platform",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": null,
@@ -158,7 +158,7 @@
       "collection": "Platform",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": null,
@@ -185,7 +185,7 @@
       "collection": "Platform",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": null,
@@ -206,7 +206,7 @@
      "value": 51,
      "unit": "px"
     },
-    "$description": "Native-size switch width (Messages). Android follows iOS: 51 on both. Android today: Material Switch 52 → change. Equal AI uses the DS toggle (56 × 36) on both.",
+    "$description": "Native-size switch width (Messages+revamp). Android follows iOS: 51 on both. Android today: Material Switch 52 → change. Old UI uses the DS toggle (56 × 36) on both.",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "5:161",
@@ -214,7 +214,7 @@
       "collection": "Platform",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": null,
@@ -241,7 +241,7 @@
       "collection": "Platform",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": null,
@@ -270,7 +270,7 @@
       "collection": "Platform",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": null,
@@ -296,7 +296,7 @@
       "collection": "Platform",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": null,
@@ -323,7 +323,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .hero)",
@@ -347,7 +347,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .hero)",
@@ -371,7 +371,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .hero)",
@@ -393,7 +393,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .screenTitle)",
@@ -417,7 +417,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .screenTitle)",
@@ -441,7 +441,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .screenTitle)",
@@ -463,7 +463,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core",
+        "Old UI",
         "Android only"
        ],
        "appCode": {
@@ -488,7 +488,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core",
+        "Old UI",
         "Android only"
        ],
        "appCode": {
@@ -513,7 +513,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core",
+        "Old UI",
         "Android only"
        ],
        "appCode": {
@@ -536,7 +536,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .sheetTitle)",
@@ -560,7 +560,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .sheetTitle)",
@@ -584,7 +584,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .sheetTitle)",
@@ -606,7 +606,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .cardTitle)",
@@ -630,7 +630,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .cardTitle)",
@@ -654,7 +654,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .cardTitle)",
@@ -676,7 +676,7 @@
        "collection": "Platform",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -701,7 +701,7 @@
        "collection": "Platform",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -726,7 +726,7 @@
        "collection": "Platform",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -749,7 +749,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .rowTitle)",
@@ -773,7 +773,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .rowTitle)",
@@ -797,7 +797,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .rowTitle)",
@@ -819,7 +819,7 @@
        "collection": "Platform",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -844,7 +844,7 @@
        "collection": "Platform",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -869,7 +869,7 @@
        "collection": "Platform",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -892,7 +892,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .rowDetail)",
@@ -916,7 +916,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .rowDetail)",
@@ -940,7 +940,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .rowDetail)",
@@ -962,7 +962,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .body)",
@@ -986,7 +986,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .body)",
@@ -1010,7 +1010,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .body)",
@@ -1032,7 +1032,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .input)",
@@ -1056,7 +1056,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .input)",
@@ -1080,7 +1080,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .input)",
@@ -1102,7 +1102,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .description)",
@@ -1126,7 +1126,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .description)",
@@ -1150,7 +1150,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .description)",
@@ -1172,7 +1172,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .button)",
@@ -1196,7 +1196,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .button)",
@@ -1212,7 +1212,7 @@
     "weight": {
      "$type": "fontWeight",
      "$value": "{brand.component.button.label-style-regular}",
-     "$description": "Follows the brand's button label weight (Product: component/button/label-style-regular): Bold in Equal AI, SemiBold in Messages, like DS buttons.",
+     "$description": "Follows the brand's button label weight (Product: component/button/label-style-regular): Bold in Old UI, SemiBold in Messages+revamp, like DS buttons.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "40:78",
@@ -1220,7 +1220,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .button)",
@@ -1242,7 +1242,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .sectionHeader)",
@@ -1266,7 +1266,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .sectionHeader)",
@@ -1290,7 +1290,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .sectionHeader)",
@@ -1312,7 +1312,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .chip)",
@@ -1336,7 +1336,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .chip)",
@@ -1360,7 +1360,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .chip)",
@@ -1382,7 +1382,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .helper)",
@@ -1406,7 +1406,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .helper)",
@@ -1430,7 +1430,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .helper)",
@@ -1452,7 +1452,7 @@
        "collection": "Platform",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1477,7 +1477,7 @@
        "collection": "Platform",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1502,7 +1502,7 @@
        "collection": "Platform",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1525,7 +1525,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .caption)",
@@ -1549,7 +1549,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .caption)",
@@ -1573,7 +1573,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .caption)",
@@ -1595,7 +1595,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core",
+        "Old UI",
         "iOS only"
        ],
        "appCode": {
@@ -1620,7 +1620,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core",
+        "Old UI",
         "iOS only"
        ],
        "appCode": {
@@ -1645,7 +1645,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core",
+        "Old UI",
         "iOS only"
        ],
        "appCode": {
@@ -1668,7 +1668,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .micro)",
@@ -1692,7 +1692,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .micro)",
@@ -1716,7 +1716,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": ".dsText(role: .micro)",
@@ -1738,7 +1738,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": null,
@@ -1762,7 +1762,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": null,
@@ -1782,7 +1782,7 @@
        "collection": "Platform",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": null,
@@ -1823,7 +1823,7 @@
        "figmaId": "S:325c5962aba8894687e04ba0fe8a4fe11e70bd2f,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 41,
        "letterSpacing": {
@@ -1861,7 +1861,7 @@
        "figmaId": "S:31231b245b0f4cc09728a4926bd306a48dffa9e7,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 41,
        "letterSpacing": {
@@ -1901,7 +1901,7 @@
        "figmaId": "S:acc7006b18a1ed9c7e2c1a02756a929991031bd1,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 34,
        "letterSpacing": {
@@ -1939,7 +1939,7 @@
        "figmaId": "S:23f0dea315076abcf02936f2133255eb9b50437a,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 34,
        "letterSpacing": {
@@ -1979,7 +1979,7 @@
        "figmaId": "S:932f2ab3d96bdc71cf5ddd5cef12717cb5d45f84,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 28,
        "letterSpacing": {
@@ -2017,7 +2017,7 @@
        "figmaId": "S:fac2f5289b08bede8a7eaf9cc30154bf5f90f251,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 28,
        "letterSpacing": {
@@ -2057,7 +2057,7 @@
        "figmaId": "S:3e1cab41cd94b01886771bc96a2ba6f1612b6544,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 25,
        "letterSpacing": {
@@ -2095,7 +2095,7 @@
        "figmaId": "S:fe0026ac7cc60b2e85d115eeb5f7170dc71f4847,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 25,
        "letterSpacing": {
@@ -2135,7 +2135,7 @@
        "figmaId": "S:853c61255b417cee5ebd9056995ae6df42b686da,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 22,
        "letterSpacing": {
@@ -2173,7 +2173,7 @@
        "figmaId": "S:7acfec7f6e406b07231c5778ebfb9f9209eee7d5,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 22,
        "letterSpacing": {
@@ -2213,7 +2213,7 @@
        "figmaId": "S:9a4a6100f7d04c268125e97f8f7ee3fcf35e30f7,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 22,
        "letterSpacing": {
@@ -2251,7 +2251,7 @@
        "figmaId": "S:5702abe6fbe9892e8d85ae15a38d0dfb0dd3dad5,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 22,
        "letterSpacing": {
@@ -2291,7 +2291,7 @@
        "figmaId": "S:af65844d2c414e53fa11a218fd5fef95a07ff254,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 21,
        "letterSpacing": {
@@ -2329,7 +2329,7 @@
        "figmaId": "S:6067eeeccc048102930bcec1a5ac655407cae21d,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 21,
        "letterSpacing": {
@@ -2360,7 +2360,7 @@
       },
       "lineHeight": 1.3125
      },
-     "$description": "Callout 16, medium. Equal AI timeline footer CTAs (Call back, Share, Share Feedback).",
+     "$description": "Callout 16, medium. Old UI timeline footer CTAs (Call back, Share, Share Feedback).",
      "$extensions": {
       "in.equal.ds": {
        "figmaStyle": "Scale · iOS/Callout/Medium",
@@ -2401,7 +2401,7 @@
        "figmaId": "S:a52737b0f09af9cbbe09f9feca5342118a8fa616,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 20,
        "letterSpacing": {
@@ -2439,7 +2439,7 @@
        "figmaId": "S:f3a450a8b7bb06eba3a637d83edb13ac9c11b120,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 20,
        "letterSpacing": {
@@ -2511,7 +2511,7 @@
        "figmaId": "S:98bcccfe0fa4277f60e9bb9e1c8fbf7348c32133,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 18,
        "letterSpacing": {
@@ -2549,7 +2549,7 @@
        "figmaId": "S:87e1bdd14d3bdafad91efab7b45466359d7edb8b,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 18,
        "letterSpacing": {
@@ -2589,7 +2589,7 @@
        "figmaId": "S:6a28c09577deb418937cc8ecc255c799b2bd1d43,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 16,
        "letterSpacing": {
@@ -2627,7 +2627,7 @@
        "figmaId": "S:8b48c74671a8ede9275d7c81f5a58018aa800781,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 16,
        "letterSpacing": {
@@ -2699,7 +2699,7 @@
        "figmaId": "S:821fca54e198b830693323ddefa86f2182b622e2,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 13,
        "letterSpacing": {
@@ -2737,7 +2737,7 @@
        "figmaId": "S:a994ed7a94ada11720edfefec48040790a58e9f5,",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "lineHeightPx": 13,
        "letterSpacing": {
@@ -2810,7 +2810,7 @@
       "figmaId": "S:e9f5bc40045a14e4b5e5c262627779751d290568,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 41,
       "letterSpacing": {
@@ -2849,7 +2849,7 @@
       "figmaId": "S:3a1340ee279bf9adb5f547a01e7fc8c4e9902683,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 34,
       "letterSpacing": {
@@ -2888,7 +2888,7 @@
       "figmaId": "S:723f2270a39df3e0d9526011a1ebe6d0da8f6f12,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 28,
       "letterSpacing": {
@@ -2927,7 +2927,7 @@
       "figmaId": "S:985136fd8d9892afa665280a7a009aab4432eb23,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 25,
       "letterSpacing": {
@@ -2966,7 +2966,7 @@
       "figmaId": "S:2aba7d624a34841e5292e787e73d712f2e698640,",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "lineHeightPx": 21,
@@ -3006,7 +3006,7 @@
       "figmaId": "S:a856b0de2eeed02e8d0949cb9cb07a2f09b1e7b8,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 22,
       "letterSpacing": {
@@ -3045,7 +3045,7 @@
       "figmaId": "S:86c24257f6173e5cfcd0176a4d125c052ba82a32,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 22,
       "letterSpacing": {
@@ -3084,7 +3084,7 @@
       "figmaId": "S:dd2d446528932264e937d5f770dc54b742a4f4bd,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 21,
       "letterSpacing": {
@@ -3116,14 +3116,14 @@
      },
      "lineHeight": 1.3125
     },
-    "$description": "Button label when a button can't use a DS button style.\niOS: .dsText(role: .button) — callout 16/21 Bold (Equal AI) / SemiBold (Messages), from the brand's button label weight\nAndroid: EqualTheme.typography.button — LabelLarge 14/20sp Bold (Equal AI) / SemiBold (Messages), from the brand's button label weight\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
+    "$description": "Button label when a button can't use a DS button style.\niOS: .dsText(role: .button) — callout 16/21 Bold (Old UI) / SemiBold (Messages+revamp), from the brand's button label weight\nAndroid: EqualTheme.typography.button — LabelLarge 14/20sp Bold (Old UI) / SemiBold (Messages+revamp), from the brand's button label weight\nTracking −2.6% on both (0 for Indic scripts on both platforms). Switch a frame's Platform mode to see the other platform.",
     "$extensions": {
      "in.equal.ds": {
       "figmaStyle": "Role/button",
       "figmaId": "S:25c8e028f02e2976dbbf03ff218765f33f1e4d9c,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 21,
       "letterSpacing": {
@@ -3162,7 +3162,7 @@
       "figmaId": "S:cf1472babab05a90bc62efaec0e077e32736ff19,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 20,
       "letterSpacing": {
@@ -3201,7 +3201,7 @@
       "figmaId": "S:3a33c5b7bdf86aeda5fb34f6d633519d06a3decb,",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "lineHeightPx": 20,
@@ -3241,7 +3241,7 @@
       "figmaId": "S:85ffe9db72a16d75605f73fbcee54628ec165a2a,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 20,
       "letterSpacing": {
@@ -3280,7 +3280,7 @@
       "figmaId": "S:36e7526ed7502f90471d6f98bfb274daf95e5280,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 20,
       "letterSpacing": {
@@ -3319,7 +3319,7 @@
       "figmaId": "S:4b95101e50e0a22e842558b4a1941fa9a29e97a2,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 18,
       "letterSpacing": {
@@ -3358,7 +3358,7 @@
       "figmaId": "S:7fe63aab643eef777ee1e954b3122daa19bea9e2,",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "lineHeightPx": 18,
@@ -3398,7 +3398,7 @@
       "figmaId": "S:75a5dfac8fd75e99d8bf6dfaba2cbe5c18857530,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 16,
       "letterSpacing": {
@@ -3437,7 +3437,7 @@
       "figmaId": "S:907e1c9abe14a1062749484630a06cbd2cdb4264,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 16,
       "letterSpacing": {
@@ -3476,7 +3476,7 @@
       "figmaId": "S:1d7c577bb4c32e413cedefc4aa491872c76c20ec,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "iOS only"
       ],
       "lineHeightPx": 16,
@@ -3516,7 +3516,7 @@
       "figmaId": "S:7019650bcb84fe718d13df64c138c593007670bf,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 13,
       "letterSpacing": {
@@ -3555,7 +3555,7 @@
       "figmaId": "S:33b7ab70bf474a2b3f2d77bb41217178d6a75647,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "D23"
       ],
       "lineHeightPx": 22,
@@ -3595,7 +3595,7 @@
       "figmaId": "S:cc0e09218df344e7e44179799f33984986a85e09,",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "lineHeightPx": 16,
       "letterSpacing": {
@@ -3636,7 +3636,7 @@
       "figmaId": "S:9c16b927cc9df5228ae7debf6d89a572f3070e7e,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 64,
@@ -3675,7 +3675,7 @@
       "figmaId": "S:64985bd896f3160ffc416844c08213087d7ec9b1,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 52,
@@ -3714,7 +3714,7 @@
       "figmaId": "S:488d4f420276d7841dd93a52cab0de2895c4ce0d,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 44,
@@ -3753,7 +3753,7 @@
       "figmaId": "S:b9a7d05ced0ffa03e66d66a7675ae0c38319abeb,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 40,
@@ -3792,7 +3792,7 @@
       "figmaId": "S:f7455954b81e125d8ae567c6c4da14080c8c3016,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 36,
@@ -3831,7 +3831,7 @@
       "figmaId": "S:115ae4a6b76d8cdd9182266c35b464557b936e72,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 32,
@@ -3870,7 +3870,7 @@
       "figmaId": "S:b8bbc34b999e35d76037af95319c840c2a6acdd4,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 28,
@@ -3909,7 +3909,7 @@
       "figmaId": "S:43563be90c1ca94f97cbb83bb9ce8310307685c6,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 24,
@@ -3948,7 +3948,7 @@
       "figmaId": "S:1c08cef5e7b32c3287091bd59eb0bbad745c1320,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 20,
@@ -3987,7 +3987,7 @@
       "figmaId": "S:8d6708dad2cb2d345d86edd0c5140320068f5216,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 24,
@@ -4026,7 +4026,7 @@
       "figmaId": "S:7c3b1448179cdcbf282a2be2651278f66bfbbfd5,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 20,
@@ -4065,7 +4065,7 @@
       "figmaId": "S:a028857db888f85ba76ed07b0f87dab036995536,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 16,
@@ -4104,7 +4104,7 @@
       "figmaId": "S:7084c3014ceb370dbc1d9cf87b65a1f1d49db1ee,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 20,
@@ -4143,7 +4143,7 @@
       "figmaId": "S:1084006b9b4a65c0ef2803f0df45d4dc8921b0ea,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 16,
@@ -4182,7 +4182,7 @@
       "figmaId": "S:5483041342cfd5fab6ad2e9c76f3e8b0c993c976,",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Android"
       ],
       "lineHeightPx": 16,

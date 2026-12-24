@@ -84,21 +84,21 @@
     },
     {
       "page": "Bottom sheets",
-      "path": "* / Attach sheet · Messages / Photo grid / *",
+      "path": "* / Attach sheet · Messages+revamp / Photo grid / *",
       "rule": 2,
       "variable": "bg/primary",
       "reason": "Placeholder numbers on the attach sheet’s sample photos."
     },
     {
       "page": "Bottom sheets",
-      "path": "* / Message info sheet · Messages / Preview / Bubble",
+      "path": "* / Message info sheet · Messages+revamp / Preview / Bubble",
       "rule": 8,
       "variable": "component/chat-bubble/*",
       "reason": "The sheet previews your own message in its bubble colour."
     },
     {
       "page": "Cards & banners",
-      "path": "* / Home header (Equal AI)",
+      "path": "* / Home header (Old UI)",
       "rule": 6,
       "variable": "bg/raised",
       "reason": "A full-width header bar: the edge rule is for layers on a page, not full-bleed bars. Open point for the owner."
@@ -114,21 +114,21 @@
       "path": "* / Tag/changed*",
       "rule": 8,
       "variable": "component/plan-card/*",
-      "reason": "The documentation marker “Changed in Messages” borrows the plan card’s gold."
+      "reason": "The documentation marker “Changed in Messages+revamp” borrows the plan card’s gold."
     },
     {
-      "page": "Core → Messages changelog",
+      "page": "Old UI → Messages+revamp changelog",
       "path": "* / Tag/changed*",
       "rule": 8,
       "variable": "component/plan-card/*",
-      "reason": "The documentation marker “Changed in Messages” borrows the plan card’s gold."
+      "reason": "The documentation marker “Changed in Messages+revamp” borrows the plan card’s gold."
     },
     {
       "page": "Cover",
       "path": "Cover / Content / Index / *",
       "rule": 8,
       "variable": "component/plan-card/*",
-      "reason": "The documentation marker “Changed in Messages” borrows the plan card’s gold."
+      "reason": "The documentation marker “Changed in Messages+revamp” borrows the plan card’s gold."
     }
   ]
 }

@@ -14,7 +14,7 @@
       "collection": "Radius",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSRadius.none",
@@ -40,7 +40,7 @@
       "collection": "Radius",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSRadius.xs",
@@ -66,7 +66,7 @@
       "collection": "Radius",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSRadius.s",
@@ -92,7 +92,7 @@
       "collection": "Radius",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSRadius.m",
@@ -118,7 +118,7 @@
       "collection": "Radius",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSRadius.l",
@@ -144,7 +144,7 @@
       "collection": "Radius",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSRadius.xl",
@@ -170,7 +170,7 @@
       "collection": "Radius",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSRadius.full",
@@ -196,7 +196,7 @@
       "collection": "Radius",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.cardRadius",
@@ -220,7 +220,7 @@
       "collection": "Radius",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.tileRadius",
@@ -244,7 +244,7 @@
       "collection": "Radius",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.sheetRadius",
@@ -268,7 +268,7 @@
       "collection": "Radius",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -276,7 +276,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -295,7 +295,7 @@
       "collection": "Radius",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -303,7 +303,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -323,7 +323,7 @@
       "collection": "Radius",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -331,7 +331,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -351,7 +351,7 @@
       "collection": "Radius",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -359,7 +359,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -382,7 +382,7 @@
       "collection": "Radius",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -390,7 +390,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",

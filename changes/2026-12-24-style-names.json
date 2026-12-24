@@ -1,0 +1,1939 @@
+{
+  "id": "2026-12-24-style-names",
+  "title": "The two styles are named Old UI and Messages+revamp",
+  "date": "2026-12-24T12:04:30Z",
+  "status": "proposed",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Owner, 24 Dec 2026: \"lets stop calling both Equal AI and Messages. Better names would be Equal AI with Old UI and Equal AI with Messages+revamp\". Asked whether to rename in Figma and on the site as well, the owner said yes.",
+  "decision": "D27",
+  "bump": "major",
+  "version": null,
+  "approvedBy": null,
+  "approvedAt": null,
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-24T11:51:38.845Z",
+    "previousExport": "2026-12-23T10:39:52.189Z"
+  },
+  "base": "main",
+  "notes": "Figma restore point: version 2436141937136923732. The Product modes are Equal AI with Old UI and Equal AI with Messages+revamp. 62 components, 2 pages and the style values of 8 variant properties carry the short names Old UI and Messages+revamp; component keys and node ids are unchanged, so existing copies keep working. Descriptions of 744 variables, 66 styles and about 220 components, and 1,191 documentation texts, use the new names. Left as they are: Brand/Equal AI logo, the Equal AI chat, sender labels and app copy inside example components, and code names. A few documentation columns are wider so the longer names fit. No value changed: ids stay equal-ai and messages, token names, code names and output folders are the same.",
+  "summary": {
+    "component add": 61,
+    "component describe": 161,
+    "component remove": 61,
+    "token describe": 42
+  },
+  "items": [
+    {
+      "kind": "token",
+      "name": "brand.action.dark",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "brand.action.light",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "brand.component.button.loading-shows-label",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "brand.component.button.on-tonal-light",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "brand.component.button.pressed-opacity",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "brand.component.button.pressed-overlay",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "brand.component.button.tonal-light",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "brand.unread-fill.light",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.fill",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.bg.split",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.brand.green-bright",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.brand.lime",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.button.secondary",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.button.on-tonal",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.button.tonal",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.chat-bubble.user-bg",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.chat-bubble.user-bg-own",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.edge",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.gold",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.gold-deep",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.gold-pale",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.gold-text",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.sheen",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.plan-card.tint",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.sheet.opaque",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.skeleton.fill",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.timeline.bubble-own",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.timeline.surface",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.fill.brand-subtle",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.fill.control",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.action",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.muted",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "color.text.on-action-secondary",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "platform.switch.width",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "platform.type.button.weight",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "size.layout.field-height",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "size.layout.pill-height",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "size.layout.row-avatar",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "size.layout.tag-height",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "spacing.layout.sheet-top",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "stroke.divider",
+      "action": "describe"
+    },
+    {
+      "kind": "token",
+      "name": "typography.family.base",
+      "action": "describe"
+    },
+    {
+      "kind": "component",
+      "name": "Announcement sheet · Old UI",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Attach sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Audio player · Old UI",
+      "action": "add",
+      "page": "Chat timeline · Old UI"
+    },
+    {
+      "kind": "component",
+      "name": "Brand/Equal lockup (Messages+revamp)",
+      "action": "add",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Caller avatar · Old UI",
+      "action": "add",
+      "page": "Avatars"
+    },
+    {
+      "kind": "component",
+      "name": "Chat row (Old UI)",
+      "action": "add",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Chats header (Messages+revamp)",
+      "action": "add",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Choice sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Choice sheet · Old UI",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Copied pill · Messages+revamp",
+      "action": "add",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Disclaimer banner · Old UI",
+      "action": "add",
+      "page": "Chat timeline · Old UI"
+    },
+    {
+      "kind": "component",
+      "name": "Emoji picker sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Empty state · Messages+revamp",
+      "action": "add",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Empty state · Old UI",
+      "action": "add",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Equal bar · voice first (Messages+revamp)",
+      "action": "add",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Equal button (Old UI)",
+      "action": "add",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Equal offline line · Messages+revamp",
+      "action": "add",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Equal on calls card (Messages+revamp)",
+      "action": "add",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Error screen · Old UI",
+      "action": "add",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Error state · Messages+revamp",
+      "action": "add",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Error view · Old UI",
+      "action": "add",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Feedback thumbs · Old UI",
+      "action": "add",
+      "page": "Chat timeline · Old UI"
+    },
+    {
+      "kind": "component",
+      "name": "Folder row (Messages+revamp)",
+      "action": "add",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Forward sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Home header (Old UI)",
+      "action": "add",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "In-app banner · Messages+revamp",
+      "action": "add",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Info sheet · Old UI",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "List row error · Old UI",
+      "action": "add",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Message info sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "New chat sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Not on Equal sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Offline banner (Messages+revamp)",
+      "action": "add",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "On it status · Old UI [DRAFT]",
+      "action": "add",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Pay sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Paywall footer · Old UI [DRAFT]",
+      "action": "add",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Permission card (Messages+revamp)",
+      "action": "add",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Phase notice · Old UI",
+      "action": "add",
+      "page": "Chat timeline · Old UI"
+    },
+    {
+      "kind": "component",
+      "name": "Plan card (Messages+revamp)",
+      "action": "add",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Plan card · Old UI [DRAFT]",
+      "action": "add",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Poll votes sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Reactions sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Search empty · Old UI",
+      "action": "add",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Search row (Old UI)",
+      "action": "add",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Share sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Sheet action · Old UI",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Skeleton row · Old UI [DRAFT]",
+      "action": "add",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Snooze error sheet · Old UI",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Split breakdown sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Tab bar (Messages+revamp)",
+      "action": "add",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Tab bar (Old UI)",
+      "action": "add",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Timeline AI call card · Old UI",
+      "action": "add",
+      "page": "Chat timeline · Old UI"
+    },
+    {
+      "kind": "component",
+      "name": "Timeline call card · Old UI",
+      "action": "add",
+      "page": "Chat timeline · Old UI"
+    },
+    {
+      "kind": "component",
+      "name": "Timeline call feedback · Old UI",
+      "action": "add",
+      "page": "Chat timeline · Old UI"
+    },
+    {
+      "kind": "component",
+      "name": "Timeline message · Old UI",
+      "action": "add",
+      "page": "Chat timeline · Old UI"
+    },
+    {
+      "kind": "component",
+      "name": "Timeline pill · Old UI",
+      "action": "add",
+      "page": "Chat timeline · Old UI"
+    },
+    {
+      "kind": "component",
+      "name": "Timeline summary · Old UI",
+      "action": "add",
+      "page": "Chat timeline · Old UI"
+    },
+    {
+      "kind": "component",
+      "name": "Toast · Old UI",
+      "action": "add",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Top bar (Messages+revamp)",
+      "action": "add",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Top bar (Old UI)",
+      "action": "add",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "UPI pay sheet · Messages+revamp",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Upgrade sheet · Old UI",
+      "action": "add",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Announcement sheet · Equal AI",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Attach sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Audio player · Equal AI",
+      "action": "remove",
+      "page": "Chat timeline · Equal AI"
+    },
+    {
+      "kind": "component",
+      "name": "Brand/Equal lockup (Messages)",
+      "action": "remove",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Caller avatar · Equal AI",
+      "action": "remove",
+      "page": "Avatars"
+    },
+    {
+      "kind": "component",
+      "name": "Chat row (Equal AI)",
+      "action": "remove",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Chats header (Messages)",
+      "action": "remove",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Choice sheet · Equal AI",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Choice sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Copied pill · Messages",
+      "action": "remove",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Disclaimer banner · Equal AI",
+      "action": "remove",
+      "page": "Chat timeline · Equal AI"
+    },
+    {
+      "kind": "component",
+      "name": "Emoji picker sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Empty state · Equal AI",
+      "action": "remove",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Empty state · Messages",
+      "action": "remove",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Equal bar · voice first (Messages)",
+      "action": "remove",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Equal button (Equal AI)",
+      "action": "remove",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Equal offline line · Messages",
+      "action": "remove",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Equal on calls card (Messages)",
+      "action": "remove",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Error screen · Equal AI",
+      "action": "remove",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Error state · Messages",
+      "action": "remove",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Error view · Equal AI",
+      "action": "remove",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Feedback thumbs · Equal AI",
+      "action": "remove",
+      "page": "Chat timeline · Equal AI"
+    },
+    {
+      "kind": "component",
+      "name": "Folder row (Messages)",
+      "action": "remove",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Forward sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Home header (Equal AI)",
+      "action": "remove",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "In-app banner · Messages",
+      "action": "remove",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Info sheet · Equal AI",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "List row error · Equal AI",
+      "action": "remove",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Message info sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "New chat sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Not on Equal sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Offline banner (Messages)",
+      "action": "remove",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "On it status · Equal AI [DRAFT]",
+      "action": "remove",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Pay sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Paywall footer · Equal AI [DRAFT]",
+      "action": "remove",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Permission card (Messages)",
+      "action": "remove",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Phase notice · Equal AI",
+      "action": "remove",
+      "page": "Chat timeline · Equal AI"
+    },
+    {
+      "kind": "component",
+      "name": "Plan card (Messages)",
+      "action": "remove",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Plan card · Equal AI [DRAFT]",
+      "action": "remove",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Poll votes sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Reactions sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Search empty · Equal AI",
+      "action": "remove",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Search row (Equal AI)",
+      "action": "remove",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Share sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Sheet action · Equal AI",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Skeleton row · Equal AI [DRAFT]",
+      "action": "remove",
+      "page": "Drafts · design review"
+    },
+    {
+      "kind": "component",
+      "name": "Snooze error sheet · Equal AI",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Split breakdown sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Tab bar (Equal AI)",
+      "action": "remove",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Tab bar (Messages)",
+      "action": "remove",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Timeline AI call card · Equal AI",
+      "action": "remove",
+      "page": "Chat timeline · Equal AI"
+    },
+    {
+      "kind": "component",
+      "name": "Timeline call card · Equal AI",
+      "action": "remove",
+      "page": "Chat timeline · Equal AI"
+    },
+    {
+      "kind": "component",
+      "name": "Timeline call feedback · Equal AI",
+      "action": "remove",
+      "page": "Chat timeline · Equal AI"
+    },
+    {
+      "kind": "component",
+      "name": "Timeline message · Equal AI",
+      "action": "remove",
+      "page": "Chat timeline · Equal AI"
+    },
+    {
+      "kind": "component",
+      "name": "Timeline pill · Equal AI",
+      "action": "remove",
+      "page": "Chat timeline · Equal AI"
+    },
+    {
+      "kind": "component",
+      "name": "Timeline summary · Equal AI",
+      "action": "remove",
+      "page": "Chat timeline · Equal AI"
+    },
+    {
+      "kind": "component",
+      "name": "Toast · Equal AI",
+      "action": "remove",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Top bar (Equal AI)",
+      "action": "remove",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Top bar (Messages)",
+      "action": "remove",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "UPI pay sheet · Messages",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Upgrade sheet · Equal AI",
+      "action": "remove",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Action chip",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Assistant composer",
+      "action": "describe",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Avatar",
+      "action": "describe",
+      "page": "Avatars"
+    },
+    {
+      "kind": "component",
+      "name": "Avatar group",
+      "action": "describe",
+      "page": "Avatars"
+    },
+    {
+      "kind": "component",
+      "name": "Badge",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Bubble",
+      "action": "describe",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "Button",
+      "action": "describe",
+      "page": "Buttons"
+    },
+    {
+      "kind": "component",
+      "name": "Call card",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Chat header",
+      "action": "describe",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Chat row",
+      "action": "describe",
+      "page": "Lists, rows & cards"
+    },
+    {
+      "kind": "component",
+      "name": "Checkbox",
+      "action": "describe",
+      "page": "Selection controls"
+    },
+    {
+      "kind": "component",
+      "name": "Composer",
+      "action": "describe",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Contact avatar",
+      "action": "describe",
+      "page": "Avatars"
+    },
+    {
+      "kind": "component",
+      "name": "Dashboard card",
+      "action": "describe",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Dialog",
+      "action": "describe",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Entry card",
+      "action": "describe",
+      "page": "Lists, rows & cards"
+    },
+    {
+      "kind": "component",
+      "name": "Equal strip",
+      "action": "describe",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "Filter chip",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Filter row",
+      "action": "describe",
+      "page": "Navigation"
+    },
+    {
+      "kind": "component",
+      "name": "Glass button",
+      "action": "describe",
+      "page": "Buttons"
+    },
+    {
+      "kind": "component",
+      "name": "Icon button",
+      "action": "describe",
+      "page": "Buttons"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/add/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/alert/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/alert/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/archive/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/archive/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/archive/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/arrow_counterclockwise/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/arrow_counterclockwise/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/arrow_up_right/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/arrow_up_right/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/brain_circuit/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/briefcase/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/briefcase/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/calendar_month/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/calendar_month/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/call/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/camera/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/chat-regular/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/chat/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/chat/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/chat/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/checkmark/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/checkmark_circle/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/checkmark_circle/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/chevron_down/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/chevron_left/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/chevron_right/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/clock/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/clock/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/clock/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/compass_northwest-regular/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/compass_northwest/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/copy/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/currency_rupee/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/delete/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/dismiss/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/edit/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/image/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/info/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/keyboard/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/location/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/location/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/lock_closed/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/lucide-check_check/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/mic/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/more_vertical/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/number_circle_1/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/pause/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/people/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/people/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/person_circle-regular/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/person_circle/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/pin/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/play/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/prohibited/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/prohibited/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/receipt/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/receipt/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/send/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/send/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/shield_checkmark/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/shield_checkmark/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/shield_checkmark/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/shield_error/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/sparkle/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/speaker_mute/16",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/speaker_mute/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/star/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/sticker/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/task_list_ltr/20",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/video/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon/warning/24",
+      "action": "describe",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/3D/AssistantOFFLarge",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/3D/CallPreferenceHeader",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/3D/ContactsBook",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/3D/MutedContactsIcon",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/3D/Notification",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/3D/RoboExpiryIcon",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/3D/SoftTrialCrown",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/3D/SoftTrialCrownEnded",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/3D/SoftTrialEndedBadge",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/3D/UnMutedContactsIcon",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/caughtup",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/error",
+      "action": "describe",
+      "page": "Feedback & loading"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/expired",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/nochats",
+      "action": "describe",
+      "page": "Feedback & loading"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/notonequal",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/payment",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/permission",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/remembered",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/search",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/signedout",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/unavailable",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/update",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "Illustration/wave",
+      "action": "describe",
+      "page": "Illustrations"
+    },
+    {
+      "kind": "component",
+      "name": "List footer",
+      "action": "describe",
+      "page": "Feedback & loading"
+    },
+    {
+      "kind": "component",
+      "name": "Lock badge",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Message actions overlay",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Message card",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Message · Contact",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Message · Document",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Message · Emoji",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Message · Link preview",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Message · Location",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Message · Media",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Message · Notice",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Message · Poll",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Off-Equal notice",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Pager dots",
+      "action": "describe",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Plan chip",
+      "action": "describe",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Progress bar",
+      "action": "describe",
+      "page": "Feedback & loading"
+    },
+    {
+      "kind": "component",
+      "name": "Promise row",
+      "action": "describe",
+      "page": "Selection controls"
+    },
+    {
+      "kind": "component",
+      "name": "Quote",
+      "action": "describe",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "Radio",
+      "action": "describe",
+      "page": "Selection controls"
+    },
+    {
+      "kind": "component",
+      "name": "Reactions",
+      "action": "describe",
+      "page": "Message types"
+    },
+    {
+      "kind": "component",
+      "name": "Row pill",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Selection chip",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Setting row",
+      "action": "describe",
+      "page": "Lists, rows & cards"
+    },
+    {
+      "kind": "component",
+      "name": "Settings group",
+      "action": "describe",
+      "page": "Lists, rows & cards"
+    },
+    {
+      "kind": "component",
+      "name": "Sheet close",
+      "action": "describe",
+      "page": "Bottom sheets"
+    },
+    {
+      "kind": "component",
+      "name": "Skeleton",
+      "action": "describe",
+      "page": "Feedback & loading"
+    },
+    {
+      "kind": "component",
+      "name": "Skeleton row",
+      "action": "describe",
+      "page": "Feedback & loading"
+    },
+    {
+      "kind": "component",
+      "name": "Snackbar",
+      "action": "describe",
+      "page": "Sheets, dialogs & toasts"
+    },
+    {
+      "kind": "component",
+      "name": "Spinner",
+      "action": "describe",
+      "page": "Feedback & loading"
+    },
+    {
+      "kind": "component",
+      "name": "State",
+      "action": "describe",
+      "page": "Empty & error states"
+    },
+    {
+      "kind": "component",
+      "name": "Suggestion chip",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Suggestion pill",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Tag",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Text area",
+      "action": "describe",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Text field",
+      "action": "describe",
+      "page": "Inputs & composer"
+    },
+    {
+      "kind": "component",
+      "name": "Thread marker",
+      "action": "describe",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "Ticks",
+      "action": "describe",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "Toggle",
+      "action": "describe",
+      "page": "Selection controls"
+    },
+    {
+      "kind": "component",
+      "name": "Toggle row",
+      "action": "describe",
+      "page": "Selection controls"
+    },
+    {
+      "kind": "component",
+      "name": "Trial pill",
+      "action": "describe",
+      "page": "Cards & banners"
+    },
+    {
+      "kind": "component",
+      "name": "Typing indicator",
+      "action": "describe",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "Unlock pill",
+      "action": "describe",
+      "page": "Chips, badges & tags"
+    },
+    {
+      "kind": "component",
+      "name": "Voice note",
+      "action": "describe",
+      "page": "Messaging"
+    },
+    {
+      "kind": "component",
+      "name": "You card",
+      "action": "describe",
+      "page": "Lists, rows & cards"
+    },
+    {
+      "kind": "component",
+      "name": "You row",
+      "action": "describe",
+      "page": "Lists, rows & cards"
+    }
+  ]
+}

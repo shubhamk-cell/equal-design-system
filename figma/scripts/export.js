@@ -38,7 +38,7 @@ const byName = Object.fromEntries(cols.map(c => [c.name, c]));
 const mode = (c, n) => c.modes.find(m => m.name === n).modeId;
 const frame = figma.createFrame(); frame.name = 'resolver probe'; frame.resize(10, 10); frame.x = -200;
 const out = {};
-for (const [pk, pn] of [['core', 'Equal AI (core)'], ['messages', 'Messages (extension)']]) for (const [tk, tn] of [['light', 'Light'], ['dark', 'Dark']]) for (const [lk, ln] of [['ios', 'iOS'], ['android', 'Android']]) {
+for (const [pk, pn] of [['core', 'Equal AI with Old UI'], ['messages', 'Equal AI with Messages+revamp']]) for (const [tk, tn] of [['light', 'Light'], ['dark', 'Dark']]) for (const [lk, ln] of [['ios', 'iOS'], ['android', 'Android']]) {
   frame.setExplicitVariableModeForCollection(byName['Product'], mode(byName['Product'], pn));
   frame.setExplicitVariableModeForCollection(byName['Color'], mode(byName['Color'], tn));
   frame.setExplicitVariableModeForCollection(byName['Platform'], mode(byName['Platform'], ln));

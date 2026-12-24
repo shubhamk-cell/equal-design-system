@@ -1,5 +1,5 @@
-// Equal design tokens for Messages on iOS.
-// Generated from the Figma export of 2026-12-23T10:39:52.189Z by scripts/ingest.py. Do not edit.
+// Equal design tokens for Equal AI with Messages+revamp on iOS.
+// Generated from the Figma export of 2026-12-24T11:51:38.845Z by scripts/ingest.py. Do not edit.
 // Lengths are points. Durations are seconds. Colours follow the light or dark appearance.
 // swiftlint:disable all
 

@@ -12,7 +12,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.background.primary",
@@ -32,7 +32,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.background.surface",
@@ -52,7 +52,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.background.sheet",
@@ -72,7 +72,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.background.raised",
@@ -92,7 +92,7 @@
       "collection": "Color",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -100,7 +100,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       }
      }
     }
@@ -108,7 +108,7 @@
    "fill": {
     "$type": "color",
     "$value": "{palette.direct.action-bottom-light}",
-    "$description": "Use for: neutral wells and discs (icon wells, emoji discs, avatars with no photo), neutral filled controls (tonal button, speed pill), offline and status strips, and the Messages selected wash. Never for: surfaces, skeletons (component/skeleton/fill) or tracks (fill/medium). (D21)",
+    "$description": "Use for: neutral wells and discs (icon wells, emoji discs, avatars with no photo), neutral filled controls (tonal button, speed pill), offline and status strips, and the Messages+revamp selected wash. Never for: surfaces, skeletons (component/skeleton/fill) or tracks (fill/medium). (D21)",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:178",
@@ -116,7 +116,7 @@
       "collection": "Color",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -124,7 +124,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       }
      }
     }
@@ -132,7 +132,7 @@
    "split": {
     "$type": "color",
     "$value": "{palette.grey.13}",
-    "$description": "Use for: the band between the chat card and Equal's sheet in Messages. Never for: anything else. (D21)",
+    "$description": "Use for: the band between the chat card and Equal's sheet in Messages+revamp. Never for: anything else. (D21)",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:179",
@@ -140,7 +140,7 @@
       "collection": "Color",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -148,7 +148,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       }
      }
     }
@@ -165,7 +165,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Retired"
       ],
       "appCode": {
@@ -186,7 +186,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.background.overlay",
@@ -206,7 +206,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.background.scrim",
@@ -226,7 +226,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.background.glass",
@@ -246,7 +246,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.background.glassSoft",
@@ -266,7 +266,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.background.inverse",
@@ -288,7 +288,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.text.primary",
@@ -308,7 +308,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.text.secondary",
@@ -328,7 +328,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.text.placeholder",
@@ -340,7 +340,7 @@
    "action": {
     "$type": "color",
     "$value": "{brand.action.light}",
-    "$description": "Use for: links and text actions, icons that act, and edges drawn in the action colour (Equal AI field focus, selected edges). Product-dependent: see Product collection. Never for: fills (button/primary) or art (brand/*). (D21)",
+    "$description": "Use for: links and text actions, icons that act, and edges drawn in the action colour (Old UI field focus, selected edges). Product-dependent: see Product collection. Never for: fills (button/primary) or art (brand/*). (D21)",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:197",
@@ -348,8 +348,8 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core",
-       "re-valued in Messages"
+       "Old UI",
+       "re-valued in Messages+revamp"
       ],
       "appCode": {
        "ios": "DSColors.text.action",
@@ -369,7 +369,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.text.actionDisabled",
@@ -389,7 +389,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.text.onAction",
@@ -409,7 +409,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.text.onActionDisabled",
@@ -421,7 +421,7 @@
    "on-action-secondary": {
     "$type": "color",
     "$value": "{palette.alpha.white.80}",
-    "$description": "Use for: time and ticks on a primary fill (Messages). (D21)",
+    "$description": "Use for: time and ticks on a primary fill (Messages+revamp). (D21)",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:201",
@@ -429,7 +429,7 @@
       "collection": "Color",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -437,7 +437,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       }
      }
     }
@@ -453,7 +453,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.text.onDanger",
@@ -473,7 +473,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.text.onSecondary",
@@ -493,7 +493,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.text.onOverlay",
@@ -513,7 +513,7 @@
       "collection": "Color",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -521,7 +521,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       }
      }
     }
@@ -529,7 +529,7 @@
    "muted": {
     "$type": "color",
     "$value": "{palette.core.on-button-disabled-light}",
-    "$description": "Deprecated 17 Dec 2026 (D21); removed in the next major version. Use text/secondary for copy and icons, text/placeholder for disabled text. Was: Equal AI onButtonDisabled, empty and error descriptions and muted SF glyphs.",
+    "$description": "Deprecated 17 Dec 2026 (D21); removed in the next major version. Use text/secondary for copy and icons, text/placeholder for disabled text. Was: Old UI onButtonDisabled, empty and error descriptions and muted SF glyphs.",
     "$deprecated": true,
     "$extensions": {
      "in.equal.ds": {
@@ -538,7 +538,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Retired"
       ],
       "appCode": {
@@ -559,7 +559,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.text.onInverse",
@@ -581,8 +581,8 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core",
-       "re-valued in Messages"
+       "Old UI",
+       "re-valued in Messages+revamp"
       ],
       "appCode": {
        "ios": "DSColors.button.primary",
@@ -594,7 +594,7 @@
    "secondary": {
     "$type": "color",
     "$value": "{palette.brand.lime}",
-    "$description": "Deprecated 14 Dec 2026; removed in the next major version. The lime Button kind was removed, so don't use this. Was: Lime CTA (Equal AI only — not used in Messages).",
+    "$description": "Deprecated 14 Dec 2026; removed in the next major version. The lime Button kind was removed, so don't use this. Was: Lime CTA (Old UI only — not used in Messages+revamp).",
     "$deprecated": true,
     "$extensions": {
      "in.equal.ds": {
@@ -603,7 +603,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Retired"
       ],
       "appCode": {
@@ -624,7 +624,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.button.danger",
@@ -644,7 +644,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.button.disabled",
@@ -664,7 +664,7 @@
       "collection": "Color",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -672,7 +672,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       }
      }
     }
@@ -688,8 +688,8 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core",
-       "re-valued in Messages"
+       "Old UI",
+       "re-valued in Messages+revamp"
       ],
       "appCode": {
        "ios": "DSColors.button.primaryTint",
@@ -711,7 +711,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.stroke.subtle",
@@ -731,7 +731,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.stroke.medium",
@@ -751,7 +751,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.stroke.strong",
@@ -771,7 +771,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.stroke.errorMuted",
@@ -793,7 +793,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.fill.subtle",
@@ -813,7 +813,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.fill.medium",
@@ -833,7 +833,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.fill.strong",
@@ -845,7 +845,7 @@
    "brand-subtle": {
     "$type": "color",
     "$value": "{brand.action.light-08}",
-    "$description": "Use for: the selected wash on Equal AI. Product-dependent. Never for: the Messages selected wash (bg/fill). (D21)",
+    "$description": "Use for: the selected wash on Old UI. Product-dependent. Never for: the Messages+revamp selected wash (bg/fill). (D21)",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:224",
@@ -853,8 +853,8 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core",
-       "re-valued in Messages"
+       "Old UI",
+       "re-valued in Messages+revamp"
       ],
       "appCode": {
        "ios": "DSColors.fill.brandSubtle",
@@ -874,8 +874,8 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core",
-       "re-valued in Messages"
+       "Old UI",
+       "re-valued in Messages+revamp"
       ],
       "appCode": {
        "ios": "DSColors.fill.brandMedium",
@@ -895,7 +895,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.fill.brandTint",
@@ -907,7 +907,7 @@
    "control": {
     "$type": "color",
     "$value": "{palette.direct.control-light}",
-    "$description": "Use for: Equal AI's round control button only. Never for: other neutral fills (bg/fill). (D21)",
+    "$description": "Use for: Old UI's round control button only. Never for: other neutral fills (bg/fill). (D21)",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:227",
@@ -915,7 +915,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.fill.control",
@@ -935,7 +935,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.fill.dangerSubtle",
@@ -957,7 +957,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.feedback.error",
@@ -977,7 +977,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.feedback.warning",
@@ -997,8 +997,8 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core",
-       "re-valued in Messages"
+       "Old UI",
+       "re-valued in Messages+revamp"
       ],
       "appCode": {
        "ios": "DSColors.feedback.success",
@@ -1020,8 +1020,8 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core",
-        "re-valued in Messages"
+        "Old UI",
+        "re-valued in Messages+revamp"
        ],
        "appCode": {
         "ios": "DSColors.action.stroke.unread",
@@ -1045,8 +1045,8 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core",
-        "re-valued in Messages"
+        "Old UI",
+        "re-valued in Messages+revamp"
        ],
        "appCode": {
         "ios": "DSColors.action.fill.unread",
@@ -1069,7 +1069,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.action.bottom",
@@ -1092,7 +1092,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Retired"
       ],
       "appCode": {
@@ -1115,7 +1115,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.brand.green",
@@ -1127,7 +1127,7 @@
    "lime": {
     "$type": "color",
     "$value": "{palette.brand.lime}",
-    "$description": "Use for: artwork only. Not read by Messages. Never for: UI. (D21)",
+    "$description": "Use for: artwork only. Not read by Messages+revamp. Never for: UI. (D21)",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:240",
@@ -1135,7 +1135,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.brand.lime",
@@ -1147,7 +1147,7 @@
    "green-bright": {
     "$type": "color",
     "$value": "{palette.green.bright}",
-    "$description": "Glows and brand moments on dark — Messages uses it where core has lime.",
+    "$description": "Glows and brand moments on dark — Messages+revamp uses it where Old UI has lime.",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "4:241",
@@ -1155,7 +1155,7 @@
       "collection": "Color",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -1163,7 +1163,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       }
      }
     }
@@ -1179,7 +1179,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.brand.white",
@@ -1199,7 +1199,7 @@
       "collection": "Color",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSColors.brand.black",
@@ -1221,7 +1221,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.glassButton.default",
@@ -1243,7 +1243,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.glassButton.destructive",
@@ -1260,7 +1260,7 @@
     "user-bg": {
      "$type": "color",
      "$value": "{palette.direct.chat-bubble-user-bg-light}",
-     "$description": "Defined in core; no Equal AI screen uses it (Equal AI chat draws its own #EFFFF5). Messages uses component/chat-bubble/user-bg-own.",
+     "$description": "Defined in Old UI; no Old UI screen uses it (Equal AI chat draws its own #EFFFF5). Messages+revamp uses component/chat-bubble/user-bg-own.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:249",
@@ -1268,7 +1268,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.chatBubble.userBackground",
@@ -1287,7 +1287,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.chatBubble.userTitle",
@@ -1299,7 +1299,7 @@
     "user-bg-own": {
      "$type": "color",
      "$value": "{palette.messages.bubble-own-light}",
-     "$description": "Your bubble in Messages: a warm oat (deep warm brown in dark). On it: text/primary 15:1, text/secondary 6.3:1, text/action 4.6:1 (light).",
+     "$description": "Your bubble in Messages+revamp: a warm oat (deep warm brown in dark). On it: text/primary 15:1, text/secondary 6.3:1, text/action 4.6:1 (light).",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:251",
@@ -1307,7 +1307,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1315,7 +1315,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1331,7 +1331,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1339,7 +1339,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1355,7 +1355,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1363,7 +1363,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1379,7 +1379,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1387,7 +1387,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1404,7 +1404,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.actionCard.highlight",
@@ -1425,7 +1425,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.toast.background",
@@ -1444,7 +1444,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.toast.content",
@@ -1464,7 +1464,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.error",
@@ -1486,7 +1486,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.toggle.track",
@@ -1505,7 +1505,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.toggle.thumbOff",
@@ -1524,7 +1524,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.toggle.glyphOn",
@@ -1546,7 +1546,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.toggle.glyphOff",
@@ -1571,7 +1571,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.selection.edge",
@@ -1594,7 +1594,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core",
+        "Old UI",
         "Retired"
        ],
        "appCode": {
@@ -1609,7 +1609,7 @@
     "fill": {
      "$type": "color",
      "$value": "{palette.direct.skeleton-light}",
-     "$description": "Use for: skeleton blocks in both brands, the value Equal AI iOS ships. (D21)",
+     "$description": "Use for: skeleton blocks in both brands, the value Old UI iOS ships. (D21)",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:264",
@@ -1617,7 +1617,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.component.skeleton.fill",
@@ -1639,7 +1639,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1647,7 +1647,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1662,7 +1662,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1670,7 +1670,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1688,7 +1688,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1696,7 +1696,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1711,7 +1711,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1719,7 +1719,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1735,7 +1735,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1757,7 +1757,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1765,7 +1765,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1780,7 +1780,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1788,7 +1788,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1803,7 +1803,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1811,7 +1811,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1826,7 +1826,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1834,7 +1834,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1849,7 +1849,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1857,7 +1857,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1875,7 +1875,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1883,7 +1883,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1898,7 +1898,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1906,7 +1906,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1921,7 +1921,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1929,7 +1929,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1944,7 +1944,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1952,7 +1952,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1967,7 +1967,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -1975,7 +1975,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -1993,7 +1993,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2001,7 +2001,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2016,7 +2016,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2024,7 +2024,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2039,7 +2039,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2047,7 +2047,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2057,7 +2057,7 @@
     "tint": {
      "$type": "color",
      "$value": "{palette.messages.plan-tint-light}",
-     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
+     "$description": "Messages+revamp only: used by Plan card (Messages+revamp); Old UI has no plan card, so don't use these in Old UI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:282",
@@ -2065,7 +2065,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2073,7 +2073,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2081,7 +2081,7 @@
     "gold": {
      "$type": "color",
      "$value": "{palette.messages.plan-gold}",
-     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
+     "$description": "Messages+revamp only: used by Plan card (Messages+revamp); Old UI has no plan card, so don't use these in Old UI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:283",
@@ -2089,7 +2089,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2097,7 +2097,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2105,7 +2105,7 @@
     "gold-text": {
      "$type": "color",
      "$value": "{palette.messages.plan-gold-text-light}",
-     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
+     "$description": "Messages+revamp only: used by Plan card (Messages+revamp); Old UI has no plan card, so don't use these in Old UI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:284",
@@ -2113,7 +2113,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2121,7 +2121,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2129,7 +2129,7 @@
     "edge": {
      "$type": "color",
      "$value": "{palette.alpha.plan-gold.40}",
-     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
+     "$description": "Messages+revamp only: used by Plan card (Messages+revamp); Old UI has no plan card, so don't use these in Old UI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:285",
@@ -2137,7 +2137,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2145,7 +2145,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2153,7 +2153,7 @@
     "gold-deep": {
      "$type": "color",
      "$value": "{palette.messages.plan-gold-deep}",
-     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
+     "$description": "Messages+revamp only: used by Plan card (Messages+revamp); Old UI has no plan card, so don't use these in Old UI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:288",
@@ -2161,7 +2161,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2169,7 +2169,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2177,7 +2177,7 @@
     "gold-pale": {
      "$type": "color",
      "$value": "{palette.messages.plan-gold-pale}",
-     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
+     "$description": "Messages+revamp only: used by Plan card (Messages+revamp); Old UI has no plan card, so don't use these in Old UI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:289",
@@ -2185,7 +2185,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2193,7 +2193,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2201,7 +2201,7 @@
     "sheen": {
      "$type": "color",
      "$value": "{palette.alpha.white.80}",
-     "$description": "Messages only: used by Plan card (Messages); Equal AI has no plan card, so don't use these in Equal AI.",
+     "$description": "Messages+revamp only: used by Plan card (Messages+revamp); Old UI has no plan card, so don't use these in Old UI.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "4:290",
@@ -2209,7 +2209,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2217,7 +2217,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2234,7 +2234,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2242,7 +2242,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2257,7 +2257,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2265,7 +2265,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2280,7 +2280,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2288,7 +2288,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2306,7 +2306,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2314,7 +2314,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2330,7 +2330,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2338,7 +2338,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2354,7 +2354,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2362,7 +2362,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2378,7 +2378,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2386,7 +2386,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2402,7 +2402,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2410,7 +2410,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2426,7 +2426,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2434,7 +2434,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2450,7 +2450,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2458,7 +2458,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2474,7 +2474,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2482,7 +2482,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2498,7 +2498,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2506,7 +2506,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2522,7 +2522,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2530,7 +2530,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2546,7 +2546,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2554,7 +2554,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2570,7 +2570,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2578,7 +2578,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2596,7 +2596,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2604,7 +2604,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2620,7 +2620,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2628,7 +2628,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2644,7 +2644,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2652,7 +2652,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2668,7 +2668,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2676,7 +2676,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2692,7 +2692,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2700,7 +2700,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2716,7 +2716,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -2724,7 +2724,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -2743,7 +2743,7 @@
         "collection": "Color",
         "origin": "messages",
         "tags": [
-         "Messages extension",
+         "Messages+revamp",
          "NEW"
         ],
         "appCode": {
@@ -2751,7 +2751,7 @@
          "android": null
         },
         "appCodeNote": {
-         "android": "not built yet (Messages extension)"
+         "android": "not built yet (Messages+revamp)"
         }
        }
       }
@@ -2767,7 +2767,7 @@
         "collection": "Color",
         "origin": "messages",
         "tags": [
-         "Messages extension",
+         "Messages+revamp",
          "NEW"
         ],
         "appCode": {
@@ -2775,7 +2775,7 @@
          "android": null
         },
         "appCodeNote": {
-         "android": "not built yet (Messages extension)"
+         "android": "not built yet (Messages+revamp)"
         }
        }
       }
@@ -2793,7 +2793,7 @@
         "collection": "Color",
         "origin": "messages",
         "tags": [
-         "Messages extension",
+         "Messages+revamp",
          "NEW"
         ],
         "appCode": {
@@ -2801,7 +2801,7 @@
          "android": null
         },
         "appCodeNote": {
-         "android": "not built yet (Messages extension)"
+         "android": "not built yet (Messages+revamp)"
         }
        }
       }
@@ -2817,7 +2817,7 @@
         "collection": "Color",
         "origin": "messages",
         "tags": [
-         "Messages extension",
+         "Messages+revamp",
          "NEW"
         ],
         "appCode": {
@@ -2825,7 +2825,7 @@
          "android": null
         },
         "appCodeNote": {
-         "android": "not built yet (Messages extension)"
+         "android": "not built yet (Messages+revamp)"
         }
        }
       }
@@ -2843,7 +2843,7 @@
         "collection": "Color",
         "origin": "messages",
         "tags": [
-         "Messages extension",
+         "Messages+revamp",
          "NEW"
         ],
         "appCode": {
@@ -2851,7 +2851,7 @@
          "android": null
         },
         "appCodeNote": {
-         "android": "not built yet (Messages extension)"
+         "android": "not built yet (Messages+revamp)"
         }
        }
       }
@@ -2867,7 +2867,7 @@
         "collection": "Color",
         "origin": "messages",
         "tags": [
-         "Messages extension",
+         "Messages+revamp",
          "NEW"
         ],
         "appCode": {
@@ -2875,7 +2875,7 @@
          "android": null
         },
         "appCodeNote": {
-         "android": "not built yet (Messages extension)"
+         "android": "not built yet (Messages+revamp)"
         }
        }
       }
@@ -2893,7 +2893,7 @@
         "collection": "Color",
         "origin": "messages",
         "tags": [
-         "Messages extension",
+         "Messages+revamp",
          "NEW"
         ],
         "appCode": {
@@ -2901,7 +2901,7 @@
          "android": null
         },
         "appCodeNote": {
-         "android": "not built yet (Messages extension)"
+         "android": "not built yet (Messages+revamp)"
         }
        }
       }
@@ -2917,7 +2917,7 @@
         "collection": "Color",
         "origin": "messages",
         "tags": [
-         "Messages extension",
+         "Messages+revamp",
          "NEW"
         ],
         "appCode": {
@@ -2925,7 +2925,7 @@
          "android": null
         },
         "appCodeNote": {
-         "android": "not built yet (Messages extension)"
+         "android": "not built yet (Messages+revamp)"
         }
        }
       }
@@ -2943,7 +2943,7 @@
         "collection": "Color",
         "origin": "messages",
         "tags": [
-         "Messages extension",
+         "Messages+revamp",
          "NEW"
         ],
         "appCode": {
@@ -2951,7 +2951,7 @@
          "android": null
         },
         "appCodeNote": {
-         "android": "not built yet (Messages extension)"
+         "android": "not built yet (Messages+revamp)"
         }
        }
       }
@@ -2967,7 +2967,7 @@
         "collection": "Color",
         "origin": "messages",
         "tags": [
-         "Messages extension",
+         "Messages+revamp",
          "NEW"
         ],
         "appCode": {
@@ -2975,7 +2975,7 @@
          "android": null
         },
         "appCodeNote": {
-         "android": "not built yet (Messages extension)"
+         "android": "not built yet (Messages+revamp)"
         }
        }
       }
@@ -2993,7 +2993,7 @@
         "collection": "Color",
         "origin": "messages",
         "tags": [
-         "Messages extension",
+         "Messages+revamp",
          "NEW"
         ],
         "appCode": {
@@ -3001,7 +3001,7 @@
          "android": null
         },
         "appCodeNote": {
-         "android": "not built yet (Messages extension)"
+         "android": "not built yet (Messages+revamp)"
         }
        }
       }
@@ -3017,7 +3017,7 @@
         "collection": "Color",
         "origin": "messages",
         "tags": [
-         "Messages extension",
+         "Messages+revamp",
          "NEW"
         ],
         "appCode": {
@@ -3025,7 +3025,7 @@
          "android": null
         },
         "appCodeNote": {
-         "android": "not built yet (Messages extension)"
+         "android": "not built yet (Messages+revamp)"
         }
        }
       }
@@ -3044,7 +3044,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -3052,7 +3052,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -3068,7 +3068,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -3076,7 +3076,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -3094,7 +3094,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -3109,7 +3109,7 @@
     "opaque": {
      "$type": "color",
      "$value": "{color.bg.sheet}",
-     "$description": "Deprecated 17 Dec 2026 (D21); removed in the next major version. Use bg/sheet. Was: Equal AI DSSheetSurface.opaque, an alias of bg/sheet.",
+     "$description": "Deprecated 17 Dec 2026 (D21); removed in the next major version. Use bg/sheet. Was: Old UI DSSheetSurface.opaque, an alias of bg/sheet.",
      "$deprecated": true,
      "$extensions": {
       "in.equal.ds": {
@@ -3118,7 +3118,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core",
+        "Old UI",
         "Retired"
        ],
        "appCode": {
@@ -3140,7 +3140,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core",
+        "Old UI",
         "Retired"
        ],
        "appCode": {
@@ -3164,7 +3164,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core",
+        "Old UI",
         "Retired"
        ],
        "appCode": {
@@ -3185,7 +3185,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "Color(hex: 0xC50000)",
@@ -3205,7 +3205,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "Color.white",
@@ -3225,8 +3225,8 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core",
-        "re-valued in Messages"
+        "Old UI",
+        "re-valued in Messages+revamp"
        ],
        "appCode": {
         "ios": "tokens.colors.primary.opacity(0.12)",
@@ -3246,7 +3246,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.error",
@@ -3266,7 +3266,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "DSColors.error.opacity(0.12)",
@@ -3280,7 +3280,7 @@
     "surface": {
      "$type": "color",
      "$value": "{palette.direct.timeline-surface-light}",
-     "$description": "Equal AI conversation timeline: the thread background, under the doodle tile.",
+     "$description": "Old UI conversation timeline: the thread background, under the doodle tile.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "166:46",
@@ -3288,7 +3288,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.threadSurface",
@@ -3300,7 +3300,7 @@
     "bubble-own": {
      "$type": "color",
      "$value": "{palette.direct.timeline-bubble-own-light}",
-     "$description": "During a call: Equal AI’s and your lines, on the trailing side.",
+     "$description": "During a call: Old UI’s and your lines, on the trailing side.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "166:47",
@@ -3308,7 +3308,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.bubbleOwn",
@@ -3328,7 +3328,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.bubbleOther",
@@ -3348,7 +3348,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.senderAssistant",
@@ -3368,7 +3368,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.senderUser",
@@ -3388,7 +3388,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.senderCaller",
@@ -3408,7 +3408,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.message",
@@ -3428,7 +3428,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.timestamp",
@@ -3448,7 +3448,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.detailPrimary",
@@ -3468,7 +3468,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.detailSecondary",
@@ -3488,7 +3488,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.pillBackground · 92%",
@@ -3508,7 +3508,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.pillBackground",
@@ -3528,7 +3528,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.pillDayText",
@@ -3548,7 +3548,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.tagBorder",
@@ -3568,7 +3568,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.noticeBackground",
@@ -3588,7 +3588,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.noticeText",
@@ -3608,7 +3608,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.cardBackground",
@@ -3628,7 +3628,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.cardIconBackground",
@@ -3648,7 +3648,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.cardDivider",
@@ -3668,7 +3668,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.cardAction",
@@ -3688,7 +3688,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.cardActionDisabled",
@@ -3708,7 +3708,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.waveformTrack",
@@ -3728,7 +3728,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.audioSurface",
@@ -3748,7 +3748,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.cardIconNotAnswered",
@@ -3768,7 +3768,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatCallRowView · muted tint",
@@ -3788,7 +3788,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatCallRowView · muted well",
@@ -3808,7 +3808,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatCallRowView · patched well",
@@ -3828,7 +3828,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "RatingView · unselected",
@@ -3848,7 +3848,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "SettingsPalette · thumbs fill",
@@ -3868,7 +3868,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "SettingsPalette · thumbs ring",
@@ -3888,7 +3888,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "SettingsPalette · thumbs idle ink",
@@ -3908,7 +3908,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "SettingsPalette · thumbs selected ink",
@@ -3928,7 +3928,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.actionCardSurface",
@@ -3948,7 +3948,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.actionCardBox",
@@ -3968,7 +3968,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.actionCardTitle",
@@ -3988,7 +3988,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatRowPalette.actionCardDetail",
@@ -4008,7 +4008,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ConversationTimelineView · disclaimer",
@@ -4028,7 +4028,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ConversationTimelineView · disclaimer text",
@@ -4048,7 +4048,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ConversationTimelineView · disclaimer rule",
@@ -4068,7 +4068,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "ChatTimelineRowView · Color.gray 15%",
@@ -4088,7 +4088,7 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": "EqualLogoMark · dots",
@@ -4110,7 +4110,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -4118,7 +4118,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -4134,7 +4134,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -4142,7 +4142,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -4158,7 +4158,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -4166,7 +4166,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -4182,7 +4182,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -4190,7 +4190,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -4208,7 +4208,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -4216,7 +4216,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -4232,7 +4232,7 @@
        "collection": "Color",
        "origin": "messages",
        "tags": [
-        "Messages extension",
+        "Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -4240,7 +4240,7 @@
         "android": null
        },
        "appCodeNote": {
-        "android": "not built yet (Messages extension)"
+        "android": "not built yet (Messages+revamp)"
        }
       }
      }
@@ -4250,7 +4250,7 @@
     "tonal": {
      "$type": "color",
      "$value": "{brand.component.button.tonal-light}",
-     "$description": "Use for: the Tonal button fill only (D22). Equal AI: the 8% action wash (was Primary subtle). Messages: the neutral fill. Never for: anything but the Tonal button.",
+     "$description": "Use for: the Tonal button fill only (D22). Old UI: the 8% action wash (was Primary subtle). Messages+revamp: the neutral fill. Never for: anything but the Tonal button.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "520:6144",
@@ -4258,8 +4258,8 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core",
-        "re-valued in Messages",
+        "Old UI",
+        "re-valued in Messages+revamp",
         "NEW"
        ],
        "appCode": {
@@ -4276,7 +4276,7 @@
     "on-tonal": {
      "$type": "color",
      "$value": "{brand.component.button.on-tonal-light}",
-     "$description": "Use for: the Tonal button label, icon and spinner (D20, D22). Equal AI: the action colour. Messages: text/primary. Never for: anything but the Tonal button.",
+     "$description": "Use for: the Tonal button label, icon and spinner (D20, D22). Old UI: the action colour. Messages+revamp: text/primary. Never for: anything but the Tonal button.",
      "$extensions": {
       "in.equal.ds": {
        "figmaId": "520:6145",
@@ -4284,8 +4284,8 @@
        "collection": "Color",
        "origin": "equal-ai",
        "tags": [
-        "Core",
-        "re-valued in Messages",
+        "Old UI",
+        "re-valued in Messages+revamp",
         "NEW"
        ],
        "appCode": {

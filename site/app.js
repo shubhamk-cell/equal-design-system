@@ -30,7 +30,7 @@
   };
   var state = { brand: store.get('brand', 'equal-ai'), target: null, tokenQuery: '', tokenGroup: '', tokenOpen: null };
   if (state.brand !== 'equal-ai' && state.brand !== 'messages') state.brand = 'equal-ai';
-  var BRAND = { 'equal-ai': 'Equal AI', 'messages': 'Messages' };
+  var BRAND = { 'equal-ai': 'Old UI', 'messages': 'Messages+revamp' };   // the two styles of Equal AI; the ids never change
   var FIGMA = 'https://www.figma.com/design/' + META.figma.file + '/';
   var EXPORTED = META.figma.exportedAt.slice(0, 10);
   function figmaLink(id, label) {
@@ -100,7 +100,7 @@
     return h('button', { class: 'chip', type: 'button', onclick: function (e) { e.stopPropagation(); goToken(name); } },
       t.type === 'color' ? h('i', { style: 'background:' + css(val(t)) }) : null, name);
   }
-  var MODE = { 'Equal AI (core)': 'Equal AI', 'Messages (extension)': 'Messages', 'Value': '' };
+  var MODE = { 'Equal AI with Old UI': 'Old UI', 'Equal AI with Messages+revamp': 'Messages+revamp', 'Equal AI (core)': 'Old UI', 'Messages (extension)': 'Messages+revamp', 'Value': '' };
   function detail(t) {
     var box = h('div', { class: 'tok-detail' });
     function sec(label) { var s = h('div', {}, h('h4', {}, label)); box.appendChild(s); return s; }
@@ -148,7 +148,7 @@
   function tokenRow(t, open) {
     var badges = [];
     if (t.deprecated) badges.push(h('span', { class: 'badge' }, 'Retired'));
-    if (t.origin === 'messages') badges.push(h('span', { class: 'badge msg' }, 'Messages only'));
+    if (t.origin === 'messages') badges.push(h('span', { class: 'badge msg' }, 'Messages+revamp only'));
     else if (t.variesBy.indexOf('brand') >= 0) badges.push(h('span', { class: 'badge' }, 'Differs by brand'));
     var row = h('div', { class: 'tok', id: 't-' + t.figma.id });
     var btn = h('button', { class: 'tok-main', type: 'button', 'aria-expanded': 'false' },
@@ -310,7 +310,7 @@
   function textRow(s, sample) {
     var i = styleValues(s, 'ios'), a = styleValues(s, 'android'), same = JSON.stringify(i) === JSON.stringify(a);
     return h('div', { class: 'spec', id: 'ts-' + s.name },
-      h('div', {}, h('span', { class: 'tok-name' }, s.name), s.origin === 'messages' ? h('span', { class: 'tok-badges' }, h('span', { class: 'badge msg' }, 'Messages only')) : null),
+      h('div', {}, h('span', { class: 'tok-name' }, s.name), s.origin === 'messages' ? h('span', { class: 'tok-badges' }, h('span', { class: 'badge msg' }, 'Messages+revamp only')) : null),
       h('div', { class: 'sample', style: specimen(s, 'ios') }, sample),
       h('div', { class: 'meta' }, same ? h('span', {}, h('b', {}, 'iOS and Android '), typeLine(i, 'pt · sp')) : [h('span', {}, h('b', {}, 'iOS '), typeLine(i, 'pt')), h('span', {}, h('b', {}, 'Android '), typeLine(a, 'sp'))],
         i.letterSpacing.value ? h('span', {}, 'Tracking ' + i.letterSpacing.value + (i.letterSpacing.unit === 'percent' ? '%' : ' px')) : null),
@@ -361,7 +361,7 @@
   }
 
   // ---- icons and illustrations ---------------------------------------------------------------------------------
-  var FAMILY = { messages: 'Messages', ios: 'Equal AI · iOS', android: 'Equal AI · Android' };
+  var FAMILY = { messages: 'Messages+revamp', ios: 'Old UI · iOS', android: 'Old UI · Android' };
   var pairByName = {};
   META.iconPlatformMap.forEach(function (e) { pairByName[e.name] = e; });
   function iconsBlock() {
@@ -392,7 +392,7 @@
     input.addEventListener('input', function () { state.iconQuery = input.value; draw(); });
     draw();
     return h('div', { class: 'block' }, h('h2', {}, 'Icon library'),
-      h('p', { class: 'sub' }, 'Each platform draws icons its own way, so the Equal AI set exists once for iOS and once for Android under the same names. Messages has its own set.'),
+      h('p', { class: 'sub' }, 'Each platform draws icons its own way, so the Old UI set exists once for iOS and once for Android under the same names. Messages+revamp has its own set.'),
       h('div', { class: 'toolbar' }, seg, input, count), det, grid);
   }
   function illustrationsBlock() {
@@ -414,13 +414,13 @@
       ['illustrations', 'Illustrations', n.illustrations + ' illustrations.'], ['buttons', 'Components', n.components + ' components with their variants and tokens.']];
     return h('div', { class: 'page' },
       h('header', {}, h('p', { class: 'eyebrow' }, 'Equal'), h('h1', {}, 'Equal Design System'),
-        h('p', { class: 'lead' }, 'One design system for Equal AI and Equal Messages, on iOS and Android. This site is the visual reference; the tokens and specifications live in the repository and in Figma.'),
+        h('p', { class: 'lead' }, 'One design system for Equal AI in its two styles, Old UI and Messages+revamp, on iOS and Android. This site is the visual reference; the tokens and specifications live in the repository and in Figma.'),
         h('div', { class: 'head-row' }, h('span', { class: 'pill ' + (allOk() ? 'ok' : 'bad') }, allOk() ? 'In sync with Figma · ' + EXPORTED : 'Out of sync with Figma'), h('span', { class: 'pill' }, 'Version ' + META.version),
           h('a', { class: 'ext', href: FIGMA, target: '_blank', rel: 'noopener' }, 'Figma ↗'), META.repo ? h('a', { class: 'ext', href: META.repo, target: '_blank', rel: 'noopener' }, 'GitHub ↗') : null)),
       h('div', { class: 'grid', style: 'grid-template-columns:repeat(auto-fill,minmax(220px,1fr))' }, cards.map(function (c) { return h('a', { class: 'tile', href: '#' + c[0] }, h('strong', {}, c[1]), h('span', {}, c[2])); })),
       h('div', { class: 'block' }, h('h2', {}, 'How it is organised'),
         h('div', { class: 'grid', style: 'grid-template-columns:repeat(auto-fill,minmax(260px,1fr))' },
-          h('a', { class: 'tile', href: '#brands' }, h('strong', {}, 'Two brands, one system'), h('span', {}, 'Equal AI is the core. Messages uses the same tokens and changes ' + n.byBrand + ' of ' + n.semantic + ' values.')),
+          h('a', { class: 'tile', href: '#brands' }, h('strong', {}, 'Two styles, one system'), h('span', {}, 'Equal AI with Old UI is the base. Equal AI with Messages+revamp uses the same tokens and changes ' + n.byBrand + ' of ' + n.semantic + ' values.')),
           h('a', { class: 'tile', href: '#platform-ios-and-android' }, h('strong', {}, 'The same on iOS and Android'), h('span', {}, 'Every token has one name and one value on both platforms. Only ' + n.byPlatform + ' follow a platform’s own conventions, such as the type scale.')),
           h('a', { class: 'tile', href: '#using-tokens' }, h('strong', {}, 'Use the tokens'), h('span', {}, 'Ready-made files for Swift, Android and CSS, generated from Figma.')))),
       coverBlock(cover));
@@ -476,14 +476,14 @@
     var differ = T.tokens.filter(function (t) { return t.variesBy.indexOf('brand') >= 0 && t.name.indexOf('brand.') !== 0; });
     var source = inGroup('brand'), n = META.counts;
     function side(t, brand) { return cmpSide(t, brand, 'ios'); }
-    return h('div', { class: 'page' }, head('Get started', 'Brands', 'Equal AI is the core of the system. Equal Messages is built from the same tokens and components. It changes a small set of values, mainly the action green, and adds tokens for what only a messenger needs.'),
+    return h('div', { class: 'page' }, head('Get started', 'Styles', 'Equal AI with Old UI is the base of the system. Equal AI with Messages+revamp is built from the same tokens and components. It changes a small set of values, mainly the action green, and adds tokens for what only a messenger needs.'),
       h('div', { class: 'grid' }, h('div', { class: 'tile' }, h('b', {}, String(n.semantic - n.byBrand)), h('span', {}, 'tokens with the same value in both brands')),
-        h('div', { class: 'tile' }, h('b', {}, String(n.byBrand)), h('span', {}, 'tokens Messages gives a different value')),
-        h('a', { class: 'tile', href: '#tokens', onclick: function () { state.tokenQuery = ''; state.tokenGroup = 'messages-only'; } }, h('b', {}, String(n.messagesOnly)), h('span', {}, 'tokens that exist only for Messages'))),
-      h('div', { class: 'block' }, h('h2', {}, 'What Messages changes'), h('p', { class: 'sub' }, 'These tokens have the same name and role in both apps, with a different value.'),
-        cmpList(differ, ['equal-ai', 'Equal AI'], ['messages', 'Messages'], side)),
+        h('div', { class: 'tile' }, h('b', {}, String(n.byBrand)), h('span', {}, 'tokens Messages+revamp gives a different value')),
+        h('a', { class: 'tile', href: '#tokens', onclick: function () { state.tokenQuery = ''; state.tokenGroup = 'messages-only'; } }, h('b', {}, String(n.messagesOnly)), h('span', {}, 'tokens that exist only for Messages+revamp'))),
+      h('div', { class: 'block' }, h('h2', {}, 'What Messages+revamp changes'), h('p', { class: 'sub' }, 'These tokens have the same name and role in both styles, with a different value.'),
+        cmpList(differ, ['equal-ai', 'Old UI'], ['messages', 'Messages+revamp'], side)),
       h('div', { class: 'block' }, h('h2', {}, 'Where the difference is set'), h('p', { class: 'sub' }, 'The brand set holds the values each app chooses. The tokens above point to these, so changing one here changes the whole app.'),
-        h('details', { class: 'fold' }, h('summary', {}, 'Brand settings', h('small', {}, String(source.length))), cmpList(source, ['equal-ai', 'Equal AI'], ['messages', 'Messages'], side))));
+        h('details', { class: 'fold' }, h('summary', {}, 'Style settings', h('small', {}, String(source.length))), cmpList(source, ['equal-ai', 'Old UI'], ['messages', 'Messages+revamp'], side))));
   }
   function platformsPage() {
     var differ = T.tokens.filter(function (t) { return t.variesBy.indexOf('platform') >= 0; }), n = META.counts;
@@ -507,7 +507,7 @@
 
   // ---- resources ----------------------------------------------------------------------------------------------
   var GROUPS = [['', 'All groups'], ['color', 'Colour'], ['spacing', 'Spacing'], ['radius', 'Radius'], ['size', 'Size'], ['stroke', 'Stroke'], ['opacity', 'Opacity'], ['motion', 'Motion'],
-    ['typography', 'Typography'], ['platform', 'Platform'], ['brand', 'Brand'], ['palette', 'Palette'], ['messages-only', 'Only in Messages'], ['by-brand', 'Differs by brand'], ['by-platform', 'Differs by platform']];
+    ['typography', 'Typography'], ['platform', 'Platform'], ['brand', 'Style'], ['palette', 'Palette'], ['messages-only', 'Only in Messages+revamp'], ['by-brand', 'Differs by style'], ['by-platform', 'Differs by platform']];
   function allTokens() {
     var input = h('input', { type: 'search', placeholder: 'Filter by name, value or app constant', 'aria-label': 'Filter tokens', value: state.tokenQuery });
     var sel = h('select', { 'aria-label': 'Group', id: 'token-group' }, GROUPS.map(function (g) { return h('option', { value: g[0], selected: g[0] === state.tokenGroup }, g[1]); }));
@@ -559,7 +559,7 @@
     var tabs = h('div', { class: 'tabs' }), holder = h('div', { class: 'prose' });
     function show(g) { state.guide = g.title; holder.innerHTML = g.html; Array.prototype.forEach.call(tabs.children, function (b) { b.style.borderColor = b.textContent === g.title ? 'var(--accent)' : ''; }); }
     G.messagesApp.forEach(function (g) { tabs.appendChild(h('button', { class: 'chip', type: 'button', onclick: function () { show(g); } }, g.title)); });
-    var page = h('div', { class: 'page' }, head('Resources', 'Messages app guides', 'The written rules of the Equal Messages iOS app’s design system, as its code implements them today.'), tabs, holder);
+    var page = h('div', { class: 'page' }, head('Resources', 'Messages+revamp app guides', 'The written rules of the Messages+revamp iOS build’s design system, as its code implements them today.'), tabs, holder);
     show(G.messagesApp.filter(function (g) { return g.title === state.guide; })[0] || G.messagesApp[0]);
     return page;
   }
@@ -572,7 +572,7 @@
       Array.prototype.forEach.call(tabs.children, function (b) { b.style.borderColor = b.textContent === p.name ? 'var(--accent)' : ''; });
     }
     PREVIEWS.forEach(function (p) { tabs.appendChild(h('button', { class: 'chip', type: 'button', onclick: function () { show(p); } }, p.name)); });
-    var page = h('div', { class: 'page' }, head('Resources', 'Messages app previews', 'Components of the Messages iOS app redrawn from its Swift code, in light and dark. They show the app as built; the component pages show the design.'), tabs, holder);
+    var page = h('div', { class: 'page' }, head('Resources', 'Messages+revamp app previews', 'Components of the Messages+revamp iOS build redrawn from its Swift code, in light and dark. They show the app as built; the component pages show the design.'), tabs, holder);
     show(PREVIEWS.filter(function (p) { return p.name === state.preview; })[0] || PREVIEWS[0]);
     return page;
   }
@@ -742,7 +742,7 @@
   }
   route('Get started', 'overview', 'Overview', overview);
   route('Get started', 'using-tokens', 'Use the tokens', usingTokens);
-  route('Get started', 'brands', 'Brands', brandsPage);
+  route('Get started', 'brands', 'Styles', brandsPage);
   route('Get started', 'platform-ios-and-android', 'iOS & Android', platformsPage);
   route('Get started', 'getting-started', 'Principles', function () { return docPage('getting-started', 'Get started', 'Principles'); });
   route('Foundations', 'color', 'Colour', colorPage);
@@ -757,17 +757,17 @@
   });
   route('Foundations', 'elevation-opacity-and-motion', 'Elevation & motion', function () {
     return simpleFoundation('elevation-opacity-and-motion', 'Elevation & motion', [elevationBlock(), section('Opacity', inGroup('opacity'))]
-      .concat(grouped('motion', { duration: 'Durations', spring: 'Springs', messages: 'Messages animations' })));
+      .concat(grouped('motion', { duration: 'Durations', spring: 'Springs', messages: 'Messages+revamp animations' })));
   });
   route('Foundations', 'iconography', 'Icons', function () { return simpleFoundation('iconography', 'Icons', [iconsBlock()]); });
   route('Foundations', 'illustrations', 'Illustrations', function () { return simpleFoundation('illustrations', 'Illustrations', [illustrationsBlock()]); });
   C.pages.forEach(function (p) { if (p.group === 'Components') route('Components', p.slug, p.name, function () { return componentPage(p); }); });
   route('Resources', 'tokens', 'All tokens', allTokens);
-  [['surfaces-and-layering', 'Surfaces & layering'], ['core-to-messages-changelog', 'What Messages changes'], ['token-usage-map', 'Token usage map']].forEach(function (x) {
+  [['surfaces-and-layering', 'Surfaces & layering'], ['old-ui-to-messages-revamp-changelog', 'What Messages+revamp changes'], ['token-usage-map', 'Token usage map']].forEach(function (x) {
     if (pageBySlug[x[0]]) route('Resources', x[0], x[1], function () { return docPage(x[0], 'Resources', x[1]); });
   });
-  route('Resources', 'messages-app-guides', 'Messages app guides', messagesGuides);
-  if (PREVIEWS.length) route('Resources', 'messages-app-previews', 'Messages app previews', previewsPage);
+  route('Resources', 'messages-app-guides', 'Messages+revamp app guides', messagesGuides);
+  if (PREVIEWS.length) route('Resources', 'messages-app-previews', 'Messages+revamp app previews', previewsPage);
   G.pages.forEach(function (g) { route('Resources', g.slug, g.title, function () { return g.slug === 'change-log' && CHANGES.length ? changeLogPage(g) : guidePage(g); }); });
   route('Resources', 'status', 'Status', statusPage);
 

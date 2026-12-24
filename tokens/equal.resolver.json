@@ -38,7 +38,7 @@
  },
  "modifiers": {
   "brand": {
-   "description": "Which app. Equal AI is the core; Messages re-values a few tokens.",
+   "description": "Which style. Equal AI with Old UI (equal-ai) is the base; Equal AI with Messages+revamp (messages) re-values a few tokens.",
    "contexts": {
     "equal-ai": [
      {

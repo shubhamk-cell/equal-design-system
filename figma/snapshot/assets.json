@@ -3,34 +3,6 @@
   "takenFromFigmaOn": "2026-12-15"
  },
  "documentationImages": {
-  "takenFromFigmaOn": "2026-12-14",
-  "pagesRetakenLater": {
-   "avatars": "2026-12-16",
-   "bottom-sheets": "2026-12-23",
-   "buttons": "2026-12-18",
-   "call-surfaces": "2026-12-16",
-   "cards-and-banners": "2026-12-23",
-   "chips-badges-and-tags": "2026-12-23",
-   "color": "2026-12-18",
-   "core-to-messages-changelog": "2026-12-23",
-   "cover": "2026-12-16",
-   "element-contract-and-placement": "2026-12-23",
-   "elevation-opacity-and-motion": "2026-12-17",
-   "empty-and-error-states": "2026-12-21",
-   "feedback-and-loading": "2026-12-17",
-   "iconography": "2026-12-21",
-   "inputs-and-composer": "2026-12-23",
-   "lists-rows-and-cards": "2026-12-23",
-   "message-types": "2026-12-17",
-   "messaging": "2026-12-17",
-   "navigation": "2026-12-23",
-   "radius-stroke-and-size": "2026-12-17",
-   "selection-controls": "2026-12-17",
-   "sheets-dialogs-and-toasts": "2026-12-18",
-   "spacing-and-layout": "2026-12-17",
-   "surfaces-and-layering": "2026-12-18",
-   "token-usage-map": "2026-12-23",
-   "typography": "2026-12-23"
-  }
+  "takenFromFigmaOn": "2026-12-24"
  }
 }

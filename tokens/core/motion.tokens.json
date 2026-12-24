@@ -15,7 +15,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSMotion.duration.instant",
@@ -38,7 +38,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSMotion.duration.fast",
@@ -61,7 +61,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSMotion.duration.quick",
@@ -84,7 +84,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSMotion.duration.standard",
@@ -107,7 +107,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSMotion.duration.moderate",
@@ -130,7 +130,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSMotion.duration.slow",
@@ -153,7 +153,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSMotion.duration.deliberate",
@@ -176,7 +176,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -200,7 +200,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -227,7 +227,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -256,7 +256,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSMotion.spring",
@@ -285,7 +285,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSMotion.springSnappy",
@@ -314,7 +314,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSMotion.springBouncy",
@@ -343,7 +343,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -373,7 +373,7 @@
       "collection": "Motion",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -405,7 +405,7 @@
       "collection": "Motion",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -413,7 +413,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "easing": [
        0.4,
@@ -438,7 +438,7 @@
       "collection": "Motion",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -446,7 +446,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       }
      }
     }
@@ -465,7 +465,7 @@
       "collection": "Motion",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -473,7 +473,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       }
      }
     }
@@ -492,7 +492,7 @@
       "collection": "Motion",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -500,7 +500,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "easing": [
        0.2,
@@ -525,7 +525,7 @@
       "collection": "Motion",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -533,7 +533,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       }
      }
     }
@@ -552,7 +552,7 @@
       "collection": "Motion",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -560,7 +560,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       }
      }
     }
@@ -579,7 +579,7 @@
       "collection": "Motion",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -587,7 +587,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       }
      }
     }

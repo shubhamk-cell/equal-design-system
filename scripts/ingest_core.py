@@ -49,7 +49,11 @@ def num(v):
 # ---------------------------------------------------------------------------------------------------------------
 # the three things a value can depend on
 
-BRANDS = [('equal-ai', 'Equal AI (core)', 'Equal AI'), ('messages', 'Messages (extension)', 'Messages')]
+# id, the Product mode's name in Figma, the short name people read, the folder its code output lives in (never renamed:
+# apps import from it). The two styles were called "Equal AI (core)" and
+# "Messages (extension)" until DS 3.0.0 (D27); the ids never changed.
+BRANDS = [('equal-ai', 'Equal AI with Old UI', 'Old UI', 'EqualAI'), ('messages', 'Equal AI with Messages+revamp', 'Messages+revamp', 'Messages')]
+OLD_MODE_NAMES = {'Equal AI (core)': 'equal-ai', 'Messages (extension)': 'messages'}
 THEMES = [('light', 'Light', 'Light'), ('dark', 'Dark', 'Dark')]
 PLATFORMS = [('ios', 'iOS', 'iOS'), ('android', 'Android', 'Android')]
 AXES = [('brand', 'Product', BRANDS), ('theme', 'Color', THEMES), ('platform', 'Platform', PLATFORMS)]
@@ -103,7 +107,7 @@ def kind_of(collection, name, typ, scopes):
 
 
 def split_description(desc):
-    """'[Core · Proposed] Text · iOS: X · Android: Y' -> tags, summary, the text after 'iOS:' and after 'Android:'."""
+    """'[Old UI · Proposed] Text · iOS: X · Android: Y' -> tags, summary, the text after 'iOS:' and after 'Android:'."""
     tags = []
     m = re.match(r'\s*\[([^\]]+)\]\s*', desc)
     if m:
@@ -123,7 +127,8 @@ def split_description(desc):
 
 
 def origin_of(tags):
-    return {'Core': 'equal-ai', 'Messages extension': 'messages', 'Platform': 'platform'}.get(tags[0]) if tags else None
+    # the tag was "Core" and "Messages extension" until DS 3.0.0 (D27)
+    return {'Old UI': 'equal-ai', 'Messages+revamp': 'messages', 'Core': 'equal-ai', 'Messages extension': 'messages', 'Platform': 'platform'}.get(tags[0]) if tags else None
 
 
 class Variables:
@@ -432,7 +437,7 @@ def build_tokens(raw):
         'description': 'How the token sets combine. Pick one brand, one theme and one platform; the core sets are always included.',
         'sets': {'core': {'description': 'Values that are the same for every brand, theme and platform.', 'sources': [ref(f) for f in core]}},
         'modifiers': {
-            'brand': {'description': 'Which app. Equal AI is the core; Messages re-values a few tokens.',
+            'brand': {'description': 'Which style. Equal AI with Old UI (equal-ai) is the base; Equal AI with Messages+revamp (messages) re-values a few tokens.',
                       'contexts': {b[0]: [ref('brand/%s.tokens.json' % b[0])] for b in BRANDS}, 'default': BRANDS[0][0]},
             'theme': {'description': 'Light or dark appearance.', 'contexts': {t[0]: [ref('theme/%s.tokens.json' % t[0])] for t in THEMES}, 'default': THEMES[0][0]},
             'platform': {'description': 'The values that follow each platform\'s own conventions: the type scale, tap target and system bars.',
@@ -506,7 +511,7 @@ def build_css(ref):
     toks = [r for r in ref['tokens'] if r['set'] != 'core' or not r['name'].startswith('palette.')]
     lines = ['/* Equal design tokens. Generated from the Figma export of %s by scripts/ingest.py. Do not edit. */' % ref['figma']['exportedAt'],
              '/* Set data-brand="equal-ai|messages", data-theme="light|dark" and data-platform="ios|android" on any ancestor. */',
-             '/* The default is Equal AI, light, iOS. Lengths are px: 1 px is 1 pt on iOS and 1 dp (or sp for text) on Android. */', '']
+             '/* The default is Equal AI with Old UI (equal-ai), light, iOS. Lengths are px: 1 px is 1 pt on iOS and 1 dp (or sp for text) on Android. */', '']
 
     def block(selector, key, only=None):
         rows = ['  %s: %s;' % (r['names']['css'], css_literal(r['type'], r['resolved'][key], r['name'])) for r in toks if only is None or set(r['variesBy']) & only]
@@ -650,8 +655,8 @@ def build_dist(ref):
         for t in THEMES:
             for p in PLATFORMS:
                 out['dist/json/%s.%s.%s.json' % (b[0], t[0], p[0])] = flat(ref, b[0], t[0], p[0])
-        out['dist/ios/%s/EqualTokens.swift' % b[2].replace(' ', '')] = build_swift(ref, b[0], b[2])
-        out.update(build_android(ref, b[0], b[2]))
+        out['dist/ios/%s/EqualTokens.swift' % b[3]] = build_swift(ref, b[0], b[1])
+        out.update(build_android(ref, b[0], b[1]))
     semantic = [r for r in ref['tokens'] if not r['name'].startswith('palette.')]
     out['dist/app-code-names.json'] = [{'token': r['name'], 'ios': r['appCode']['ios'], 'android': r['appCode']['android']} for r in semantic]
     return out
@@ -699,7 +704,7 @@ def build_structure(raw, V):
                 'tokens': sorted(V.name(x) for x in c.get('vars', []) if x in V.rows),
                 'textStyles': sorted(style_name(s, 'text') for s in c.get('textStyles', [])),
                 'elevation': sorted(style_name(s) for s in c.get('effects', [])),
-                'brands': sorted({'Equal AI (core)': 'equal-ai', 'Messages (extension)': 'messages'}.get(V.mode_name.get(m, m), V.mode_name.get(m, m)) for m in (c.get('modes') or {}).values())})
+                'brands': sorted(dict(OLD_MODE_NAMES, **{b[1]: b[0] for b in BRANDS}).get(V.mode_name.get(m, m), V.mode_name.get(m, m)) for m in (c.get('modes') or {}).values())})
         pages.append(page)
     known = {c['id'] for p in pages for c in p['components']}
     for p in pages:
@@ -722,7 +727,7 @@ def build_status(ref, comp):
          'Every token has one name and, unless listed here, one value everywhere.', '',
          '| Differs by | Tokens | What they are |', '|---|---|---|',
          '| Theme (light or dark) | %d | Colours |' % sum(1 for r in toks if 'theme' in r['variesBy']),
-         '| Brand (Equal AI or Messages) | %d | The action colour and what follows it, and a few button settings |' % sum(1 for r in toks if 'brand' in r['variesBy']),
+         '| Style (Old UI or Messages+revamp) | %d | The action colour and what follows it, and a few button settings |' % sum(1 for r in toks if 'brand' in r['variesBy']),
          '| Platform (iOS or Android) | %d | The type scale, the minimum tap target and system bar sizes |' % sum(1 for r in toks if 'platform' in r['variesBy']), '',
          '## Where today\'s apps stand', '',
          'The tokens are the same for both platforms. This table shows how many of them each app\'s code has a constant for today '

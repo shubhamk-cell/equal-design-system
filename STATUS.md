@@ -1,6 +1,6 @@
 # Status
 
-Generated from the Figma export of 2026-12-23T10:39:52.189Z by `scripts/ingest.py`. Do not edit by hand.
+Generated from the Figma export of 2026-12-24T11:51:38.845Z by `scripts/ingest.py`. Do not edit by hand.
 
 ## What the export contains
 
@@ -20,7 +20,7 @@ Every token has one name and, unless listed here, one value everywhere.
 | Differs by | Tokens | What they are |
 |---|---|---|
 | Theme (light or dark) | 152 | Colours |
-| Brand (Equal AI or Messages) | 42 | The action colour and what follows it, and a few button settings |
+| Style (Old UI or Messages+revamp) | 42 | The action colour and what follows it, and a few button settings |
 | Platform (iOS or Android) | 36 | The type scale, the minimum tap target and system bar sizes |
 
 ## Where today's apps stand

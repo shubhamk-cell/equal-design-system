@@ -38,7 +38,7 @@
      "figmaId": "S:52868cd3498b34eefb1aaa0acd74f6d65c77884e,",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ]
     }
    }
@@ -81,7 +81,7 @@
      "figmaId": "S:a08b226e454fc0fb60224b6f21c3addcf894d282,",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ]
     }
    }
@@ -117,14 +117,14 @@
     },
     "inset": false
    },
-   "$description": "DSElevation.level3 (dialogs, menus and popovers). Android ≈ 12dp. Messages: Equal's glass panel.",
+   "$description": "DSElevation.level3 (dialogs, menus and popovers). Android ≈ 12dp. Messages+revamp: Equal's glass panel.",
    "$extensions": {
     "in.equal.ds": {
      "figmaStyle": "Elevation/level3",
      "figmaId": "S:c21605a625646fae864f941716434415ea99f3ca,",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ]
     }
    }
@@ -167,7 +167,7 @@
      "figmaId": "S:90898a0f02b2ff8a4713e96d7b6095518fb9f216,",
      "origin": "equal-ai",
      "tags": [
-      "Core",
+      "Old UI",
       "Proposed"
      ]
     }
@@ -211,7 +211,7 @@
      "figmaId": "S:96c86ff31c27301e9259483688ea5f681cd85953,",
      "origin": "equal-ai",
      "tags": [
-      "Core",
+      "Old UI",
       "Proposed"
      ]
     }
@@ -255,7 +255,7 @@
      "figmaId": "S:5833c07d1d12680d8966f3ea4fbd187c8cf5096a,",
      "origin": "equal-ai",
      "tags": [
-      "Core",
+      "Old UI",
       "Proposed"
      ]
     }
@@ -299,7 +299,7 @@
      "figmaId": "S:68b0f979ce0ac055f57888447a1e94c7e007730b,",
      "origin": "equal-ai",
      "tags": [
-      "Core",
+      "Old UI",
       "Proposed"
      ]
     }

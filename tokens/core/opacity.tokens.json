@@ -10,7 +10,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSOpacity.hidden",
@@ -31,7 +31,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core",
+      "Old UI",
       "Proposed"
      ],
      "appCode": {
@@ -55,7 +55,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core",
+      "Old UI",
       "Proposed"
      ],
      "appCode": {
@@ -79,7 +79,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core",
+      "Old UI",
       "Proposed"
      ],
      "appCode": {
@@ -103,7 +103,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core",
+      "Old UI",
       "Proposed"
      ],
      "appCode": {
@@ -127,7 +127,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core",
+      "Old UI",
       "Proposed"
      ],
      "appCode": {
@@ -151,7 +151,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core",
+      "Old UI",
       "Proposed"
      ],
      "appCode": {
@@ -176,7 +176,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSOpacity.disabled",
@@ -196,7 +196,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSOpacity.muted",
@@ -216,7 +216,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSOpacity.pressed",
@@ -236,7 +236,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSOpacity.full",

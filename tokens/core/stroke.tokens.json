@@ -13,7 +13,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSStroke.hairline",
@@ -42,7 +42,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSStroke.thin",
@@ -71,7 +71,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSStroke.medium",
@@ -100,7 +100,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSStroke.thick",
@@ -129,7 +129,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core",
+      "Old UI",
       "Proposed"
      ],
      "appCode": {
@@ -152,7 +152,7 @@
     "value": 0.5,
     "unit": "px"
    },
-   "$description": "Messages draws it in whole pixels: DSStroke.divider(scale:) → 2px @3x, 1px @2x. · Android code today: EqualTheme.stroke.divider is 1dp today → change to 0.5",
+   "$description": "Messages+revamp draws it in whole pixels: DSStroke.divider(scale:) → 2px @3x, 1px @2x. · Android code today: EqualTheme.stroke.divider is 1dp today → change to 0.5",
    "$extensions": {
     "in.equal.ds": {
      "figmaId": "5:89",
@@ -160,7 +160,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSStroke.divider",
@@ -183,7 +183,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSStroke.border",
@@ -206,7 +206,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSStroke.selection",
@@ -229,7 +229,7 @@
      "collection": "Stroke & Opacity",
      "origin": "equal-ai",
      "tags": [
-      "Core"
+      "Old UI"
      ],
      "appCode": {
       "ios": "DSStroke.focus",
@@ -252,7 +252,7 @@
      "collection": "Stroke & Opacity",
      "origin": "messages",
      "tags": [
-      "Messages extension",
+      "Messages+revamp",
       "NEW"
      ],
      "appCode": {
@@ -260,7 +260,7 @@
       "android": null
      },
      "appCodeNote": {
-      "android": "not built yet (Messages extension)"
+      "android": "not built yet (Messages+revamp)"
      },
      "units": {
       "ios": "pt",

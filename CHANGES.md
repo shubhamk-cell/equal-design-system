@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-24 | [The two styles are named Old UI and Messages+revamp](#2026-12-24-style-names) | - | proposed | figma | Shubham | - |
 | 2026-12-23 | [Action chip and Suggestion chip are one component](#2026-12-23-one-action-chip) | 2.7.0 | applied | figma | Shubham | Shubham |
 | 2026-12-23 | [Component sizes match the element rules](#2026-12-23-component-sizes) | 2.6.1 | applied | figma | Shubham | Shubham |
 | 2026-12-21 | [Strict element rules: one look per element, placed by rule](#2026-12-21-element-rules) | 2.6.0 | applied | figma | Shubham | Shubham |
@@ -22,6 +23,345 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## The two styles are named Old UI and Messages+revamp
+<a id="2026-12-24-style-names"></a>
+
+- **Id:** `2026-12-24-style-names` · **Status:** proposed · **Version:** unreleased (major)
+- **Why:** Owner, 24 Dec 2026: "lets stop calling both Equal AI and Messages. Better names would be Equal AI with Old UI and Equal AI with Messages+revamp". Asked whether to rename in Figma and on the site as well, the owner said yes.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-24T12:04:30Z
+- **Decision:** D27
+- **Landed:** Figma export 2026-12-24T11:51:38.845Z
+- **Notes:** Figma restore point: version 2436141937136923732. The Product modes are Equal AI with Old UI and Equal AI with Messages+revamp. 62 components, 2 pages and the style values of 8 variant properties carry the short names Old UI and Messages+revamp; component keys and node ids are unchanged, so existing copies keep working. Descriptions of 744 variables, 66 styles and about 220 components, and 1,191 documentation texts, use the new names. Left as they are: Brand/Equal AI logo, the Equal AI chat, sender labels and app copy inside example components, and code names. A few documentation columns are wider so the longer names fit. No value changed: ids stay equal-ai and messages, token names, code names and output folders are the same.
+- **Summary:** 61 component add, 161 component describe, 61 component remove, 42 token describe
+
+| What | Name | Before | After |
+|---|---|---|---|
+| describe token | `brand.action.dark` |  |  |
+| describe token | `brand.action.light` |  |  |
+| describe token | `brand.component.button.loading-shows-label` |  |  |
+| describe token | `brand.component.button.on-tonal-light` |  |  |
+| describe token | `brand.component.button.pressed-opacity` |  |  |
+| describe token | `brand.component.button.pressed-overlay` |  |  |
+| describe token | `brand.component.button.tonal-light` |  |  |
+| describe token | `brand.unread-fill.light` |  |  |
+| describe token | `color.bg.fill` |  |  |
+| describe token | `color.bg.split` |  |  |
+| describe token | `color.brand.green-bright` |  |  |
+| describe token | `color.brand.lime` |  |  |
+| describe token | `color.button.secondary` |  |  |
+| describe token | `color.component.button.on-tonal` |  |  |
+| describe token | `color.component.button.tonal` |  |  |
+| describe token | `color.component.chat-bubble.user-bg` |  |  |
+| describe token | `color.component.chat-bubble.user-bg-own` |  |  |
+| describe token | `color.component.plan-card.edge` |  |  |
+| describe token | `color.component.plan-card.gold` |  |  |
+| describe token | `color.component.plan-card.gold-deep` |  |  |
+| describe token | `color.component.plan-card.gold-pale` |  |  |
+| describe token | `color.component.plan-card.gold-text` |  |  |
+| describe token | `color.component.plan-card.sheen` |  |  |
+| describe token | `color.component.plan-card.tint` |  |  |
+| describe token | `color.component.sheet.opaque` |  |  |
+| describe token | `color.component.skeleton.fill` |  |  |
+| describe token | `color.component.timeline.bubble-own` |  |  |
+| describe token | `color.component.timeline.surface` |  |  |
+| describe token | `color.fill.brand-subtle` |  |  |
+| describe token | `color.fill.control` |  |  |
+| describe token | `color.text.action` |  |  |
+| describe token | `color.text.muted` |  |  |
+| describe token | `color.text.on-action-secondary` |  |  |
+| describe token | `platform.switch.width` |  |  |
+| describe token | `platform.type.button.weight` |  |  |
+| describe token | `size.layout.field-height` |  |  |
+| describe token | `size.layout.pill-height` |  |  |
+| describe token | `size.layout.row-avatar` |  |  |
+| describe token | `size.layout.tag-height` |  |  |
+| describe token | `spacing.layout.sheet-top` |  |  |
+| describe token | `stroke.divider` |  |  |
+| describe token | `typography.family.base` |  |  |
+| add component | `Announcement sheet · Old UI` |  |  |
+| add component | `Attach sheet · Messages+revamp` |  |  |
+| add component | `Audio player · Old UI` |  |  |
+| add component | `Brand/Equal lockup (Messages+revamp)` |  |  |
+| add component | `Caller avatar · Old UI` |  |  |
+| add component | `Chat row (Old UI)` |  |  |
+| add component | `Chats header (Messages+revamp)` |  |  |
+| add component | `Choice sheet · Messages+revamp` |  |  |
+| add component | `Choice sheet · Old UI` |  |  |
+| add component | `Copied pill · Messages+revamp` |  |  |
+| add component | `Disclaimer banner · Old UI` |  |  |
+| add component | `Emoji picker sheet · Messages+revamp` |  |  |
+| add component | `Empty state · Messages+revamp` |  |  |
+| add component | `Empty state · Old UI` |  |  |
+| add component | `Equal bar · voice first (Messages+revamp)` |  |  |
+| add component | `Equal button (Old UI)` |  |  |
+| add component | `Equal offline line · Messages+revamp` |  |  |
+| add component | `Equal on calls card (Messages+revamp)` |  |  |
+| add component | `Error screen · Old UI` |  |  |
+| add component | `Error state · Messages+revamp` |  |  |
+| add component | `Error view · Old UI` |  |  |
+| add component | `Feedback thumbs · Old UI` |  |  |
+| add component | `Folder row (Messages+revamp)` |  |  |
+| add component | `Forward sheet · Messages+revamp` |  |  |
+| add component | `Home header (Old UI)` |  |  |
+| add component | `In-app banner · Messages+revamp` |  |  |
+| add component | `Info sheet · Old UI` |  |  |
+| add component | `List row error · Old UI` |  |  |
+| add component | `Message info sheet · Messages+revamp` |  |  |
+| add component | `New chat sheet · Messages+revamp` |  |  |
+| add component | `Not on Equal sheet · Messages+revamp` |  |  |
+| add component | `Offline banner (Messages+revamp)` |  |  |
+| add component | `On it status · Old UI [DRAFT]` |  |  |
+| add component | `Pay sheet · Messages+revamp` |  |  |
+| add component | `Paywall footer · Old UI [DRAFT]` |  |  |
+| add component | `Permission card (Messages+revamp)` |  |  |
+| add component | `Phase notice · Old UI` |  |  |
+| add component | `Plan card (Messages+revamp)` |  |  |
+| add component | `Plan card · Old UI [DRAFT]` |  |  |
+| add component | `Poll votes sheet · Messages+revamp` |  |  |
+| add component | `Reactions sheet · Messages+revamp` |  |  |
+| add component | `Search empty · Old UI` |  |  |
+| add component | `Search row (Old UI)` |  |  |
+| add component | `Share sheet · Messages+revamp` |  |  |
+| add component | `Sheet action · Old UI` |  |  |
+| add component | `Skeleton row · Old UI [DRAFT]` |  |  |
+| add component | `Snooze error sheet · Old UI` |  |  |
+| add component | `Split breakdown sheet · Messages+revamp` |  |  |
+| add component | `Tab bar (Messages+revamp)` |  |  |
+| add component | `Tab bar (Old UI)` |  |  |
+| add component | `Timeline AI call card · Old UI` |  |  |
+| add component | `Timeline call card · Old UI` |  |  |
+| add component | `Timeline call feedback · Old UI` |  |  |
+| add component | `Timeline message · Old UI` |  |  |
+| add component | `Timeline pill · Old UI` |  |  |
+| add component | `Timeline summary · Old UI` |  |  |
+| add component | `Toast · Old UI` |  |  |
+| add component | `Top bar (Messages+revamp)` |  |  |
+| add component | `Top bar (Old UI)` |  |  |
+| add component | `UPI pay sheet · Messages+revamp` |  |  |
+| add component | `Upgrade sheet · Old UI` |  |  |
+| remove component | `Announcement sheet · Equal AI` |  |  |
+| remove component | `Attach sheet · Messages` |  |  |
+| remove component | `Audio player · Equal AI` |  |  |
+| remove component | `Brand/Equal lockup (Messages)` |  |  |
+| remove component | `Caller avatar · Equal AI` |  |  |
+| remove component | `Chat row (Equal AI)` |  |  |
+| remove component | `Chats header (Messages)` |  |  |
+| remove component | `Choice sheet · Equal AI` |  |  |
+| remove component | `Choice sheet · Messages` |  |  |
+| remove component | `Copied pill · Messages` |  |  |
+| remove component | `Disclaimer banner · Equal AI` |  |  |
+| remove component | `Emoji picker sheet · Messages` |  |  |
+| remove component | `Empty state · Equal AI` |  |  |
+| remove component | `Empty state · Messages` |  |  |
+| remove component | `Equal bar · voice first (Messages)` |  |  |
+| remove component | `Equal button (Equal AI)` |  |  |
+| remove component | `Equal offline line · Messages` |  |  |
+| remove component | `Equal on calls card (Messages)` |  |  |
+| remove component | `Error screen · Equal AI` |  |  |
+| remove component | `Error state · Messages` |  |  |
+| remove component | `Error view · Equal AI` |  |  |
+| remove component | `Feedback thumbs · Equal AI` |  |  |
+| remove component | `Folder row (Messages)` |  |  |
+| remove component | `Forward sheet · Messages` |  |  |
+| remove component | `Home header (Equal AI)` |  |  |
+| remove component | `In-app banner · Messages` |  |  |
+| remove component | `Info sheet · Equal AI` |  |  |
+| remove component | `List row error · Equal AI` |  |  |
+| remove component | `Message info sheet · Messages` |  |  |
+| remove component | `New chat sheet · Messages` |  |  |
+| remove component | `Not on Equal sheet · Messages` |  |  |
+| remove component | `Offline banner (Messages)` |  |  |
+| remove component | `On it status · Equal AI [DRAFT]` |  |  |
+| remove component | `Pay sheet · Messages` |  |  |
+| remove component | `Paywall footer · Equal AI [DRAFT]` |  |  |
+| remove component | `Permission card (Messages)` |  |  |
+| remove component | `Phase notice · Equal AI` |  |  |
+| remove component | `Plan card (Messages)` |  |  |
+| remove component | `Plan card · Equal AI [DRAFT]` |  |  |
+| remove component | `Poll votes sheet · Messages` |  |  |
+| remove component | `Reactions sheet · Messages` |  |  |
+| remove component | `Search empty · Equal AI` |  |  |
+| remove component | `Search row (Equal AI)` |  |  |
+| remove component | `Share sheet · Messages` |  |  |
+| remove component | `Sheet action · Equal AI` |  |  |
+| remove component | `Skeleton row · Equal AI [DRAFT]` |  |  |
+| remove component | `Snooze error sheet · Equal AI` |  |  |
+| remove component | `Split breakdown sheet · Messages` |  |  |
+| remove component | `Tab bar (Equal AI)` |  |  |
+| remove component | `Tab bar (Messages)` |  |  |
+| remove component | `Timeline AI call card · Equal AI` |  |  |
+| remove component | `Timeline call card · Equal AI` |  |  |
+| remove component | `Timeline call feedback · Equal AI` |  |  |
+| remove component | `Timeline message · Equal AI` |  |  |
+| remove component | `Timeline pill · Equal AI` |  |  |
+| remove component | `Timeline summary · Equal AI` |  |  |
+| remove component | `Toast · Equal AI` |  |  |
+| remove component | `Top bar (Equal AI)` |  |  |
+| remove component | `Top bar (Messages)` |  |  |
+| remove component | `UPI pay sheet · Messages` |  |  |
+| remove component | `Upgrade sheet · Equal AI` |  |  |
+| describe component | `Action chip` |  |  |
+| describe component | `Assistant composer` |  |  |
+| describe component | `Avatar` |  |  |
+| describe component | `Avatar group` |  |  |
+| describe component | `Badge` |  |  |
+| describe component | `Bubble` |  |  |
+| describe component | `Button` |  |  |
+| describe component | `Call card` |  |  |
+| describe component | `Chat header` |  |  |
+| describe component | `Chat row` |  |  |
+| describe component | `Checkbox` |  |  |
+| describe component | `Composer` |  |  |
+| describe component | `Contact avatar` |  |  |
+| describe component | `Dashboard card` |  |  |
+| describe component | `Dialog` |  |  |
+| describe component | `Entry card` |  |  |
+| describe component | `Equal strip` |  |  |
+| describe component | `Filter chip` |  |  |
+| describe component | `Filter row` |  |  |
+| describe component | `Glass button` |  |  |
+| describe component | `Icon button` |  |  |
+| describe component | `Icon/add/24` |  |  |
+| describe component | `Icon/alert/16` |  |  |
+| describe component | `Icon/alert/20` |  |  |
+| describe component | `Icon/archive/16` |  |  |
+| describe component | `Icon/archive/20` |  |  |
+| describe component | `Icon/archive/24` |  |  |
+| describe component | `Icon/arrow_counterclockwise/16` |  |  |
+| describe component | `Icon/arrow_counterclockwise/20` |  |  |
+| describe component | `Icon/arrow_up_right/16` |  |  |
+| describe component | `Icon/arrow_up_right/20` |  |  |
+| describe component | `Icon/brain_circuit/20` |  |  |
+| describe component | `Icon/briefcase/16` |  |  |
+| describe component | `Icon/briefcase/20` |  |  |
+| describe component | `Icon/calendar_month/16` |  |  |
+| describe component | `Icon/calendar_month/20` |  |  |
+| describe component | `Icon/call/24` |  |  |
+| describe component | `Icon/camera/24` |  |  |
+| describe component | `Icon/chat-regular/24` |  |  |
+| describe component | `Icon/chat/16` |  |  |
+| describe component | `Icon/chat/20` |  |  |
+| describe component | `Icon/chat/24` |  |  |
+| describe component | `Icon/checkmark/24` |  |  |
+| describe component | `Icon/checkmark_circle/16` |  |  |
+| describe component | `Icon/checkmark_circle/24` |  |  |
+| describe component | `Icon/chevron_down/24` |  |  |
+| describe component | `Icon/chevron_left/24` |  |  |
+| describe component | `Icon/chevron_right/24` |  |  |
+| describe component | `Icon/clock/16` |  |  |
+| describe component | `Icon/clock/20` |  |  |
+| describe component | `Icon/clock/24` |  |  |
+| describe component | `Icon/compass_northwest-regular/24` |  |  |
+| describe component | `Icon/compass_northwest/24` |  |  |
+| describe component | `Icon/copy/20` |  |  |
+| describe component | `Icon/currency_rupee/24` |  |  |
+| describe component | `Icon/delete/24` |  |  |
+| describe component | `Icon/dismiss/24` |  |  |
+| describe component | `Icon/edit/24` |  |  |
+| describe component | `Icon/image/24` |  |  |
+| describe component | `Icon/info/24` |  |  |
+| describe component | `Icon/keyboard/24` |  |  |
+| describe component | `Icon/location/16` |  |  |
+| describe component | `Icon/location/20` |  |  |
+| describe component | `Icon/lock_closed/24` |  |  |
+| describe component | `Icon/lucide-check_check/20` |  |  |
+| describe component | `Icon/mic/24` |  |  |
+| describe component | `Icon/more_vertical/24` |  |  |
+| describe component | `Icon/number_circle_1/20` |  |  |
+| describe component | `Icon/pause/24` |  |  |
+| describe component | `Icon/people/16` |  |  |
+| describe component | `Icon/people/20` |  |  |
+| describe component | `Icon/person_circle-regular/24` |  |  |
+| describe component | `Icon/person_circle/24` |  |  |
+| describe component | `Icon/pin/20` |  |  |
+| describe component | `Icon/play/24` |  |  |
+| describe component | `Icon/prohibited/16` |  |  |
+| describe component | `Icon/prohibited/20` |  |  |
+| describe component | `Icon/receipt/16` |  |  |
+| describe component | `Icon/receipt/20` |  |  |
+| describe component | `Icon/send/20` |  |  |
+| describe component | `Icon/send/24` |  |  |
+| describe component | `Icon/shield_checkmark/16` |  |  |
+| describe component | `Icon/shield_checkmark/20` |  |  |
+| describe component | `Icon/shield_checkmark/24` |  |  |
+| describe component | `Icon/shield_error/16` |  |  |
+| describe component | `Icon/sparkle/24` |  |  |
+| describe component | `Icon/speaker_mute/16` |  |  |
+| describe component | `Icon/speaker_mute/20` |  |  |
+| describe component | `Icon/star/24` |  |  |
+| describe component | `Icon/sticker/24` |  |  |
+| describe component | `Icon/task_list_ltr/20` |  |  |
+| describe component | `Icon/video/24` |  |  |
+| describe component | `Icon/warning/24` |  |  |
+| describe component | `Illustration/3D/AssistantOFFLarge` |  |  |
+| describe component | `Illustration/3D/CallPreferenceHeader` |  |  |
+| describe component | `Illustration/3D/ContactsBook` |  |  |
+| describe component | `Illustration/3D/MutedContactsIcon` |  |  |
+| describe component | `Illustration/3D/Notification` |  |  |
+| describe component | `Illustration/3D/RoboExpiryIcon` |  |  |
+| describe component | `Illustration/3D/SoftTrialCrown` |  |  |
+| describe component | `Illustration/3D/SoftTrialCrownEnded` |  |  |
+| describe component | `Illustration/3D/SoftTrialEndedBadge` |  |  |
+| describe component | `Illustration/3D/UnMutedContactsIcon` |  |  |
+| describe component | `Illustration/caughtup` |  |  |
+| describe component | `Illustration/error` |  |  |
+| describe component | `Illustration/expired` |  |  |
+| describe component | `Illustration/nochats` |  |  |
+| describe component | `Illustration/notonequal` |  |  |
+| describe component | `Illustration/payment` |  |  |
+| describe component | `Illustration/permission` |  |  |
+| describe component | `Illustration/remembered` |  |  |
+| describe component | `Illustration/search` |  |  |
+| describe component | `Illustration/signedout` |  |  |
+| describe component | `Illustration/unavailable` |  |  |
+| describe component | `Illustration/update` |  |  |
+| describe component | `Illustration/wave` |  |  |
+| describe component | `List footer` |  |  |
+| describe component | `Lock badge` |  |  |
+| describe component | `Message actions overlay` |  |  |
+| describe component | `Message card` |  |  |
+| describe component | `Message · Contact` |  |  |
+| describe component | `Message · Document` |  |  |
+| describe component | `Message · Emoji` |  |  |
+| describe component | `Message · Link preview` |  |  |
+| describe component | `Message · Location` |  |  |
+| describe component | `Message · Media` |  |  |
+| describe component | `Message · Notice` |  |  |
+| describe component | `Message · Poll` |  |  |
+| describe component | `Off-Equal notice` |  |  |
+| describe component | `Pager dots` |  |  |
+| describe component | `Plan chip` |  |  |
+| describe component | `Progress bar` |  |  |
+| describe component | `Promise row` |  |  |
+| describe component | `Quote` |  |  |
+| describe component | `Radio` |  |  |
+| describe component | `Reactions` |  |  |
+| describe component | `Row pill` |  |  |
+| describe component | `Selection chip` |  |  |
+| describe component | `Setting row` |  |  |
+| describe component | `Settings group` |  |  |
+| describe component | `Sheet close` |  |  |
+| describe component | `Skeleton` |  |  |
+| describe component | `Skeleton row` |  |  |
+| describe component | `Snackbar` |  |  |
+| describe component | `Spinner` |  |  |
+| describe component | `State` |  |  |
+| describe component | `Suggestion chip` |  |  |
+| describe component | `Suggestion pill` |  |  |
+| describe component | `Tag` |  |  |
+| describe component | `Text area` |  |  |
+| describe component | `Text field` |  |  |
+| describe component | `Thread marker` |  |  |
+| describe component | `Ticks` |  |  |
+| describe component | `Toggle` |  |  |
+| describe component | `Toggle row` |  |  |
+| describe component | `Trial pill` |  |  |
+| describe component | `Typing indicator` |  |  |
+| describe component | `Unlock pill` |  |  |
+| describe component | `Voice note` |  |  |
+| describe component | `You card` |  |  |
+| describe component | `You row` |  |  |
 
 ## Action chip and Suggestion chip are one component
 <a id="2026-12-23-one-action-chip"></a>

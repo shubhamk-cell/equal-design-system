@@ -14,7 +14,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.icon.xs",
@@ -40,7 +40,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.icon.small",
@@ -66,7 +66,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.icon.medium",
@@ -92,7 +92,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.icon.large",
@@ -118,7 +118,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.icon.xl",
@@ -144,7 +144,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.icon.xxl",
@@ -172,7 +172,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.control.heightSmall",
@@ -199,7 +199,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.control.heightMedium",
@@ -226,7 +226,7 @@
       "collection": "Size",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -234,7 +234,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -256,7 +256,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.control.heightLarge",
@@ -283,7 +283,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.control.minimumTapTarget",
@@ -312,7 +312,7 @@
       "collection": "Size",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -320,7 +320,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -343,7 +343,7 @@
       "collection": "Size",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -351,7 +351,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -373,7 +373,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.avatar.small",
@@ -399,7 +399,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.avatar.medium",
@@ -426,7 +426,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -456,7 +456,7 @@
       "collection": "Size",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -464,7 +464,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -486,7 +486,7 @@
       "collection": "Size",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -494,7 +494,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -516,7 +516,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.avatar.large",
@@ -542,7 +542,7 @@
       "collection": "Size",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -550,7 +550,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -572,7 +572,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSize.avatar.xl",
@@ -598,7 +598,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.rowIcon",
@@ -614,7 +614,7 @@
    "row-avatar": {
     "$type": "dimension",
     "$value": "{size.avatar.medium}",
-    "$description": "Person avatar in every row except the main conversation list (D23), which uses the brand's list avatar (avatar/list 52 Equal AI, avatar/chat-list 60 Messages).",
+    "$description": "Person avatar in every row except the main conversation list (D23), which uses the brand's list avatar (avatar/list 52 Old UI, avatar/chat-list 60 Messages+revamp).",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "5:75",
@@ -622,7 +622,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.rowAvatar",
@@ -641,7 +641,7 @@
      "value": 36,
      "unit": "px"
     },
-    "$description": "Chip height, both apps (D23): filter and choice chips. Never for tags (tag-height 20).",
+    "$description": "Chip height, both styles (D23): filter and choice chips. Never for tags (tag-height 20).",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "5:76",
@@ -649,7 +649,7 @@
       "collection": "Size",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -657,7 +657,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -680,7 +680,7 @@
       "collection": "Size",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -688,7 +688,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -711,7 +711,7 @@
       "collection": "Size",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -719,7 +719,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -742,7 +742,7 @@
       "collection": "Size",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -750,7 +750,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -770,7 +770,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "D23"
       ],
       "appCode": {
@@ -798,7 +798,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "D23"
       ],
       "appCode": {
@@ -818,7 +818,7 @@
      "value": 20,
      "unit": "px"
     },
-    "$description": "Height of a tag and a count badge (20). Use for: New, Pro, Outgoing tags and unread counts, both apps. Never for: chips (pill-height 36). · Not in app code yet.",
+    "$description": "Height of a tag and a count badge (20). Use for: New, Pro, Outgoing tags and unread counts, both styles. Never for: chips (pill-height 36). · Not in app code yet.",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "554:11",
@@ -826,7 +826,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "D23"
       ],
       "appCode": {
@@ -843,7 +843,7 @@
    "field-height": {
     "$type": "dimension",
     "$value": "{size.control.height-regular}",
-    "$description": "Height of a single-line text field and search field (48). Use for: every field, both apps; the composer starts here and grows. Never for: code and amount entry (Code field). · Not in app code yet.",
+    "$description": "Height of a single-line text field and search field (48). Use for: every field, both styles; the composer starts here and grows. Never for: code and amount entry (Code field). · Not in app code yet.",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "554:12",
@@ -851,7 +851,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "D23"
       ],
       "appCode": {
@@ -880,7 +880,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -910,7 +910,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -940,7 +940,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -970,7 +970,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -1000,7 +1000,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -1030,7 +1030,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -1064,7 +1064,7 @@
        "collection": "Size",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": null,
@@ -1095,7 +1095,7 @@
        "collection": "Size",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": null,
@@ -1126,7 +1126,7 @@
        "collection": "Size",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": null,
@@ -1157,7 +1157,7 @@
        "collection": "Size",
        "origin": "equal-ai",
        "tags": [
-        "Core"
+        "Old UI"
        ],
        "appCode": {
         "ios": null,
@@ -1189,7 +1189,7 @@
       "collection": "Size",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": null,

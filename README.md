@@ -1,6 +1,6 @@
 # Equal Design System
 
-The design system behind the Equal apps: Equal AI and Equal Messages, on iOS and Android.
+The design system behind Equal AI in its two styles, **Equal AI with Old UI** and **Equal AI with Messages+revamp**, on iOS and Android. Until version 3.0.0 the two were called Equal AI and Messages; in tokens, code and folder names they are still `equal-ai` and `messages`.
 
 This repository is the source of truth for code. It holds the design tokens in the W3C Design Tokens format, ready-made files for iOS, Android and the web, the specification of every component, and the icon and illustration libraries. All of it is generated from the Equal design system Figma file and verified against it on every push.
 
@@ -13,7 +13,7 @@ This repository is the source of truth for code. It holds the design tokens in t
 
 ## Principles
 
-1. **One system.** Equal AI is the core. Equal Messages uses the same tokens and components and changes a small set of values, its brand.
+1. **One system.** Old UI is the base. Messages+revamp uses the same tokens and components and changes a small set of values.
 2. **One name per token.** `color.bg.surface` is called that in Figma, in this repository and, written in each language's style, in Swift, Android and CSS.
 3. **Same on iOS and Android.** Colour, spacing, radius, size, borders, opacity and motion are identical on both platforms. Only what each platform has its own convention for differs: the type scale, the minimum tap target and system bar sizes.
 4. **Roles, not raw values.** Screens use semantic tokens (`color.text.primary`), never palette colours or numbers.
@@ -94,7 +94,7 @@ A token's name is its group and its path, joined with dots.
 | `text` | Text styles (a role such as body or button) | `text.role.button` |
 | `elevation` | Shadows | `elevation.level2` |
 | `platform` | Values that follow iOS or Android conventions | `platform.min-tap-target` |
-| `brand` | What Equal AI and Messages set differently | `brand.action.light` |
+| `brand` | What Old UI and Messages+revamp set differently | `brand.action.light` |
 | `palette` | Raw colours behind the semantic ones. Not for direct use. | `palette.grey.14` |
 
 The same name in each language:
@@ -120,7 +120,7 @@ python3 scripts/check_sync.py
 | assets | Every image, icon and illustration listed exists at its stated size, and nothing else is in `assets/`. |
 | layers | Every documentation section has its layer tree, bound only to variables, graphics and images that exist. |
 | manifest | `MANIFEST.json` holds the current hash of every generated file. |
-| apps | The colours the Messages iOS app ships equal the token values. |
+| apps | The colours the Messages+revamp iOS build ships equal the token values. |
 
 The checks run on every push. `STATUS.md` shows what the current export contains.
 
@@ -156,5 +156,5 @@ python3 scripts/change_visuals.py
 ## Not covered
 
 - A component's layout is not compared with any app's code.
-- The apps check covers the colours of the Messages iOS app only.
+- The apps check covers the colours of the Messages+revamp iOS build only.
 - Documentation images are checked for presence and size, not content.

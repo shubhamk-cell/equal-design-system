@@ -9,7 +9,7 @@
 const NAME = 'zz · export channel (temporary, safe to delete)';
 const STAMP = new Date().toISOString();
 const cols = await figma.variables.getLocalVariableCollectionsAsync();
-const AXIS = { 'Product': ['b', { 'Equal AI (core)': 'equal-ai', 'Messages (extension)': 'messages' }], 'Color': ['t', { 'Light': 'light', 'Dark': 'dark' }], 'Platform': ['p', { 'iOS': 'ios', 'Android': 'android' }] };
+const AXIS = { 'Product': ['b', { 'Equal AI with Old UI': 'equal-ai', 'Equal AI with Messages+revamp': 'messages' }], 'Color': ['t', { 'Light': 'light', 'Dark': 'dark' }], 'Platform': ['p', { 'iOS': 'ios', 'Android': 'android' }] };
 const MODE = {};
 for (const c of cols) if (AXIS[c.name]) for (const m of c.modes) MODE[c.id + '|' + m.modeId] = [AXIS[c.name][0], AXIS[c.name][1][m.name]];
 const hx = n => Math.round(n * 255).toString(16).padStart(2, '0');

@@ -15,7 +15,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSpacing.xxs",
@@ -41,7 +41,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSpacing.xs",
@@ -67,7 +67,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSpacing.small",
@@ -93,7 +93,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSpacing.compact",
@@ -119,7 +119,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSpacing.medium",
@@ -145,7 +145,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSpacing.comfortable",
@@ -171,7 +171,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSpacing.large",
@@ -197,7 +197,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSpacing.xl",
@@ -223,7 +223,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -250,7 +250,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSpacing.xxl",
@@ -276,7 +276,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSpacing.xxxl",
@@ -302,7 +302,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "Proposed"
       ],
       "appCode": {
@@ -332,7 +332,7 @@
       "collection": "Spacing",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -340,7 +340,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -363,7 +363,7 @@
       "collection": "Spacing",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -371,7 +371,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -394,7 +394,7 @@
       "collection": "Spacing",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -402,7 +402,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -425,7 +425,7 @@
       "collection": "Spacing",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -433,7 +433,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -455,7 +455,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.screenMargin",
@@ -479,7 +479,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.sectionSpacing",
@@ -502,7 +502,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.sectionHeaderGap",
@@ -525,7 +525,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.cardSpacing",
@@ -548,7 +548,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.cardPadding",
@@ -572,7 +572,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.rowPadding",
@@ -595,7 +595,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.rowGap",
@@ -618,7 +618,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.rowTextGap",
@@ -641,7 +641,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.titleGap",
@@ -665,7 +665,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSLayout.sheetMargin",
@@ -692,7 +692,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "AdaptiveSheetMetrics.bottomInset",
@@ -715,7 +715,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core"
+       "Old UI"
       ],
       "appCode": {
        "ios": "DSSpacing.buttonPadding",
@@ -742,7 +742,7 @@
       "collection": "Spacing",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -750,7 +750,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -769,7 +769,7 @@
       "collection": "Spacing",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -777,7 +777,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -796,7 +796,7 @@
       "collection": "Spacing",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -804,7 +804,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -824,7 +824,7 @@
       "collection": "Spacing",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -832,7 +832,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -852,7 +852,7 @@
       "collection": "Spacing",
       "origin": "messages",
       "tags": [
-       "Messages extension",
+       "Messages+revamp",
        "NEW"
       ],
       "appCode": {
@@ -860,7 +860,7 @@
        "android": null
       },
       "appCodeNote": {
-       "android": "not built yet (Messages extension)"
+       "android": "not built yet (Messages+revamp)"
       },
       "units": {
        "ios": "pt",
@@ -872,7 +872,7 @@
    "sheet-top": {
     "$type": "dimension",
     "$value": "{spacing.scale.large}",
-    "$description": "Space under the grabber to a sheet's first element (24). Use for: every bottom sheet, both apps. Never for: screens (the top bar sets that). · Not in app code yet.",
+    "$description": "Space under the grabber to a sheet's first element (24). Use for: every bottom sheet, both styles. Never for: screens (the top bar sets that). · Not in app code yet.",
     "$extensions": {
      "in.equal.ds": {
       "figmaId": "554:7",
@@ -880,7 +880,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "D23"
       ],
       "appCode": {
@@ -905,7 +905,7 @@
       "collection": "Spacing",
       "origin": "equal-ai",
       "tags": [
-       "Core",
+       "Old UI",
        "D23"
       ],
       "appCode": {

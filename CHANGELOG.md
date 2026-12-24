@@ -2,6 +2,18 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 3.0.0 (2026-12-24)
+
+From the Figma export of 2026-12-24T11:51:38Z. A major release, because 61 components and 2 pages are renamed. Nothing is added or removed, and no value changes: 750 tokens, 62 text styles, 310 icons. Decision D27, approved by the owner on 24 Dec 2026.
+
+- **The two styles have new names:** *Equal AI with Old UI* and *Equal AI with Messages+revamp*, where they were Equal AI and Messages. In short: Old UI and Messages+revamp.
+- **Figma:** the Product modes carry the full names. Components and pages that named a style use the short one, for example `Chat row (Old UI)`, `Empty state · Messages+revamp`, `Chat timeline · Old UI`. Variant values follow, such as `App=Old UI` on Action chip. Component keys are unchanged, so existing copies keep working and take the new names with the library update.
+- **Descriptions and documentation** use the new names throughout. Tags read `[Old UI]` and `[Messages+revamp · NEW]`.
+- **Left as they are:** the Equal AI logo, the Equal AI chat, the "Equal AI" sender label and other app copy inside example components, and code names.
+- **Nothing in code moves.** The ids stay `equal-ai` and `messages`: token names, platform names, `dist/ios/EqualAI`, `dist/ios/Messages`, the Android resource folders and the CSS selectors are the same.
+- **If you kept a link** to a component page by its old name, such as `chat-row-equal-ai`, it now ends in the new name, `chat-row-old-ui`.
+- The change log on the site can show what each change looked like, from and to.
+
 ## 2.7.0 (2026-12-23)
 
 From the Figma export of 2026-12-23T10:39:52Z. A minor release: Action chip and Suggestion chip become one component (D25). Three variants added, one component retired. No token added, changed or removed; 750 tokens, 62 text styles, 310 icons.

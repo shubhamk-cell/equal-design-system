@@ -1,6 +1,6 @@
-/* Equal design tokens. Generated from the Figma export of 2026-12-23T10:39:52.189Z by scripts/ingest.py. Do not edit. */
+/* Equal design tokens. Generated from the Figma export of 2026-12-24T11:51:38.845Z by scripts/ingest.py. Do not edit. */
 /* Set data-brand="equal-ai|messages", data-theme="light|dark" and data-platform="ios|android" on any ancestor. */
-/* The default is Equal AI, light, iOS. Lengths are px: 1 px is 1 pt on iOS and 1 dp (or sp for text) on Android. */
+/* The default is Equal AI with Old UI (equal-ai), light, iOS. Lengths are px: 1 px is 1 pt on iOS and 1 dp (or sp for text) on Android. */
 
 :root {
   --eq-brand-action-light: #00B140;

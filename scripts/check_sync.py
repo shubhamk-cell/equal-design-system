@@ -223,7 +223,7 @@ def check_outputs():
     semantic = [r for r in ref['tokens'] if not r['name'].startswith('palette.')]
     problems, notes = [], []
     for b in core.BRANDS:
-        swift = P('dist/ios/%s/EqualTokens.swift' % b[2].replace(' ', ''))
+        swift = P('dist/ios/%s/EqualTokens.swift' % b[3])
         if shutil.which('xcrun'):
             run = subprocess.run(['xcrun', '--sdk', 'iphonesimulator', 'swiftc', '-typecheck', '-target', 'arm64-apple-ios15.0-simulator', swift], capture_output=True, text=True)
             if run.returncode != 0:
