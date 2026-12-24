@@ -78,7 +78,7 @@ Lengths are dp, text sizes sp, durations milliseconds. Dark values are in `value
 | `assets/figma/` | An image of every documentation section of the Figma file. |
 | `apps/` | What the apps ship today, for comparison. Not generated from Figma. |
 | `figma/` | The raw export everything is generated from (including the layers of every documentation section, which the website draws live), and the scripts that take it. |
-| `scripts/` | `ingest.py` generates, `check_sync.py` verifies, `build_site.py` builds the website. Python 3.9 or later, no dependencies. |
+| `scripts/` | `ingest.py` generates, `check_sync.py` verifies, `build_site.py` builds the website, `change_visuals.py` works out what each change looked like before and after. Python 3.9 or later, no dependencies. |
 | `site/` | The website's source. |
 
 ## Token names
@@ -135,6 +135,23 @@ python3 -m http.server 4173 --directory _site
 ```
 
 The site is a visual reference built from this repository. It adds nothing of its own. `sh scripts/deploy_vercel.sh` publishes it.
+
+### See what changed
+
+On the **Change log** page every entry that can be shown has a **See what changed** control. It opens, in place:
+
+- **Pictures**: each documentation section the change touched, from and to, side by side or under a slider. They are the pictures in `assets/figma/` as they were at the entry's `base` and at its `commit`, read from git history.
+- **Tokens, text styles and icons**: the values from and to, per app, theme and platform where they differ.
+
+`scripts/change_visuals.py` works this out during the build and copies the earlier pictures into `_site/changes/`. Run it on its own to print what each entry would show:
+
+```bash
+python3 scripts/change_visuals.py
+```
+
+- Build from a full clone. A clone without history (the default on GitHub Actions) still builds; its change log has the token values but no pictures, and says so.
+- Two pictures that differ only by stray pixels of a new export are left out and counted. This needs macOS `sips`; without it every pair whose files differ is shown.
+- The copied pictures are capped at 25 MB (`EQUAL_SITE_CHANGE_PICTURES_MB`). Over the cap they are made smaller, never dropped.
 
 ## Not covered
 
