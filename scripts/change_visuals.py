@@ -594,7 +594,7 @@ def visual(entry, history, pictures, entry_commits, current, current_tokens, mon
     said = [x for x in (words['token'] and count(words['token'], 'token', 'tokens'), words['component'] and count(words['component'], 'component', 'components')) if x]
     if v['sections'] or v['tokens'] or v['textStyles'] or v['icons']:
         if drawn and not v['sections']:
-            v['notes'].append('No picture is available for the components in this change: %s.' % (why_not or 'no documentation picture changed with it'))
+            v['notes'].append('No picture is available for the components in this change: %s.' % (why_not or 'no picture of a section that shows them changed'))
         if redrawn:
             v['notes'].append('%s drawn again at this export with no difference the eye can see, so %s not shown.' % (
                 count(redrawn, 'more section picture was', 'more section pictures were'), 'it is' if redrawn == 1 else 'they are'))
@@ -603,8 +603,8 @@ def visual(entry, history, pictures, entry_commits, current, current_tokens, mon
     else:
         only_words = entry['items'] and all(i.get('action') == 'describe' for i in entry['items'])
         v['none'] = 'No picture is available for this change: %s.' % (
-            why_not if why_not and drawn else 'it changed wording only, and no documentation picture changed with it' if only_words else
-            why_not or 'no documentation picture changed with it')
+            why_not if why_not and drawn else 'it records changes of wording only' if only_words else
+            why_not or 'no picture of a section it touched changed')
     return v
 
 
