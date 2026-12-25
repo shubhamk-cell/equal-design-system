@@ -10,7 +10,7 @@ synced copy in its `kits/swiftui/` folder, which every sync overwrites: never ed
 repository says how the code, the tokens and the plugin fit together.
 
 **Which component is which code.** Each symbol carries a `// DS component: <name>` line. They are indexed in
-`code/index.json` (in the plugin: `assets/code.json`, or `python3 scripts/code.py "<component>"`). A component that is
+`code/index.json` (in the plugin: `assets/code.json`, or `python3 scripts/ds_code.py "<component>"`). A component that is
 not in the index has no code yet: build it from its spec, and add it here.
 
 ## Set up
