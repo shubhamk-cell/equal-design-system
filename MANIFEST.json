@@ -2469,12 +2469,12 @@
    "sha256": "553b09a2c0b1ef8200fda70591623e30375114077c8d803ffdef15e2436719e0"
   },
   "code/react/equal-kit.jsx": {
-   "bytes": 198062,
-   "sha256": "c5f6b9089dd0d0f72bebd38eb4a408ebfd6cf48deae3dd5c657bcb812e6d6b44"
+   "bytes": 198067,
+   "sha256": "b0b77e53f3ba6d92ae60f5e22eb1988eb9821d9ce49edfdb6709b3762d3665a2"
   },
   "code/react/example.html": {
-   "bytes": 230500,
-   "sha256": "702df8115581efc18575a7595c31d1e01f01f55edaabae029c883ae714466f40"
+   "bytes": 230505,
+   "sha256": "43ce38f349e66f23d0a3dbb7e7c45db5d6d9f167df4b17459ef23e798828218f"
   },
   "code/react/icons/android/accountcircle.svg": {
    "bytes": 757,

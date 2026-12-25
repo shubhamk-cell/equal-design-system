@@ -1887,7 +1887,7 @@ export function ThemeSwitcher({ brands = true }) {
   // Product and platform names (Equal AI, Messages, iOS, Android) are proper names and stay as written.
   return (
     <div className="eqk-switchers">
-      {brands && <Segmented label={tr("equal.proto.brand")} options={[{ value: "equal-ai", label: "Equal AI" }, { value: "messages", label: "Messages" }]} value={brand} onChange={setBrand} />}
+      {brands && <Segmented label={tr("equal.proto.brand")} options={[{ value: "equal-ai", label: "Old UI" }, { value: "messages", label: "Messages+revamp" }]} value={brand} onChange={setBrand} />}
       <Segmented label={tr("equal.proto.theme")} options={[{ value: "light", label: tr("equal.proto.theme.light") }, { value: "dark", label: tr("equal.proto.theme.dark") }]} value={theme} onChange={setTheme} />
       <Segmented label={tr("equal.proto.platform")} options={[{ value: "ios", label: "iOS" }, { value: "android", label: "Android" }]} value={platform} onChange={setPlatform} />
     </div>
