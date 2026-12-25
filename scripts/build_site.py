@@ -239,6 +239,7 @@ def main():
         ic['svg'] = mono_svg(text(P(ic['file'])))
     js('icons', icons)
     js('illustrations', core.read(P('assets/illustrations/index.json')))
+    js('code', core.read(P('code/index.json')))   # the component code: which component has code where (scripts/code_index.py)
 
     guides = []
     for path, slug, title, group in (('TOKENS.md', 'token-format', 'Token format', 'Resources'), ('CONTRIBUTING.md', 'contributing', 'Contributing', 'Resources'),

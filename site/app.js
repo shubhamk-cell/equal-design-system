@@ -2,7 +2,8 @@
 (function () {
   'use strict';
   var T = window.DS_TOKENS, C = window.DS_COMPONENTS, ICONS = window.DS_ICONS || [], ILLS = window.DS_ILLUSTRATIONS || [],
-    G = window.DS_GUIDES, PREVIEWS = window.DS_PREVIEWS || [], META = window.DS_META, CHANGES = (window.DS_CHANGES || {}).entries || [];
+    G = window.DS_GUIDES, PREVIEWS = window.DS_PREVIEWS || [], META = window.DS_META, CHANGES = (window.DS_CHANGES || {}).entries || [],
+    CODE = window.DS_CODE || { components: [], platforms: [], styles: [], coverage: {}, noComponent: [], helpers: [] };
   var root = document.documentElement, main = document.getElementById('main'), nav = document.getElementById('nav');
 
   // ---- helpers ------------------------------------------------------------------------------------------------
@@ -266,7 +267,78 @@
         h('tbody', {}, props.map(function (k) { var p = c.properties[k]; return h('tr', {}, h('td', {}, h('code', {}, k)), h('td', {}, p.type), h('td', {}, String(p['default'])), h('td', {}, (p.options || []).join(' · '))); }))))] : null,
       Object.keys(groups).length ? [h('h4', {}, 'Tokens'), h('div', { class: 'chips' }, c.tokens.map(tokenChip))] : null,
       c.textStyles.length ? [h('h4', {}, 'Text styles'), h('div', { class: 'chips' }, c.textStyles.map(function (s) { return h('button', { class: 'chip', type: 'button', onclick: function () { go('typography', 'ts-' + s); } }, s); }))] : null,
-      c.elevation.length ? [h('h4', {}, 'Elevation'), h('div', { class: 'chips' }, c.elevation.map(function (s) { return h('span', { class: 'chip' }, s); }))] : null);
+      c.elevation.length ? [h('h4', {}, 'Elevation'), h('div', { class: 'chips' }, c.elevation.map(function (s) { return h('span', { class: 'chip' }, s); }))] : null,
+      codeOf[c.id] ? [h('h4', {}, 'Code'), codeLines(codeOf[c.id])] : null);
+  }
+
+  // ---- component code (code/index.json) ---------------------------------------------------------------------
+  var codeOf = {};
+  CODE.components.forEach(function (c) { codeOf[c.id] = c; });
+  var CODE_STATUS = { built: 'Built', partial: 'Partial', none: 'Not built yet' };
+  // what one platform has for one component: the file, the symbols, and what is missing when it is partial
+  function codeCell(entry) {
+    if (!entry || entry.status === 'none') return h('span', { class: 'code-none' }, 'Not built yet');
+    var files = [], by = {}, notes = [];
+    entry.symbols.forEach(function (x) {
+      if (!by[x.file]) { by[x.file] = []; files.push(x.file); }
+      by[x.file].push(x.symbol);
+      if (x.partial && notes.indexOf(x.partial) < 0) notes.push(x.partial);
+    });
+    return h('div', { class: 'code-cell' }, files.map(function (f) { return h('div', {}, h('code', {}, f), h('span', { class: 'code-sym' }, by[f].join(', '))); }),
+      entry.status === 'partial' ? h('div', { class: 'code-note' }, h('span', { class: 'pill bad' }, 'Partial'), notes.length ? notes.join('. ') : 'Not in every style: ' + entry.styles.map(function (b) { return BRAND[b]; }).join(', ') + ' only') : null);
+  }
+  function codeLines(c) {
+    var dl = h('dl', { class: 'kv' });
+    CODE.platforms.forEach(function (p) { add(dl, [h('dt', {}, p.title), h('dd', {}, codeCell(c.code[p.id]))]); });
+    return dl;
+  }
+  function codePage() {
+    var total = CODE.components.length, show = state.codeShow || 'all', holder = h('div', { class: 'block' });
+    var sel = h('select', { 'aria-label': 'Show', id: 'code-show' }, [['all', 'All components'], ['code', 'With code'], ['none', 'Not built yet']].map(function (o) {
+      return h('option', { value: o[0], selected: o[0] === show }, o[1]); }));
+    var count = h('span', { class: 'sub' });
+    function has(c) { return CODE.platforms.some(function (p) { return c.code[p.id].status !== 'none'; }); }
+    function draw() {
+      holder.textContent = '';
+      var groups = [], byPage = {}, n = 0;
+      CODE.components.forEach(function (c) {
+        if ((show === 'code' && !has(c)) || (show === 'none' && has(c))) return;
+        if (!byPage[c.pageSlug]) { byPage[c.pageSlug] = [c.page, c.pageSlug, []]; groups.push(byPage[c.pageSlug]); }
+        byPage[c.pageSlug][2].push(c); n++;
+      });
+      count.textContent = n + ' of ' + total + ' components';
+      groups.forEach(function (g) {
+        holder.appendChild(h('div', { class: 'card' }, h('h3', { class: 'code-group' }, g[0]), h('div', { class: 'scroll' }, h('table', { class: 'code-table' },
+          h('thead', {}, h('tr', {}, h('th', {}, 'Component'), CODE.platforms.map(function (p) { return h('th', {}, p.title); }))),
+          h('tbody', {}, g[2].map(function (c) {
+            return h('tr', {}, h('td', {}, routes[c.pageSlug] ? h('button', { class: 'linkish', type: 'button', onclick: function () { go(c.pageSlug, 'c-' + c.id); } }, c.name) : h('strong', {}, c.name),
+              h('div', { class: 'code-tags' }, c.styles.map(function (b) { return h('span', { class: 'badge' + (b === 'messages' ? ' msg' : '') }, BRAND[b] || b); }),
+                c.state !== 'current' ? h('span', { class: 'badge' }, c.state === 'retired' ? 'Retired' : 'Draft') : null)),
+              CODE.platforms.map(function (p) { return h('td', {}, codeCell(c.code[p.id])); }));
+          }))))));
+      });
+    }
+    sel.addEventListener('change', function () { show = state.codeShow = sel.value; draw(); });
+    draw();
+    var page = h('div', { class: 'page' }, head('Resources', 'Component code', 'Starter code for the components, in SwiftUI, Jetpack Compose and React, built on the generated tokens. It lives in the code folder of the design system repository, and the equal-ds plugin takes its copy from there. This page lists what is built and where.'),
+      h('div', { class: 'grid' }, CODE.platforms.map(function (p) {
+        var r = CODE.coverage[p.id].all;
+        return h('div', { class: 'tile' }, h('b', {}, (r.built + r.partial) + ' of ' + r.total), h('span', {}, p.title + ': ' + r.built + ' built, ' + r.partial + ' partial, ' + r.none + ' not built yet'), h('span', {}, h('code', {}, p.folder + '/')));
+      })),
+      h('div', { class: 'block' }, h('h2', {}, 'By style'),
+        h('p', { class: 'sub' }, 'A component that exists in both styles has one piece of code that follows the style in use. Each row counts the components of that style.'),
+        h('div', { class: 'card' }, h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Platform'), h('th', {}, 'Style'), h('th', {}, 'Built'), h('th', {}, 'Partial'), h('th', {}, 'Not built yet'), h('th', {}, 'Components'))),
+          h('tbody', {}, CODE.platforms.map(function (p) { return CODE.styles.map(function (st) { var r = CODE.coverage[p.id][st.id];
+            return h('tr', {}, h('td', {}, p.title), h('td', {}, st.name), h('td', {}, String(r.built)), h('td', {}, String(r.partial)), h('td', {}, String(r.none)), h('td', {}, String(r.total))); }); })))))),
+      h('div', { class: 'block' }, h('h2', {}, 'Every component'),
+        h('p', { class: 'sub' }, 'Built means the code has the component’s variants and states. It does not mean every value was compared with Figma. Partial says what is missing. The repository is private, so these are paths in it, not links. Icons and illustrations are assets and are not counted.'),
+        h('div', { class: 'toolbar' }, sel, count)),
+      holder);
+    if (CODE.noComponent.length) page.appendChild(h('div', { class: 'block' }, h('h2', {}, 'Code with no component'),
+      h('p', { class: 'sub' }, 'Real interface code that the design system has no component for yet.'),
+      h('div', { class: 'card' }, h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'File'), h('th', {}, 'Symbol'), h('th', {}, 'What it is'))),
+        h('tbody', {}, CODE.noComponent.map(function (x) { return h('tr', {}, h('td', {}, h('code', {}, x.file)), h('td', {}, h('code', {}, x.symbol)), h('td', {}, x.note)); })))))));
+    return page;
   }
   function head(eyebrow, name, lead, figmaId) {
     return h('header', {}, h('p', { class: 'eyebrow' }, eyebrow), h('h1', {}, name), lead ? h('p', { class: 'lead' }, lead) : null,
@@ -763,6 +835,7 @@
   route('Foundations', 'illustrations', 'Illustrations', function () { return simpleFoundation('illustrations', 'Illustrations', [illustrationsBlock()]); });
   C.pages.forEach(function (p) { if (p.group === 'Components') route('Components', p.slug, p.name, function () { return componentPage(p); }); });
   route('Resources', 'tokens', 'All tokens', allTokens);
+  if (CODE.components.length) route('Resources', 'component-code', 'Component code', codePage);
   [['surfaces-and-layering', 'Surfaces & layering'], ['old-ui-to-messages-revamp-changelog', 'What Messages+revamp changes'], ['token-usage-map', 'Token usage map']].forEach(function (x) {
     if (pageBySlug[x[0]]) route('Resources', x[0], x[1], function () { return docPage(x[0], 'Resources', x[1]); });
   });
