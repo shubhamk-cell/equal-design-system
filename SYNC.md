@@ -70,6 +70,14 @@ The owner's `approve <id>` covers everything below for that change, and nothing 
 - Hand-edit generated files. Change Figma (or propose the change in `changes/`), then export.
 - Touch any company repository.
 
+## Component code
+
+The component code lives in `code/` here, and the plugin's `kits/swiftui`, `kits/compose` and `kits/react` are synced
+copies of it (`sync.py` copies them and `assets/code.json`; `sync.py --check` and `validate.py` fail when a copy
+differs). A change to the code is a change with source `repo` and direction `repo only`: `ds_changes.py draft` lists
+it as `code` items, computed from `code/index.json`. It needs the owner's approval like any other change, then it
+ships with the next push and deploy; the data bundle carries the code to installed plugins.
+
 ## Proposing a change from this side
 
 Add an entry with `source: repo` (or `app`) and `status: proposed`: say what should change in `title`, `reason` and

@@ -1,0 +1,386 @@
+{
+  "id": "2026-12-25-component-code",
+  "title": "The repository holds the component code",
+  "date": "2026-12-25T15:11:16Z",
+  "status": "proposed",
+  "source": "repo",
+  "direction": "repo only",
+  "author": "Shubham",
+  "reason": "Owner, 25 Dec 2026: \"DS repo should also hold component code for devs/designers to build it with this plugin\". Until now the repository held only the tokens as code, and the hand-written SwiftUI, Compose and React code lived in the equal-ds plugin.",
+  "decision": null,
+  "bump": "minor",
+  "version": null,
+  "approvedBy": null,
+  "approvedAt": null,
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-24T11:51:38.845Z",
+    "previousExport": "2026-12-24T11:51:38.845Z"
+  },
+  "base": "main",
+  "notes": "Drafted as version 3.1.0 on the local branch code/components; nothing is pushed or deployed. No token, text style, component or icon changes. code/swiftui, code/compose and code/react hold the code that was in the plugin's kits; code/index.json (scripts/code_index.py) says which component has code on which platform. Partial: Sheet action · Old UI (kinds from before D22), Equal button (Old UI) (stand-in art), Choice sheet · Old UI (Compose only), Error view · Old UI in React (no Consent denied kind). The plugin's sync.py now copies the code from here.",
+  "summary": {
+    "code add": 36
+  },
+  "items": [
+    {
+      "kind": "code",
+      "name": "Action chip",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Assistant composer",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Avatar",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Badge",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Button",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Checkbox",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Choice sheet · Old UI",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "partial"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Dialog",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Empty state · Old UI",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Entry card",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Equal button (Old UI)",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "partial",
+        "React": "partial",
+        "SwiftUI": "partial"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Error screen · Old UI",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Error view · Old UI",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "partial",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Filter chip",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Glass button",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Icon button",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Info sheet · Old UI",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Progress bar",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Radio",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Setting row",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Settings group",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Sheet action · Old UI",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "partial",
+        "React": "partial",
+        "SwiftUI": "partial"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Sheet close",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Skeleton",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Skeleton row",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Spinner",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "State",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Suggestion chip",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Tab bar (Old UI)",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Tag",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Text field",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Timeline message · Old UI",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Toast · Old UI",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Toggle",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Toggle row",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    },
+    {
+      "kind": "code",
+      "name": "Top bar (Old UI)",
+      "action": "add",
+      "after": {
+        "Jetpack Compose": "built",
+        "React": "built",
+        "SwiftUI": "built"
+      }
+    }
+  ]
+}

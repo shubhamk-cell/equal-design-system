@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | [The repository holds the component code](#2026-12-25-component-code) | - | proposed | repo | Shubham | - |
 | 2026-12-24 | [The two styles are named Old UI and Messages+revamp](#2026-12-24-style-names) | 3.0.0 | applied | figma | Shubham | Shubham |
 | 2026-12-23 | [Action chip and Suggestion chip are one component](#2026-12-23-one-action-chip) | 2.7.0 | applied | figma | Shubham | Shubham |
 | 2026-12-23 | [Component sizes match the element rules](#2026-12-23-component-sizes) | 2.6.1 | applied | figma | Shubham | Shubham |
@@ -23,6 +24,55 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## The repository holds the component code
+<a id="2026-12-25-component-code"></a>
+
+- **Id:** `2026-12-25-component-code` · **Status:** proposed · **Version:** unreleased (minor)
+- **Why:** Owner, 25 Dec 2026: "DS repo should also hold component code for devs/designers to build it with this plugin". Until now the repository held only the tokens as code, and the hand-written SwiftUI, Compose and React code lived in the equal-ds plugin.
+- **From:** repo, repo only · **Asked by:** Shubham · **Date:** 2026-12-25T15:11:16Z
+- **Landed:** Figma export 2026-12-24T11:51:38.845Z
+- **Notes:** Drafted as version 3.1.0 on the local branch code/components; nothing is pushed or deployed. No token, text style, component or icon changes. code/swiftui, code/compose and code/react hold the code that was in the plugin's kits; code/index.json (scripts/code_index.py) says which component has code on which platform. Partial: Sheet action · Old UI (kinds from before D22), Equal button (Old UI) (stand-in art), Choice sheet · Old UI (Compose only), Error view · Old UI in React (no Consent denied kind). The plugin's sync.py now copies the code from here.
+- **Summary:** 36 code add
+
+| What | Name | Before | After |
+|---|---|---|---|
+| add code | `Action chip` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Assistant composer` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Avatar` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Badge` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Button` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Checkbox` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Choice sheet · Old UI` |  | Jetpack Compose: partial |
+| add code | `Dialog` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Empty state · Old UI` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Entry card` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Equal button (Old UI)` |  | Jetpack Compose: partial; React: partial; SwiftUI: partial |
+| add code | `Error screen · Old UI` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Error view · Old UI` |  | Jetpack Compose: built; React: partial; SwiftUI: built |
+| add code | `Filter chip` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Glass button` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Icon button` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Info sheet · Old UI` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Progress bar` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Radio` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Setting row` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Settings group` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Sheet action · Old UI` |  | Jetpack Compose: partial; React: partial; SwiftUI: partial |
+| add code | `Sheet close` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Skeleton` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Skeleton row` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Spinner` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `State` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Suggestion chip` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Tab bar (Old UI)` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Tag` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Text field` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Timeline message · Old UI` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Toast · Old UI` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Toggle` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Toggle row` |  | Jetpack Compose: built; React: built; SwiftUI: built |
+| add code | `Top bar (Old UI)` |  | Jetpack Compose: built; React: built; SwiftUI: built |
 
 ## The two styles are named Old UI and Messages+revamp
 <a id="2026-12-24-style-names"></a>

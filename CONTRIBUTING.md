@@ -28,9 +28,27 @@ Design decisions are made in the Figma file. This repository records them. So a 
 
 If a value changed in an app's code, make the same change in Figma in the same round of work, then follow the steps above. The `apps` check fails until the app and the tokens agree. Refresh `apps/messages-ios/` when the Messages iOS design system changes.
 
+## Changing the component code
+
+The code in `code/` is written by hand and follows the design; it never decides it. A component's look changes in Figma first (above). Then:
+
+1. Edit the file in `code/swiftui/`, `code/compose/` or `code/react/`. Never edit the equal-ds plugin's copy: its sync overwrites it.
+2. Above every new view, composable or exported function, add the line that says which component it is the code for (`// DS component: <name>`; the forms are in [code/README.md](code/README.md)). Read the code before you write the line.
+3. Regenerate the index and the hashes, and run the checks:
+
+   ```bash
+   python3 scripts/code_index.py
+   python3 scripts/ingest.py manifest
+   python3 scripts/check_sync.py
+   ```
+
+4. Compile it: `python3 scripts/code_index.py --typecheck` for SwiftUI; Compose and React as [code/README.md](code/README.md) says.
+5. Add a line to [CHANGELOG.md](CHANGELOG.md): code added for a component is a minor version, a fix a patch.
+
 ## What not to do
 
 - Do not edit anything in `tokens/`, `dist/`, `components/`, `assets/` or `figma/snapshot/`. `MANIFEST.json` and the checks reject it.
+- Do not edit `code/index.json`; `scripts/code_index.py` writes it. And do not edit the component code anywhere but in `code/`.
 - Do not add an iOS-only or Android-only token unless the platforms' own conventions require it. Tokens are the same on both; only the `platform` set differs.
 - Do not use a `palette` token in a component.
 

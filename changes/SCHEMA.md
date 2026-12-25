@@ -9,9 +9,9 @@ approved are the people's words.
 | `id` | string | `<YYYY-MM-DD>-<slug>`, the file name without `.json` |
 | `title` | string | One line: what the change is |
 | `date` | ISO 8601 UTC | When the entry was drafted |
-| `status` | `proposed` \| `approved` \| `applied` \| `rejected` | `applied` means it is in Figma and in this repository |
+| `status` | `proposed` \| `approved` \| `applied` \| `rejected` | `applied` means it is in Figma and in this repository (for `repo only`: in this repository) |
 | `source` | `figma` \| `repo` \| `app` | Where the change started |
-| `direction` | string | `figma → repo`, `repo → figma`, or `app → figma → repo` |
+| `direction` | string | `figma → repo`, `repo → figma`, `app → figma → repo`, or `repo only` for a change that never touches Figma (component code) |
 | `author` | string | Who asked for it (a name, never an email) |
 | `reason` | string | Why, in a sentence or two: the problem it fixes or the need it meets |
 | `decision` | string or null | The decision it implements or opens, e.g. `D13`, `§9 #45` |
@@ -25,4 +25,4 @@ approved are the people's words.
 | `rejection` | string | Why it was rejected, by whom and when; required for `rejected` |
 | `notes` | string or null | Anything else: follow-ups, app work needed |
 | `summary` | object | Counts per `<kind> <action>` |
-| `items` | array | One per change: `kind` (`token`, `text-style`, `component`, `icon`), `name`, `action` (`add`, `change`, `remove`, `deprecate`, `describe`), and for values `before` / `after` per context (`*` when every context has the same value) |
+| `items` | array | One per change: `kind` (`token`, `text-style`, `component`, `icon`, `code`), `name`, `action` (`add`, `change`, `remove`, `deprecate`, `describe`), and for values `before` / `after` per context (`*` when every context has the same value). A `code` item is a component whose code in `code/` changed: `before` / `after` give its status (`built`, `partial`, `none`) per platform, from `code/index.json`. Code on its own never makes a major version |

@@ -3,6 +3,7 @@
 
 Every change to the design system, whichever side it starts on (the Figma DS file, this repository, or an app's
 build), gets one entry with what changed (computed, never typed), why, who asked, who approved, and where it landed.
+Component code (code/index.json) is part of the diff: an item of kind `code` per component whose code changed.
 SCHEMA: changes/SCHEMA.md.
 
   python3 scripts/ds_changes.py diff <old-ref> [<new-ref>]          what changed between two commits (default: the
@@ -23,7 +24,8 @@ import argparse, datetime, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, 'changes')
-FILES = {'tokens': 'dist/tokens.json', 'components': 'components/components.json', 'icons': 'assets/icons/index.json'}
+FILES = {'tokens': 'dist/tokens.json', 'components': 'components/components.json', 'icons': 'assets/icons/index.json',
+         'code': 'code/index.json'}
 STATUSES = ('proposed', 'approved', 'applied', 'rejected')
 SOURCES = ('figma', 'repo', 'app')
 REQUIRED = ('id', 'title', 'date', 'status', 'source', 'direction', 'author', 'reason', 'bump', 'summary', 'items')
@@ -37,6 +39,24 @@ def load_at(ref, rel):
     if out.returncode:
         sys.exit('error: cannot read %s at %s' % (rel, ref))
     return json.loads(out.stdout)
+
+
+def load_code(ref):
+    """code/index.json at a commit: {component name: {platform title: status}}. A commit from before the repository
+    held component code has no index, which reads as no code."""
+    rel = FILES['code']
+    if ref is None:
+        if not os.path.exists(os.path.join(ROOT, rel)):
+            return {}
+        with open(os.path.join(ROOT, rel)) as f:
+            doc = json.load(f)
+    else:
+        out = subprocess.run(['git', '-C', ROOT, 'show', '%s:%s' % (ref, rel)], capture_output=True, text=True)
+        if out.returncode:
+            return {}
+        doc = json.loads(out.stdout)
+    titles = {p['id']: p['title'] for p in doc.get('platforms', [])}
+    return {c['name']: {titles.get(k, k): v['status'] for k, v in c.get('code', {}).items()} for c in doc.get('components', [])}
 
 
 def fmt(v):
@@ -120,13 +140,27 @@ def diff(old_ref, new_ref=None):
         items.append({'kind': 'icon', 'name': '%s/%s' % (f, n), 'action': 'add'})
     for f, n in sorted(oi - ni):
         items.append({'kind': 'icon', 'name': '%s/%s' % (f, n), 'action': 'remove'})
+    # component code (code/index.json): which component has code on which platform. Only what differs is listed.
+    ocode, ncode = load_code(old_ref), load_code(new_ref)
+    for n in sorted(set(ocode) | set(ncode)):
+        a, b = ocode.get(n, {}), ncode.get(n, {})
+        keys = [k for k in sorted(set(a) | set(b)) if a.get(k, 'none') != b.get(k, 'none')]
+        if not keys:
+            continue
+        had, has = any(v != 'none' for v in a.values()), any(v != 'none' for v in b.values())
+        item = {'kind': 'code', 'name': n, 'action': 'add' if not had else 'remove' if not has else 'change'}
+        if had:
+            item['before'] = {k: a.get(k, 'none') for k in keys}
+        if has:
+            item['after'] = {k: b.get(k, 'none') for k in keys}
+        items.append(item)
     return {'from': {'ref': old_ref, 'figmaExport': old.get('figma', {}).get('exportedAt')},
             'to': {'ref': new_ref or 'working tree', 'figmaExport': new.get('figma', {}).get('exportedAt')}, 'items': items}
 
 
 def bump_of(items):
     acts = {(i['kind'], i['action']) for i in items}
-    if any(a == 'remove' for _, a in acts):
+    if any(a == 'remove' for k, a in acts if k != 'code'):   # code that goes away breaks no token or component name
         return 'major'
     if any(a == 'add' for _, a in acts):
         return 'minor'
@@ -283,7 +317,8 @@ def main():
         title = args.title or (args.reason.split('.')[0][:70])
         e = {'id': args.id or '%s-%s' % (date[:10], slug(title)), 'title': title, 'date': date, 'status': 'proposed',
              'source': args.source,
-             'direction': {'figma': 'figma → repo', 'repo': 'repo → figma', 'app': 'app → figma → repo'}[args.source],
+             'direction': 'repo only' if items and all(i['kind'] == 'code' for i in items) else
+                          {'figma': 'figma → repo', 'repo': 'repo → figma', 'app': 'app → figma → repo'}[args.source],
              'author': args.author, 'reason': args.reason, 'decision': args.decision, 'bump': bump_of(items) if items else 'none',
              'version': None, 'approvedBy': None, 'approvedAt': None, 'commit': None,
              'figma': {'file': load_at(args.to, FILES['tokens']).get('figma', {}).get('file'),
