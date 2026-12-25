@@ -2,17 +2,17 @@
   "id": "2026-12-25-component-code",
   "title": "The repository holds the component code",
   "date": "2026-12-25T15:11:16Z",
-  "status": "proposed",
+  "status": "applied",
   "source": "repo",
   "direction": "repo only",
   "author": "Shubham",
   "reason": "Owner, 25 Dec 2026: \"DS repo should also hold component code for devs/designers to build it with this plugin\". Until now the repository held only the tokens as code, and the hand-written SwiftUI, Compose and React code lived in the equal-ds plugin.",
   "decision": null,
   "bump": "minor",
-  "version": null,
-  "approvedBy": null,
-  "approvedAt": null,
-  "commit": null,
+  "version": "3.1.0",
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-25T15:25:13Z",
+  "commit": "4d6ce4f",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-24T11:51:38.845Z",
@@ -382,5 +382,6 @@
         "SwiftUI": "built"
       }
     }
-  ]
+  ],
+  "appliedAt": "2026-12-25T15:25:13Z"
 }

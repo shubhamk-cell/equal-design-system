@@ -6,7 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
-| 2026-12-25 | [The repository holds the component code](#2026-12-25-component-code) | - | proposed | repo | Shubham | - |
+| 2026-12-25 | [The repository holds the component code](#2026-12-25-component-code) | 3.1.0 | applied | repo | Shubham | Shubham |
 | 2026-12-24 | [The two styles are named Old UI and Messages+revamp](#2026-12-24-style-names) | 3.0.0 | applied | figma | Shubham | Shubham |
 | 2026-12-23 | [Action chip and Suggestion chip are one component](#2026-12-23-one-action-chip) | 2.7.0 | applied | figma | Shubham | Shubham |
 | 2026-12-23 | [Component sizes match the element rules](#2026-12-23-component-sizes) | 2.6.1 | applied | figma | Shubham | Shubham |
@@ -28,10 +28,11 @@ Every change to the Equal design system, from Figma, this repository or an app b
 ## The repository holds the component code
 <a id="2026-12-25-component-code"></a>
 
-- **Id:** `2026-12-25-component-code` · **Status:** proposed · **Version:** unreleased (minor)
+- **Id:** `2026-12-25-component-code` · **Status:** applied · **Version:** 3.1.0 (minor)
 - **Why:** Owner, 25 Dec 2026: "DS repo should also hold component code for devs/designers to build it with this plugin". Until now the repository held only the tokens as code, and the hand-written SwiftUI, Compose and React code lived in the equal-ds plugin.
 - **From:** repo, repo only · **Asked by:** Shubham · **Date:** 2026-12-25T15:11:16Z
-- **Landed:** Figma export 2026-12-24T11:51:38.845Z
+- **Approved by:** Shubham, 2026-12-25T15:25:13Z
+- **Landed:** commit `4d6ce4f`, Figma export 2026-12-24T11:51:38.845Z
 - **Notes:** Drafted as version 3.1.0 on the local branch code/components; nothing is pushed or deployed. No token, text style, component or icon changes. code/swiftui, code/compose and code/react hold the code that was in the plugin's kits; code/index.json (scripts/code_index.py) says which component has code on which platform. Partial: Sheet action · Old UI (kinds from before D22), Equal button (Old UI) (stand-in art), Choice sheet · Old UI (Compose only), Error view · Old UI in React (no Consent denied kind). The plugin's sync.py now copies the code from here.
 - **Summary:** 36 code add
 
