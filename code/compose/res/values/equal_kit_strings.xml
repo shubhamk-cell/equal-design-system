@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Equal design system · component code for Jetpack Compose. This file lives in the design system repository at
+     code/compose/res/values/equal_kit_strings.xml. Change it there: every other copy is synced from it.
+     equal-ds Compose kit strings. Mirrors kits/compose/Strings.kt (EqualKitStrings); keep the two in step.
+     Copy into app/src/main/res/values/ and pass stringResource(R.string.…) into the kit's String parameters. -->
+<resources>
+    <string name="equal_composer_voice_send">Send voice note</string>
+    <string name="equal_composer_voice_sending">Sending…</string>
+    <string name="equal_composer_voice_sending_a11y">Sending voice note</string>
+    <string name="equal_composer_voice_hint">Touch and hold to record. Slide left to cancel.</string>
+    <string name="equal_composer_voice_record_action">Record a voice note</string>
+    <string name="equal_composer_voice_release_send">Release to send</string>
+    <string name="equal_composer_voice_release_cancel">Release to cancel</string>
+    <string name="equal_composer_voice_recording">Recording</string>
+    <string name="equal_composer_voice_recording_cancel">Recording, will cancel</string>
+    <string name="equal_composer_voice_slide_cancel">Slide left to cancel</string>
+    <string name="equal_composer_voice_delete">Delete recording</string>
+    <string name="equal_composer_voice_switch">Switch to voice</string>
+    <string name="equal_composer_text_placeholder">Type a message…</string>
+    <string name="equal_composer_text_field">Message</string>
+    <string name="equal_composer_text_switch">Type a message</string>
+    <string name="equal_composer_text_send">Send</string>
+    <string name="equal_common_loading">Loading</string>
+    <string name="equal_common_selected">Selected</string>
+    <string name="equal_common_cancel">Cancel</string>
+    <string name="equal_common_delete">Delete</string>
+    <string name="equal_brand_name">Equal</string>
+    <string name="equal_tag_new">NEW</string>
+    <string name="equal_nav_back">Back</string>
+    <string name="equal_nav_tab_chats">Chats</string>
+    <string name="equal_nav_tab_you">You</string>
+    <string name="equal_nav_equal_button_click">Open Equal</string>
+    <string name="equal_nav_equal_button_long_click">Send a voice note</string>
+    <string name="equal_timeline_caller">Caller</string>
+    <string name="equal_timeline_speaker_equal">Equal AI</string>
+    <string name="equal_timeline_speaker_you">You</string>
+    <string name="equal_error_couldnt_load">Couldn’t load this</string>
+    <string name="equal_error_retry">Retry</string>
+    <string name="equal_error_try_again">Try again</string>
+    <string name="equal_error_email_support">Email support</string>
+    <string name="equal_error_allow_access">Allow access</string>
+    <string name="equal_error_need_help">Need help?</string>
+    <string name="equal_error_consent_title">Allow access</string>
+    <string name="equal_error_screen_title">Couldn’t load your chats</string>
+    <string name="equal_error_screen_message">This one’s on our side. Try again in a moment.</string>
+    <string name="equal_error_offline_title">No internet connection</string>
+    <string name="equal_error_offline_message">Equal needs a connection. Check your Wi-Fi or mobile data.</string>
+    <string name="equal_progress_finish_later">Finish later</string>
+    <string name="equal_sheet_close">Close</string>
+    <string name="equal_sheet_unmute_body">You’ll start receiving calls from this caller again.</string>
+    <string name="equal_sheet_unmute_action">Unmute</string>
+    <string name="equal_sheet_delete_chat_title">Delete this chat?</string>
+    <string name="equal_sheet_delete_chat_body">The chat and its summary will be removed from this phone.</string>
+    <string name="equal_sheet_permission_title">Notification permission required</string>
+    <string name="equal_sheet_permission_body">Turn on notifications so Equal can tell you about missed calls.</string>
+    <string name="equal_sheet_permission_action">Open settings</string>
+    <string name="equal_sheet_permission_dismiss">Not now</string>
+    <string name="equal_sheet_revoke_title">Revoke consent?</string>
+    <string name="equal_sheet_revoke_body">Equal will stop learning from your calls and log you out.</string>
+    <string name="equal_sheet_revoke_action">Revoke consent &amp; log out</string>
+    <string name="equal_progress_step_of">Step %1$d of %2$d</string>
+    <string name="equal_sheet_unmute_title">Unmute %1$s?</string>
+</resources>

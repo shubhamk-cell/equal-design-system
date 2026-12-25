@@ -13,15 +13,18 @@
   outputs     the Swift files compile, the Android resources are well-formed, and every output holds every token
   assets      every documentation image, icon and illustration listed exists, at its stated size, and nothing else does
   layers      every documentation section has its layer tree, bound only to variables, graphics and images that exist
-  manifest    MANIFEST.json lists every generated file with its current hash
+  manifest    MANIFEST.json lists every generated file, and every file under code/, with its current hash
   apps        the colours the Messages iOS build uses equal the token values for the Messages brand
   changes     every entry in changes/ follows changes/SCHEMA.md and CHANGES.md is rendered from them
   colour-roles  every exported component and documentation example uses each colour token for its job (D21):
               the 9 rules, the component map and the exceptions are in scripts/colour_roles.py and its two JSON files;
               python3 scripts/colour_roles.py prints the full list
+  code        the component code in code/: code/index.json is what scripts/code_index.py generates, every
+              `// DS component:` line names a real component, every indexed symbol exists, every file under code/ is one
+              the folder is meant to hold, and every token name the code uses is in dist/
   live        (with --live) the Figma file has not moved on since the snapshot
 """
-import os, re, shutil, subprocess, sys, xml.dom.minidom
+import json, os, re, shutil, subprocess, sys, xml.dom.minidom
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ingest, ingest_core as core  # noqa: E402
@@ -359,7 +362,9 @@ def check_manifest():
             problems.append('%s is not in MANIFEST.json: run scripts/ingest.py manifest' % path)
         elif have['files'][path] != want['files'][path]:
             problems.append('%s changed since MANIFEST.json was written' % path)
-    return result('manifest', 'MANIFEST.json lists every generated file with its current hash', problems, '%d files hashed' % len(want['files']))
+    n_code = sum(1 for f in want['files'] if f.startswith('code/'))
+    return result('manifest', 'MANIFEST.json lists every generated file, and the component code, with its current hash', problems,
+                  '%d files hashed, %d of them the component code in code/' % (len(want['files']), n_code))
 
 
 def kebab(s):
@@ -444,9 +449,36 @@ def check_colour_roles():
     return result('colour-roles', 'Every exported component and example uses each colour token for its job (D21)', problems, detail)
 
 
+def check_code():
+    """The component code in code/ and its index (scripts/code_index.py)."""
+    import code_index
+    index, problems = code_index.build()
+    path = P(code_index.INDEX)
+    have = code_index.text(code_index.INDEX) if os.path.exists(path) else None
+    if have != code_index.dumps(index):
+        problems.append('%s is %s: run python3 scripts/code_index.py' % (code_index.INDEX, 'missing' if have is None else 'not what the code gives'))
+    n_symbols = 0
+    for c in (json.loads(have)['components'] if have else []):          # what the committed index says must be there
+        for platform, entry in c['code'].items():
+            for s in entry['symbols']:
+                n_symbols += 1
+                body = code_index.text(s['file']) if os.path.exists(P(s['file'])) else ''
+                if not re.search(r'\b(struct|typealias|fun|function|const)\s+(?:[\w.]+\.)?%s\b' % re.escape(s['symbol']), body):
+                    problems.append('%s: %s is in the index but not in the file' % (s['file'], s['symbol']))
+    files, n_files = code_index.file_problems()
+    tokens, n_tokens = code_index.token_problems()
+    problems += files + tokens
+    cov = index['coverage']
+    detail = '%d components: %s; %d files, %d symbols, %d token names, all in dist/' % (
+        len(index['components']),
+        ', '.join('%s %d built, %d partial' % (p['title'], cov[p['id']]['all']['built'], cov[p['id']]['all']['partial']) for p in index['platforms']),
+        n_files, n_symbols, n_tokens)
+    return result('code', 'The component code is indexed, and uses only tokens that exist', problems, detail)
+
+
 def run(live=None):
     out = [check_generated(), check_figma(), check_tokens(), check_references(), check_outputs(), check_assets(), check_layers(), check_manifest(), check_apps(), check_changes(),
-           check_colour_roles()]
+           check_colour_roles(), check_code()]
     if live:
         out.append(check_live(live))
     return out

@@ -1,0 +1,6470 @@
+{
+ "generated": "scripts/code_index.py, from the `// DS component:` lines in code/ and components/components.json. Do not edit.",
+ "status": {
+  "built": "code for every style the component has, with its variants and states",
+  "partial": "code exists, but a style or the part named in \"partial\" is missing",
+  "none": "no code in this repository yet"
+ },
+ "styles": [
+  {
+   "id": "equal-ai",
+   "name": "Equal AI with Old UI",
+   "short": "Old UI"
+  },
+  {
+   "id": "messages",
+   "name": "Equal AI with Messages+revamp",
+   "short": "Messages+revamp"
+  }
+ ],
+ "platforms": [
+  {
+   "id": "swiftui",
+   "title": "SwiftUI",
+   "folder": "code/swiftui"
+  },
+  {
+   "id": "compose",
+   "title": "Jetpack Compose",
+   "folder": "code/compose"
+  },
+  {
+   "id": "react",
+   "title": "React",
+   "folder": "code/react"
+  }
+ ],
+ "coverage": {
+  "swiftui": {
+   "all": {
+    "built": 33,
+    "partial": 2,
+    "none": 95,
+    "total": 130
+   },
+   "equal-ai": {
+    "built": 26,
+    "partial": 2,
+    "none": 36,
+    "total": 64
+   },
+   "messages": {
+    "built": 18,
+    "partial": 0,
+    "none": 62,
+    "total": 80
+   }
+  },
+  "compose": {
+   "all": {
+    "built": 33,
+    "partial": 3,
+    "none": 94,
+    "total": 130
+   },
+   "equal-ai": {
+    "built": 26,
+    "partial": 3,
+    "none": 35,
+    "total": 64
+   },
+   "messages": {
+    "built": 18,
+    "partial": 0,
+    "none": 62,
+    "total": 80
+   }
+  },
+  "react": {
+   "all": {
+    "built": 32,
+    "partial": 3,
+    "none": 95,
+    "total": 130
+   },
+   "equal-ai": {
+    "built": 25,
+    "partial": 3,
+    "none": 36,
+    "total": 64
+   },
+   "messages": {
+    "built": 18,
+    "partial": 0,
+    "none": 62,
+    "total": 80
+   }
+  }
+ },
+ "components": [
+  {
+   "id": "22:1262",
+   "name": "Button",
+   "page": "Buttons",
+   "pageSlug": "buttons",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 107,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Buttons.swift",
+       "symbol": "EqualButtonStyle",
+       "kind": "ButtonStyle",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      },
+      {
+       "file": "code/swiftui/Buttons.swift",
+       "symbol": "EqualButton",
+       "kind": "View",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      },
+      {
+       "file": "code/swiftui/Buttons.swift",
+       "symbol": "PrimaryButtonStyle",
+       "kind": "ButtonStyle",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Buttons.kt",
+       "symbol": "EqualButton",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "Button",
+       "kind": "function",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "22:1536",
+   "name": "Icon button",
+   "page": "Buttons",
+   "pageSlug": "buttons",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 21,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Buttons.swift",
+       "symbol": "EqualIconButton",
+       "kind": "View",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Buttons.kt",
+       "symbol": "EqualIconButton",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "IconButton",
+       "kind": "function",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "117:396",
+   "name": "Glass button",
+   "page": "Buttons",
+   "pageSlug": "buttons",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Buttons.swift",
+       "symbol": "DSGlassButtonStyle",
+       "kind": "ButtonStyle",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      },
+      {
+       "file": "code/swiftui/Buttons.swift",
+       "symbol": "EqualGlassButton",
+       "kind": "View",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Buttons.kt",
+       "symbol": "EqualGlassButton",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "GlassButton",
+       "kind": "function",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "25:20",
+   "name": "Filter chip",
+   "page": "Chips, badges & tags",
+   "pageSlug": "chips-badges-and-tags",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 36,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "FilterChip",
+       "kind": "View",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Controls.kt",
+       "symbol": "FilterChip",
+       "kind": "Composable",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "FilterChip",
+       "kind": "function",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "25:37",
+   "name": "Suggestion chip",
+   "page": "Chips, badges & tags",
+   "pageSlug": "chips-badges-and-tags",
+   "styles": [
+    "messages"
+   ],
+   "state": "retired",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "ActionChip",
+       "kind": "View",
+       "styles": [
+        "messages"
+       ]
+      },
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "SuggestionChip",
+       "kind": "alias of ActionChip",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Controls.kt",
+       "symbol": "ActionChip",
+       "kind": "Composable",
+       "styles": [
+        "messages"
+       ]
+      },
+      {
+       "file": "code/compose/Controls.kt",
+       "symbol": "SuggestionChip",
+       "kind": "Composable",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "ActionChip",
+       "kind": "function",
+       "styles": [
+        "messages"
+       ]
+      },
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "SuggestionChip",
+       "kind": "alias of ActionChip",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "25:54",
+   "name": "Action chip",
+   "page": "Chips, badges & tags",
+   "pageSlug": "chips-badges-and-tags",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 12,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "ActionChip",
+       "kind": "View",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Controls.kt",
+       "symbol": "ActionChip",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "ActionChip",
+       "kind": "function",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "25:59",
+   "name": "Selection chip",
+   "page": "Chips, badges & tags",
+   "pageSlug": "chips-badges-and-tags",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 8,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "25:67",
+   "name": "Row pill",
+   "page": "Chips, badges & tags",
+   "pageSlug": "chips-badges-and-tags",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 8,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "25:78",
+   "name": "Badge",
+   "page": "Chips, badges & tags",
+   "pageSlug": "chips-badges-and-tags",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 22,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "EqualBadge",
+       "kind": "View",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Controls.kt",
+       "symbol": "EqualBadge",
+       "kind": "Composable",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "Badge",
+       "kind": "function",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "25:83",
+   "name": "Tag",
+   "page": "Chips, badges & tags",
+   "pageSlug": "chips-badges-and-tags",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "EqualTag",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Controls.kt",
+       "symbol": "EqualTag",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "Tag",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "119:165",
+   "name": "Suggestion pill",
+   "page": "Chips, badges & tags",
+   "pageSlug": "chips-badges-and-tags",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 6,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "119:178",
+   "name": "Lock badge",
+   "page": "Chips, badges & tags",
+   "pageSlug": "chips-badges-and-tags",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "119:187",
+   "name": "Unlock pill",
+   "page": "Chips, badges & tags",
+   "pageSlug": "chips-badges-and-tags",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "27:122",
+   "name": "Avatar",
+   "page": "Avatars",
+   "pageSlug": "avatars",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 118,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "EqualAvatar",
+       "kind": "View",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Controls.kt",
+       "symbol": "EqualAvatar",
+       "kind": "Composable",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "Avatar",
+       "kind": "function",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "27:135",
+   "name": "Avatar group",
+   "page": "Avatars",
+   "pageSlug": "avatars",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "27:154",
+   "name": "Contact avatar",
+   "page": "Avatars",
+   "pageSlug": "avatars",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 16,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "171:204",
+   "name": "Caller avatar · Old UI",
+   "page": "Avatars",
+   "pageSlug": "avatars",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 5,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "31:95",
+   "name": "Text field",
+   "page": "Inputs & composer",
+   "pageSlug": "inputs-and-composer",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 26,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "EqualTextField",
+       "kind": "View",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Controls.kt",
+       "symbol": "EqualTextField",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "TextField",
+       "kind": "function",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "31:102",
+   "name": "Text area",
+   "page": "Inputs & composer",
+   "pageSlug": "inputs-and-composer",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "31:145",
+   "name": "Composer",
+   "page": "Inputs & composer",
+   "pageSlug": "inputs-and-composer",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 14,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "31:162",
+   "name": "Assistant composer",
+   "page": "Inputs & composer",
+   "pageSlug": "inputs-and-composer",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 14,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Composer.swift",
+       "symbol": "AssistantComposer",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Composer.kt",
+       "symbol": "AssistantComposer",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "AssistantComposer",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "224:520",
+   "name": "Equal bar · voice first (Messages+revamp)",
+   "page": "Inputs & composer",
+   "pageSlug": "inputs-and-composer",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 8,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "34:34",
+   "name": "Toggle",
+   "page": "Selection controls",
+   "pageSlug": "selection-controls",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 22,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "EqualToggle",
+       "kind": "View",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      },
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "DSToggleStyle",
+       "kind": "ToggleStyle",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      },
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "SettingsToggleStyle",
+       "kind": "ToggleStyle",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Controls.kt",
+       "symbol": "EqualToggle",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "Toggle",
+       "kind": "function",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "34:47",
+   "name": "Checkbox",
+   "page": "Selection controls",
+   "pageSlug": "selection-controls",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 14,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "EqualCheckbox",
+       "kind": "View",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Controls.kt",
+       "symbol": "EqualCheckbox",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "Checkbox",
+       "kind": "function",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "34:51",
+   "name": "Radio",
+   "page": "Selection controls",
+   "pageSlug": "selection-controls",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 30,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Controls.swift",
+       "symbol": "EqualRadio",
+       "kind": "View",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Controls.kt",
+       "symbol": "EqualRadio",
+       "kind": "Composable",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "Radio",
+       "kind": "function",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "34:68",
+   "name": "Toggle row",
+   "page": "Selection controls",
+   "pageSlug": "selection-controls",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 6,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Rows.swift",
+       "symbol": "ToggleRow",
+       "kind": "View",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Rows.kt",
+       "symbol": "ToggleRow",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "ToggleRow",
+       "kind": "function",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "34:77",
+   "name": "Promise row",
+   "page": "Selection controls",
+   "pageSlug": "selection-controls",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "56:18",
+   "name": "Entry card",
+   "page": "Lists, rows & cards",
+   "pageSlug": "lists-rows-and-cards",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Rows.swift",
+       "symbol": "EntryCard",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Rows.kt",
+       "symbol": "EntryCard",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "EntryCard",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "56:58",
+   "name": "Setting row",
+   "page": "Lists, rows & cards",
+   "pageSlug": "lists-rows-and-cards",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 10,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Rows.swift",
+       "symbol": "SettingRow",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Rows.kt",
+       "symbol": "SettingRow",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "SettingRow",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "56:59",
+   "name": "Settings group",
+   "page": "Lists, rows & cards",
+   "pageSlug": "lists-rows-and-cards",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Rows.swift",
+       "symbol": "SettingsGroup",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Rows.kt",
+       "symbol": "SettingsGroup",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "SettingsGroup",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "56:128",
+   "name": "Chat row",
+   "page": "Lists, rows & cards",
+   "pageSlug": "lists-rows-and-cards",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 10,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "56:129",
+   "name": "You row",
+   "page": "Lists, rows & cards",
+   "pageSlug": "lists-rows-and-cards",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 6,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "56:137",
+   "name": "You card",
+   "page": "Lists, rows & cards",
+   "pageSlug": "lists-rows-and-cards",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "108:8",
+   "name": "Brand/Equal lockup (Messages+revamp)",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "108:7",
+   "name": "Brand/Equal AI logo",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 9,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none",
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none",
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none",
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "108:31",
+   "name": "Trial pill",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "108:37",
+   "name": "Plan chip",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "108:290",
+   "name": "Dashboard card",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "111:80",
+   "name": "Home header (Old UI)",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "111:98",
+   "name": "Search row (Old UI)",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "111:117",
+   "name": "Pager dots",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "111:368",
+   "name": "Chat row (Old UI)",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 8,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "112:113",
+   "name": "Chats header (Messages+revamp)",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "112:180",
+   "name": "Permission card (Messages+revamp)",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "112:189",
+   "name": "Offline banner (Messages+revamp)",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "112:204",
+   "name": "Folder row (Messages+revamp)",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "155:663",
+   "name": "Equal offline line · Messages+revamp",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "202:513",
+   "name": "Equal on calls card (Messages+revamp)",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "202:552",
+   "name": "Plan card (Messages+revamp)",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "59:28",
+   "name": "Snackbar",
+   "page": "Sheets, dialogs & toasts",
+   "pageSlug": "sheets-dialogs-and-toasts",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 8,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "59:150",
+   "name": "Dialog",
+   "page": "Sheets, dialogs & toasts",
+   "pageSlug": "sheets-dialogs-and-toasts",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Sheets.swift",
+       "symbol": "EqualDialog",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Sheets.kt",
+       "symbol": "EqualDialogCard",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      },
+      {
+       "file": "code/compose/Sheets.kt",
+       "symbol": "EqualDialog",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "Dialog",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "138:407",
+   "name": "Toast · Old UI",
+   "page": "Sheets, dialogs & toasts",
+   "pageSlug": "sheets-dialogs-and-toasts",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 8,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Feedback.swift",
+       "symbol": "EqualToast",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Feedback.kt",
+       "symbol": "EqualToast",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      },
+      {
+       "file": "code/compose/Feedback.kt",
+       "symbol": "EqualToastHost",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "Toast",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "139:202",
+   "name": "Copied pill · Messages+revamp",
+   "page": "Sheets, dialogs & toasts",
+   "pageSlug": "sheets-dialogs-and-toasts",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "139:251",
+   "name": "In-app banner · Messages+revamp",
+   "page": "Sheets, dialogs & toasts",
+   "pageSlug": "sheets-dialogs-and-toasts",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "143:226",
+   "name": "Sheet action · Old UI",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 38,
+   "code": {
+    "swiftui": {
+     "status": "partial",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "partial"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Sheets.swift",
+       "symbol": "SheetAction",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ],
+       "partial": "has the kinds from before D22: Outline is still called secondary, two removed kinds remain, and Primary has no Loading or Disabled state"
+      }
+     ]
+    },
+    "compose": {
+     "status": "partial",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "partial"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Sheets.kt",
+       "symbol": "SheetAction",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ],
+       "partial": "has the kinds from before D22: Outline is still called secondary, two removed kinds remain, and Primary has no Loading or Disabled state"
+      }
+     ]
+    },
+    "react": {
+     "status": "partial",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "partial"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "SheetAction",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ],
+       "partial": "has the kinds from before D22: Outline is still called secondary, two removed kinds remain, and Primary has no Loading or Disabled state"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "145:259",
+   "name": "Info sheet · Old UI",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 10,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Sheets.swift",
+       "symbol": "InfoSheet",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Sheets.kt",
+       "symbol": "InfoSheetContent",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      },
+      {
+       "file": "code/compose/Sheets.kt",
+       "symbol": "InfoSheet",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      },
+      {
+       "file": "code/compose/Sheets.kt",
+       "symbol": "UnmuteSheet",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "InfoSheet",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      },
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "UnmuteSheet",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "145:260",
+   "name": "Snooze error sheet · Old UI",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "145:274",
+   "name": "Announcement sheet · Old UI",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "145:293",
+   "name": "Upgrade sheet · Old UI",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "148:37",
+   "name": "Choice sheet · Old UI",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "partial",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "partial"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Sheets.kt",
+       "symbol": "ChoiceSheet",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ],
+       "partial": "the second action is still the outline capsule; D22 makes it Text"
+      }
+     ]
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "148:93",
+   "name": "Choice sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 6,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "148:94",
+   "name": "Not on Equal sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "148:112",
+   "name": "Share sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "148:136",
+   "name": "Reactions sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "148:171",
+   "name": "Message info sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "151:73",
+   "name": "Attach sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "151:163",
+   "name": "Pay sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "151:164",
+   "name": "Forward sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "151:240",
+   "name": "Split breakdown sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "151:390",
+   "name": "UPI pay sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 8,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "154:1259",
+   "name": "Emoji picker sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "154:1356",
+   "name": "Poll votes sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "154:1400",
+   "name": "New chat sheet · Messages+revamp",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "556:2231",
+   "name": "Sheet close",
+   "page": "Bottom sheets",
+   "pageSlug": "bottom-sheets",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 1,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Sheets.swift",
+       "symbol": "EqualSheetClose",
+       "kind": "View",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Sheets.kt",
+       "symbol": "EqualSheetClose",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "SheetClose",
+       "kind": "function",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "63:2",
+   "name": "Equal button (Old UI)",
+   "page": "Navigation",
+   "pageSlug": "navigation",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "partial",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "partial"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Navigation.swift",
+       "symbol": "EqualTabButton",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ],
+       "partial": "draws a stand-in for the Equal button art"
+      }
+     ]
+    },
+    "compose": {
+     "status": "partial",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "partial"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Navigation.kt",
+       "symbol": "EqualTabButton",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ],
+       "partial": "draws a stand-in for the Equal button art"
+      }
+     ]
+    },
+    "react": {
+     "status": "partial",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "partial"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "EqualTabButton",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ],
+       "partial": "draws a stand-in for the Equal button art"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "63:19",
+   "name": "Top bar (Old UI)",
+   "page": "Navigation",
+   "pageSlug": "navigation",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Navigation.swift",
+       "symbol": "TopBar",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Navigation.kt",
+       "symbol": "TopBar",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "TopBar",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "63:49",
+   "name": "Tab bar (Old UI)",
+   "page": "Navigation",
+   "pageSlug": "navigation",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Navigation.swift",
+       "symbol": "EqualTabBar",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Navigation.kt",
+       "symbol": "EqualTabBar",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "TabBar",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "63:78",
+   "name": "Top bar (Messages+revamp)",
+   "page": "Navigation",
+   "pageSlug": "navigation",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "63:79",
+   "name": "Chat header",
+   "page": "Navigation",
+   "pageSlug": "navigation",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "63:144",
+   "name": "Tab bar (Messages+revamp)",
+   "page": "Navigation",
+   "pageSlug": "navigation",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "63:145",
+   "name": "Filter row",
+   "page": "Navigation",
+   "pageSlug": "navigation",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "70:22",
+   "name": "Ticks",
+   "page": "Messaging",
+   "pageSlug": "messaging",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 21,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "70:31",
+   "name": "Quote",
+   "page": "Messaging",
+   "pageSlug": "messaging",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "70:72",
+   "name": "Bubble",
+   "page": "Messaging",
+   "pageSlug": "messaging",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 30,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "70:82",
+   "name": "Thread marker",
+   "page": "Messaging",
+   "pageSlug": "messaging",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 8,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "70:166",
+   "name": "Voice note",
+   "page": "Messaging",
+   "pageSlug": "messaging",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 3,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "74:364",
+   "name": "Equal strip",
+   "page": "Messaging",
+   "pageSlug": "messaging",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 6,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "119:2898",
+   "name": "Typing indicator",
+   "page": "Messaging",
+   "pageSlug": "messaging",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "92:68",
+   "name": "Message · Media",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "92:81",
+   "name": "Reactions",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "92:108",
+   "name": "Message · Emoji",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "92:175",
+   "name": "Message · Notice",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "95:57",
+   "name": "Message · Document",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "95:89",
+   "name": "Message · Link preview",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "95:174",
+   "name": "Message · Location",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "95:216",
+   "name": "Message · Contact",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "95:271",
+   "name": "Message · Poll",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "97:287",
+   "name": "Message card",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "97:338",
+   "name": "Call card",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "97:354",
+   "name": "Off-Equal notice",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "97:355",
+   "name": "Message actions overlay",
+   "page": "Message types",
+   "pageSlug": "message-types",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "169:18",
+   "name": "Timeline pill · Old UI",
+   "page": "Chat timeline · Old UI",
+   "pageSlug": "chat-timeline-old-ui",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 6,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "169:19",
+   "name": "Phase notice · Old UI",
+   "page": "Chat timeline · Old UI",
+   "pageSlug": "chat-timeline-old-ui",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "169:21",
+   "name": "Disclaimer banner · Old UI",
+   "page": "Chat timeline · Old UI",
+   "pageSlug": "chat-timeline-old-ui",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "169:50",
+   "name": "Feedback thumbs · Old UI",
+   "page": "Chat timeline · Old UI",
+   "pageSlug": "chat-timeline-old-ui",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "169:151",
+   "name": "Audio player · Old UI",
+   "page": "Chat timeline · Old UI",
+   "pageSlug": "chat-timeline-old-ui",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "170:70",
+   "name": "Timeline message · Old UI",
+   "page": "Chat timeline · Old UI",
+   "pageSlug": "chat-timeline-old-ui",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 10,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Rows.swift",
+       "symbol": "TimelineMessage",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Rows.kt",
+       "symbol": "TimelineMessage",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "TimelineMessage",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "172:194",
+   "name": "Timeline call card · Old UI",
+   "page": "Chat timeline · Old UI",
+   "pageSlug": "chat-timeline-old-ui",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "173:175",
+   "name": "Timeline summary · Old UI",
+   "page": "Chat timeline · Old UI",
+   "pageSlug": "chat-timeline-old-ui",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "173:275",
+   "name": "Timeline call feedback · Old UI",
+   "page": "Chat timeline · Old UI",
+   "pageSlug": "chat-timeline-old-ui",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "173:276",
+   "name": "Timeline AI call card · Old UI",
+   "page": "Chat timeline · Old UI",
+   "pageSlug": "chat-timeline-old-ui",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "21:14",
+   "name": "Spinner",
+   "page": "Feedback & loading",
+   "pageSlug": "feedback-and-loading",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 10,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Feedback.swift",
+       "symbol": "EqualSpinner",
+       "kind": "View",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Feedback.kt",
+       "symbol": "EqualSpinner",
+       "kind": "Composable",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "Spinner",
+       "kind": "function",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "67:20",
+   "name": "Skeleton",
+   "page": "Feedback & loading",
+   "pageSlug": "feedback-and-loading",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 30,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Feedback.swift",
+       "symbol": "EqualSkeleton",
+       "kind": "View",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Feedback.kt",
+       "symbol": "EqualSkeleton",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "Skeleton",
+       "kind": "function",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "67:21",
+   "name": "Skeleton row",
+   "page": "Feedback & loading",
+   "pageSlug": "feedback-and-loading",
+   "styles": [
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 6,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Feedback.swift",
+       "symbol": "EqualSkeletonRow",
+       "kind": "View",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Feedback.kt",
+       "symbol": "SkeletonRow",
+       "kind": "Composable",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "messages"
+     ],
+     "byStyle": {
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "SkeletonRow",
+       "kind": "function",
+       "styles": [
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "67:44",
+   "name": "Progress bar",
+   "page": "Feedback & loading",
+   "pageSlug": "feedback-and-loading",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 6,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Feedback.swift",
+       "symbol": "MultiStepProgressBar",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Feedback.kt",
+       "symbol": "MultiStepProgressBar",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "ProgressBar",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "67:111",
+   "name": "List footer",
+   "page": "Feedback & loading",
+   "pageSlug": "feedback-and-loading",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "124:245",
+   "name": "Empty state · Old UI",
+   "page": "Empty & error states",
+   "pageSlug": "empty-and-error-states",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "retired",
+   "drawn": 10,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Feedback.swift",
+       "symbol": "EmptyStateView",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Feedback.kt",
+       "symbol": "EmptyState",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "EmptyState",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "124:256",
+   "name": "Search empty · Old UI",
+   "page": "Empty & error states",
+   "pageSlug": "empty-and-error-states",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "retired",
+   "drawn": 3,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "124:307",
+   "name": "Empty state · Messages+revamp",
+   "page": "Empty & error states",
+   "pageSlug": "empty-and-error-states",
+   "styles": [
+    "messages"
+   ],
+   "state": "retired",
+   "drawn": 6,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "128:127",
+   "name": "Error screen · Old UI",
+   "page": "Empty & error states",
+   "pageSlug": "empty-and-error-states",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "retired",
+   "drawn": 6,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Feedback.swift",
+       "symbol": "ErrorScreen",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Feedback.kt",
+       "symbol": "ErrorScreen",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "ErrorScreen",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "128:362",
+   "name": "Error view · Old UI",
+   "page": "Empty & error states",
+   "pageSlug": "empty-and-error-states",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "retired",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Feedback.swift",
+       "symbol": "ErrorView",
+       "kind": "View",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Feedback.kt",
+       "symbol": "ErrorView",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "partial",
+     "styles": [
+      "equal-ai"
+     ],
+     "byStyle": {
+      "equal-ai": "partial"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "ErrorView",
+       "kind": "function",
+       "styles": [
+        "equal-ai"
+       ],
+       "partial": "no Consent denied kind"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "128:371",
+   "name": "List row error · Old UI",
+   "page": "Empty & error states",
+   "pageSlug": "empty-and-error-states",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "retired",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "128:420",
+   "name": "Error state · Messages+revamp",
+   "page": "Empty & error states",
+   "pageSlug": "empty-and-error-states",
+   "styles": [
+    "messages"
+   ],
+   "state": "retired",
+   "drawn": 6,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "556:568",
+   "name": "State",
+   "page": "Empty & error states",
+   "pageSlug": "empty-and-error-states",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/swiftui/Feedback.swift",
+       "symbol": "EqualStateView",
+       "kind": "View",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "compose": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/compose/Feedback.kt",
+       "symbol": "EqualState",
+       "kind": "Composable",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    },
+    "react": {
+     "status": "built",
+     "styles": [
+      "equal-ai",
+      "messages"
+     ],
+     "byStyle": {
+      "equal-ai": "built",
+      "messages": "built"
+     },
+     "symbols": [
+      {
+       "file": "code/react/equal-kit.jsx",
+       "symbol": "State",
+       "kind": "function",
+       "styles": [
+        "equal-ai",
+        "messages"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "306:82",
+   "name": "Live Activity · iOS",
+   "page": "Call surfaces",
+   "pageSlug": "call-surfaces",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 5,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none",
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none",
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none",
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "307:86",
+   "name": "Green Card · Android",
+   "page": "Call surfaces",
+   "pageSlug": "call-surfaces",
+   "styles": [
+    "equal-ai",
+    "messages"
+   ],
+   "state": "current",
+   "drawn": 2,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none",
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none",
+      "messages": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none",
+      "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "278:11",
+   "name": "Skeleton row · Old UI [DRAFT]",
+   "page": "Drafts · design review",
+   "pageSlug": "drafts-design-review",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "draft",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "279:42",
+   "name": "Plan card · Old UI [DRAFT]",
+   "page": "Drafts · design review",
+   "pageSlug": "drafts-design-review",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "draft",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "279:44",
+   "name": "Paywall footer · Old UI [DRAFT]",
+   "page": "Drafts · design review",
+   "pageSlug": "drafts-design-review",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "draft",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "279:69",
+   "name": "On it status · Old UI [DRAFT]",
+   "page": "Drafts · design review",
+   "pageSlug": "drafts-design-review",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "draft",
+   "drawn": 0,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  }
+ ],
+ "noComponent": [
+  {
+   "platform": "compose",
+   "file": "code/compose/Sheets.kt",
+   "symbol": "EqualBottomSheetSurface",
+   "note": "the surface every bottom sheet sits on"
+  },
+  {
+   "platform": "compose",
+   "file": "code/compose/Sheets.kt",
+   "symbol": "EqualModalBottomSheet",
+   "note": "presents a bottom sheet on that surface"
+  },
+  {
+   "platform": "react",
+   "file": "code/react/equal-kit.jsx",
+   "symbol": "BottomSheet",
+   "note": "the surface every bottom sheet sits on"
+  },
+  {
+   "platform": "swiftui",
+   "file": "code/swiftui/Sheets.swift",
+   "symbol": "EqualBottomSheet",
+   "note": "the surface every bottom sheet sits on"
+  }
+ ],
+ "helpers": [
+  {
+   "platform": "compose",
+   "file": "code/compose/EqualKitBridge.kt",
+   "symbol": "EqualKitTheme",
+   "note": "the theme wrapper: EqualTheme plus the style and light or dark the code reads"
+  },
+  {
+   "platform": "compose",
+   "file": "code/compose/Feedback.kt",
+   "symbol": "StateIconArt",
+   "note": "the stand-in glyph art of Empty state · Old UI"
+  },
+  {
+   "platform": "compose",
+   "file": "code/compose/KitFoundation.kt",
+   "symbol": "KitPreviewSurface",
+   "note": "the light and dark preview wrapper"
+  },
+  {
+   "platform": "compose",
+   "file": "code/compose/Rows.kt",
+   "symbol": "SettingsGroupDivider",
+   "note": "the divider between rows in Settings group"
+  },
+  {
+   "platform": "compose",
+   "file": "code/compose/Sheets.kt",
+   "symbol": "EqualDialogScrim",
+   "note": "the scrim behind Dialog"
+  },
+  {
+   "platform": "react",
+   "file": "code/react/equal-kit.jsx",
+   "symbol": "DeviceFrame",
+   "note": "a phone frame for prototypes"
+  },
+  {
+   "platform": "react",
+   "file": "code/react/equal-kit.jsx",
+   "symbol": "EqualGlyph",
+   "note": "the Equal six-dot mark"
+  },
+  {
+   "platform": "react",
+   "file": "code/react/equal-kit.jsx",
+   "symbol": "EqualProvider",
+   "note": "sets the style, light or dark and platform for everything inside it"
+  },
+  {
+   "platform": "react",
+   "file": "code/react/equal-kit.jsx",
+   "symbol": "Icon",
+   "note": "draws an icon by its meaning"
+  },
+  {
+   "platform": "react",
+   "file": "code/react/equal-kit.jsx",
+   "symbol": "Screen",
+   "note": "a screen layout for prototypes"
+  },
+  {
+   "platform": "react",
+   "file": "code/react/equal-kit.jsx",
+   "symbol": "StateSwitcher",
+   "note": "switches the screen state in a prototype"
+  },
+  {
+   "platform": "react",
+   "file": "code/react/equal-kit.jsx",
+   "symbol": "ThemeSwitcher",
+   "note": "switches style, light or dark and platform in a prototype"
+  },
+  {
+   "platform": "swiftui",
+   "file": "code/swiftui/Buttons.swift",
+   "symbol": "EqualButtonFace",
+   "note": "the drawn face of Button"
+  },
+  {
+   "platform": "swiftui",
+   "file": "code/swiftui/Buttons.swift",
+   "symbol": "EqualButtonLabel",
+   "note": "label and icons of Button"
+  },
+  {
+   "platform": "swiftui",
+   "file": "code/swiftui/Composer.swift",
+   "symbol": "AssistantVoiceGradient",
+   "note": "the voice gradient of Assistant composer"
+  },
+  {
+   "platform": "swiftui",
+   "file": "code/swiftui/Composer.swift",
+   "symbol": "SendVoiceNotePill",
+   "note": "the Send voice note pill of Assistant composer"
+  },
+  {
+   "platform": "swiftui",
+   "file": "code/swiftui/Composer.swift",
+   "symbol": "VoiceWaveform",
+   "note": "the live waveform of Assistant composer"
+  },
+  {
+   "platform": "swiftui",
+   "file": "code/swiftui/Controls.swift",
+   "symbol": "EqualGlyph",
+   "note": "the Equal six-dot mark as a shape"
+  },
+  {
+   "platform": "swiftui",
+   "file": "code/swiftui/Controls.swift",
+   "symbol": "PressFade",
+   "note": "press feedback for chips and cards"
+  },
+  {
+   "platform": "swiftui",
+   "file": "code/swiftui/Rows.swift",
+   "symbol": "SettingsGroupDivider",
+   "note": "the divider between rows in Settings group"
+  },
+  {
+   "platform": "swiftui",
+   "file": "code/swiftui/Rows.swift",
+   "symbol": "TimelineBubbleShape",
+   "note": "the bubble shape of Timeline message · Old UI"
+  }
+ ]
+}
