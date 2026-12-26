@@ -143,7 +143,7 @@ Shown as component, property and value.
 | Composer | Every control height | 52 |
 | Composer | Waveform bar width and max height | 2.5, 30 |
 | Composer | Cancel and lock drag distances (kit choice; the spec gives none) | 80, 60 |
-| Navigation | Equal button size; glyph size | 70 (the Navigation page says 72); .42 |
+| Navigation | Equal button box; disc; glyph; tab | 70 (the Navigation page says 72); 56; 20; 89 × 54 |
 
 Some numbers are bound to a token with the same value but a different name, because the DS has no dedicated token:
 the timeline bubble radius 12 uses `radius.layout.pill`, badge and radio sizes of 20 and the 12 dot use `size.icon.*`,

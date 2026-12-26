@@ -137,15 +137,16 @@ private struct EqualSheetContainer<Content: View>: View {
 // MARK: - Sheet action
 
 // DS component: Sheet action · Old UI (partial: has the kinds from before D22: Outline is still called secondary, two removed kinds remain, and Primary has no Loading or Disabled state)
-/// Sheet action · Old UI InfoSheetActionButton. Full-width capsule actions inside sheets (Callout 16, padding 14,
-/// optional 18 leading glyph). These are the only outline buttons in Equal AI.
+/// Sheet action · Old UI InfoSheetActionButton. Full-width capsule actions inside sheets (Callout 16, every capsule
+/// kind 56 high = size.control.height-large, 14 at the sides and none above or below, optional 18 leading glyph). The
+/// Text kind has no capsule and is 44 high (the min tap target). These are the only outline buttons in Equal AI.
 public struct SheetAction: View {
     public enum Kind: String, CaseIterable, Sendable {
         /// button.primary, Bold label in text.on-action (80% + 0.95 on press).
         case primary
         /// bg.raised with a stroke.medium edge, SemiBold text.primary label (sheet-action.secondary is deprecated, D21).
         case secondary
-        /// Underlined Callout SemiBold, no capsule.
+        /// Underlined Callout SemiBold, no capsule, 44 high.
         case text
         /// #C50000 in both themes with a white Bold label.
         case destructive
@@ -228,8 +229,9 @@ public struct SheetAction: View {
                 .equalTextStyle(style)
                 .underline(kind == .text)
                 .foregroundStyle(ink)
-                .padding(EqualTokens.Spacing.optical14)
-                .frame(maxWidth: .infinity, minHeight: EqualTokens.Size.controlMinTapTarget)
+                .padding(.horizontal, EqualTokens.Spacing.optical14)
+                .frame(maxWidth: .infinity,
+                       minHeight: kind == .text ? EqualTokens.Size.controlMinTapTarget : EqualTokens.Size.controlHeightLarge)
                 .background(Capsule(style: .continuous).fill(fill))
                 .overlay { if let edge { Capsule(style: .continuous).strokeBorder(edge, lineWidth: EqualTokens.Stroke.border) } }
                 .contentShape(Capsule(style: .continuous))
@@ -244,8 +246,8 @@ public struct SheetAction: View {
 
 // DS component: Info sheet · Old UI
 /// Info sheet · Old UI InfoSheet: an 80 3D illustration (120 for Unmute) 24 from the top, Title 2 SemiBold, optional
-/// subtitle and body in Callout text.secondary (solid, D21), then the Sheet actions: primary 28 below, secondary 16
-/// below that, and 32 to the bottom. Close is xmark.circle.fill 16 in. Kinds as shipped: Delete chat, Permission, Unmute,
+/// subtitle and body in Callout text.secondary (solid, D21), then the Sheet actions: primary 28 below, the second 16
+/// below that, and 32 to the bottom. The second action is the Text way out unless you give it a kind (D22). Close is xmark.circle.fill 16 in. Kinds as shipped: Delete chat, Permission, Unmute,
 /// Revoke consent.
 public struct InfoSheet: View {
     public struct Action {
@@ -254,9 +256,13 @@ public struct InfoSheet: View {
         public let icon: DSIcon?
         public let forcePressed: Bool
         public let handler: () -> Void
-        public init(_ label: String, kind: SheetAction.Kind, icon: DSIcon? = nil, forcePressed: Bool = false,
+        /// False when the caller gave no kind: the sheet then picks it by place (first action Primary, second Text, D22).
+        let kindGiven: Bool
+        /// kind: leave it out (nil) to take the kind of the place: Primary for the first action, Text for the second (D22).
+        public init(_ label: String, kind: SheetAction.Kind? = nil, icon: DSIcon? = nil, forcePressed: Bool = false,
                     handler: @escaping () -> Void) {
-            self.label = label; self.kind = kind; self.icon = icon; self.forcePressed = forcePressed; self.handler = handler
+            self.label = label; self.kind = kind ?? .primary; self.kindGiven = kind != nil
+            self.icon = icon; self.forcePressed = forcePressed; self.handler = handler
         }
     }
 
@@ -322,7 +328,7 @@ public struct InfoSheet: View {
                         .padding(.top, EqualTokens.Spacing.optical28)
                 }
                 if let secondary {
-                    SheetAction(secondary.label, kind: secondary.kind, icon: secondary.icon, forcePressed: secondary.forcePressed,
+                    SheetAction(secondary.label, kind: secondary.kindGiven ? secondary.kind : .text, icon: secondary.icon, forcePressed: secondary.forcePressed,
                                 action: secondary.handler)
                         .padding(.top, EqualTokens.Spacing.scaleMedium)
                 }
@@ -352,9 +358,12 @@ public extension InfoSheet {
 
 // DS component: Dialog
 /// Dialog · Equal AI ModalDialog. A centred card over the bg.overlay scrim (every sheet and dialog scrim, D21):
-/// bg.surface with a stroke.subtle edge, radius layout.sheet 28, max width 360, 32 from the screen edges, content
-/// 24 × 20 padding, Elevation level3. Keep it for destructive or
-/// irreversible choices. Android: Material AlertDialog with these values.
+/// bg.surface with a stroke.subtle edge, radius layout.sheet 28, max width 360, 32 from the screen edges, Elevation
+/// level3. Padding 20 above, 24 at the sides, 0 below (20 below when there is no second action); 8 between title and
+/// description; the actions 24 below the text, the main action Large with the Text way out straight under it (no gap).
+/// A close x sits at the top trailing corner: a 16 glyph in text.secondary, its box 16 from the top and trailing
+/// edges, a 44 tap area; it calls `onCancel` (`showClose: false` hides it, `closeLabel` names it). Keep the dialog for
+/// destructive or irreversible choices. Android: Material AlertDialog with these values.
 public struct EqualDialog: View {
     let title: String
     var message: String?
@@ -363,11 +372,17 @@ public struct EqualDialog: View {
     var cancelLabel: String?
     let onConfirm: () -> Void
     var onCancel: (() -> Void)?
+    var showClose: Bool
+    var closeLabel: String
+
+    @ScaledMetric(relativeTo: .body) private var closeGlyph = EqualTokens.Size.iconSmall
 
     public init(title: String, message: String? = nil, confirmLabel: String, confirmVariant: EqualButtonVariant = .destructive,
-                cancelLabel: String? = EqualKitStrings.cancel, onConfirm: @escaping () -> Void, onCancel: (() -> Void)? = nil) {
+                cancelLabel: String? = EqualKitStrings.cancel, onConfirm: @escaping () -> Void, onCancel: (() -> Void)? = nil,
+                showClose: Bool = true, closeLabel: String = EqualKitStrings.close) {
         self.title = title; self.message = message; self.confirmLabel = confirmLabel; self.confirmVariant = confirmVariant
         self.cancelLabel = cancelLabel; self.onConfirm = onConfirm; self.onCancel = onCancel
+        self.showClose = showClose; self.closeLabel = closeLabel
     }
 
     public var body: some View {
@@ -381,6 +396,8 @@ public struct EqualDialog: View {
                     Text(title)
                         .equalTextStyle(EqualTokens.Text.roleSheetTitle)
                         .foregroundStyle(EqualTokens.Color.textPrimary)
+                        // Room (24) so the title clears the close; on both sides because the title is centred here.
+                        .padding(.horizontal, showClose ? EqualTokens.Spacing.scaleLarge : 0)
                         .accessibilityAddTraits(.isHeader)
                     if let message {
                         Text(message)
@@ -389,7 +406,7 @@ public struct EqualDialog: View {
                     }
                 }
                 .multilineTextAlignment(.center)
-                VStack(spacing: EqualTokens.Spacing.scaleSmall) {
+                VStack(spacing: 0) { // the Text way out sits straight under the main action
                     EqualButton(confirmLabel, variant: confirmVariant, size: .large, fullWidth: true, action: onConfirm)
                     if let cancelLabel {
                         EqualButton(cancelLabel, variant: .text, size: .large, fullWidth: true) { onCancel?() }
@@ -397,8 +414,24 @@ public struct EqualDialog: View {
                 }
             }
             .padding(.horizontal, EqualTokens.Spacing.scaleLarge)
-            .padding(.vertical, EqualTokens.Spacing.scaleComfortable)
+            .padding(.top, EqualTokens.Spacing.scaleComfortable)
+            .padding(.bottom, cancelLabel == nil ? EqualTokens.Spacing.scaleComfortable : 0) // the Text action closes the card
             .frame(maxWidth: 360) // DS: no token (dialog max width 360)
+            .overlay(alignment: .topTrailing) {
+                if showClose {
+                    Button { onCancel?() } label: {
+                        Image(dsIcon: .close) // the plain x, not the circle
+                            .resizable().scaledToFit().frame(width: closeGlyph, height: closeGlyph)
+                            .foregroundStyle(EqualTokens.Color.textSecondary) // an icon on its own takes a text token (D21)
+                            .frame(width: EqualTokens.Size.controlMinTapTarget, height: EqualTokens.Size.controlMinTapTarget)
+                            .contentShape(Rectangle())
+                    }
+                    .buttonStyle(PressFade())
+                    .accessibilityLabel(closeLabel)
+                    // The 16 glyph box sits 16 from the top and trailing edges; the 44 tap area reaches 14 past it.
+                    .padding(EqualTokens.Spacing.scaleMedium - (EqualTokens.Size.controlMinTapTarget - EqualTokens.Size.iconSmall) / 2)
+                }
+            }
             .background(EqualTokens.Color.bgSurface,
                         in: RoundedRectangle(cornerRadius: EqualTokens.Radius.layoutSheet, style: .continuous))
             .overlay(RoundedRectangle(cornerRadius: EqualTokens.Radius.layoutSheet, style: .continuous)
@@ -438,7 +471,7 @@ public struct EqualDialog: View {
         InfoSheet(art: Image(dsIcon: .delete), title: "Delete this chat?",
                   message: "The chat and its summary will be removed from this phone.",
                   primary: .init("Delete", kind: .destructive, icon: .delete) {},
-                  secondary: .init("Cancel", kind: .secondary) {}, onClose: {})
+                  secondary: .init("Cancel") {}, onClose: {})
     }
     .background(EqualTokens.Color.bgOverlay)
 }

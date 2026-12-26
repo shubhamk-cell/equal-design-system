@@ -167,7 +167,8 @@ public struct EqualStateView: View {
 /// Retired by D23 for new screens (use EqualStateView); records what the app ships today.
 /// Empty state · Old UI EmptyStateView (wraps ContentUnavailableView). Art at its image size, 10 above the title;
 /// title Title 3 SemiBold in text.primary; description Subhead 15 in text.secondary, centred; optional CTA: a full-width
-/// primary button 8 above. SF-symbol art is text.secondary, solid (D21: never fade text or glyphs by hand).
+/// Regular (48) primary button 8 below. Text and action sit 32 (spacing.scale.xl) from the screen edges. SF-symbol art
+/// is text.secondary, solid (D21: never fade text or glyphs by hand).
 public struct EmptyStateView: View {
     public enum Art {
         /// A 3D illustration from assets/illustrations at its own size (Chats 194, Addresses 306, …).
@@ -217,12 +218,12 @@ public struct EmptyStateView: View {
                     .padding(.top, EqualTokens.Spacing.scaleSmall)
             }
             if let ctaTitle, let action {
-                EqualButton(ctaTitle, variant: .primary, fullWidth: true, action: action)
+                EqualButton(ctaTitle, variant: .primary, size: .regular, fullWidth: true, action: action)
                     .padding(.top, EqualTokens.Spacing.scaleSmall)
             }
         }
         .multilineTextAlignment(.center)
-        .padding(.horizontal, EqualTokens.Spacing.layoutScreenMargin)
+        .padding(.horizontal, EqualTokens.Spacing.scaleXl) // text and action 32 from the screen edges
     }
 }
 
@@ -235,8 +236,11 @@ public struct EmptyStateView: View {
 ///   Retry capsule (arrow.clockwise + Callout SemiBold, padding 12): fill.danger-subtle with a feedback.error 1 edge,
 ///   label and icon (D21: status colours are feedback.*; sheet-action.* stays inside Sheet action). The app ships
 ///   system red here. Flagged to move to the Error screen pattern.
-/// - Prominent: art (BackgroundErrorPattern at 40% behind IconErrorExclamation 180), title/message, ≤32 gap, primary
-///   button, then the underlined "Email support" (Callout SemiBold, padding 20).
+/// - Prominent: art (IconErrorExclamation 180), title, message in the Body role, then 28 below it a full-width Regular
+///   (48) primary button 16 from the screen edges, then the underlined "Email support" (Callout SemiBold with a 16 mail
+///   glyph before it, padding 20). Pass `pattern` (BackgroundErrorPattern): the art then sits centred in a full-width
+///   band 442 high with the pattern behind it at 40% (opacity.disabled), 20 above the title.
+/// - Every kind's block sits 32 (spacing.scale.xl) from the screen edges.
 /// - Search: SF triangle 30 light, Body message, a Small primary "Retry" at hug width; 32 sides, 60 top.
 /// - Consent denied: art 220 (AiConsentShield), Title 1 Bold, Callout in text.secondary, "Allow access" (24 sides, 32 above),
 ///   underlined "Need help?" 20 below.
@@ -253,12 +257,17 @@ public struct ErrorView: View {
     var onHelp: (() -> Void)?
     var actionTitle: String?
     var helpTitle: String?
+    var pattern: Image?
+
+    @ScaledMetric(relativeTo: .callout) private var linkGlyph = EqualTokens.Size.iconSmall
 
     /// actionTitle: the retry / allow button (default "Retry", or "Allow access" for consent denied). helpTitle: the
     /// underlined link (default "Email support", or "Need help?" for consent denied). Keys in EqualKitStrings.
-    public init(_ kind: Kind, actionTitle: String? = nil, helpTitle: String? = nil, onRetry: @escaping () -> Void,
-                onHelp: (() -> Void)? = nil) {
-        self.kind = kind; self.actionTitle = actionTitle; self.helpTitle = helpTitle; self.onRetry = onRetry; self.onHelp = onHelp
+    /// pattern: Prominent only, the BackgroundErrorPattern image drawn at 40% in a 442 band behind the art.
+    public init(_ kind: Kind, actionTitle: String? = nil, helpTitle: String? = nil, pattern: Image? = nil,
+                onRetry: @escaping () -> Void, onHelp: (() -> Void)? = nil) {
+        self.kind = kind; self.actionTitle = actionTitle; self.helpTitle = helpTitle; self.pattern = pattern
+        self.onRetry = onRetry; self.onHelp = onHelp
     }
 
     public var body: some View {
@@ -295,33 +304,56 @@ public struct ErrorView: View {
             .buttonStyle(PressFade())
         }
         .multilineTextAlignment(.center)
-        .padding(.horizontal, EqualTokens.Spacing.layoutScreenMargin)
+        .padding(.horizontal, EqualTokens.Spacing.scaleXl) // the block is 32 from the sides
     }
 
     private func prominent(art: Image?, title: String, message: String, actionTitle: String) -> some View {
-        VStack(spacing: EqualTokens.Spacing.scaleXl) {
-            if let art {
+        VStack(spacing: 0) {
+            if let pattern {
+                // The art centred in a full-width band 442 high, the pattern behind it at 40%; 20 above the title.
+                ZStack {
+                    Color.clear.overlay(alignment: .top) { pattern.resizable().scaledToFill() }
+                        .opacity(EqualTokens.Opacity.disabled)
+                    if let art {
+                        art.resizable().scaledToFit().frame(width: 180, height: 180) // DS: no token (180)
+                    }
+                }
+                .frame(maxWidth: .infinity)
+                .frame(height: 442) // DS: no token (the pattern band, 442 of the 552 art)
+                .clipped()
+                .accessibilityHidden(true)
+                .padding(.bottom, EqualTokens.Spacing.scaleComfortable)
+            } else if let art {
                 art.resizable().scaledToFit().frame(width: 180, height: 180).accessibilityHidden(true) // DS: no token (180)
+                    .padding(.bottom, EqualTokens.Spacing.scaleXl)
             }
             VStack(spacing: EqualTokens.Spacing.scaleSmall) {
                 Text(title).equalTextStyle(EqualTokens.Text.scaleIosTitle2Emphasized)
                     .foregroundStyle(EqualTokens.Color.textPrimary).accessibilityAddTraits(.isHeader)
-                Text(message).equalTextStyle(EqualTokens.Text.scaleIosCalloutRegular)
+                Text(message).equalTextStyle(EqualTokens.Text.roleBody)
                     .foregroundStyle(EqualTokens.Color.textSecondary)
             }
-            VStack(spacing: 0) {
-                EqualButton(actionTitle, variant: .primary, fullWidth: true, action: onRetry)
-                if let onHelp {
-                    Button(helpTitle ?? EqualKitStrings.emailSupport, action: onHelp)
-                        .equalTextStyle(EqualTokens.Text.scaleIosCalloutEmphasized)
-                        .underline()
-                        .foregroundStyle(EqualTokens.Color.textPrimary)
-                        .padding(EqualTokens.Spacing.scaleComfortable)
+            .padding(.horizontal, EqualTokens.Spacing.scaleXl) // the block is 32 from the sides
+            EqualButton(actionTitle, variant: .primary, size: .regular, fullWidth: true, action: onRetry)
+                .padding(.horizontal, EqualTokens.Spacing.layoutScreenMargin) // the action is 16 from the screen edges
+                .padding(.top, EqualTokens.Spacing.optical28)
+            if let onHelp {
+                Button(action: onHelp) {
+                    HStack(spacing: EqualTokens.Spacing.scaleSmall) {
+                        Image(dsIcon: .mail).resizable().scaledToFit().frame(width: linkGlyph, height: linkGlyph)
+                            .accessibilityHidden(true)
+                        Text(helpTitle ?? EqualKitStrings.emailSupport)
+                            .equalTextStyle(EqualTokens.Text.scaleIosCalloutEmphasized)
+                            .underline()
+                    }
+                    .foregroundStyle(EqualTokens.Color.textPrimary)
+                    .padding(EqualTokens.Spacing.scaleComfortable)
+                    .contentShape(Rectangle())
                 }
+                .buttonStyle(PressFade())
             }
         }
         .multilineTextAlignment(.center)
-        .padding(.horizontal, EqualTokens.Spacing.layoutScreenMargin)
     }
 
     private func search(message: String) -> some View {
@@ -371,8 +403,9 @@ public struct ErrorView: View {
 // DS component: Error screen · Old UI
 /// Error screen · Old UI ErrorStateScreen — the full-screen error on Chats and Timeline first load. 3D art 192
 /// (ErrorStateNoInternet when offline, else ErrorStateGeneric; capped at 120 at accessibility sizes), 10 to the text;
-/// title Title 2 SemiBold, message Body 17 in text.secondary, 8 apart, 16 sides; a full-width primary "Try again" in a
-/// 16-padded area; a lime 28% glow (272 circle, blur 150) rising from the bottom. VoiceOver announces the title.
+/// title Title 2 SemiBold, message Body 17 in text.secondary, 8 apart, 32 from the sides; a full-width Regular (48)
+/// primary "Try again" in a 16-padded area; a lime 28% glow (272 circle, Figma layer blur 150 = a blur radius of 75)
+/// rising from the bottom. VoiceOver announces the title.
 public struct ErrorScreen: View {
     public enum Kind: Sendable { case somethingWentWrong, noInternet }
 
@@ -406,7 +439,7 @@ public struct ErrorScreen: View {
             Circle()
                 .fill(EqualTokens.Color.brandLime.opacity(0.28)) // DS: no token (glow 28%)
                 .frame(width: 272, height: 272) // DS: no token (glow 272)
-                .blur(radius: 150) // DS: no token (blur 150)
+                .blur(radius: 75) // DS: no token (Figma layer blur 150 = a blur radius of 75)
                 .offset(y: 136) // DS: no token (half the glow, rising from the bottom)
                 .accessibilityHidden(true)
             VStack(spacing: 0) {
@@ -432,9 +465,9 @@ public struct ErrorScreen: View {
                         .foregroundStyle(EqualTokens.Color.textSecondary)
                 }
                 .multilineTextAlignment(.center)
-                .padding(.horizontal, EqualTokens.Spacing.scaleMedium)
+                .padding(.horizontal, EqualTokens.Spacing.scaleXl) // title and message 32 from the sides
                 Spacer()
-                EqualButton(retryTitle, variant: .primary, fullWidth: true, action: onRetry)
+                EqualButton(retryTitle, variant: .primary, size: .regular, fullWidth: true, action: onRetry)
                     .padding(EqualTokens.Spacing.scaleMedium)
             }
         }
@@ -555,13 +588,14 @@ public struct EqualSkeleton: View {
 }
 
 // DS component: Skeleton row
-/// Skeleton row (Messages): a 52 circle and two pills (140 × 12, full × 10), 12 apart, padding 16 × 12.
+/// Skeleton row (Messages): a 60 circle (size.avatar.chat-list) and two pills (140 × 12, full × 10), 12 apart, padding
+/// 16 × 12, so the row is 84 high.
 public struct EqualSkeletonRow: View {
     var showsAvatar: Bool
     public init(showsAvatar: Bool = true) { self.showsAvatar = showsAvatar }
     public var body: some View {
         HStack(spacing: EqualTokens.Spacing.scaleCompact) {
-            if showsAvatar { EqualSkeleton(.circle(EqualTokens.Size.avatarList)) }
+            if showsAvatar { EqualSkeleton(.circle(EqualTokens.Size.avatarChatList)) }
             VStack(alignment: .leading, spacing: EqualTokens.Spacing.scaleCompact) {
                 EqualSkeleton(.bar(width: 140, height: EqualTokens.Spacing.scaleCompact)) // DS: no token (140)
                 EqualSkeleton(.bar(width: nil, height: 10)) // DS: no token (10)

@@ -267,8 +267,9 @@ public enum EqualTextFieldType: String, CaseIterable, Sendable {
 }
 
 // DS component: Text field
-/// Every type is the field contract (D23): a capsule 48 high (size.layout.field-height) on bg.raised with a stroke.medium
-/// edge, input in roleInput, helper and error in roleHelper, 8 below. It grows with larger text, never shrinks.
+/// Every type is the field contract (D23): a capsule 48 high (size.layout.field-height) with a stroke.medium edge, input
+/// in roleInput, helper and error in roleHelper, 8 below. Field, search and address sit on bg.raised; the pill type
+/// (Old UI PillField) has no fill. It grows with larger text, never shrinks.
 public struct EqualTextField: View {
     let placeholder: String
     @Binding var text: String
@@ -307,7 +308,8 @@ public struct EqualTextField: View {
     }
 
     private var fill: Color {
-        EqualTokens.Color.bgRaised // every field, on a page, card or sheet (D21)
+        // Field, search and address: bg.raised on a page, card or sheet (D21). The pill type has no fill.
+        type == .pill ? .clear : EqualTokens.Color.bgRaised
     }
 
     private let shape = Capsule(style: .continuous)
@@ -355,7 +357,7 @@ public struct EqualTextField: View {
 
 // DS component: Filter chip
 /// Filter chip (Messages · NEW): 36 high (size.layout.pill-height), 16 side padding, capsule, icon 20 with a 6 gap
-/// (D23; Messages ships 32 and 12). Unselected: bg.raised with a stroke.medium edge. Selected: bg.fill, no edge. The
+/// (D23; Messages ships 32 and 12). Unselected: clear (no fill) with a stroke.medium edge. Selected: bg.fill, no edge. The
 /// label is roleChip in both, so selecting never changes the width. Rows sit 8 apart, 16 from the edge.
 public struct FilterChip: View {
     let label: String
@@ -394,7 +396,7 @@ public struct FilterChip: View {
                 .foregroundStyle(EqualTokens.Color.textPrimary)
                 .padding(.horizontal, EqualTokens.Spacing.layoutPillPadding)
                 .frame(minHeight: EqualTokens.Size.layoutPillHeight) // the chip contract (D23): 36 high, 16 sides
-                .background(Capsule().fill(isSelected ? EqualTokens.Color.bgFill : EqualTokens.Color.bgRaised))
+                .background(Capsule().fill(isSelected ? EqualTokens.Color.bgFill : .clear)) // unselected is clear, edge only
                 .overlay {
                     if !isSelected { Capsule().strokeBorder(EqualTokens.Color.strokeMedium, lineWidth: EqualTokens.Stroke.border) }
                 }
@@ -554,7 +556,7 @@ private struct TagBox: ViewModifier {
 
 // DS component: Tag
 /// Tag (Equal AI core). One shape, micro label; only the colour differs. Outline (DSOutlineTag): text.secondary with a
-/// stroke.strong 1 edge. New: text.on-secondary on DSGradient.brand, composed from colour tokens.
+/// stroke.strong 1 edge. New: text.on-action on the gradient #29C75C → #008D38, left to right (raw feature art).
 public struct EqualTag: View {
     public enum Kind: String, CaseIterable, Sendable { case outline, new }
 
@@ -574,11 +576,10 @@ public struct EqualTag: View {
         case .new:
             Text(label)
                 .equalTextStyle(EqualTokens.Text.roleMicro)
-                .foregroundStyle(EqualTokens.Color.textOnSecondary) // a label on the lime gradient (D21)
+                .foregroundStyle(EqualTokens.Color.textOnAction) // a label on the green gradient
                 .modifier(TagBox())
                 .background(
-                    // DSGradient.brand (lime → green), composed from colour tokens; raw art per the Tag spec.
-                    LinearGradient(colors: [EqualTokens.Color.brandLime, EqualTokens.Color.brandGreen],
+                    LinearGradient(colors: [Color(composerHex: 0x29C75C), Color(composerHex: 0x008D38)], // DS: no token (Tag · New, feature art)
                                    startPoint: .leading, endPoint: .trailing),
                     in: TagBox.shape)
         }
@@ -608,7 +609,8 @@ public struct EqualGlyph: Shape {
 // DS component: Avatar
 /// Avatar (Messages · NEW; Equal AI uses Contact avatar). Circle. Initials: tone ground + tone ink, Bold at .36 of
 /// the size. Photo: an image fill. Equal mark: the action green with the Equal glyph at .42. Tone comes from the name
-/// hash, never by hand (cycle: green, blue, purple, orange, teal, pink).
+/// hash, never by hand (cycle: green, blue, purple, orange, teal, pink). With no initials to show (no name, a phone
+/// number) it is the neutral placeholder: a bg.fill ground with the person glyph in text.secondary, never a tone.
 public struct EqualAvatar: View {
     public enum Kind: Sendable { case initials(String), photo(Image), equalMark }
     public enum Size: CaseIterable, Sendable {
@@ -664,7 +666,8 @@ public struct EqualAvatar: View {
     }
 
     static func initials(of name: String) -> String {
-        let parts = name.split(separator: " ").prefix(2)
+        // Letters only: a phone number or emoji gets no initials (the avatar falls back to the person glyph).
+        let parts = name.split(whereSeparator: \.isWhitespace).filter { $0.first?.isLetter == true }.prefix(2)
         return parts.compactMap { $0.first.map(String.init) }.joined().uppercased()
     }
 
@@ -673,13 +676,24 @@ public struct EqualAvatar: View {
         Group {
             switch kind {
             case .initials(let name):
-                let tone = Tone.forName(name)
-                Circle().fill(tone.ground).overlay {
-                    Text(Self.initials(of: name))
-                        .font(.custom(EqualTokens.Typography.familyBase, fixedSize: d * 0.36).weight(.bold)) // DS: no token (.36 of size)
-                        .foregroundStyle(tone.ink)
+                let letters = Self.initials(of: name)
+                if letters.isEmpty {
+                    // No letters to show (no name, a phone number): the neutral person placeholder, never a tone.
+                    Circle().fill(EqualTokens.Color.bgFill).overlay {
+                        Image(dsIcon: .person)
+                            .font(.system(size: d * 0.5)) // DS: no token (glyph at .5 of size)
+                            .foregroundStyle(EqualTokens.Color.textSecondary)
+                    }
+                    .accessibilityLabel(accessibilityName ?? (name.isEmpty ? EqualKitStrings.avatarDefault : name))
+                } else {
+                    let tone = Tone.forName(name)
+                    Circle().fill(tone.ground).overlay {
+                        Text(letters)
+                            .font(.custom(EqualTokens.Typography.familyBase, fixedSize: d * 0.36).weight(.bold)) // DS: no token (.36 of size)
+                            .foregroundStyle(tone.ink)
+                    }
+                    .accessibilityLabel(accessibilityName ?? name)
                 }
-                .accessibilityLabel(accessibilityName ?? name)
             case .photo(let image):
                 image.resizable().scaledToFill().frame(width: d, height: d).clipShape(Circle())
                     .background(Circle().fill(EqualTokens.Color.bgFill)) // the neutral disc behind a missing photo

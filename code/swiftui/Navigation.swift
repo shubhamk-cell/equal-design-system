@@ -6,7 +6,7 @@
 //
 //  Navigation.swift · equal-ds SwiftUI reference kit
 //
-//  Top bar (Old UI), Tab bar (Old UI) and the Equal button that floats on it. Values are `EqualTokens.*`;
+//  Top bar (Old UI), Tab bar (Old UI) and the Equal button that floats beside it. Values are `EqualTokens.*`;
 //  literals carry `// DS: no token`.
 
 import SwiftUI
@@ -88,12 +88,13 @@ public struct TopBar: View {
 // MARK: - Equal button
 
 // DS component: Equal button (Old UI) (partial: draws a stand-in for the Equal button art)
-/// Equal button (Old UI) · GlobalMYAButton. The assistant avatar art at 70 with the toast shadow, floating on the tab
-/// bar row. Tap opens the hub; hold starts a voice note (heavy haptic). Same API shape as the app's GlobalMYAButton
+/// Equal button (Old UI) · GlobalMYAButton. The assistant avatar art in a 70 box, floating to the right of the tab
+/// pill. Tap opens the hub; hold starts a voice note (heavy haptic). Same API shape as the app's GlobalMYAButton
 /// (size, canHoldToTalk, onTap, onHoldBegan, onHoldEnded(cancelled:), onCancelArmedChanged).
 ///
-/// Art: the kit has no AvatarAssistant raster, so it draws a stand-in: DSGradient.brand (lime → green, composed from
-/// colour tokens) with the Equal six-dot glyph. Swap `art` for `Image(.Avatar.assistant)` in the app.
+/// Art: the kit has no AvatarAssistant raster, so it draws a stand-in: the 70 box holds a 56 disc with the art's own
+/// gradient, top to bottom (#76E136 → #00B140 in light, #5ACE31 → #BAFF29 in dark; raw feature art), the toast shadow
+/// on the disc and the Equal six-dot mark 20 wide in text.on-action. Swap `art` for `Image(.Avatar.assistant)` in the app.
 public struct EqualTabButton: View {
     /// GlobalMYAButton size (MainTabView globalMYAButtonSize). The Navigation page says 72; the code ships 70.
     public static let defaultSize: CGFloat = 70 // DS: no token (Equal button 70)
@@ -114,6 +115,7 @@ public struct EqualTabButton: View {
     @State private var holdTask: Task<Void, Never>?
     @State private var hapticTrigger = 0
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.colorScheme) private var colorScheme
 
     public init(size: CGFloat = EqualTabButton.defaultSize, canHoldToTalk: Bool = true, art: Image? = nil,
                 onTap: @escaping () -> Void, onHoldBegan: @escaping () -> Void = {},
@@ -128,7 +130,6 @@ public struct EqualTabButton: View {
     public var body: some View {
         face
             .frame(width: size, height: size)
-            .equalShadow(EqualTokens.Elevation.toast)
             .scaleEffect(pressing && !reduceMotion ? EqualKitBrand.equalAI.pressedScale : 1)
             .animation(reduceMotion ? nil : .spring(response: EqualTokens.Motion.springSnappyResponse), value: pressing)
             .frame(minWidth: EqualTokens.Size.controlMinTapTarget, minHeight: EqualTokens.Size.controlMinTapTarget)
@@ -146,13 +147,20 @@ public struct EqualTabButton: View {
     @ViewBuilder private var face: some View {
         if let art {
             art.resizable().scaledToFit()
+                .equalShadow(EqualTokens.Elevation.toast)
         } else {
+            let disc = size * 56 / 70 // DS: no token (the 56 disc inside the 70 art)
+            let mark = size * 20 / 70 // DS: no token (the Equal mark 20 wide)
             Circle()
-                .fill(LinearGradient(colors: [EqualTokens.Color.brandLime, EqualTokens.Color.brandGreen],
-                                     startPoint: .topLeading, endPoint: .bottomTrailing))
+                .fill(LinearGradient(colors: colorScheme == .dark
+                                        ? [Color(composerHex: 0x5ACE31), Color(composerHex: 0xBAFF29)] // DS: no token (Equal button art, AvatarAssistant dark)
+                                        : [Color(composerHex: 0x76E136), Color(composerHex: 0x00B140)], // DS: no token (Equal button art, AvatarAssistant light)
+                                     startPoint: .top, endPoint: .bottom))
+                .frame(width: disc, height: disc)
+                .equalShadow(EqualTokens.Elevation.toast)
                 .overlay {
-                    EqualGlyph().foregroundStyle(EqualTokens.Color.textOnSecondary) // a glyph takes a text token
-                        .frame(width: size * 0.42, height: size * 0.42 * 18.1504 / 20.71) // DS: no token (glyph .42, aspect)
+                    EqualGlyph().foregroundStyle(EqualTokens.Color.textOnAction) // a glyph takes a text token
+                        .frame(width: mark, height: mark * 18.1504 / 20.71) // DS: no token (glyph aspect)
                 }
         }
     }
@@ -188,12 +196,17 @@ public struct EqualTabButton: View {
 // MARK: - Tab bar
 
 // DS component: Tab bar (Old UI)
-/// Tab bar · Equal AI MainTabView: two tabs, Chats (chat ↔ chat.fill when selected) and You (your avatar). Selected
-/// tint text.action, unselected text.primary, micro labels. The Equal button floats beside it.
+/// Tab bar · Equal AI MainTabView: a floating capsule that hugs its two tabs, Chats (chat ↔ chat.fill when selected)
+/// and You (your avatar), with the Equal button 16 to its right; the pair is centred in a 70-high row. No bar
+/// background and no top hairline.
 ///
-/// On iOS 26 the app uses the native TabView (Liquid Glass bar) with the Equal button 20 in from the right edge;
-/// before iOS 26 it is the classic 49 row with the button in the gap between the tabs. This view draws the classic
-/// row on bg.glass with Elevation level2, for hosts that draw their own bar.
+/// Pill: 4 of padding all round, tabs 89 × 54 and 4 apart (so the pill is 190 × 62); fill.control in light and bg.glass
+/// in dark over the material, a hairline stroke.subtle edge, Elevation level2. The selected tab sits on its own capsule
+/// chip of fill.subtle and is text.action; an unselected tab is text.primary. Icon 24, micro label, 2 apart. You: the
+/// avatar when one is given, else a 24 circle of fill.medium with the person glyph (12) in text.secondary; selected, it
+/// gets a 1.5 text.action ring.
+///
+/// On iOS 26 the app uses the native TabView (Liquid Glass bar); this view draws the bar for hosts that draw their own.
 public struct EqualTabBar: View {
     public enum Tab: String, CaseIterable, Sendable { case chats, you }
 
@@ -206,6 +219,7 @@ public struct EqualTabBar: View {
     var youTitle: String
 
     @ScaledMetric(relativeTo: .body) private var glyph = EqualTokens.Size.iconLarge
+    @Environment(\.colorScheme) private var colorScheme
 
     public init(selection: Binding<Tab>, avatar: Image? = nil, onEqualTap: @escaping () -> Void,
                 onEqualHoldBegan: @escaping () -> Void = {}, onEqualHoldEnded: @escaping (_ cancelled: Bool) -> Void = { _ in },
@@ -217,36 +231,45 @@ public struct EqualTabBar: View {
 
     public var body: some View {
         HStack(alignment: .center, spacing: EqualTokens.Spacing.scaleMedium) {
+            pill
+            EqualTabButton(onTap: onEqualTap, onHoldBegan: onEqualHoldBegan, onHoldEnded: onEqualHoldEnded)
+        }
+        .frame(height: EqualTabButton.defaultSize) // DS: no token (tab row 70, the Equal button's box)
+        .frame(maxWidth: .infinity) // the pair is centred; no bar background, no top hairline
+    }
+
+    /// The capsule that hugs the two tabs.
+    private var pill: some View {
+        HStack(spacing: EqualTokens.Spacing.scaleXs) {
             tabItem(.chats, title: chatsTitle) {
                 Image(dsIcon: selection == .chats ? .chatFill : .chat).font(.system(size: glyph))
+                    .frame(width: glyph, height: glyph)
             }
-            EqualTabButton(onTap: onEqualTap, onHoldBegan: onEqualHoldBegan, onHoldEnded: onEqualHoldEnded)
-                .offset(y: -EqualTokens.Spacing.scaleMedium) // floats above the row
             tabItem(.you, title: youTitle) {
                 Group {
                     if let avatar {
                         avatar.resizable().scaledToFill()
                     } else {
-                        Image(dsIcon: .person).font(.system(size: EqualTokens.Size.iconSmall))
+                        Image(dsIcon: .person).font(.system(size: EqualTokens.Size.iconXs))
                             .foregroundStyle(EqualTokens.Color.textSecondary)
                             .frame(maxWidth: .infinity, maxHeight: .infinity)
-                            .background(EqualTokens.Color.bgFill) // neutral well (D21)
+                            .background(EqualTokens.Color.fillMedium) // the neutral placeholder as Figma draws it
                     }
                 }
-                .frame(width: glyph, height: glyph)
+                .frame(width: EqualTokens.Size.avatarXs, height: EqualTokens.Size.avatarXs)
                 .clipShape(Circle())
-                .overlay(Circle().strokeBorder(selection == .you ? EqualTokens.Color.textAction : EqualTokens.Color.strokeSubtle,
-                                               lineWidth: selection == .you ? EqualTokens.Stroke.medium : EqualTokens.Stroke.border))
+                .overlay {
+                    if selection == .you {
+                        Circle().stroke(EqualTokens.Color.textAction, lineWidth: EqualTokens.Stroke.selection)
+                            .padding(-EqualTokens.Stroke.selection / 2) // the ring sits outside the avatar
+                    }
+                }
             }
         }
-        .padding(.horizontal, EqualTokens.Spacing.scaleMedium)
-        .frame(height: EqualTokens.Platform.tabBarHeight)
-        .frame(maxWidth: .infinity)
-        .background(.ultraThinMaterial)
-        .background(EqualTokens.Color.bgGlass)
-        .overlay(alignment: .top) {
-            Rectangle().fill(EqualTokens.Color.strokeSubtle).frame(height: EqualTokens.Stroke.hairline)
-        }
+        .padding(EqualTokens.Spacing.scaleXs)
+        .background(colorScheme == .dark ? EqualTokens.Color.bgGlass : EqualTokens.Color.fillControl, in: Capsule(style: .continuous))
+        .background(.ultraThinMaterial, in: Capsule(style: .continuous))
+        .overlay(Capsule(style: .continuous).strokeBorder(EqualTokens.Color.strokeSubtle, lineWidth: EqualTokens.Stroke.hairline))
         .equalShadow(EqualTokens.Elevation.level2)
     }
 
@@ -258,8 +281,9 @@ public struct EqualTabBar: View {
                 Text(title).equalTextStyle(EqualTokens.Text.roleMicro)
             }
             .foregroundStyle(selected ? EqualTokens.Color.textAction : EqualTokens.Color.textPrimary)
-            .frame(maxWidth: .infinity, minHeight: EqualTokens.Size.controlMinTapTarget)
-            .contentShape(Rectangle())
+            .frame(width: 89, height: 54) // DS: no token (tab 89 × 54; with 4 around, a 190 × 62 pill)
+            .background { if selected { Capsule(style: .continuous).fill(EqualTokens.Color.fillSubtle) } } // the selected tab sits on its chip
+            .contentShape(Capsule(style: .continuous))
         }
         .buttonStyle(.plain)
         .accessibilityElement(children: .ignore)

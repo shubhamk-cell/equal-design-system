@@ -14,11 +14,11 @@ import SwiftUI
 // MARK: - Setting row
 
 // DS component: Setting row
-/// Setting row · Equal AI SettingRowView. Chevron row only. spacing.layout.row-padding (12) above and below inside the
-/// group card (the app ships 10; the DS token is 12); an SF icon at 24 (size.layout.row-icon, D23) in a 36 slot (no
-/// tile), 12 to the text; title roleRowTitle in text.primary; optional detail roleRowDetail in text.secondary; chevron 16
-/// (size.icon.small) in text.secondary. New badge: Tag · New after the title. Destructive: title and icon in
-/// feedback.error. No faded text (D21).
+/// Setting row · Equal AI SettingRowView. Chevron row only. spacing.optical.10 (10) above and below a 36 × 36 icon
+/// slot inside the group card, so the row is 56 high with or without an icon (the text block is at least 36 high); an
+/// SF icon at 24 (size.layout.row-icon, D23) in the slot (no tile), 12 to the text; title 16 SemiBold (iOS Callout
+/// emphasized) in text.primary; optional detail roleRowDetail in text.secondary; chevron 16 (size.icon.small) in
+/// fill.strong. New badge: Tag · New after the title. Destructive: title and icon in feedback.error. No faded text (D21).
 public struct SettingRow: View {
     public enum Tone: Sendable { case `default`, destructive }
 
@@ -57,7 +57,7 @@ public struct SettingRow: View {
                 VStack(alignment: .leading, spacing: EqualTokens.Spacing.scaleXxs) {
                     HStack(spacing: EqualTokens.Spacing.scaleSmall) {
                         Text(title)
-                            .equalTextStyle(EqualTokens.Text.roleRowTitle)
+                            .equalTextStyle(EqualTokens.Text.scaleIosCalloutEmphasized)
                             .foregroundStyle(ink)
                         if showsNewBadge { EqualTag(newBadgeLabel, kind: .new) }
                     }
@@ -67,13 +67,14 @@ public struct SettingRow: View {
                             .foregroundStyle(EqualTokens.Color.textSecondary)
                     }
                 }
+                .frame(minHeight: iconSlot) // the row is 56 with or without an icon
                 Spacer(minLength: EqualTokens.Spacing.scaleSmall)
                 Image(dsIcon: .chevronForward)
                     .resizable().scaledToFit().frame(width: chevron, height: chevron)
-                    .foregroundStyle(EqualTokens.Color.textSecondary) // an icon on its own takes a text token (D21)
+                    .foregroundStyle(EqualTokens.Color.fillStrong) // the chevron as Figma draws it
                     .accessibilityHidden(true)
             }
-            .padding(.vertical, EqualTokens.Spacing.layoutRowPadding)
+            .padding(.vertical, EqualTokens.Spacing.optical10)
             .frame(minHeight: EqualTokens.Size.controlMinTapTarget)
             .contentShape(Rectangle())
         }
@@ -86,8 +87,8 @@ public struct SettingRow: View {
 // MARK: - Settings group
 
 // DS component: Settings group
-/// Settings group · Equal AI SettingsGroupCard. An UPPERCASE header (14 SemiBold, tracking 0.84, text.secondary),
-/// 16 above a card: bg.surface with a stroke.subtle edge, radius 16, padding 20 × 8 on the Settings root (16 × 12 on
+/// Settings group · Equal AI SettingsGroupCard. An UPPERCASE header (the sectionHeader role as is, text.secondary),
+/// 12 (spacing.layout.section-header-gap) above a card: bg.surface with a stroke.subtle edge, radius 16, padding 20 × 8 on the Settings root (16 × 12 on
 /// detail screens), rows split by a stroke.divider (0.5) line in stroke.medium.
 public struct SettingsGroup<Content: View>: View {
     public enum Density: Sendable { case root, detail }
@@ -101,11 +102,11 @@ public struct SettingsGroup<Content: View>: View {
     }
 
     public var body: some View {
-        VStack(alignment: .leading, spacing: EqualTokens.Spacing.scaleMedium) {
+        VStack(alignment: .leading, spacing: EqualTokens.Spacing.layoutSectionHeaderGap) {
             if let header {
                 Text(header)
                     .textCase(.uppercase)
-                    .equalTextStyle(EqualTokens.Text.roleSectionHeader.with(fontSize: 14, tracking: 0.84)) // DS: no token (ships 14 / +0.84; role is 15 on iOS)
+                    .equalTextStyle(EqualTokens.Text.roleSectionHeader)
                     .foregroundStyle(EqualTokens.Color.textSecondary)
                     .accessibilityAddTraits(.isHeader)
             }
@@ -148,7 +149,7 @@ public struct SettingsGroupDivider: View {
 // MARK: - Toggle row
 
 // DS component: Toggle row
-/// Toggle row. Title rowTitle, detail rowDetail in text.secondary, 12 above and below, 16 sides; the switch is a nested
+/// Toggle row. Title rowTitle, detail rowDetail in text.secondary 2 (spacing.scale.xxs) under it, 12 above and below, 16 sides; the switch is a nested
 /// Toggle (DS toggle in Equal AI, the native switch in Messages). No fill: a row takes the colour of what it sits on
 /// (D21), usually a Settings group.
 public struct ToggleRow: View {
@@ -163,7 +164,7 @@ public struct ToggleRow: View {
 
     public var body: some View {
         HStack(spacing: EqualTokens.Spacing.layoutRowGap) {
-            VStack(alignment: .leading, spacing: EqualTokens.Spacing.layoutRowTextGap) {
+            VStack(alignment: .leading, spacing: EqualTokens.Spacing.scaleXxs) {
                 Text(title).equalTextStyle(EqualTokens.Text.roleRowTitle).foregroundStyle(EqualTokens.Color.textPrimary)
                 if let detail {
                     Text(detail).equalTextStyle(EqualTokens.Text.roleRowDetail).foregroundStyle(EqualTokens.Color.textSecondary)
@@ -182,8 +183,8 @@ public struct ToggleRow: View {
 
 // DS component: Entry card
 /// Entry card · Equal AI DSEntryCard. bg.surface with a stroke.subtle edge, radius 16, padding 16, a 24 icon slot
-/// (glyph 20) in text.action, 12 to the text; title 14 SemiBold (tracking -0.364) in text.primary, detail Caption 12 in
-/// text.secondary; chevron 12 in text.secondary. No faded text (D21). No pressed state (plain button).
+/// (glyph 20) in text.action, 12 to the text; title 14 SemiBold (tracking -0.364) in text.secondary, detail Caption 12 in
+/// text.secondary; chevron 12 in stroke.strong. No faded text (D21). No pressed state (plain button).
 public struct EntryCard: View {
     let title: String
     var detail: String?
@@ -207,7 +208,7 @@ public struct EntryCard: View {
                 VStack(alignment: .leading, spacing: EqualTokens.Spacing.layoutRowTextGap) {
                     Text(title)
                         .equalTextStyle(EqualTokens.Text.roleRowTitle.with(fontSize: 14, tracking: -0.364)) // DS: no token (title 14 / -0.364)
-                        .foregroundStyle(EqualTokens.Color.textPrimary)
+                        .foregroundStyle(EqualTokens.Color.textSecondary)
                     if let detail {
                         Text(detail).equalTextStyle(EqualTokens.Text.roleRowDetail)
                             .foregroundStyle(EqualTokens.Color.textSecondary)
@@ -216,7 +217,7 @@ public struct EntryCard: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 Image(dsIcon: .chevronForward)
                     .font(.system(size: EqualTokens.Size.iconXs, weight: .semibold))
-                    .foregroundStyle(EqualTokens.Color.textSecondary)
+                    .foregroundStyle(EqualTokens.Color.strokeStrong)
                     .accessibilityHidden(true)
             }
             .padding(EqualTokens.Spacing.layoutCardPadding)

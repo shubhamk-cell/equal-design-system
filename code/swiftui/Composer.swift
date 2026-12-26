@@ -48,7 +48,8 @@ struct ComposerCancelRed {
     }
 }
 
-fileprivate extension Color {
+/// A raw feature-art colour (no token). Internal: the other kit files use it for their feature art too.
+extension Color {
     init(composerHex hex: UInt32) {
         self.init(red: Double((hex >> 16) & 0xFF) / 255, green: Double((hex >> 8) & 0xFF) / 255, blue: Double(hex & 0xFF) / 255)
     }
@@ -125,9 +126,11 @@ struct VoiceWaveform: View {
 /// spring (the orb stretches into the pill, the field shrinks into the disc). Reduce Motion: a cross-fade.
 ///
 /// Voice states: Idle (keyboard disc + pill), Sending (spinner + "Sending…"), Held (one full-width bg.raised pill with
-/// a stroke.medium edge, "Slide left to cancel" and a live waveform; caption 8 above),
-/// Held · cancel (edge, hint, caption and waveform turn red), Locked (delete disc · recording pill with timer and
-/// waveform · send disc on the gradient).
+/// an edge of text.action at 40% (opacity.disabled), a double chevron «, "Slide left to cancel" and a live waveform, no
+/// timer; the caption 8 above is a small capsule: bg.raised, a 1 stroke.subtle edge, padding 6 × 12, helper text in
+/// text.secondary), Held · cancel (a bin glyph and "Release to delete" in place of the chevron and hint; text, caption
+/// and waveform turn red and the edge is the cancel red at 60%), Locked (delete disc · recording pill with timer and
+/// waveform, the same text.action 40% edge · send disc on the gradient).
 /// Text states: Empty (orb shows mic → switches to voice) and Typing (orb shows send).
 ///
 /// VoiceOver can't hold a press: the pill offers a "Record voice note" action that goes straight to Locked, where
@@ -199,6 +202,11 @@ public struct AssistantComposer: View {
                     Text(cancelling ? strings.releaseToCancel : strings.releaseToSend)
                         .equalTextStyle(EqualTokens.Text.roleHelper)
                         .foregroundStyle(cancelling ? cancelRed : EqualTokens.Color.textSecondary)
+                        .multilineTextAlignment(.center)
+                        .padding(.vertical, EqualTokens.Spacing.optical6)
+                        .padding(.horizontal, EqualTokens.Spacing.scaleCompact)
+                        .background(Capsule(style: .continuous).fill(EqualTokens.Color.bgRaised))
+                        .overlay(Capsule(style: .continuous).strokeBorder(EqualTokens.Color.strokeSubtle, lineWidth: EqualTokens.Stroke.thin))
                         .accessibilityHidden(true)
                 }
                 HStack(spacing: EqualTokens.Spacing.scaleCompact) {
@@ -245,8 +253,13 @@ public struct AssistantComposer: View {
     private func heldPill(cancelling: Bool) -> some View {
         let ink = cancelling ? cancelRed : EqualTokens.Color.textSecondary
         return HStack(spacing: EqualTokens.Spacing.scaleSmall) {
-            Image(dsIcon: .back).font(.system(size: EqualTokens.Size.iconSmall)).accessibilityHidden(true)
-            Text(strings.slideToCancel).equalTextStyle(EqualTokens.Text.roleHelper)
+            if cancelling {
+                Image(dsIcon: .delete).font(.system(size: EqualTokens.Size.iconSmall)).accessibilityHidden(true)
+            } else {
+                // The double chevron «: SF Symbols has it as one glyph; DSIcon has no meaning for it.
+                Image(systemName: "chevron.backward.2").font(.system(size: EqualTokens.Size.iconSmall)).accessibilityHidden(true)
+            }
+            Text(cancelling ? strings.releaseToCancel : strings.slideToCancel).equalTextStyle(EqualTokens.Text.roleHelper)
             Spacer(minLength: EqualTokens.Spacing.scaleSmall)
             VoiceWaveform(levels: levels, color: cancelling ? cancelRed : EqualTokens.Color.textAction)
         }
@@ -254,8 +267,9 @@ public struct AssistantComposer: View {
         .padding(.horizontal, EqualTokens.Spacing.scaleComfortable)
         .frame(maxWidth: .infinity, minHeight: control)
         .background(Capsule(style: .continuous).fill(EqualTokens.Color.bgRaised))
-        // A composer control on bg.raised has a stroke.medium edge (D21); it turns red while cancelling.
-        .overlay(Capsule(style: .continuous).strokeBorder(cancelling ? cancelRed : EqualTokens.Color.strokeMedium,
+        // The recording pill's edge: text.action at 40% (opacity.disabled); the cancel red at 60% while cancelling.
+        .overlay(Capsule(style: .continuous).strokeBorder(cancelling ? cancelRed.opacity(EqualTokens.Opacity.muted)
+                                                                     : EqualTokens.Color.textAction.opacity(EqualTokens.Opacity.disabled),
                                                           lineWidth: EqualTokens.Stroke.thin))
     }
 
@@ -284,7 +298,9 @@ public struct AssistantComposer: View {
             .padding(.horizontal, EqualTokens.Spacing.scaleComfortable)
             .frame(maxWidth: .infinity, minHeight: control)
             .background(Capsule(style: .continuous).fill(EqualTokens.Color.bgRaised))
-            .overlay(Capsule(style: .continuous).strokeBorder(EqualTokens.Color.strokeMedium, lineWidth: EqualTokens.Stroke.thin))
+            // The recording pill's edge: text.action at 40% (opacity.disabled).
+            .overlay(Capsule(style: .continuous).strokeBorder(EqualTokens.Color.textAction.opacity(EqualTokens.Opacity.disabled),
+                                                              lineWidth: EqualTokens.Stroke.thin))
             .accessibilityElement(children: .combine)
             .accessibilityLabel(strings.recordingElapsed(Self.format(elapsed)))
 

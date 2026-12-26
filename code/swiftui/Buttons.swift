@@ -48,6 +48,7 @@ public struct DSIcon: Hashable, Sendable {
     public static let keyboard = DSIcon(meaning: "keyboard", sfSymbol: "keyboard")
     public static let lock = DSIcon(meaning: "lock", sfSymbol: "lock.fill")
     public static let logout = DSIcon(meaning: "logout", sfSymbol: "rectangle.portrait.and.arrow.right")
+    public static let mail = DSIcon(meaning: "mail", sfSymbol: "envelope")
     public static let messageCheck = DSIcon(meaning: "messageCheck", sfSymbol: "checkmark.message")
     public static let microphone = DSIcon(meaning: "microphone", sfSymbol: "mic.fill")
     public static let moreVertical = DSIcon(meaning: "moreVertical", sfSymbol: "ellipsis")

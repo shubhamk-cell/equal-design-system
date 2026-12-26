@@ -39,12 +39,12 @@ public enum EqualKitStrings {
                comment: "VoiceOver custom action that starts a locked recording")
     }
     public static var releaseToSend: String {
-        String(localized: "equal.composer.voice.release_send", defaultValue: "Release to send", table: table,
-               comment: "Helper above the pill while recording")
+        String(localized: "equal.composer.voice.release_send", defaultValue: "Release to send, slide left to cancel",
+               table: table, comment: "Caption above the pill while recording")
     }
     public static var releaseToCancel: String {
-        String(localized: "equal.composer.voice.release_cancel", defaultValue: "Release to cancel", table: table,
-               comment: "Helper above the pill when the finger has slid far enough left to cancel")
+        String(localized: "equal.composer.voice.release_cancel", defaultValue: "Release to delete", table: table,
+               comment: "Caption above the pill, and the words inside it, when the finger has slid far enough left to cancel")
     }
     public static var recordingReleaseSend: String {
         String(localized: "equal.composer.voice.recording_send.a11y", defaultValue: "Recording. Release to send.",
@@ -114,6 +114,9 @@ public enum EqualKitStrings {
     }
     public static var photo: String {
         String(localized: "equal.avatar.photo", defaultValue: "Photo", table: table, comment: "Avatar photo with no name given")
+    }
+    public static var avatarDefault: String {
+        String(localized: "equal.avatar.default", defaultValue: "Avatar", table: table, comment: "Avatar with no name and no photo")
     }
     public static var equalName: String {
         String(localized: "equal.brand.name", defaultValue: "Equal", table: table,
