@@ -16,6 +16,12 @@ From the Figma export of 2026-12-24T11:51:38Z, the same export as 3.0.0. A minor
 - **On the site:** a new page, Component code, under Resources, and a Code line on every component's specification.
 - **The change log** can carry a change to component code: an item of kind `code` per component, computed from `code/index.json`.
 
+- Component code now matches Figma: each coded component was rendered beside its Figma picture and corrected (React
+  checked by render; SwiftUI and Compose carry the same fixes and are not yet rendered). The Old UI tab bar is the
+  floating pill with the Equal button beside it.
+- New icons: `checkCircleFill` for iOS and Android. Toast (Old UI) success uses it, as its description says.
+- Button: a loading button is never narrower than its default width. Setting row examples show Default and Destructive.
+
 ## 3.0.0 (2026-12-24)
 
 From the Figma export of 2026-12-24T11:51:38Z. A major release, because 61 components and 2 pages are renamed. Nothing is added or removed, and no value changes: 750 tokens, 62 text styles, 310 icons. Decision D27, approved by the owner on 24 Dec 2026.
