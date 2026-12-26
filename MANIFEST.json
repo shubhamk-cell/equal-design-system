@@ -2417,64 +2417,64 @@
    "sha256": "2203b600908afdc0b09e96ee870c5c1834a07832b8ba64a96776b9e503b48438"
   },
   "code/compose/Composer.kt": {
-   "bytes": 19066,
-   "sha256": "8bb2cdd3a3b58e155de9538d4e2c1e868e9ea649a080be3a592b247dd04bad55"
+   "bytes": 20775,
+   "sha256": "e902a469702e05c07ba8c2743f0dd71a9e67299291e86c89555a2949669f7d41"
   },
   "code/compose/Controls.kt": {
-   "bytes": 36886,
-   "sha256": "c2bcc5d1bf7361f01aec4d2f05f43148de9d141650ae132bf59b3835a24d9f35"
+   "bytes": 37539,
+   "sha256": "9542ee9e3f0045dabe33b3864de0a8c1a793cd23eb22cfb8c6e43c4643c5e82c"
   },
   "code/compose/EqualKitBridge.kt": {
    "bytes": 7472,
    "sha256": "d1da03a155606a10aa22071b4133f104e74dc7a45dbe96b83fe16e5b5bd33c0b"
   },
   "code/compose/Feedback.kt": {
-   "bytes": 34567,
-   "sha256": "e92a397efd5b5f3d4f0225686eff91de1f715ffb28f9b5b562aea42444f80ce8"
+   "bytes": 38512,
+   "sha256": "e5c14ed6618265a6e3ce6af13ddcda50c49da3347330a1e5eccaa6c9017f9181"
   },
   "code/compose/KitFoundation.kt": {
    "bytes": 6193,
    "sha256": "d987f3ebaa61061f7a7fc4ca275c25d1372ff57b578bbae654bc35423f557c97"
   },
   "code/compose/Navigation.kt": {
-   "bytes": 12590,
-   "sha256": "9adf6a26b73d4c035fe136b445fba000f23fad9f08fb32465d8090f0f575a2ad"
+   "bytes": 14946,
+   "sha256": "d19f478d01d5f53a1d82d84e573c7765f00fa6366071ba9dc0f349718dc204ab"
   },
   "code/compose/README.md": {
    "bytes": 11968,
    "sha256": "d39518db64d0215c0fda57ec40c0a28a89d42bd641ab0b6d27970bd2667f1f62"
   },
   "code/compose/Rows.kt": {
-   "bytes": 21957,
-   "sha256": "72b338c51b89886abdb3b3aaa5e203f05254f4814a8a8546826343e7d13c0563"
+   "bytes": 22739,
+   "sha256": "f2979a32f712de774b14d0d6c05580d3a06edf349ce551cc8f048a4780b4ded2"
   },
   "code/compose/Sheets.kt": {
-   "bytes": 27225,
-   "sha256": "9b69b205576b0545d126a3c2a64fa918accc07af0e606d994c4bf76a2d334e36"
+   "bytes": 29766,
+   "sha256": "64a2904d6223b9b0228c06b7daf33bc514dbbd06ab5b7afbf8c71d7edd35baee"
   },
   "code/compose/Strings.kt": {
-   "bytes": 4768,
-   "sha256": "b0504b2c6fcc93f855c0cf7ec0187e17588809643b293e6eb688b7f7dd17c792"
+   "bytes": 4790,
+   "sha256": "ae202d792f0079165a9176c394db5b78d5882ec40f53a2b2786db47e066f82c4"
   },
   "code/compose/res/values/equal_kit_strings.xml": {
-   "bytes": 4581,
-   "sha256": "ca59c3639b94d7cd8b9ec3d57690adcdf48a7ba914e6b5d6c1dbefe3eede4e21"
+   "bytes": 4603,
+   "sha256": "5f1a9857b25b48065b0d9968ff18650accedcf7e5b753228c3056ccb6788a531"
   },
   "code/index.json": {
    "bytes": 113552,
    "sha256": "d48c58f5048d02ce8c5542b0291908d27c353954bd1a9c60a384289577439444"
   },
   "code/react/README.md": {
-   "bytes": 14827,
-   "sha256": "553b09a2c0b1ef8200fda70591623e30375114077c8d803ffdef15e2436719e0"
+   "bytes": 15228,
+   "sha256": "b561e08c441d82bdee98e2bb5e6a518043578abc5351b310c0ed8036fe634c97"
   },
   "code/react/equal-kit.jsx": {
-   "bytes": 198067,
-   "sha256": "b0b77e53f3ba6d92ae60f5e22eb1988eb9821d9ce49edfdb6709b3762d3665a2"
+   "bytes": 206216,
+   "sha256": "bd7bb077f64fe1790504e94bb9cdbf4b36d4c64fa4183f5ac39958c18ffb4b8f"
   },
   "code/react/example.html": {
-   "bytes": 230505,
-   "sha256": "43ce38f349e66f23d0a3dbb7e7c45db5d6d9f167df4b17459ef23e798828218f"
+   "bytes": 238654,
+   "sha256": "3a4cd7110856d0013581f33446993626e2664aa4006aeab7a46f6efcc10d2bd0"
   },
   "code/react/icons/android/accountcircle.svg": {
    "bytes": 757,
@@ -2571,6 +2571,10 @@
   "code/react/icons/android/logout.svg": {
    "bytes": 262,
    "sha256": "dccf5499f37cd252f0a6b8fa4a3df399a60975ea4bd654394563e13e22d470c9"
+  },
+  "code/react/icons/android/mail.svg": {
+   "bytes": 275,
+   "sha256": "b66a0172c1df646cd0ca646fa1469052436d6d3df89b34a49acf255e54557d99"
   },
   "code/react/icons/android/microphone.svg": {
    "bytes": 378,
@@ -2756,6 +2760,10 @@
    "bytes": 1297,
    "sha256": "f46d7d1fdeb192df1a5b48216a0519571189d5238207fd4980d7f5c4852cc82f"
   },
+  "code/react/icons/ios/mail.svg": {
+   "bytes": 983,
+   "sha256": "0d3f6c5fb9daa96011b20a72210ee9124b14fec6c03d9b70a71c57d382589e4e"
+  },
   "code/react/icons/ios/microphone.svg": {
    "bytes": 1063,
    "sha256": "d733eb58bd4da10533ef06a0de6909ce971f74ebf2e156d6a91a3b315dd833eb"
@@ -2849,40 +2857,40 @@
    "sha256": "d3edc003bc04966d82c5e678fce85615da378ce3ec9cea5a34d3346df3c29952"
   },
   "code/swiftui/Buttons.swift": {
-   "bytes": 32016,
-   "sha256": "90755d0ce3a21f6f76bf0cb2ef9558ce443a206b1e27785e20733f4eccd6aa38"
+   "bytes": 32091,
+   "sha256": "d333fd21486a95b4f1c9ff4aae2b40b2fb20cfbb8b53fa569a178097714784b1"
   },
   "code/swiftui/Composer.swift": {
-   "bytes": 21209,
-   "sha256": "9927849c2c1edaece46ec19453a31a861cd1f5c45f637befa2f6f7677a1be6b0"
+   "bytes": 22732,
+   "sha256": "37824104b8963051da77b28cf58e50e2346d6bca4e13349e2c84d5c91c5bb319"
   },
   "code/swiftui/Controls.swift": {
-   "bytes": 38049,
-   "sha256": "d5ca3868af079f0715739b13eb47462e450186ff55bed4e2d2c7f551b51f9799"
+   "bytes": 39187,
+   "sha256": "7cfb6ea6e832080964d2112dc250bbd876faed668cb96920912a59bde27e0e08"
   },
   "code/swiftui/Feedback.swift": {
-   "bytes": 36645,
-   "sha256": "b49b94f15960b07ccf48d1e7944e2b87d7ac05ee1fa8a91087746faa3bf2ee6b"
+   "bytes": 38985,
+   "sha256": "d3b9b8d6a957d56e49ceccf169bdc8af34c1053decf0226e09ca1cde2dfc4952"
   },
   "code/swiftui/Navigation.swift": {
-   "bytes": 14944,
-   "sha256": "10beb0049841533525b02c137ffc2ae26a5287352ced3973916ca5fef98957eb"
+   "bytes": 16738,
+   "sha256": "d7ccdcb4f3b84aad25b1ff0b8ebb8ce1085527d9fc80ab2e0d66268cb47d500d"
   },
   "code/swiftui/README.md": {
-   "bytes": 14344,
-   "sha256": "de310160f561d65f8cf54a3b5c88f46baa0acb1f87c5212958e4b06f28db2ce9"
+   "bytes": 14362,
+   "sha256": "55c102b9b800c9c5cba36309157c073c1b83dcba39f52e19f8f4e6a56e012b96"
   },
   "code/swiftui/Rows.swift": {
-   "bytes": 22510,
-   "sha256": "d77da77fd65c486603342b8e266a41bdb62a883fd13252ef298ef29c91f11d5e"
+   "bytes": 22647,
+   "sha256": "f65c2406d399dc71aaa0b377ac2430da8578dfdfee98352b614b07ab49886a8a"
   },
   "code/swiftui/Sheets.swift": {
-   "bytes": 23989,
-   "sha256": "2cd3e609157df4b78e643e6fb33ba6f1d40a1d7588cbc8570da19bfb6cf0fff6"
+   "bytes": 26755,
+   "sha256": "b8b5de9f788adc66b53cf850b689168668a1aa1a246fc74337fb2f7b7ab6681b"
   },
   "code/swiftui/Strings.swift": {
-   "bytes": 16452,
-   "sha256": "46a06a9f135183829cc2d133fc835184e9e5bad228702fee1f2d1a6fc0f12787"
+   "bytes": 16687,
+   "sha256": "892f462e102abf135dd8da72862acf9ea2d1c963f74e242f5c14a708f29aae94"
   },
   "components/components.json": {
    "bytes": 593312,
