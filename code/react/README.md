@@ -16,7 +16,7 @@ not in the index has no code yet: build it from its spec, and add it here.
 |---|---|
 | `equal-kit.jsx` | The code: every component, the icons (inline SVG path data) and its stylesheet (injected at runtime). |
 | `example.html` | A clickable demo: Chats → call thread, the You tab (settings, sheet, dialog, toasts), the Equal button's sheet with the voice-first composer, plus a Components view with every state. |
-| `icons/ios/*.svg`, `icons/android/*.svg` | The repository's SVGs for the icons the code uses (46 meanings), with `fill="#111111"` changed to `fill="currentColor"` so they take the text colour. The `ICONS` table in the code holds the same paths. Every icon is in `assets/icons/` if you need more (for example `notificationsoffoutline` = bell.slash, `verified` = the seal). |
+| `icons/ios/*.svg`, `icons/android/*.svg` | The repository's SVGs for the icons the code uses (47 meanings), with `fill="#111111"` changed to `fill="currentColor"` so they take the text colour. The `ICONS` table in the code holds the same paths. Every icon is in `assets/icons/` if you need more (for example `notificationsoffoutline` = bell.slash, `verified` = the seal). |
 | `../generated/css/equal-tokens.css` | The token stylesheet. **Not part of this folder.** The equal-ds plugin writes it from the repository's tokens (`scripts/build.py`, into `kits/generated/css/`). It holds every `var(--eq-…)` of `dist/css/tokens.css`, plus the text classes (`.eq-text-…`) and shadow variables (`--eq-elevation-…`) the code uses, which the repository's own stylesheet does not have yet. |
 
 ## Open the demo
@@ -107,9 +107,9 @@ Every component's doc comment names its DS spec (`assets/components/<slug>.json`
 | Chips | `FilterChip`, `ActionChip` (Old UI `neutral · suggested`, Messages+revamp also `highlight · commit`; the look follows the style, D25), `Badge` (`count · dot · label`; `action · danger`), `Tag` (`outline · new`) |
 | Avatars | `Avatar` (`initials · photo · equal`; 20 · 24 · 32 · 40 · 50 · 52 · 60 · 96). The tone comes from a name hash shared with the SwiftUI and Compose kits. |
 | Rows | `SettingRow` (`default · destructive`, `newBadge`), `SettingsGroup`, `ToggleRow`, `EntryCard` |
-| Navigation | `TopBar` (44, centred title: Apple's inline title `text.scale-ios.body.emphasized` on iOS, `text.role.appBarTitle` on Android; back and one trailing icon), `TabBar` (Chats and You with the floating `EqualTabButton`: tap calls `onEqualPress`, hold calls `onEqualHold`) |
-| Sheets | `BottomSheet` (on `bg/sheet`, every sheet in both styles; `component/sheet/plain` and `opaque` are deprecated), `SheetAction` (`primary · secondary · text · destructive · outlinedPrimary · outlinedError`), `InfoSheet` (`largeArt` for the 120 slot), `UnmuteSheet` (Info sheet Kind=Unmute: "Unmute Ravi?", one primary action, `state="pressed"`), `Dialog`, `SheetClose` (D23: the trailing close on content sheets). Each takes `inline` to draw only the surface. Close is 16 from the top and trailing edges. |
-| Feedback | `State` (D23: `kind` empty · error · noInternet · permission × `size` full · inline; new screens use this), `Toast` (`default · success · error`, 2.5 s), `EmptyState`, `ErrorView` (`legacy · search · prominent`), `ErrorScreen` (`offline`), `Spinner` (`arc` = EqualSpinner, `system` = ProgressView), `Skeleton` (`bar · circle · block · shimmer`), `SkeletonRow`, `ProgressBar` |
+| Navigation | `TopBar` (44, centred title: Apple's inline title `text.scale-ios.body.emphasized` on iOS, `text.role.appBarTitle` on Android; back and one trailing icon), `TabBar` (a floating pill with Chats and You, the selected tab on its chip, and the `EqualTabButton` floating to its right: tap calls `onEqualPress`, hold calls `onEqualHold`; `avatarSrc` or `avatarName` fills the You tab, otherwise it is the person placeholder) |
+| Sheets | `BottomSheet` (on `bg/sheet`, every sheet in both styles; `component/sheet/plain` and `opaque` are deprecated), `SheetAction` (`primary · secondary · text · destructive · outlinedPrimary · outlinedError`), `InfoSheet` (`largeArt` for the 120 slot), `UnmuteSheet` (Info sheet Kind=Unmute: "Unmute Ravi?", one primary action, `state="pressed"`), `Dialog` (a close x unless `showClose={false}`), `SheetClose` (D23: the trailing close on content sheets). Each takes `inline` to draw only the surface. Close is 16 from the top and trailing edges. |
+| Feedback | `State` (D23: `kind` empty · error · noInternet · permission × `size` full · inline; new screens use this), `Toast` (`default · success · error`, 2.5 s), `EmptyState`, `ErrorView` (`legacy · search · prominent`; `pattern` draws the Prominent band), `ErrorScreen` (`offline`), `Spinner` (`arc` = EqualSpinner, `system` = ProgressView), `Skeleton` (`bar · circle · block · shimmer`), `SkeletonRow`, `ProgressBar` |
 | Composer | `AssistantComposer`: voice-first pill plus keyboard disc. Mode `voice · text`; state `empty · typing · idle · sending · held · held-cancel · locked`; `onSendVoice`, `onSendText`. |
 | Timeline | `TimelineMessage` (speaker `caller · equalInCall · youInCall · equalAfterCall`; run `first · rest`) |
 | Prototype chrome | `DeviceFrame` (iOS 393 × 852 or Android 412 × 915 from `platform.screen.*`, with a native status bar and home indicator), `Screen` (`top`, `bottom`, `overlay` around a scrolling body), `StateSwitcher`, `ThemeSwitcher`, `Icon` (by DSIcon meaning), `EqualGlyph` |
@@ -138,15 +138,15 @@ Sheets, dialogs and toasts position themselves in the nearest positioned ancesto
 | Radio | dot | 10 |
 | Badge | count cap | 99+ |
 | Avatar | initials; Equal glyph | .36 and .42 of the size |
-| SettingsGroup | header tracking | +0.84 |
-| SettingRow | icon slot | 36 |
+| SettingRow | icon slot | 36 (the row is 56) |
 | EntryCard | title size | 14 |
-| TabBar, EqualTabButton | button; hold delay; glass blur | 70; 400 ms; 20 |
+| TabBar, EqualTabButton | row and button box; disc; tab; hold delay; glass blur; stand-in art gradient | 70; 56; 89 × 54; 400 ms; 20; `#76E136 → #00B140`, dark `#5ACE31 → #BAFF29` |
 | SheetAction | glyph; Bold label; press | 18; 700; .95 |
 | InfoSheet | art | 80 |
 | Dialog | max width | 360 |
 | Toast | glyph; Medium label; duration | 14; 500; 2.5 s |
-| EmptyState, ErrorView, ErrorScreen | art and icon sizes; search top; glow | 60, 30, 180, 96 (stand-in for the 192 3D art); 60; 272, 28%, blur 150 |
+| EmptyState, ErrorView, ErrorScreen | art and icon sizes; search top; Prominent band; glow | 60, 30, 180, 96 (stand-in for the 192 3D art); 60; 442; 272, 28%, blur 75 (Figma's layer blur 150) |
+| Tag | New gradient | `#29C75C → #008D38` |
 | Spinner | turn | 1 s |
 | Skeleton | shimmer band, period, white; row bars | 0.7 width, 1.3 s, 85% / 14%; 140 and 10 |
 | ProgressBar | step height | 4 |
