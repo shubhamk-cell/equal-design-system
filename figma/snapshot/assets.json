@@ -1,8 +1,14 @@
 {
  "vectors": {
-  "takenFromFigmaOn": "2026-12-15"
+  "takenFromFigmaOn": "2026-12-26"
  },
  "documentationImages": {
-  "takenFromFigmaOn": "2026-12-24"
+  "takenFromFigmaOn": "2026-12-24",
+  "pagesRetakenLater": {
+   "buttons": "2026-12-26",
+   "iconography": "2026-12-26",
+   "lists-rows-and-cards": "2026-12-26",
+   "sheets-dialogs-and-toasts": "2026-12-26"
+  }
  }
 }

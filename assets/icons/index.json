@@ -152,6 +152,14 @@
   "file": "assets/icons/android/checkcircle.svg"
  },
  {
+  "id": "647:9",
+  "figmaName": "Icon · Android/checkCircleFill",
+  "family": "android",
+  "name": "checkCircleFill",
+  "size": 24,
+  "file": "assets/icons/android/checkcirclefill.svg"
+ },
+ {
   "id": "46:448",
   "figmaName": "Icon · Android/checkmark",
   "family": "android",
@@ -878,6 +886,14 @@
   "name": "checkCircle",
   "size": 24,
   "file": "assets/icons/ios/checkcircle.svg"
+ },
+ {
+  "id": "647:7",
+  "figmaName": "Icon · iOS/checkCircleFill",
+  "family": "ios",
+  "name": "checkCircleFill",
+  "size": 24,
+  "file": "assets/icons/ios/checkcirclefill.svg"
  },
  {
   "id": "45:556",

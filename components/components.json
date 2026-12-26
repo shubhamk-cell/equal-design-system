@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-24T11:51:38.845Z"
+  "exportedAt": "2026-12-26T15:53:39.707Z"
  },
  "pages": [
   {
@@ -2752,6 +2752,22 @@
      "brands": []
     },
     {
+     "id": "647:7",
+     "name": "Icon · iOS/checkCircleFill",
+     "type": "component",
+     "description": "DSIcon.checkCircleFill → SF Symbol checkmark.circle.fill, drawn with Image(dsIcon: .checkCircleFill). Shown at 17 pt (body) Regular in a 24 frame; in code the glyph follows the text style beside it. Drawn here from the outlined glyph: the same circle, filled, with the same tick knocked out.",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
      "id": "46:428",
      "name": "Icon · Android/search",
      "type": "component",
@@ -4196,6 +4212,22 @@
      "name": "Icon · Android/block",
      "type": "component",
      "description": "DSIcon.block on Android → Material Icons block (Filled), 24 dp. Compose: Icons.Filled.Block. For blocking a caller or adding them to DND outside AI actions: contact info, settings, the blocked list. AI action chips lead with the 🛑 emoji instead (AI action emoji rule, 15 Dec 2026).",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "647:9",
+     "name": "Icon · Android/checkCircleFill",
+     "type": "component",
+     "description": "DSIcon.checkCircleFill on Android → Material Icons check_circle (Filled), 24 dp. Compose: Icons.Filled.CheckCircle. Drawn here from the outlined glyph: the same circle, filled, with the same tick knocked out.",
      "size": {
       "width": 24,
       "height": 24
@@ -7832,7 +7864,7 @@
      "id": "22:1262",
      "name": "Button",
      "type": "component-set",
-     "description": "Button. One component for both styles; colours, label weight and side padding follow the Product mode (Old UI or Messages+revamp) and Light/Dark.\nPick the kind by the action's job (D22). Primary: the main action, one per screen, sheet, dialog or card that asks for an action (reversible confirmations, upsells, log out, mute and turn off too). Outline: only the middle action of three (Primary, Outline, Text). Tonal: an action on one row or card (Old UI: the 8% action wash, component/button/tonal; Messages+revamp: the neutral fill). Text: the way out (Not now, Cancel, Keep, Maybe later, help, links); with two actions the second is always Text, never Outline. Destructive: can't be undone; takes the Primary's place with a Text Cancel under it.\nStacks: full width, Primary then Outline then Text, never two filled buttons in one stack; side by side only in native system dialogs. A one-line irreversible confirmation uses the native dialog (iOS confirmationDialog, Android AlertDialog).\nSizes by place — Large · 56 full width: the bottom of a screen and every stacked sheet action. Regular · 48 fit, centred: empty and error states, in content, custom dialogs. Small · 44 fit: rows, cards, banners. Touch target 44 pt (Android 48 dp; Messages+revamp 48). Old UI heights are padding + DM Sans line height (Small 12, Regular 14, Large 16 vertical); side padding 24/28/32 fit, Messages+revamp 16/20/24. Labels: Small Subhead 15 SemiBold; Regular Old UI Callout 16 Bold / Messages+revamp 15 SemiBold; Large 17 Bold / 17 SemiBold.\nStates: Default, Pressed (Old UI 80% + scale .95; Messages+revamp overlay + .97), Disabled (button/disabled with text/on-action-disabled; only with a visible reason), Loading (keeps the width; shows the progress verb, e.g. \"Unmuting…\"; Old UI spinner before the label, Messages+revamp spinner replaces it).\nIcons and spinner: always the label’s colour, from the same token, in every kind and state (D20). Labels: an outcome verb, sentence case, 20 characters at most, no \"!\".\nRemoved: Primary subtle (merged into Tonal), Neutral (use Primary, or Text for a way out), Mini · 40 (use Small) in D22; earlier Secondary (lime), Destructive outline, Medium · 56.\niOS: PrimaryButtonStyle(size:) · EqualButton(variant:size:) — a bare EqualButton is Primary. Android follows iOS: Button, OutlinedButton, FilledTonalButton, TextButton and a danger-filled Button.",
+     "description": "Button. One component for both styles; colours, label weight and side padding follow the Product mode (Old UI or Messages+revamp) and Light/Dark.\nPick the kind by the action's job (D22). Primary: the main action, one per screen, sheet, dialog or card that asks for an action (reversible confirmations, upsells, log out, mute and turn off too). Outline: only the middle action of three (Primary, Outline, Text). Tonal: an action on one row or card (Old UI: the 8% action wash, component/button/tonal; Messages+revamp: the neutral fill). Text: the way out (Not now, Cancel, Keep, Maybe later, help, links); with two actions the second is always Text, never Outline. Destructive: can't be undone; takes the Primary's place with a Text Cancel under it.\nStacks: full width, Primary then Outline then Text, never two filled buttons in one stack; side by side only in native system dialogs. A one-line irreversible confirmation uses the native dialog (iOS confirmationDialog, Android AlertDialog).\nSizes by place — Large · 56 full width: the bottom of a screen and every stacked sheet action. Regular · 48 fit, centred: empty and error states, in content, custom dialogs. Small · 44 fit: rows, cards, banners. Touch target 44 pt (Android 48 dp; Messages+revamp 48). Old UI heights are padding + DM Sans line height (Small 12, Regular 14, Large 16 vertical); side padding 24/28/32 fit, Messages+revamp 16/20/24. Labels: Small Subhead 15 SemiBold; Regular Old UI Callout 16 Bold / Messages+revamp 15 SemiBold; Large 17 Bold / 17 SemiBold.\nStates: Default, Pressed (Old UI 80% + scale .95; Messages+revamp overlay + .97), Disabled (button/disabled with text/on-action-disabled; only with a visible reason), Loading (never narrower than its Default width, so nothing jumps; shows the progress verb, e.g. \"Unmuting…\"; Old UI spinner before the label, Messages+revamp spinner replaces it).\nIcons and spinner: always the label’s colour, from the same token, in every kind and state (D20). Labels: an outcome verb, sentence case, 20 characters at most, no \"!\".\nRemoved: Primary subtle (merged into Tonal), Neutral (use Primary, or Text for a way out), Mini · 40 (use Small) in D22; earlier Secondary (lime), Destructive outline, Medium · 56.\niOS: PrimaryButtonStyle(size:) · EqualButton(variant:size:) — a bare EqualButton is Primary. Android follows iOS: Button, OutlinedButton, FilledTonalButton, TextButton and a danger-filled Button.",
      "size": {
       "width": 804,
       "height": 1054
@@ -11703,7 +11735,7 @@
      },
      "image": {
       "file": "assets/figma/lists-rows-and-cards/57-82.png",
-      "width": 1290,
+      "width": 1214,
       "height": 602
      },
      "usesComponents": [
@@ -11946,8 +11978,12 @@
       "color.feedback.error",
       "color.fill.strong",
       "color.stroke.medium",
+      "color.text.on-action",
       "color.text.primary",
       "color.text.secondary",
+      "platform.type.micro.line-height",
+      "platform.type.micro.size",
+      "platform.type.micro.weight",
       "platform.type.rowDetail.line-height",
       "platform.type.rowDetail.size",
       "platform.type.rowDetail.weight",
@@ -11963,6 +11999,7 @@
       "typography.family.base"
      ],
      "textStyles": [
+      "text.role.micro",
       "text.role.rowDetail"
      ],
      "elevation": [],

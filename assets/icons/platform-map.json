@@ -95,6 +95,11 @@
   "android": "assets/icons/android/checkcircle.svg"
  },
  {
+  "name": "checkCircleFill",
+  "ios": "assets/icons/ios/checkcirclefill.svg",
+  "android": "assets/icons/android/checkcirclefill.svg"
+ },
+ {
   "name": "checkmark",
   "ios": "assets/icons/ios/checkmark.svg",
   "android": "assets/icons/android/checkmark.svg"
