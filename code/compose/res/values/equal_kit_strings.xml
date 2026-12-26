@@ -9,8 +9,8 @@
     <string name="equal_composer_voice_sending_a11y">Sending voice note</string>
     <string name="equal_composer_voice_hint">Touch and hold to record. Slide left to cancel.</string>
     <string name="equal_composer_voice_record_action">Record a voice note</string>
-    <string name="equal_composer_voice_release_send">Release to send</string>
-    <string name="equal_composer_voice_release_cancel">Release to cancel</string>
+    <string name="equal_composer_voice_release_send">Release to send, slide left to cancel</string>
+    <string name="equal_composer_voice_release_cancel">Release to delete</string>
     <string name="equal_composer_voice_recording">Recording</string>
     <string name="equal_composer_voice_recording_cancel">Recording, will cancel</string>
     <string name="equal_composer_voice_slide_cancel">Slide left to cancel</string>

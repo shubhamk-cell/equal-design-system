@@ -32,6 +32,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.KeyboardDoubleArrowLeft
 import androidx.compose.material.icons.filled.ArrowUpward
 import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.outlined.Delete
@@ -105,7 +106,10 @@ private fun cancelRed(): Color =
  * Assistant composer. Stateless: the host owns [mode], [state] and [text] and switches them from the callbacks.
  * Voice first: keyboard disc (bg/raised, 1 stroke/medium edge, elevation.level1, 20 glyph in text/secondary) + the
  * "Send voice note" pill on the gradient (mic 20 + text.role.button in text/on-inverse, elevation.level1). Hold the
- * pill to record; slide left to cancel. Recording and locked pills are bg/raised with a stroke/medium edge. Text: a
+ * pill to record; slide left to cancel. Recording and locked pills are bg/raised with a 1 edge of text/action at 40%
+ * (opacity.disabled); in cancel the edge is the cancel red at 60%. Held: a small caption capsule above (bg/raised, 1
+ * stroke/subtle edge, padding 6 × 12, helper text in text/secondary, red in cancel), then in the pill a double chevron,
+ * "Slide left to cancel" and the waveform, no timer; in cancel a bin glyph and "Release to delete" in red. Text: a
  * raised field (bg/raised, 1 stroke/medium edge, elevation.level2) + the orb on the gradient (mic when empty, send
  * when typed). The mic and the keyboard disc switch modes on one spring; Remove animations cross-fades.
  */
@@ -236,23 +240,44 @@ private fun VoiceComposer(
             val cancel = state == ComposerState.HeldCancel
             val ink = if (cancel) cancelRed() else c.textAction // the waveform is an action-coloured glyph: text/action (D21)
             Column(verticalArrangement = Arrangement.spacedBy(d.spacingScaleSmall), horizontalAlignment = Alignment.CenterHorizontally) {
+                // Caption: a small capsule on bg/raised, centred above the recording pill.
                 Text(
                     if (cancel) strings.releaseToCancel else strings.releaseToSend,
                     style = EqualTheme.text.roleHelper,
                     color = if (cancel) cancelRed() else c.textSecondary,
+                    modifier = Modifier
+                        .background(c.bgRaised, shape)
+                        .border(d.strokeThin, c.strokeSubtle, shape)
+                        .padding(horizontal = d.spacingScaleCompact, vertical = d.spacingOptical6),
                 )
                 Row(
                     Modifier
                         .fillMaxWidth()
                         .height(ComposerControlHeight)
                         .background(c.bgRaised, shape)
-                        .border(d.strokeThin, if (cancel) cancelRed() else c.strokeMedium, shape) // composer edge (D21)
+                        .border(
+                            d.strokeThin,
+                            if (cancel) cancelRed().copy(alpha = 0.6f) // DS: no token (the cancel red at 60%)
+                            else c.textAction.copy(alpha = EqualTheme.values.opacityDisabled), // text/action at opacity/disabled
+                            shape,
+                        )
                         .padding(horizontal = d.spacingScaleComfortable)
                         .semantics(mergeDescendants = true) { stateDescription = if (cancel) strings.recordingCancel else strings.recording },
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(d.spacingScaleCompact),
                 ) {
-                    Text("\u2039 " + strings.slideToCancel, style = EqualTheme.text.roleHelper, color = if (cancel) cancelRed() else c.textSecondary)
+                    // Held: a double chevron and "Slide left to cancel". Cancel: a bin and "Release to delete", in red.
+                    Icon(
+                        if (cancel) Icons.Outlined.Delete else Icons.Filled.KeyboardDoubleArrowLeft,
+                        contentDescription = null,
+                        tint = if (cancel) cancelRed() else c.textSecondary,
+                        modifier = Modifier.size(d.sizeIconSmall),
+                    )
+                    Text(
+                        if (cancel) strings.releaseToCancel else strings.slideToCancel,
+                        style = EqualTheme.text.roleHelper,
+                        color = if (cancel) cancelRed() else c.textSecondary,
+                    )
                     Waveform(waveform, ink, Modifier.weight(1f))
                 }
             }
@@ -273,7 +298,7 @@ private fun VoiceComposer(
                     .weight(1f)
                     .height(ComposerControlHeight)
                     .background(c.bgRaised, shape)
-                    .border(d.strokeThin, c.strokeMedium, shape)
+                    .border(d.strokeThin, c.textAction.copy(alpha = EqualTheme.values.opacityDisabled), shape) // text/action at opacity/disabled
                     .padding(horizontal = d.spacingScaleMedium),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(d.spacingScaleSmall),

@@ -296,9 +296,9 @@ enum class EqualTextFieldState { Default, Filled, Focused, Error }
 
 // DS component: Text field
 /**
- * Every type is the field contract (D23): a capsule 48 high (size.layout.field-height) on bg/raised with a stroke/medium
- * edge (D21), input roleInput, helper and error roleHelper, 8 below. It grows with larger text, never shrinks. Pill:
- * 20 at the sides, helper centred. Pill and Address focus text/action 1.5; Field and Search focus text/primary (Messages'
+ * Every type is the field contract (D23): a capsule 48 high (size.layout.field-height) with a stroke/medium
+ * edge (D21), input roleInput, helper and error roleHelper, 8 below. It grows with larger text, never shrinks. A field
+ * with a fill is bg/raised (Field, Search, Address). Pill: no fill (transparent), 20 at the sides, helper centred. Pill and Address focus text/action 1.5; Field and Search focus text/primary (Messages'
  * own look); Search has a 20 magnifier. Android follows iOS: these capsules replace the stock OutlinedTextField.
  */
 @Composable
@@ -319,7 +319,7 @@ fun EqualTextField(
     val interaction = remember { MutableInteractionSource() }
     val focused = interaction.collectIsFocusedAsState().value || forceFocused
     val shape = capsule()
-    val fill = c.bgRaised // every field, on the page, a card or a sheet (D21)
+    val fill = if (type == EqualTextFieldType.Pill) Color.Transparent else c.bgRaised // Pill has no fill; a field with a fill is bg/raised (D21)
     val messages = type == EqualTextFieldType.Field || type == EqualTextFieldType.Search
     val (edgeColor, edgeWidth) = when {
         isError -> c.feedbackError to d.strokeMedium
@@ -386,7 +386,7 @@ fun EqualTextField(
 // DS component: Filter chip
 /**
  * Filter chip (Messages · NEW): 36 high (size.layout.pill-height), 16 side padding, capsule, icon 20 with a 6 gap (D23).
- * Unselected: bg/raised with a stroke/medium edge. Selected: bg/fill, no edge (never ink-filled). The label is roleChip in
+ * Unselected: clear (transparent) with a stroke/medium edge. Selected: bg/fill, no edge (never ink-filled). The label is roleChip in
  * both, so selecting never changes the width. Row: 8 apart, 16 from the edge.
  */
 @Composable
@@ -413,7 +413,7 @@ fun FilterChip(
             Modifier
                 .height(d.sizeLayoutPillHeight) // the chip contract (D23): 36 high, 16 sides
                 .clip(shape)
-                .background(if (selected) c.bgFill else c.bgRaised, shape)
+                .background(if (selected) c.bgFill else Color.Transparent, shape)
                 .then(if (!selected) Modifier.border(d.strokeThin, c.strokeMedium, shape) else Modifier)
                 .then(if (down) Modifier.background(c.fillSubtle) else Modifier)
                 .padding(horizontal = d.spacingLayoutPillPadding),
@@ -557,8 +557,8 @@ private fun Modifier.tagBox(): Modifier =
 // DS component: Tag
 /**
  * Tag (Equal AI core). One shape, micro label; only the colour differs. Outline (DSOutlineTag): text/secondary with a
- * stroke/strong 1 edge. New: text/on-secondary on DSGradient.brand (lime → green), composed here from the colour tokens
- * color.brand.lime and color.brand.green (gradients are not tokens).
+ * stroke/strong 1 edge. New: text/on-action on the green gradient, left to right #29C75C → #008D38 (raw feature art;
+ * gradients are not tokens).
  */
 @Composable
 fun EqualTag(text: String, modifier: Modifier = Modifier, type: EqualTagType = EqualTagType.Outline) {
@@ -574,12 +574,12 @@ fun EqualTag(text: String, modifier: Modifier = Modifier, type: EqualTagType = E
         EqualTagType.New -> Box(
             modifier
                 .clip(tagShape())
-                .background(Brush.horizontalGradient(listOf(c.brandLime, c.brandGreen)))
+                .background(Brush.horizontalGradient(listOf(Color(0xFF29C75C), Color(0xFF008D38)))) // DS: no token (Tag · New, feature art)
                 .tagBox(),
             contentAlignment = Alignment.Center,
         ) {
-            // Label: text/on-secondary (black on lime in both themes).
-            Text(text, style = EqualTheme.text.roleMicro, color = c.textOnSecondary)
+            // Label: text/on-action on the green art.
+            Text(text, style = EqualTheme.text.roleMicro, color = c.textOnAction)
         }
     }
 }
@@ -597,14 +597,16 @@ fun avatarToneFor(name: String): EqualAvatarTone {
     return cycle[name.sumOf { it.code } % cycle.size]
 }
 
-/** One or two letters from a name. */
+/** One or two letters from a name. Letters only: a phone number or an emoji gives none (the avatar draws the person placeholder). */
 fun initialsFor(name: String): String =
-    name.trim().split(Regex("\\s+")).filter { it.isNotEmpty() }.take(2).joinToString("") { it.first().uppercase() }
+    name.trim().split(Regex("\\s+")).filter { it.isNotEmpty() && it.first().isLetter() }.take(2).joinToString("") { it.first().uppercase() }
 
 // DS component: Avatar
 /**
  * Avatar (Messages EqualAvatar; Equal AI Android today: ContactAvatar, CallerAvatar). Circle. Initials: tone ground
  * with tone ink, Bold at .36 of the size. Photo: the image. Equal mark: the action green with the Equal glyph at .42.
+ * No initials to show (no name, a phone number) and no photo: the neutral placeholder, bg/fill with the person glyph
+ * in text/secondary, never a tone.
  * Sizes in use: size.avatar.xxs 20, xs 24, small 32, medium 40, list 52, chat-list-compact 50, chat-list 60, xl 96.
  */
 @Composable
@@ -618,8 +620,10 @@ fun EqualAvatar(
     equalLabel: String = EqualKitStrings.BRAND_NAME,
 ) {
     val c = EqualTheme.colors
+    val letters = initialsFor(name)
     val (ground, ink) = when {
         equalMark -> c.buttonPrimary to c.textOnAction
+        photo == null && letters.isEmpty() -> c.bgFill to c.textSecondary // the neutral placeholder, never a tone
         else -> when (tone) {
             EqualAvatarTone.Green -> c.componentAvatarToneGreenGround to c.componentAvatarToneGreenInk
             EqualAvatarTone.Blue -> c.componentAvatarToneBlueGround to c.componentAvatarToneBlueInk
@@ -641,9 +645,9 @@ fun EqualAvatar(
         when {
             equalMark -> Icon(EqualGlyph, contentDescription = null, tint = ink, modifier = Modifier.width(size * 0.42f)) // DS ratio .42
             photo != null -> Image(photo, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.size(size))
-            name.isBlank() -> Icon(Icons.Filled.Person, contentDescription = null, tint = ink, modifier = Modifier.size(size * 0.5f)) // DS: no token (placeholder glyph ratio)
+            letters.isEmpty() -> Icon(Icons.Filled.Person, contentDescription = null, tint = ink, modifier = Modifier.size(size * 0.5f)) // DS: no token (placeholder glyph ratio)
             else -> Text(
-                initialsFor(name),
+                letters,
                 color = ink,
                 style = EqualTheme.text.roleLabel.copy(
                     fontWeight = FontWeight.Bold,
@@ -758,6 +762,7 @@ private fun BadgeTagAvatarPreview() {
                 EqualAvatar("Ravi Kumar", size = EqualTheme.dimens.sizeAvatarMedium)
                 EqualAvatar("Meera", size = EqualTheme.dimens.sizeAvatarList)
                 EqualAvatar("", size = EqualTheme.dimens.sizeAvatarChatList, tone = EqualAvatarTone.None)
+                EqualAvatar("+91 98765 43210", size = EqualTheme.dimens.sizeAvatarChatList)
                 EqualAvatar("Equal", size = EqualTheme.dimens.sizeAvatarChatList, equalMark = true)
             }
         }

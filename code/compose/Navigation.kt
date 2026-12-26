@@ -6,7 +6,7 @@
 //
 // Navigation · Equal DS "Navigation" (Equal AI bars). Spec: top-bar-equal-ai.json, tab-bar-equal-ai.json,
 // equal-button-equal-ai.json. Android follows iOS for every bar: the same 44 top bar with a centred title (not the
-// Material TopAppBar 64), the same two tabs and the floating Equal button (not the custom 75 pill with a 67 orb).
+// Material TopAppBar 64), the same floating pill of two tabs with the Equal button beside it (not the custom 75 pill with a 67 orb).
 package `in`.equal.ds.kit
 
 import `in`.equal.ds.EqualBrand
@@ -33,6 +33,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Chat
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.outlined.ChatBubbleOutline
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material3.Icon
@@ -42,7 +43,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
@@ -123,10 +128,13 @@ enum class EqualTab { Chats, You }
 
 // DS component: Tab bar (Old UI)
 /**
- * Tab bar · Equal AI (MainTabView): two tabs, Chats (chat ↔ chat.fill when selected → Material ChatBubbleOutline ↔
- * Chat) and You (your avatar). Selected tint text/action, unselected text/primary, micro labels. Drawn as the floating
- * bar with the Equal button floating 20 in from the right. iOS draws it in bg/glass; Android draws glass as a solid
- * slab, so here it is bg/surface with a stroke/medium hairline and elevation.level2 (D21).
+ * Tab bar · Old UI (MainTabView): a floating capsule that hugs the two tabs, Chats (chat ↔ chat.fill when selected →
+ * Material ChatBubbleOutline ↔ Chat) and You, with the Equal button to its right, 16 from it; the pair is centred in a
+ * 70 row with no bar background and no top hairline. Pill: padding 4 all round, tabs 89 × 54, 4 apart (190 × 62),
+ * fill/control in light and bg/glass in dark, a hairline stroke/subtle edge, elevation.level2. The selected tab sits on
+ * its own capsule chip of fill/subtle and is text/action; unselected text/primary; icon 24, micro label, 2 apart. You:
+ * the avatar when [userPhoto] or a name is given, else a 24 circle of fill/medium with the person glyph (12) in
+ * text/secondary; selected, it gets a 1.5 text/action ring.
  */
 @Composable
 fun EqualTabBar(
@@ -138,38 +146,53 @@ fun EqualTabBar(
     modifier: Modifier = Modifier,
     chatsLabel: String = EqualKitStrings.NAV_TAB_CHATS,
     youLabel: String = EqualKitStrings.NAV_TAB_YOU,
+    userPhoto: Painter? = null,
 ) {
     val c = EqualTheme.colors
     val d = EqualTheme.dimens
     val shape = capsule()
+    val pillFill = if (LocalKitDarkTheme.current) c.bgGlass else c.fillControl // the pill as Figma draws it
     Row(
         modifier
             .fillMaxWidth()
-            .padding(start = d.spacingScaleMedium, end = d.spacingScaleComfortable, bottom = d.spacingScaleSmall),
+            .height(70.dp), // DS: no token (tab row 70, the Equal button's box)
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(d.spacingScaleMedium),
+        horizontalArrangement = Arrangement.spacedBy(d.spacingScaleMedium, Alignment.CenterHorizontally),
     ) {
         Row(
             Modifier
-                .weight(1f)
-                .height(d.platformTabBarHeight + d.spacingScaleCompact)
                 .equalShadow(EqualElevation.Level2, shape)
-                .clip(shape)
-                .background(c.bgSurface, shape) // Android's solid slab for bg/glass chrome
-                .border(d.strokeHairline, c.strokeMedium, shape)
+                .background(pillFill, shape)
+                .border(d.strokeHairline, c.strokeSubtle, shape)
+                .padding(d.spacingScaleXs)
                 .selectableGroup(),
             verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(d.spacingScaleXs),
         ) {
-            TabItem(EqualTab.Chats, chatsLabel, selected == EqualTab.Chats, onSelect, Modifier.weight(1f)) { tint ->
+            TabItem(EqualTab.Chats, chatsLabel, selected == EqualTab.Chats, onSelect) { tint ->
                 Icon(if (selected == EqualTab.Chats) Icons.Filled.Chat else Icons.Outlined.ChatBubbleOutline, null, tint = tint, modifier = Modifier.size(d.sizeIconLarge))
             }
-            TabItem(EqualTab.You, youLabel, selected == EqualTab.You, onSelect, Modifier.weight(1f)) { tint ->
+            TabItem(EqualTab.You, youLabel, selected == EqualTab.You, onSelect) { tint ->
+                val ring = d.strokeSelection
                 Box(
                     Modifier
-                        .size(d.sizeAvatarXs + d.strokeMedium * 2)
-                        .then(if (selected == EqualTab.You) Modifier.border(d.strokeMedium, tint, CircleShape) else Modifier),
+                        .size(d.sizeAvatarXs)
+                        // The selected ring sits outside the 24 avatar, so it never changes the layout.
+                        .then(
+                            if (selected == EqualTab.You) Modifier.drawBehind {
+                                drawCircle(tint, radius = size.minDimension / 2 + ring.toPx() / 2, style = Stroke(ring.toPx()))
+                            } else Modifier,
+                        ),
                     contentAlignment = Alignment.Center,
-                ) { EqualAvatar(userName, size = d.sizeAvatarXs) }
+                ) {
+                    if (userPhoto != null || userName.isNotBlank()) {
+                        EqualAvatar(userName, size = d.sizeAvatarXs, photo = userPhoto)
+                    } else {
+                        Box(Modifier.size(d.sizeAvatarXs).background(c.fillMedium, CircleShape), contentAlignment = Alignment.Center) {
+                            Icon(Icons.Filled.Person, null, tint = c.textSecondary, modifier = Modifier.size(d.sizeIconXs))
+                        }
+                    }
+                }
             }
         }
         EqualTabButton(onTap = onEqualTap, onHold = onEqualHold)
@@ -187,9 +210,11 @@ private fun TabItem(
 ) {
     val c = EqualTheme.colors
     val tint = if (selected) c.textAction else c.textPrimary
+    val chip = capsule()
     Column(
         modifier
-            .minTapTarget()
+            .size(width = 89.dp, height = 54.dp) // DS: no token (tab 89 × 54; with 4 around, a 190 × 62 pill)
+            .then(if (selected) Modifier.background(c.fillSubtle, chip) else Modifier) // the selected tab sits on its chip
             .selectable(
                 selected = selected,
                 role = Role.Tab,
@@ -207,10 +232,11 @@ private fun TabItem(
 
 // DS component: Equal button (Old UI) (partial: draws a stand-in for the Equal button art)
 /**
- * Equal button · Equal AI (GlobalMYAButton): the assistant art at 70 with the toast shadow, floating on the tab row.
+ * Equal button · Old UI (GlobalMYAButton): a 70 box holding a 56 disc, floating beside the tab pill.
  * Tap opens the hub; hold starts a voice note (heavy haptic → LongPress here).
- * The real art is the AvatarAssistant illustration (light/dark); until it ships as an Android drawable this draws
- * DSGradient.brand (color.brand.lime → color.brand.green) with the Equal glyph.
+ * The real art is the AvatarAssistant illustration (light/dark); until it ships as an Android drawable this draws the
+ * art's own gradient, top to bottom (#76E136 → #00B140 in light, #5ACE31 → #BAFF29 in dark), with the toast shadow on
+ * the disc and the Equal mark 20 wide in text/on-action.
  */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
@@ -225,12 +251,15 @@ fun EqualTabButton(
     val c = EqualTheme.colors
     val d = EqualTheme.dimens
     val haptics = LocalHapticFeedback.current
+    val art = if (LocalKitDarkTheme.current) {
+        Brush.verticalGradient(listOf(Color(0xFF5ACE31), Color(0xFFBAFF29))) // DS: no token (Equal button art, AvatarAssistant dark)
+    } else {
+        Brush.verticalGradient(listOf(Color(0xFF76E136), Color(0xFF00B140))) // DS: no token (Equal button art, AvatarAssistant light)
+    }
     Box(
         modifier
             .size(70.dp) // DS: no token (Equal button 70, DSSize.fixed.pt70)
-            .equalShadow(EqualElevation.Toast, CircleShape)
             .clip(CircleShape)
-            .background(Brush.linearGradient(listOf(c.brandLime, c.brandGreen)), CircleShape)
             .combinedClickable(
                 role = Role.Button,
                 onClickLabel = clickLabel,
@@ -244,7 +273,15 @@ fun EqualTabButton(
             .semantics { this.contentDescription = contentDescription },
         contentAlignment = Alignment.Center,
     ) {
-        Icon(EqualGlyph, null, tint = c.textOnSecondary, modifier = Modifier.width(d.sizeIconXl)) // the label colour on the lime art, a text token
+        Box(
+            Modifier
+                .size(56.dp) // DS: no token (the disc inside the 70 art)
+                .equalShadow(EqualElevation.Toast, CircleShape)
+                .background(art, CircleShape),
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(EqualGlyph, null, tint = c.textOnAction, modifier = Modifier.width(d.sizeIconMedium)) // the mark 20 wide, the label colour on the art
+        }
     }
 }
 
@@ -271,6 +308,8 @@ private fun TabBarPreview(@PreviewParameter(TabProvider::class) tab: EqualTab) {
         Column {
             Spacer(Modifier.height(EqualTheme.dimens.spacingScaleXl))
             EqualTabBar(tab, {}, userName = "Priya Sharma", onEqualTap = {}, onEqualHold = {})
+            Spacer(Modifier.height(EqualTheme.dimens.spacingScaleMedium))
+            EqualTabBar(tab, {}, userName = "", onEqualTap = {}, onEqualHold = {})
         }
     }
 }

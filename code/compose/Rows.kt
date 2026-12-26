@@ -15,12 +15,12 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
@@ -46,6 +46,7 @@ import androidx.compose.ui.graphics.Outline
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.heading
@@ -59,7 +60,6 @@ import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 
 // ── Setting row ──────────────────────────────────────────────────────────────────────────────────────────────
 
@@ -67,10 +67,11 @@ enum class SettingRowTone { Default, Destructive }
 
 // DS component: Setting row
 /**
- * Setting row (Equal AI SettingRowView). Only the chevron row ships. spacing.layout.row-padding (12) above and below
- * (the app ships 10; the DS token is 12); icon 24 (size.layout.row-icon, D23) in a 36 slot with no
- * tile, 12 to the text; title rowTitle in text/primary, optional detail rowDetail in text/secondary; chevron in a 16
- * frame in text/secondary. Text is never faded by hand (D21). New badge: Tag · New after the title. Destructive: title
+ * Setting row (Equal AI SettingRowView). Only the chevron row ships. spacing.optical.10 above and below a 36 × 36 icon
+ * slot, so the row is 56 high with or without an icon (the text block is at least 36 high); icon 24
+ * (size.layout.row-icon, D23) with no tile, 12 to the text; title 16 SemiBold (iOS Callout emphasized → Android Title
+ * Medium) in text/primary, optional detail rowDetail in text/secondary; chevron in a 16 frame in fill/strong (decoration,
+ * not a text colour). Text is never faded by hand (D21). New badge: Tag · New after the title. Destructive: title
  * and icon in feedback/error (destructive text is a status colour, not the button/danger fill).
  */
 @Composable
@@ -92,7 +93,7 @@ fun SettingRow(
             .fillMaxWidth()
             .minTapHeight()
             .clickable(role = Role.Button, onClick = onClick)
-            .padding(vertical = d.spacingLayoutRowPadding),
+            .padding(vertical = d.spacingOptical10), // 10 above and below the 36 slot: a 56 row
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(d.spacingLayoutRowGap),
     ) {
@@ -101,9 +102,13 @@ fun SettingRow(
                 Icon(icon, contentDescription = null, tint = ink, modifier = Modifier.size(d.sizeLayoutRowIcon)) // the label's token (D20)
             }
         }
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(d.spacingScaleXxs)) {
+        Column(
+            Modifier.weight(1f).heightIn(min = 36.dp), // DS: no token (the row is 56 with or without an icon)
+            verticalArrangement = Arrangement.spacedBy(d.spacingScaleXxs, Alignment.CenterVertically),
+        ) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(d.spacingScaleSmall)) {
-                Text(title, style = EqualTheme.text.roleRowTitle, color = ink)
+                // 16 SemiBold: iOS Callout emphasized is the Material TitleMedium step of the Android scale.
+                Text(title, style = EqualTheme.text.scaleAndroidTitleMedium, color = ink)
                 if (newBadge) EqualTag(newBadgeLabel, type = EqualTagType.New)
             }
             if (detail != null) {
@@ -111,7 +116,7 @@ fun SettingRow(
             }
         }
         Box(Modifier.size(d.sizeIconSmall), contentAlignment = Alignment.Center) {
-            Icon(Icons.Filled.ChevronRight, contentDescription = null, tint = c.textSecondary, modifier = Modifier.size(d.sizeIconSmall))
+            Icon(Icons.Filled.ChevronRight, contentDescription = null, tint = c.fillStrong, modifier = Modifier.size(d.sizeIconSmall)) // decoration: fill/strong, not a text colour
         }
     }
 }
@@ -120,8 +125,8 @@ fun SettingRow(
 
 // DS component: Settings group
 /**
- * Settings group (Equal AI SettingsGroupCard). UPPERCASE header (sectionHeader, tracking 0.84, text/secondary),
- * 16 above a card: bg/surface with a stroke/subtle edge, radius layout/card 16, padding 20 × 8 on the Settings root
+ * Settings group (Equal AI SettingsGroupCard). UPPERCASE header (sectionHeader as is, text/secondary),
+ * 12 (spacing.layout.section-header-gap) above a card: bg/surface with a stroke/subtle edge, radius layout/card 16, padding 20 × 8 on the Settings root
  * (16 × 12 on detail screens: [detail] = true); rows have no fill and are split by a stroke.divider (0.5) line in
  * stroke/medium. Use [SettingsGroupDivider] between rows.
  */
@@ -134,11 +139,11 @@ fun SettingsGroup(
 ) {
     val c = EqualTheme.colors
     val d = EqualTheme.dimens
-    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(d.spacingScaleMedium)) {
+    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(d.spacingLayoutSectionHeaderGap)) { // header 12 above the card (D23)
         if (header != null) {
             Text(
                 header.uppercase(),
-                style = EqualTheme.text.roleSectionHeader.copy(letterSpacing = 0.84.sp), // DS: no token (header tracking 0.84)
+                style = EqualTheme.text.roleSectionHeader,
                 color = c.textSecondary, // supporting text, never faded by hand (D21)
                 modifier = Modifier.semantics { heading() },
             )
@@ -165,7 +170,7 @@ fun SettingsGroupDivider() = HorizontalDivider(thickness = EqualTheme.dimens.str
 
 // DS component: Toggle row
 /**
- * Toggle row. Title rowTitle, detail rowDetail in text/secondary, 12 above and below, 16 sides; a nested toggle
+ * Toggle row. Title rowTitle, detail rowDetail in text/secondary 2 below it (spacing.scale.xxs), 12 above and below, 16 sides; a nested toggle
  * (Equal AI: DS toggle; Messages: native). No fill: a row takes the colour of what it sits on (D21). The whole row
  * toggles and reads as one switch.
  */
@@ -189,7 +194,7 @@ fun ToggleRow(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(d.spacingScaleMedium),
     ) {
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(d.spacingLayoutRowTextGap)) {
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(d.spacingScaleXxs)) {
             Text(title, style = EqualTheme.text.roleRowTitle, color = c.textPrimary)
             if (detail != null) Text(detail, style = EqualTheme.text.roleRowDetail, color = c.textSecondary)
         }
@@ -205,8 +210,8 @@ fun ToggleRow(
 // DS component: Entry card
 /**
  * Entry card (Equal AI DSEntryCard): a card that opens a feature. bg/surface with a stroke/subtle edge, radius
- * layout/card 16, padding 16, a 24 icon slot (glyph 20, text/action), 12 to the text; title 14 SemiBold in
- * text/primary, detail in text/secondary; chevron 12 in text/secondary (no faded text, D21). No pressed state.
+ * layout/card 16, padding 16, a 24 icon slot (glyph 20, text/action), 12 to the text; title 14 SemiBold and detail
+ * both in text/secondary, as Figma draws them; chevron 12 in stroke/strong (no faded text, D21). No pressed state.
  */
 @Composable
 fun EntryCard(
@@ -236,13 +241,13 @@ fun EntryCard(
         }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(d.spacingLayoutRowTextGap)) {
             // 14 SemiBold, tracking -0.364: the Material TitleSmall step of the Android scale.
-            Text(title, style = EqualTheme.text.scaleAndroidTitleSmall, color = c.textPrimary)
+            Text(title, style = EqualTheme.text.scaleAndroidTitleSmall, color = c.textSecondary)
             if (detail != null) Text(detail, style = EqualTheme.text.roleRowDetail, color = c.textSecondary)
         }
         Icon(
             Icons.Filled.ChevronRight,
             contentDescription = null,
-            tint = c.textSecondary, // a glyph on its own takes a text token at 100% (D21)
+            tint = c.strokeStrong, // the chevron is decoration: stroke/strong
             modifier = Modifier.size(d.sizeIconXs),
         )
     }
@@ -312,8 +317,9 @@ private class TimelineBubbleShape(
  * (label role; "Equal AI" in sender-assistant, "You" in sender-user, the caller's name in sender-caller) 2 above
  * the text; later bubbles: no tail, no label, 4 apart. Text in timeline/message; time pinned bottom-trailing in
  * timeline/timestamp, with a hidden reserve (two figure spaces + the time in clear ink) on the last line.
- * In-call Equal AI and You: trailing, bubble-own, no avatar, max 0.80 of the screen. Caller and after-call Equal AI:
- * leading 24 avatar + 12 gap, bubble-other, max 278.4; the avatar column stays 24 wide on later bubbles.
+ * In-call Equal AI and You: trailing, bubble-own, no avatar, max 0.80 of the screen width (314.4 at 393). Caller and
+ * after-call Equal AI: leading 24 avatar + 12 gap, bubble-other, max 0.80 of the screen less the avatar and gap (278.4
+ * at 393); the avatar column stays 24 wide on later bubbles.
  */
 @Composable
 fun TimelineMessage(
@@ -345,8 +351,10 @@ fun TimelineMessage(
         withStyle(SpanStyle(color = Color.Transparent, fontSize = timeStyle.fontSize)) { append("  $time") }
     }
 
-    BoxWithConstraints(modifier.fillMaxWidth().padding(top = if (first) d.spacingOptical14 else d.spacingScaleXs)) {
-        val maxBubble = if (trailing) maxWidth * 0.80f else 278.4.dp // DS: no token (0.80 of the screen; 278.4)
+    // 0.80 of the screen width, not of the padded row; led bubbles give up the 24 avatar and the 12 gap.
+    val screenWidth = LocalConfiguration.current.screenWidthDp.dp
+    val maxBubble = if (trailing) screenWidth * 0.80f else screenWidth * 0.80f - d.sizeAvatarXs - d.spacingScaleCompact // DS: no token (0.80 of the screen)
+    Box(modifier.fillMaxWidth().padding(top = if (first) d.spacingOptical14 else d.spacingScaleXs)) {
         Row(
             Modifier.fillMaxWidth().semantics(mergeDescendants = true) {},
             horizontalArrangement = if (trailing) Arrangement.End else Arrangement.Start,

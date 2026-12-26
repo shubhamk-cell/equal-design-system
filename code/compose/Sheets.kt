@@ -25,6 +25,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -158,9 +159,11 @@ enum class SheetActionKind { Primary, Secondary, Text, Destructive, OutlinedPrim
 
 // DS component: Sheet close
 /**
- * Full-width capsule action inside Info sheet and its relatives: Callout 16, padding 14, optional 18 leading glyph.
+ * Full-width capsule action inside Info sheet and its relatives: Callout 16, every capsule kind 56 high
+ * (size.control.height-large) with 14 at the sides and no vertical padding, optional 18 leading glyph.
  * Primary: button/primary, Bold, text/on-action, 80% + .95 on press. Secondary: bg/raised with a stroke/medium edge,
- * SemiBold (component/sheet-action/secondary is deprecated, D21). Text: underlined Callout SemiBold, no capsule.
+ * SemiBold (component/sheet-action/secondary is deprecated, D21). Text: underlined Callout SemiBold, no capsule, 44 high
+ * (the min tap target).
  * Outlined (primary): action 12% fill + text/action edge. Outlined (error): #FF0000 12% + #FF0000 edge. Destructive:
  * #C50000 both themes, white Bold.
  */
@@ -226,7 +229,8 @@ fun SheetAction(
     Row(
         modifier = modifier
             .fillMaxWidth()
-            .minTapHeight()
+            // Every capsule kind is 56 tall; the Text kind has no capsule and keeps the 44 tap height.
+            .heightIn(min = if (kind == SheetActionKind.Text) d.sizeControlMinTapTarget else d.sizeControlHeightLarge)
             .graphicsLayer {
                 scaleX = scale
                 scaleY = scale
@@ -236,7 +240,7 @@ fun SheetAction(
             .background(look.fill, shape)
             .then(if (look.edge != null) Modifier.border(d.strokeThin, look.edge, shape) else Modifier)
             .clickable(interactionSource = interaction, indication = null, role = Role.Button, onClick = onClick)
-            .padding(d.spacingOptical14),
+            .padding(horizontal = d.spacingOptical14),
         horizontalArrangement = Arrangement.spacedBy(d.spacingScaleSmall, Alignment.CenterHorizontally),
         verticalAlignment = Alignment.CenterVertically,
     ) {
@@ -252,7 +256,7 @@ fun SheetAction(
  * Info sheet · Old UI (InfoSheet): an 80 3D illustration (120 for Unmute) 24 from the top, Title 2 SemiBold,
  * optional subtitle and body in text/secondary (never faded text, D21), then the Sheet actions: primary 28 below,
  * secondary 16 below that, and 32 to
- * the bottom. Close is xmark.circle.fill 16 in. Put it inside [EqualModalBottomSheet] or [EqualBottomSheetSurface].
+ * the bottom. The second action is the Text way out unless a sheet names another kind (D22). Close is xmark.circle.fill 16 in. Put it inside [EqualModalBottomSheet] or [EqualBottomSheetSurface].
  */
 @Composable
 fun InfoSheetContent(
@@ -328,7 +332,7 @@ fun InfoSheet(
                 body = EqualKitStrings.SHEET_DELETE_CHAT_BODY,
                 illustration = { Icon(Icons.Outlined.Delete, null, tint = c.textSecondary, modifier = Modifier.size(d.sizeIllustrationSmall)) },
                 primary = { SheetAction(EqualKitStrings.COMMON_DELETE, onPrimary, kind = SheetActionKind.Destructive, icon = Icons.Outlined.Delete) },
-                secondary = { SheetAction(EqualKitStrings.COMMON_CANCEL, onSecondary, kind = SheetActionKind.Secondary) },
+                secondary = { SheetAction(EqualKitStrings.COMMON_CANCEL, onSecondary, kind = SheetActionKind.Text) }, // the Text way out (D22)
             )
             InfoSheetKind.Permission -> InfoSheetContent(
                 title = EqualKitStrings.SHEET_PERMISSION_TITLE,
@@ -342,7 +346,7 @@ fun InfoSheet(
                 title = EqualKitStrings.SHEET_REVOKE_TITLE,
                 body = EqualKitStrings.SHEET_REVOKE_BODY,
                 primary = { SheetAction(EqualKitStrings.SHEET_REVOKE_ACTION, onPrimary, kind = SheetActionKind.OutlinedError) },
-                secondary = { SheetAction(EqualKitStrings.COMMON_CANCEL, onSecondary, kind = SheetActionKind.Secondary) },
+                secondary = { SheetAction(EqualKitStrings.COMMON_CANCEL, onSecondary, kind = SheetActionKind.Text) }, // the Text way out (D22)
             )
         }
     }
@@ -431,9 +435,13 @@ fun ChoiceSheet(
 
 // DS component: Dialog
 /**
- * Dialog card (Equal AI ModalDialog): bg/surface with a stroke/subtle edge, radius layout/sheet 28, max width 360, content padding 24 × 20,
- * elevation.level3. Title sheetTitle, description in text/secondary; Large destructive action + optional secondary.
- * Keep dialogs for destructive or irreversible choices.
+ * Dialog card (Equal AI ModalDialog): bg/surface with a stroke/subtle edge, radius layout/sheet 28, max width 360,
+ * elevation.level3. Padding 20 top, 24 sides, 0 bottom (20 when there is no second action). Title sheetTitle, 8 to the
+ * description in text/secondary; the actions 24 below the text: a Large destructive action with the optional Text
+ * action straight under it, no gap. A close x at the top trailing corner ([showClose], named by [closeLabel]): a 16
+ * plain close glyph in text/secondary, its box 16 from the top and trailing edges, in a 44 tap area; it calls
+ * [onDismiss]. The title keeps 24 of trailing room so it clears the x. Keep dialogs for destructive or irreversible
+ * choices.
  */
 @Composable
 fun EqualDialogCard(
@@ -444,26 +452,57 @@ fun EqualDialogCard(
     modifier: Modifier = Modifier,
     dismissLabel: String? = EqualKitStrings.COMMON_CANCEL,
     onDismiss: () -> Unit = {},
+    showClose: Boolean = true,
+    closeLabel: String = EqualKitStrings.SHEET_CLOSE,
 ) {
     val c = EqualTheme.colors
     val d = EqualTheme.dimens
     val shape = RoundedCornerShape(d.radiusLayoutSheet)
-    Column(
+    Box(
         modifier
             .widthIn(max = 360.dp) // DS: no token (dialog max width 360)
             .equalShadow(EqualElevation.Level3, shape)
             .background(c.bgSurface, shape)
             .border(d.strokeThin, c.strokeSubtle, shape)
-            .padding(horizontal = d.spacingScaleLarge, vertical = d.spacingScaleComfortable)
             .semantics { paneTitle = title },
-        verticalArrangement = Arrangement.spacedBy(d.spacingScaleSmall),
     ) {
-        Text(title, style = EqualTheme.text.roleSheetTitle, color = c.textPrimary, modifier = Modifier.semantics { heading() })
-        Text(description, style = EqualTheme.text.roleDescription, color = c.textSecondary)
-        Spacer(Modifier.height(d.spacingScaleSmall))
-        EqualButton(confirmLabel, onConfirm, kind = EqualButtonKind.Destructive, size = EqualButtonSize.Large, fullWidth = true)
-        if (dismissLabel != null) {
-            EqualButton(dismissLabel, onDismiss, kind = EqualButtonKind.Text, size = EqualButtonSize.Large, fullWidth = true)
+        Column(
+            Modifier.padding(
+                start = d.spacingScaleLarge,
+                end = d.spacingScaleLarge,
+                top = d.spacingScaleComfortable,
+                bottom = if (dismissLabel == null) d.spacingScaleComfortable else 0.dp, // the Text action closes the card
+            ),
+        ) {
+            Text(
+                title,
+                style = EqualTheme.text.roleSheetTitle,
+                color = c.textPrimary,
+                modifier = Modifier
+                    .padding(end = if (showClose) d.spacingScaleLarge else 0.dp) // keeps the title clear of the close
+                    .semantics { heading() },
+            )
+            Spacer(Modifier.height(d.spacingScaleSmall))
+            Text(description, style = EqualTheme.text.roleDescription, color = c.textSecondary)
+            Spacer(Modifier.height(d.spacingScaleLarge))
+            EqualButton(confirmLabel, onConfirm, kind = EqualButtonKind.Destructive, size = EqualButtonSize.Large, fullWidth = true)
+            if (dismissLabel != null) {
+                EqualButton(dismissLabel, onDismiss, kind = EqualButtonKind.Text, size = EqualButtonSize.Large, fullWidth = true)
+            }
+        }
+        if (showClose) {
+            Box(
+                Modifier
+                    .align(Alignment.TopEnd)
+                    // The 16 glyph box sits 16 (spacing.scale.medium) from the top and trailing edges inside its 44 target.
+                    .padding(d.spacingScaleMedium - (d.sizeControlMinTapTarget - d.sizeIconSmall) / 2)
+                    .size(d.sizeControlMinTapTarget)
+                    .clickable(role = Role.Button, onClickLabel = closeLabel, onClick = onDismiss)
+                    .semantics { contentDescription = closeLabel },
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(Icons.Filled.Close, contentDescription = null, tint = c.textSecondary, modifier = Modifier.size(d.sizeIconSmall)) // the plain x, not the circle
+            }
         }
     }
 }
@@ -472,7 +511,7 @@ fun EqualDialogCard(
 /**
  * The dialog: the card centred over the bg/overlay scrim (the one behind every sheet and dialog; component/media/scrim
  * is only for photos and video, D21), 32 from the screen edges. The platform dim is turned off so the DS scrim is the
- * only one.
+ * only one. The close x and the Text action both call [onDismissRequest].
  */
 @Composable
 fun EqualDialog(
@@ -482,6 +521,8 @@ fun EqualDialog(
     onConfirm: () -> Unit,
     onDismissRequest: () -> Unit,
     dismissLabel: String? = EqualKitStrings.COMMON_CANCEL,
+    showClose: Boolean = true,
+    closeLabel: String = EqualKitStrings.SHEET_CLOSE,
 ) {
     Dialog(
         onDismissRequest = onDismissRequest,
@@ -489,7 +530,12 @@ fun EqualDialog(
     ) {
         val window = (LocalView.current.parent as? DialogWindowProvider)?.window
         SideEffect { window?.setDimAmount(0f) }
-        EqualDialogScrim { EqualDialogCard(title, description, confirmLabel, onConfirm, dismissLabel = dismissLabel, onDismiss = onDismissRequest) }
+        EqualDialogScrim {
+            EqualDialogCard(
+                title, description, confirmLabel, onConfirm,
+                dismissLabel = dismissLabel, onDismiss = onDismissRequest, showClose = showClose, closeLabel = closeLabel,
+            )
+        }
     }
 }
 

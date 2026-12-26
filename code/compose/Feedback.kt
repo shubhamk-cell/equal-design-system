@@ -23,6 +23,7 @@ import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -48,6 +49,7 @@ import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.WifiOff
 import androidx.compose.material.icons.outlined.CheckCircle
 import androidx.compose.material.icons.outlined.Delete
+import androidx.compose.material.icons.outlined.Email
 import androidx.compose.material.icons.outlined.ReportProblem
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material.icons.filled.Error
@@ -63,13 +65,16 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.blur
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.ProgressBarRangeInfo
 import androidx.compose.ui.semantics.Role
@@ -268,7 +273,10 @@ fun EqualSkeleton(
 }
 
 // DS component: Skeleton row
-/** Skeleton row (Messages · NEW): a 52 circle and two pills (140 × 12, full × 10), 12 apart, padding 16 × 12. */
+/**
+ * Skeleton row (Messages · NEW): a 60 circle (the chat-list avatar, so it lines up with Chat row) and two pills
+ * (140 × 12, full × 10), 12 apart, padding 16 × 12: 84 high.
+ */
 @Composable
 fun SkeletonRow(modifier: Modifier = Modifier, avatar: Boolean = true, contentDescription: String = EqualKitStrings.COMMON_LOADING) {
     val d = EqualTheme.dimens
@@ -280,7 +288,7 @@ fun SkeletonRow(modifier: Modifier = Modifier, avatar: Boolean = true, contentDe
         horizontalArrangement = Arrangement.spacedBy(d.spacingScaleCompact),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        if (avatar) EqualSkeleton(EqualSkeletonShape.Circle, width = d.sizeAvatarList)
+        if (avatar) EqualSkeleton(EqualSkeletonShape.Circle, width = d.sizeAvatarChatList)
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(d.spacingScaleCompact)) {
             EqualSkeleton(EqualSkeletonShape.Bar, width = 140.dp, height = d.spacingScaleCompact) // DS: no token (bar 140)
             EqualSkeleton(EqualSkeletonShape.Bar, height = d.spacingOptical10)
@@ -361,7 +369,8 @@ fun MultiStepProgressBar(
 
 /**
  * Empty state · Old UI (EmptyStateView): art at its size, 10 above the title; title Title 3 SemiBold (cardTitle) in
- * text/primary; description in text/secondary, centred; optional full-width primary CTA 8 above. Icon art is tinted
+ * text/primary; description in text/secondary, centred; optional full-width Regular (48) primary CTA 8 above; text
+ * and action 32 from the screen edges (spacing.scale.xl). Icon art is tinted
  * text/secondary; 3D art comes from the Illustrations library (light/dark).
  */
 /** State kinds and sizes (DS 2.6.0, D23). */
@@ -436,7 +445,7 @@ fun EmptyState(
     val c = EqualTheme.colors
     val d = EqualTheme.dimens
     Column(
-        modifier.fillMaxWidth().padding(horizontal = d.spacingLayoutScreenMargin),
+        modifier.fillMaxWidth().padding(horizontal = d.spacingScaleXl), // text and action 32 from the screen edges
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         if (art != null) {
@@ -450,7 +459,7 @@ fun EmptyState(
         }
         if (actionLabel != null) {
             Spacer(Modifier.height(d.spacingScaleSmall))
-            EqualButton(actionLabel, onAction, fullWidth = true)
+            EqualButton(actionLabel, onAction, size = EqualButtonSize.Regular, fullWidth = true)
         }
     }
 }
@@ -468,10 +477,14 @@ enum class ErrorViewKind { Legacy, Prominent, Search, ConsentDenied }
 
 // DS component: Error view · Old UI
 /**
- * Error view · Old UI. Legacy: triangle 60 in text/secondary, title (default "Error"), message in text/secondary,
+ * Error view · Old UI; every kind sits 32 from the sides. Legacy: triangle 60 in text/secondary, title (default
+ * "Error"), message in text/secondary,
  * full-width Retry capsule: fill/danger-subtle behind, feedback/error edge, glyph and label (the app ships system red
- * 12% with a red edge, off-token; status colours come from the feedback tokens, D21). Prominent: art 180, title, message in
- * text/secondary, primary button, underlined "Email Support". Search: triangle 30 in text/secondary, body message,
+ * 12% with a red edge, off-token; status colours come from the feedback tokens, D21). Prominent: art 180, title, message
+ * (Body role) in text/secondary, a Regular (48) primary button, full width, 16 from the screen edges and 28 below the
+ * message, then the underlined "Email Support" (Callout SemiBold, a 16 mail glyph before it, padding 20). With
+ * [pattern] the art sits centred in a full-width band 442 high, the pattern behind it at 40% (opacity.disabled), 20
+ * above the title. Search: triangle 30 in text/secondary, body message,
  * Small primary "Retry" at hug width; 32 sides, 60 top. Consent denied: art 220, Title 1 Bold, callout in
  * text/secondary, "Allow Access", underlined "Need help?".
  */
@@ -486,12 +499,13 @@ fun ErrorView(
     onHelp: () -> Unit = {},
     actionLabel: String? = null, // default: Retry, Try again (Prominent) or Allow access (ConsentDenied)
     helpLabel: String? = null, // default: Email support (Prominent) or Need help? (ConsentDenied)
+    pattern: Painter? = null, // Prominent only: the BackgroundErrorPattern image behind the art
 ) {
     val c = EqualTheme.colors
     val d = EqualTheme.dimens
     when (kind) {
         ErrorViewKind.Legacy -> Column(
-            modifier.fillMaxWidth().padding(d.spacingLayoutScreenMargin),
+            modifier.fillMaxWidth().padding(horizontal = d.spacingScaleXl, vertical = d.spacingLayoutScreenMargin),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(d.spacingScaleSmall),
         ) {
@@ -515,31 +529,79 @@ fun ErrorView(
             }
         }
         ErrorViewKind.Prominent, ErrorViewKind.ConsentDenied -> Column(
-            modifier.fillMaxWidth().padding(horizontal = d.spacingScaleLarge),
+            modifier.fillMaxWidth(),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            val artSize = if (kind == ErrorViewKind.Prominent) 180.dp else 220.dp // DS: no token (art 180 / 220)
-            Box(Modifier.size(artSize), contentAlignment = Alignment.Center) {
-                art?.invoke() ?: StateIconArt(Icons.Outlined.ReportProblem, d.sizeIllustrationSmall)
+            val prominent = kind == ErrorViewKind.Prominent
+            val artSize = if (prominent) 180.dp else 220.dp // DS: no token (art 180 / 220)
+            if (prominent && pattern != null) {
+                // The pattern band: full width, the art centred on it, the pattern at 40% behind.
+                Box(
+                    Modifier.fillMaxWidth().height(442.dp).clipToBounds(), // DS: no token (the pattern band, 442 of the 552 art)
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Image(
+                        pattern,
+                        contentDescription = null,
+                        contentScale = ContentScale.Crop,
+                        alignment = Alignment.TopCenter,
+                        modifier = Modifier.matchParentSize().alpha(EqualTheme.values.opacityDisabled),
+                    )
+                    Box(Modifier.size(artSize), contentAlignment = Alignment.Center) {
+                        art?.invoke() ?: StateIconArt(Icons.Outlined.ReportProblem, d.sizeIllustrationSmall)
+                    }
+                }
+                Spacer(Modifier.height(d.spacingScaleComfortable))
+            } else {
+                Box(Modifier.size(artSize), contentAlignment = Alignment.Center) {
+                    art?.invoke() ?: StateIconArt(Icons.Outlined.ReportProblem, d.sizeIllustrationSmall)
+                }
+                Spacer(Modifier.height(d.spacingScaleMedium))
             }
-            Spacer(Modifier.height(d.spacingScaleMedium))
-            Text(
-                title ?: if (kind == ErrorViewKind.Prominent) EqualKitStrings.ERROR_COULDNT_LOAD else EqualKitStrings.ERROR_CONSENT_TITLE, // never "Something went wrong" alone (Playbook)
-                style = if (kind == ErrorViewKind.ConsentDenied) EqualTheme.text.roleScreenTitle else EqualTheme.text.roleSheetTitle,
-                color = c.textPrimary,
-                textAlign = TextAlign.Center,
-                modifier = Modifier.semantics { heading() },
-            )
-            Spacer(Modifier.height(d.spacingScaleSmall))
-            Text(message, style = EqualTheme.text.roleDescription, color = c.textSecondary, textAlign = TextAlign.Center)
-            Spacer(Modifier.height(d.spacingScaleXl))
-            EqualButton(actionLabel ?: if (kind == ErrorViewKind.Prominent) EqualKitStrings.ERROR_TRY_AGAIN else EqualKitStrings.ERROR_ALLOW_ACCESS, onRetry, fullWidth = true)
-            Text(
-                helpLabel ?: if (kind == ErrorViewKind.Prominent) EqualKitStrings.ERROR_EMAIL_SUPPORT else EqualKitStrings.ERROR_NEED_HELP,
-                style = EqualTheme.text.roleButton.copy(textDecoration = TextDecoration.Underline),
-                color = c.textPrimary,
-                modifier = Modifier.minTapHeight().clickable(role = Role.Button, onClick = onHelp).padding(d.spacingScaleComfortable),
-            )
+            // The text block is 32 from the screen edges.
+            Column(Modifier.fillMaxWidth().padding(horizontal = d.spacingScaleXl), horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(
+                    title ?: if (prominent) EqualKitStrings.ERROR_COULDNT_LOAD else EqualKitStrings.ERROR_CONSENT_TITLE, // never "Something went wrong" alone (Playbook)
+                    style = if (kind == ErrorViewKind.ConsentDenied) EqualTheme.text.roleScreenTitle else EqualTheme.text.roleSheetTitle,
+                    color = c.textPrimary,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.semantics { heading() },
+                )
+                Spacer(Modifier.height(d.spacingScaleSmall))
+                Text(message, style = if (prominent) EqualTheme.text.roleBody else EqualTheme.text.roleDescription, color = c.textSecondary, textAlign = TextAlign.Center)
+            }
+            Spacer(Modifier.height(if (prominent) d.spacingOptical28 else d.spacingScaleXl))
+            if (prominent) {
+                // The Prominent action: Regular (48), full width, 16 from the screen edges.
+                EqualButton(
+                    actionLabel ?: EqualKitStrings.ERROR_TRY_AGAIN,
+                    onRetry,
+                    modifier = Modifier.padding(horizontal = d.spacingLayoutScreenMargin),
+                    size = EqualButtonSize.Regular,
+                    fullWidth = true,
+                )
+                Row(
+                    Modifier.minTapHeight().clickable(role = Role.Button, onClick = onHelp).padding(d.spacingScaleComfortable),
+                    horizontalArrangement = Arrangement.spacedBy(d.spacingScaleSmall),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Icon(Icons.Outlined.Email, contentDescription = null, tint = c.textPrimary, modifier = Modifier.size(d.sizeIconSmall))
+                    // Callout SemiBold (16 SemiBold): the Material TitleMedium step of the Android scale, underlined.
+                    Text(
+                        helpLabel ?: EqualKitStrings.ERROR_EMAIL_SUPPORT,
+                        style = EqualTheme.text.scaleAndroidTitleMedium.copy(textDecoration = TextDecoration.Underline),
+                        color = c.textPrimary,
+                    )
+                }
+            } else {
+                EqualButton(actionLabel ?: EqualKitStrings.ERROR_ALLOW_ACCESS, onRetry, modifier = Modifier.padding(horizontal = d.spacingScaleXl), fullWidth = true)
+                Text(
+                    helpLabel ?: EqualKitStrings.ERROR_NEED_HELP,
+                    style = EqualTheme.text.roleButton.copy(textDecoration = TextDecoration.Underline),
+                    color = c.textPrimary,
+                    modifier = Modifier.minTapHeight().clickable(role = Role.Button, onClick = onHelp).padding(d.spacingScaleComfortable),
+                )
+            }
         }
         ErrorViewKind.Search -> Column(
             modifier.fillMaxWidth().padding(start = d.spacingScaleXl, end = d.spacingScaleXl, top = 60.dp), // DS: no token (60 top)
@@ -561,9 +623,9 @@ enum class ErrorScreenKind { SomethingWentWrong, NoInternet }
 // DS component: Error screen · Old UI
 /**
  * Error screen · Old UI (ErrorStateScreen), the full-screen first-load error: 3D art 192 (no-internet or generic),
- * 10 to the text; title Title 2 SemiBold in text/primary, message in text/secondary, 8 apart, 16 sides; a full-width
- * "Try again" in a 16-padded area; a lime 28% glow (272 circle, blur 150) rising from the bottom. TalkBack announces
- * the title.
+ * 10 to the text; title Title 2 SemiBold in text/primary, message in text/secondary, 8 apart, 32 from the sides; a
+ * full-width Regular (48) "Try again" in a 16-padded area; a lime 28% glow (272 circle; Figma's layer blur 150, a
+ * blur radius of 75 on iOS and the web) rising from the bottom. TalkBack announces the title.
  */
 @Composable
 fun ErrorScreen(
@@ -585,12 +647,14 @@ fun ErrorScreen(
                     .align(Alignment.BottomCenter)
                     .offset(y = 136.dp) // DS: no token (half the 272 glow below the edge)
                     .size(272.dp) // DS: no token (glow 272)
-                    .blur(150.dp) // DS: no token (glow blur 150)
+                    // DS: no token (Figma's layer blur 150 is a Gaussian sigma of 75, the 75 radius iOS and the web use;
+                    // Android turns a blur radius into sigma as 0.57735 × radius + 0.5, so the same glow is 129).
+                    .blur(129.dp)
                     .background(c.brandLime.copy(alpha = 0.28f), CircleShape), // DS: no token (28%)
             )
         }
         Column(
-            Modifier.align(Alignment.Center).fillMaxWidth().padding(horizontal = d.spacingScaleMedium),
+            Modifier.align(Alignment.Center).fillMaxWidth().padding(horizontal = d.spacingScaleXl), // title and message 32 from the sides
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Box(Modifier.size(192.dp), contentAlignment = Alignment.Center) { // DS: no token (art 192)
@@ -608,7 +672,7 @@ fun ErrorScreen(
             Text(message, style = EqualTheme.text.roleBody, color = c.textSecondary, textAlign = TextAlign.Center)
         }
         Box(Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(d.spacingScaleMedium)) {
-            EqualButton(retryLabel, onRetry, fullWidth = true, size = EqualButtonSize.Large)
+            EqualButton(retryLabel, onRetry, fullWidth = true, size = EqualButtonSize.Regular)
         }
     }
 }
