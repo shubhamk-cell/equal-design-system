@@ -2,17 +2,17 @@
   "id": "2026-12-27-contact-badge-icons",
   "title": "Avatar shows saved contacts; minus, flame and contact icons",
   "date": "2026-12-27T13:40:41Z",
-  "status": "approved",
+  "status": "applied",
   "source": "figma",
   "direction": "figma → repo",
   "author": "Shubham",
   "reason": "Owner, 27 Dec 2026: fix the open findings. The icon set had no minus or flame, so a stepper could not be built from it, and the Messages+revamp Avatar had no saved-contact badge, though D19 asks for one in every style.",
   "decision": "D19",
   "bump": "minor",
-  "version": null,
+  "version": "3.2.0",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-27T13:40:41Z",
-  "commit": null,
+  "commit": "3060b45",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-27T13:31:00.448Z",
@@ -104,5 +104,6 @@
       "name": "ios/minus",
       "action": "add"
     }
-  ]
+  ],
+  "appliedAt": "2026-12-27T13:41:05Z"
 }
