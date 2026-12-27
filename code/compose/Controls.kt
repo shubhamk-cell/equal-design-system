@@ -62,6 +62,7 @@ import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
@@ -656,8 +657,8 @@ fun EqualAvatar(
                 color = ink,
                 style = EqualTheme.text.roleLabel.copy(
                     fontWeight = FontWeight.Bold,
-                    fontSize = (size.value * 0.36f).sp, // DS ratio: initials at .36 of the size
-                    lineHeight = (size.value * 0.36f).sp, // DS ratio
+                    fontSize = with(LocalDensity.current) { (size * 0.36f).toSp() }, // DS ratio: initials at .36 of the size, and they stay there at large text sizes (iOS does the same)
+                    lineHeight = with(LocalDensity.current) { (size * 0.36f).toSp() }, // DS ratio
                 ),
             )
         }
