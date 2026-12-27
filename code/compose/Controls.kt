@@ -38,6 +38,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Search
@@ -607,6 +608,7 @@ fun initialsFor(name: String): String =
  * with tone ink, Bold at .36 of the size. Photo: the image. Equal mark: the action green with the Equal glyph at .42.
  * No initials to show (no name, a phone number) and no photo: the neutral placeholder, bg/fill with the person glyph
  * in text/secondary, never a tone.
+ * inContacts: a saved contact wears a contact icon, never a tick (D19). People only (never the Equal mark), at 40 and up.
  * Sizes in use: size.avatar.xxs 20, xs 24, small 32, medium 40, list 52, chat-list-compact 50, chat-list 60, xl 96.
  */
 @Composable
@@ -618,9 +620,12 @@ fun EqualAvatar(
     equalMark: Boolean = false,
     tone: EqualAvatarTone = avatarToneFor(name),
     equalLabel: String = EqualKitStrings.BRAND_NAME,
+    inContacts: Boolean = false,
+    savedContactLabel: String = EqualKitStrings.AVATAR_SAVED_CONTACT,
 ) {
     val c = EqualTheme.colors
     val letters = initialsFor(name)
+    val showsContact = inContacts && !equalMark && size >= EqualTheme.dimens.sizeAvatarMedium // below 40 it can't be read
     val (ground, ink) = when {
         equalMark -> c.buttonPrimary to c.textOnAction
         photo == null && letters.isEmpty() -> c.bgFill to c.textSecondary // the neutral placeholder, never a tone
@@ -634,12 +639,12 @@ fun EqualAvatar(
             EqualAvatarTone.None -> c.bgFill to c.textSecondary // a neutral disc with no photo (D21)
         }
     }
+    Box(modifier.size(size).semantics { contentDescription = if (equalMark) equalLabel else if (showsContact) savedContactLabel.format(name) else name }) {
     Box(
-        modifier = modifier
+        modifier = Modifier
             .size(size)
             .clip(CircleShape)
-            .background(ground, CircleShape)
-            .semantics { contentDescription = if (equalMark) equalLabel else name },
+            .background(ground, CircleShape),
         contentAlignment = Alignment.Center,
     ) {
         when {
@@ -656,6 +661,14 @@ fun EqualAvatar(
                 ),
             )
         }
+    }
+    if (showsContact) {
+        val badge = minOf(size * 0.36f, 24.dp) // DS: no token (.36 of the size, 24 at most)
+        val at = size / 2 + (size / 2 - badge / 4) * 0.70711f - badge / 2 // DS: no token (on the edge, at 45 degrees)
+        Box(Modifier.offset(at, at).size(badge).background(c.bgSurface, CircleShape), contentAlignment = Alignment.Center) {
+            Icon(Icons.Filled.AccountCircle, contentDescription = null, tint = c.textAction, modifier = Modifier.size(badge * 0.96f)) // DS ratio: Material's glyph fills 20 of 24, so .96 leaves the .1 ring
+        }
+    }
     }
 }
 
@@ -764,6 +777,8 @@ private fun BadgeTagAvatarPreview() {
                 EqualAvatar("", size = EqualTheme.dimens.sizeAvatarChatList, tone = EqualAvatarTone.None)
                 EqualAvatar("+91 98765 43210", size = EqualTheme.dimens.sizeAvatarChatList)
                 EqualAvatar("Equal", size = EqualTheme.dimens.sizeAvatarChatList, equalMark = true)
+                EqualAvatar("Ravi Kumar", size = EqualTheme.dimens.sizeAvatarMedium, inContacts = true)
+                EqualAvatar("Meera", size = EqualTheme.dimens.sizeAvatarChatList, inContacts = true)
             }
         }
     }

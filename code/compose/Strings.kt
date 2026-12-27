@@ -39,6 +39,7 @@ object EqualKitStrings {
     const val COMMON_CANCEL = "Cancel"
     const val COMMON_DELETE = "Delete"
     const val BRAND_NAME = "Equal"
+    const val AVATAR_SAVED_CONTACT = "%s, saved contact"
     const val TAG_NEW = "NEW"
 
     // Navigation

@@ -25,6 +25,7 @@
     <string name="equal_common_cancel">Cancel</string>
     <string name="equal_common_delete">Delete</string>
     <string name="equal_brand_name">Equal</string>
+    <string name="equal_avatar_saved_contact">%s, saved contact</string>
     <string name="equal_tag_new">NEW</string>
     <string name="equal_nav_back">Back</string>
     <string name="equal_nav_tab_chats">Chats</string>

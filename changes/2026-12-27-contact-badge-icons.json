@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-27-contact-badge-icons",
+  "title": "Avatar shows saved contacts; minus, flame and contact icons",
+  "date": "2026-12-27T13:40:41Z",
+  "status": "approved",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Owner, 27 Dec 2026: fix the open findings. The icon set had no minus or flame, so a stepper could not be built from it, and the Messages+revamp Avatar had no saved-contact badge, though D19 asks for one in every style.",
+  "decision": "D19",
+  "bump": "minor",
+  "version": null,
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-27T13:40:41Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-27T13:31:00.448Z",
+    "previousExport": "2026-12-26T15:53:39.707Z"
+  },
+  "base": "HEAD",
+  "notes": "Figma restore point: version 2437296896780734434. Avatar: a boolean option, In contacts, on the 35 Initials and Photo variants at 40 and up. Icons: the outlines are Apple's and Google's own. The component code has the same option. No token changes.",
+  "summary": {
+    "component add": 6,
+    "component change": 1,
+    "icon add": 6
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Icon · Android/accountCircleFill",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · Android/flame",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · Android/minus",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · iOS/accountCircleFill",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · iOS/flame",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Icon · iOS/minus",
+      "action": "add",
+      "page": "Iconography"
+    },
+    {
+      "kind": "component",
+      "name": "Avatar",
+      "action": "change",
+      "page": "Avatars",
+      "before": {
+        "variants": 64
+      },
+      "after": {
+        "variants": 64
+      }
+    },
+    {
+      "kind": "icon",
+      "name": "android/accountCircleFill",
+      "action": "add"
+    },
+    {
+      "kind": "icon",
+      "name": "android/flame",
+      "action": "add"
+    },
+    {
+      "kind": "icon",
+      "name": "android/minus",
+      "action": "add"
+    },
+    {
+      "kind": "icon",
+      "name": "ios/accountCircleFill",
+      "action": "add"
+    },
+    {
+      "kind": "icon",
+      "name": "ios/flame",
+      "action": "add"
+    },
+    {
+      "kind": "icon",
+      "name": "ios/minus",
+      "action": "add"
+    }
+  ]
+}

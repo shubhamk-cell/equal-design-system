@@ -24,6 +24,7 @@ public struct DSIcon: Hashable, Sendable {
     public let sfSymbol: String
 
     public static let add = DSIcon(meaning: "add", sfSymbol: "plus")
+    public static let accountCircleFill = DSIcon(meaning: "accountCircleFill", sfSymbol: "person.crop.circle.fill")
     public static let arrowUp = DSIcon(meaning: "arrowUp", sfSymbol: "arrow.up")
     public static let back = DSIcon(meaning: "back", sfSymbol: "chevron.backward")
     public static let bell = DSIcon(meaning: "bell", sfSymbol: "bell")
@@ -42,6 +43,7 @@ public struct DSIcon: Hashable, Sendable {
     public static let delete = DSIcon(meaning: "delete", sfSymbol: "trash")
     public static let edit = DSIcon(meaning: "edit", sfSymbol: "pencil")
     public static let errorCircle = DSIcon(meaning: "errorCircle", sfSymbol: "exclamationmark.circle.fill")
+    public static let flame = DSIcon(meaning: "flame", sfSymbol: "flame.fill")
     public static let gear = DSIcon(meaning: "gear", sfSymbol: "gear")
     public static let globe = DSIcon(meaning: "globe", sfSymbol: "globe")
     public static let info = DSIcon(meaning: "info", sfSymbol: "info.circle")
@@ -51,6 +53,7 @@ public struct DSIcon: Hashable, Sendable {
     public static let mail = DSIcon(meaning: "mail", sfSymbol: "envelope")
     public static let messageCheck = DSIcon(meaning: "messageCheck", sfSymbol: "checkmark.message")
     public static let microphone = DSIcon(meaning: "microphone", sfSymbol: "mic.fill")
+    public static let minus = DSIcon(meaning: "minus", sfSymbol: "minus")
     public static let moreVertical = DSIcon(meaning: "moreVertical", sfSymbol: "ellipsis")
     public static let mute = DSIcon(meaning: "mute", sfSymbol: "speaker.slash.fill")
     public static let offline = DSIcon(meaning: "offline", sfSymbol: "wifi.exclamationmark")

@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-26T15:53:39.707Z"
+  "exportedAt": "2026-12-27T13:31:00.448Z"
  },
  "pages": [
   {
@@ -2768,6 +2768,54 @@
      "brands": []
     },
     {
+     "id": "656:193",
+     "name": "Icon · iOS/minus",
+     "type": "component",
+     "description": "DSIcon.minus → SF Symbol minus, drawn with Image(dsIcon: .minus). Shown at 17 pt (body) Regular in a 24 frame; in code the glyph follows the text style beside it.",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "656:197",
+     "name": "Icon · iOS/flame",
+     "type": "component",
+     "description": "DSIcon.flame → SF Symbol flame.fill, drawn with Image(dsIcon: .flame). Shown at 17 pt (body) Regular in a 24 frame; in code the glyph follows the text style beside it.",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "656:201",
+     "name": "Icon · iOS/accountCircleFill",
+     "type": "component",
+     "description": "DSIcon.accountCircleFill → SF Symbol person.crop.circle.fill, drawn with Image(dsIcon: .accountCircleFill). Shown at 17 pt (body) Regular in a 24 frame; in code the glyph follows the text style beside it. The saved-contact badge on avatars (D19): never a tick.",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
      "id": "46:428",
      "name": "Icon · Android/search",
      "type": "component",
@@ -4228,6 +4276,54 @@
      "name": "Icon · Android/checkCircleFill",
      "type": "component",
      "description": "DSIcon.checkCircleFill on Android → Material Icons check_circle (Filled), 24 dp. Compose: Icons.Filled.CheckCircle. Drawn here from the outlined glyph: the same circle, filled, with the same tick knocked out.",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "656:204",
+     "name": "Icon · Android/minus",
+     "type": "component",
+     "description": "DSIcon.minus on Android → Material Icons remove (Filled), 24 dp. Compose: Icons.Filled.Remove. Filled where the iOS SF Symbol is .fill, Outlined where it is an outline.",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "656:207",
+     "name": "Icon · Android/flame",
+     "type": "component",
+     "description": "DSIcon.flame on Android → Material Icons local_fire_department (Filled), 24 dp. Compose: Icons.Filled.LocalFireDepartment. Filled where the iOS SF Symbol is .fill, Outlined where it is an outline.",
+     "size": {
+      "width": 24,
+      "height": 24
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [],
+     "textStyles": [],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "656:210",
+     "name": "Icon · Android/accountCircleFill",
+     "type": "component",
+     "description": "DSIcon.accountCircleFill on Android → Material Icons account_circle (Filled), 24 dp. Compose: Icons.Filled.AccountCircle. Filled where the iOS SF Symbol is .fill, Outlined where it is an outline. The saved-contact badge on avatars (D19): never a tick.",
      "size": {
       "width": 24,
       "height": 24
@@ -9686,7 +9782,7 @@
    "documentationFrame": {
     "id": "30:17",
     "width": 1600,
-    "height": 2452
+    "height": 2482
    },
    "intro": [
     "COMPONENTS",
@@ -9815,12 +9911,12 @@
       "x": 80,
       "y": 2118,
       "width": 1440,
-      "height": 238
+      "height": 268
      },
      "image": {
       "file": "assets/figma/avatars/30-366.png",
       "width": 1440,
-      "height": 238
+      "height": 268
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -9831,7 +9927,7 @@
      "id": "27:122",
      "name": "Avatar",
      "type": "component-set",
-     "description": "Avatar · Messages+revamp · NEW (Old UI uses Contact avatar). Circle. Initials: tone ground with tone ink, Bold at .36 of the size, one or two letters. Photo: set an image fill on the variant (placeholder shown). Equal mark: the action green with the Equal glyph at .42 (white on #007A2C light, black on #1FD661 dark). Sizes: 24 faces in a line, 32 header, 40 rows, 52 list, 60 chat list, 96 profile. Tone is picked from the name hash, never by hand. iOS: EqualAvatar. Android follows iOS; not built yet (Messages+revamp). Old UI Android today: ContactAvatar, CallerAvatar.\nNo expert seal: agents carry no verified badge (removed 11 Dec 2026).\nSizes in use: 20, 24, 32, 40, 52, 60 (chat list; shrinks to 50 while the row pills scroll) and 96 (profile, info, onboarding). Removed: 80 and tone red (0 uses; the tone cycle is green, blue, purple, orange, teal, pink).",
+     "description": "Avatar · Messages+revamp · NEW (Old UI uses Contact avatar). Circle. Initials: tone ground with tone ink, Bold at .36 of the size, one or two letters. Photo: set an image fill on the variant (placeholder shown). Equal mark: the action green with the Equal glyph at .42 (white on #007A2C light, black on #1FD661 dark). Sizes: 24 faces in a line, 32 header, 40 rows, 52 list, 60 chat list, 96 profile. Tone is picked from the name hash, never by hand. iOS: EqualAvatar. Android follows iOS; not built yet (Messages+revamp). Old UI Android today: ContactAvatar, CallerAvatar.\nNo expert seal: agents carry no verified badge (removed 11 Dec 2026).\nSizes in use: 20, 24, 32, 40, 52, 60 (chat list; shrinks to 50 while the row pills scroll) and 96 (profile, info, onboarding). Removed: 80 and tone red (0 uses; the tone cycle is green, blue, purple, orange, teal, pink).\nIn contacts (off by default): a saved contact wears a contact icon, never a tick (D19). iOS: SF Symbol person.crop.circle.fill; Android: Material account_circle (Filled). text/action on a bg/surface ring of 0.1 of the badge; the badge is 0.36 of the size (max 24), bottom-right, inside the avatar's frame. The same badge as Contact avatar in Old UI. Only on people (Initials, Photo) and only at 40 and up: below that it can't be read, so leave it off. Never on the Equal mark (D18).",
      "size": {
       "width": 590,
       "height": 984
@@ -9840,6 +9936,11 @@
       "Initials": {
        "type": "text",
        "default": "GS",
+       "options": null
+      },
+      "In contacts": {
+       "type": "boolean",
+       "default": false,
        "options": null
       },
       "Type": {
@@ -10266,6 +10367,7 @@
       }
      ],
      "tokens": [
+      "color.bg.surface",
       "color.button.primary",
       "color.component.avatar-tone.blue.ground",
       "color.component.avatar-tone.blue.ink",
@@ -10280,6 +10382,7 @@
       "color.component.avatar-tone.teal.ground",
       "color.component.avatar-tone.teal.ink",
       "color.fill.medium",
+      "color.text.action",
       "color.text.on-action",
       "color.text.secondary"
      ],

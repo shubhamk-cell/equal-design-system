@@ -115,6 +115,10 @@ public enum EqualKitStrings {
     public static var photo: String {
         String(localized: "equal.avatar.photo", defaultValue: "Photo", table: table, comment: "Avatar photo with no name given")
     }
+    public static func savedContact(_ name: String) -> String {
+        String(localized: "equal.avatar.saved_contact", defaultValue: "\(name), saved contact", table: table,
+               comment: "Avatar of a person in the user's contacts")
+    }
     public static var avatarDefault: String {
         String(localized: "equal.avatar.default", defaultValue: "Avatar", table: table, comment: "Avatar with no name and no photo")
     }

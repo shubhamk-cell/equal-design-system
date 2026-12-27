@@ -2,6 +2,15 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 3.2.0 (2026-12-27)
+
+From the Figma export of 2026-12-27T13:31:00.448Z. A minor release: three icons and one component option are added. No token changes: 750 tokens, 62 text styles, 318 icons, 130 components.
+
+- **Icons, iOS and Android:** `minus` (SF Symbol `minus`, Material `remove`), so a stepper has both halves; `flame` (`flame.fill`, `local_fire_department`); `accountCircleFill` (`person.crop.circle.fill`, `account_circle` Filled), the saved-contact mark.
+- **Avatar has In contacts,** off by default. A saved contact wears the contact icon badge, never a tick (D19), now in Messages+revamp as well as in Old UI's Contact avatar: `color.text.action` on a `color.bg.surface` ring, .36 of the size and 24 at most, at the bottom right. Only on people, and only at 40 and up, where it can be read. Never on the Equal mark.
+- **In code:** `inContacts` on `EqualAvatar` (SwiftUI, Compose) and `Avatar` (React), off by default, so nothing changes until it is used. The accessibility label becomes "Asha Rao, saved contact". The three icons are in each kit.
+- **Checked:** the badge was rendered in SwiftUI and React beside Figma, light and dark. Compose compiles with it and has not been rendered.
+
 ## 3.1.0 (2026-12-25)
 
 From the Figma export of 2026-12-24T11:51:38Z, the same export as 3.0.0. A minor release: the repository now holds the component code. No token, text style, component or icon is added, changed or removed: 750 tokens, 62 text styles, 310 icons, 130 components.

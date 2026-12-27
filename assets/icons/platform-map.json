@@ -5,6 +5,11 @@
   "android": "assets/icons/android/accountcircle.svg"
  },
  {
+  "name": "accountCircleFill",
+  "ios": "assets/icons/ios/accountcirclefill.svg",
+  "android": "assets/icons/android/accountcirclefill.svg"
+ },
+ {
   "name": "add",
   "ios": "assets/icons/ios/add.svg",
   "android": "assets/icons/android/add.svg"
@@ -190,6 +195,11 @@
   "android": "assets/icons/android/exclamationmark-circle.svg"
  },
  {
+  "name": "flame",
+  "ios": "assets/icons/ios/flame.svg",
+  "android": "assets/icons/android/flame.svg"
+ },
+ {
   "name": "gear",
   "ios": "assets/icons/ios/gear.svg",
   "android": "assets/icons/android/gear.svg"
@@ -278,6 +288,11 @@
   "name": "microphone",
   "ios": "assets/icons/ios/microphone.svg",
   "android": "assets/icons/android/microphone.svg"
+ },
+ {
+  "name": "minus",
+  "ios": "assets/icons/ios/minus.svg",
+  "android": "assets/icons/android/minus.svg"
  },
  {
   "name": "missedCall",

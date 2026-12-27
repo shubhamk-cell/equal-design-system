@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | [Avatar shows saved contacts; minus, flame and contact icons](#2026-12-27-contact-badge-icons) | - | approved | figma | Shubham | Shubham |
 | 2026-12-25 | [The repository holds the component code](#2026-12-25-component-code) | 3.1.0 | applied | repo | Shubham | Shubham |
 | 2026-12-24 | [The two styles are named Old UI and Messages+revamp](#2026-12-24-style-names) | 3.0.0 | applied | figma | Shubham | Shubham |
 | 2026-12-23 | [Action chip and Suggestion chip are one component](#2026-12-23-one-action-chip) | 2.7.0 | applied | figma | Shubham | Shubham |
@@ -24,6 +25,34 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## Avatar shows saved contacts; minus, flame and contact icons
+<a id="2026-12-27-contact-badge-icons"></a>
+
+- **Id:** `2026-12-27-contact-badge-icons` · **Status:** approved · **Version:** unreleased (minor)
+- **Why:** Owner, 27 Dec 2026: fix the open findings. The icon set had no minus or flame, so a stepper could not be built from it, and the Messages+revamp Avatar had no saved-contact badge, though D19 asks for one in every style.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-27T13:40:41Z
+- **Approved by:** Shubham, 2026-12-27T13:40:41Z
+- **Decision:** D19
+- **Landed:** Figma export 2026-12-27T13:31:00.448Z
+- **Notes:** Figma restore point: version 2437296896780734434. Avatar: a boolean option, In contacts, on the 35 Initials and Photo variants at 40 and up. Icons: the outlines are Apple's and Google's own. The component code has the same option. No token changes.
+- **Summary:** 6 component add, 1 component change, 6 icon add
+
+| What | Name | Before | After |
+|---|---|---|---|
+| add component | `Icon · Android/accountCircleFill` |  |  |
+| add component | `Icon · Android/flame` |  |  |
+| add component | `Icon · Android/minus` |  |  |
+| add component | `Icon · iOS/accountCircleFill` |  |  |
+| add component | `Icon · iOS/flame` |  |  |
+| add component | `Icon · iOS/minus` |  |  |
+| change component | `Avatar` | variants: 64 | variants: 64 |
+| add icon | `android/accountCircleFill` |  |  |
+| add icon | `android/flame` |  |  |
+| add icon | `android/minus` |  |  |
+| add icon | `ios/accountCircleFill` |  |  |
+| add icon | `ios/flame` |  |  |
+| add icon | `ios/minus` |  |  |
 
 ## The repository holds the component code
 <a id="2026-12-25-component-code"></a>

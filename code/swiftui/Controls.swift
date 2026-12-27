@@ -611,6 +611,7 @@ public struct EqualGlyph: Shape {
 /// the size. Photo: an image fill. Equal mark: the action green with the Equal glyph at .42. Tone comes from the name
 /// hash, never by hand (cycle: green, blue, purple, orange, teal, pink). With no initials to show (no name, a phone
 /// number) it is the neutral placeholder: a bg.fill ground with the person glyph in text.secondary, never a tone.
+/// `inContacts`: a saved contact wears a contact icon, never a tick (D19). People only, at 40 and up.
 public struct EqualAvatar: View {
     public enum Kind: Sendable { case initials(String), photo(Image), equalMark }
     public enum Size: CaseIterable, Sendable {
@@ -660,10 +661,18 @@ public struct EqualAvatar: View {
     var kind: Kind
     var size: Size
     var accessibilityName: String?
+    var inContacts: Bool
 
-    public init(_ kind: Kind, size: Size = .s40, accessibilityName: String? = nil) {
-        self.kind = kind; self.size = size; self.accessibilityName = accessibilityName
+    public init(_ kind: Kind, size: Size = .s40, accessibilityName: String? = nil, inContacts: Bool = false) {
+        self.kind = kind; self.size = size; self.accessibilityName = accessibilityName; self.inContacts = inContacts
     }
+
+    /// The badge shows on people only (never the Equal mark, D18) and only where it can be read (40 and up).
+    private var showsContact: Bool {
+        if case .equalMark = kind { return false }
+        return inContacts && size.points >= EqualTokens.Size.avatarMedium
+    }
+    private func label(_ name: String) -> String { showsContact ? EqualKitStrings.savedContact(name) : name }
 
     static func initials(of name: String) -> String {
         // Letters only: a phone number or emoji gets no initials (the avatar falls back to the person glyph).
@@ -684,7 +693,7 @@ public struct EqualAvatar: View {
                             .font(.system(size: d * 0.5)) // DS: no token (glyph at .5 of size)
                             .foregroundStyle(EqualTokens.Color.textSecondary)
                     }
-                    .accessibilityLabel(accessibilityName ?? (name.isEmpty ? EqualKitStrings.avatarDefault : name))
+                    .accessibilityLabel(label(accessibilityName ?? (name.isEmpty ? EqualKitStrings.avatarDefault : name)))
                 } else {
                     let tone = Tone.forName(name)
                     Circle().fill(tone.ground).overlay {
@@ -692,12 +701,12 @@ public struct EqualAvatar: View {
                             .font(.custom(EqualTokens.Typography.familyBase, fixedSize: d * 0.36).weight(.bold)) // DS: no token (.36 of size)
                             .foregroundStyle(tone.ink)
                     }
-                    .accessibilityLabel(accessibilityName ?? name)
+                    .accessibilityLabel(label(accessibilityName ?? name))
                 }
             case .photo(let image):
                 image.resizable().scaledToFill().frame(width: d, height: d).clipShape(Circle())
                     .background(Circle().fill(EqualTokens.Color.bgFill)) // the neutral disc behind a missing photo
-                    .accessibilityLabel(accessibilityName ?? EqualKitStrings.photo)
+                    .accessibilityLabel(label(accessibilityName ?? EqualKitStrings.photo))
             case .equalMark:
                 Circle().fill(EqualTokens.Color.buttonPrimary).overlay {
                     EqualGlyph().foregroundStyle(EqualTokens.Color.textOnAction) // a glyph takes a text token
@@ -707,6 +716,19 @@ public struct EqualAvatar: View {
             }
         }
         .frame(width: d, height: d)
+        .overlay(alignment: .topLeading) {
+            if showsContact {
+                let b = min(24, d * 0.36) // DS: no token (the badge is .36 of the size, 24 at most)
+                let at = d / 2 + (d / 2 - b / 4) / 2.0.squareRoot() - b / 2 // DS: no token (on the edge, at 45 degrees)
+                Image(dsIcon: .accountCircleFill).resizable().scaledToFit()
+                    .foregroundStyle(EqualTokens.Color.textAction)
+                    .frame(width: b * 0.8, height: b * 0.8) // DS: no token (a ring of .1 of the badge)
+                    .frame(width: b, height: b)
+                    .background(Circle().fill(EqualTokens.Color.bgSurface))
+                    .offset(x: at, y: at)
+                    .accessibilityHidden(true) // the label says "saved contact"
+            }
+        }
         .accessibilityAddTraits(.isImage)
     }
 }
@@ -811,6 +833,7 @@ public struct EqualAvatar: View {
             ForEach(EqualAvatar.Size.allCases, id: \.self) { EqualAvatar(.equalMark, size: $0) }
         }
         EqualAvatar(.photo(Image(dsIcon: .person)), size: .s96, accessibilityName: "Asha")
+        HStack { ForEach([EqualAvatar.Size.s32, .s40, .s52, .s60, .s96], id: \.self) { EqualAvatar(.initials("Asha Rao"), size: $0, inContacts: true) } }
     }
     .padding(EqualTokens.Spacing.layoutScreenMargin)
     .background(EqualTokens.Color.bgPrimary)

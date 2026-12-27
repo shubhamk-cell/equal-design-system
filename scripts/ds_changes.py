@@ -89,6 +89,8 @@ def component_index(doc):
     out = {}
     for page in doc.get('pages', []):
         for c in page.get('components', []):
+            if re.match(r'Icon · (iOS|Android)/', c['name']):      # listed once, as an icon
+                continue
             out[c['name']] = {'page': page.get('name'), 'variants': len(c.get('variants') or []),
                               'props': sorted((c.get('properties') or {}).keys()), 'description': c.get('description', '')}
     return out
@@ -130,8 +132,15 @@ def diff(old_ref, new_ref=None):
     for n in sorted(set(oc) & set(nc)):
         a, b = oc[n], nc[n]
         if (a['variants'], a['props']) != (b['variants'], b['props']):
-            items.append({'kind': 'component', 'name': n, 'action': 'change', 'page': b['page'],
-                          'before': {'variants': a['variants']}, 'after': {'variants': b['variants']}})
+            gone, came = [p for p in a['props'] if p not in b['props']], [p for p in b['props'] if p not in a['props']]
+            before, after = {}, {}
+            if a['variants'] != b['variants']:
+                before['variants'], after['variants'] = a['variants'], b['variants']
+            if gone:
+                before['options removed'] = ', '.join(gone)
+            if came:
+                after['options added'] = ', '.join(came)
+            items.append({'kind': 'component', 'name': n, 'action': 'change', 'page': b['page'], 'before': before, 'after': after})
         elif a['description'] != b['description']:
             items.append({'kind': 'component', 'name': n, 'action': 'describe', 'page': b['page']})
     oi = {(i['family'], i['name']) for i in load_at(old_ref, FILES['icons'])}

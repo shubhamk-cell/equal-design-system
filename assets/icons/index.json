@@ -8,6 +8,14 @@
   "file": "assets/icons/android/accountcircle.svg"
  },
  {
+  "id": "656:210",
+  "figmaName": "Icon · Android/accountCircleFill",
+  "family": "android",
+  "name": "accountCircleFill",
+  "size": 24,
+  "file": "assets/icons/android/accountcirclefill.svg"
+ },
+ {
   "id": "46:440",
   "figmaName": "Icon · Android/add",
   "family": "android",
@@ -304,6 +312,14 @@
   "file": "assets/icons/android/exclamationmark-circle.svg"
  },
  {
+  "id": "656:207",
+  "figmaName": "Icon · Android/flame",
+  "family": "android",
+  "name": "flame",
+  "size": 24,
+  "file": "assets/icons/android/flame.svg"
+ },
+ {
   "id": "46:444",
   "figmaName": "Icon · Android/gear",
   "family": "android",
@@ -446,6 +462,14 @@
   "name": "microphone",
   "size": 24,
   "file": "assets/icons/android/microphone.svg"
+ },
+ {
+  "id": "656:204",
+  "figmaName": "Icon · Android/minus",
+  "family": "android",
+  "name": "minus",
+  "size": 24,
+  "file": "assets/icons/android/minus.svg"
  },
  {
   "id": "46:432",
@@ -744,6 +768,14 @@
   "file": "assets/icons/ios/accountcircle.svg"
  },
  {
+  "id": "656:201",
+  "figmaName": "Icon · iOS/accountCircleFill",
+  "family": "ios",
+  "name": "accountCircleFill",
+  "size": 24,
+  "file": "assets/icons/ios/accountcirclefill.svg"
+ },
+ {
   "id": "45:548",
   "figmaName": "Icon · iOS/add",
   "family": "ios",
@@ -1040,6 +1072,14 @@
   "file": "assets/icons/ios/exclamationmark-circle.svg"
  },
  {
+  "id": "656:197",
+  "figmaName": "Icon · iOS/flame",
+  "family": "ios",
+  "name": "flame",
+  "size": 24,
+  "file": "assets/icons/ios/flame.svg"
+ },
+ {
   "id": "45:552",
   "figmaName": "Icon · iOS/gear",
   "family": "ios",
@@ -1182,6 +1222,14 @@
   "name": "microphone",
   "size": 24,
   "file": "assets/icons/ios/microphone.svg"
+ },
+ {
+  "id": "656:193",
+  "figmaName": "Icon · iOS/minus",
+  "family": "ios",
+  "name": "minus",
+  "size": 24,
+  "file": "assets/icons/ios/minus.svg"
  },
  {
   "id": "45:540",
