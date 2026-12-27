@@ -47,15 +47,19 @@ with `approve <id>`, `reject <id> because …`, or a reason for any `Reason need
 
 ### 4. Apply, only after approval
 
-The owner's `approve <id>` covers everything below for that change, and nothing else.
+The owner's `approve <id>` covers everything below for that change, and nothing else. So does his approval on the DS desk
+(decision D26): the equal-ds plugin's Ship loop starts by itself, from his chat or from the hourly desk run on his Mac.
 
 - **Figma → repo:**
   1. `ds_changes.py approve <id> --by <name>`.
   2. Merge `sync/<date>` into `main`. Set the version by the entry's `bump` (`package.json`, the export metadata) and
-     add the release notes to `CHANGELOG.md`.
+     add the release notes to `CHANGELOG.md`. **Steps 1 to 4 are one command** once the notes are written:
+     `python3 scripts/release.py <id> --only "<the names that were approved>"` (`--plan` shows it first). It stops if the
+     change holds anything not named, if a check fails (the record goes back as it was) or if the site doesn't come up.
+     Run the same line again to carry on. `--check` says whether GitHub, the site and the plugin hold the same version.
   3. `ds_changes.py apply <id> --version <v> --commit <sha>`, then `render`, then `check_sync.py`.
   4. Commit and push (README: the personal account). `sh scripts/deploy_vercel.sh` (it also builds the plugin data
-     bundle, so installed plugins pick the change up within a day).
+     bundle, so installed plugins pick the change up within the hour).
   5. Add the row to the changelog page in Figma.
 - **Repo or app → Figma:**
   1. `approve`, then make the change in Figma through `use_figma`: the variable, aliased and scoped like its

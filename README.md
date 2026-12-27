@@ -80,7 +80,7 @@ Lengths are dp, text sizes sp, durations milliseconds. Dark values are in `value
 | `assets/figma/` | An image of every documentation section of the Figma file. |
 | `apps/` | What the apps ship today, for comparison. Not generated from Figma. |
 | `figma/` | The raw export everything is generated from (including the layers of every documentation section, which the website draws live), and the scripts that take it. |
-| `scripts/` | `ingest.py` generates, `check_sync.py` verifies, `code_index.py` indexes the component code, `build_site.py` builds the website, `change_visuals.py` works out what each change looked like before and after. Python 3.9 or later, no dependencies. |
+| `scripts/` | `ingest.py` generates, `check_sync.py` verifies, `code_index.py` indexes the component code, `build_site.py` builds the website, `change_visuals.py` works out what each change looked like before and after. `release.py` ships an approved change in one command; `test_release.py` tests that on copies. Python 3.9 or later, no dependencies. |
 | `site/` | The website's source. |
 
 ## Token names
