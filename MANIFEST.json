@@ -2453,8 +2453,8 @@
    "sha256": "e902a469702e05c07ba8c2743f0dd71a9e67299291e86c89555a2949669f7d41"
   },
   "code/compose/Controls.kt": {
-   "bytes": 38814,
-   "sha256": "9a5347b4f7c5dd96b03ebf723a272b67d77726ede33dcc885b26f7d8e4b8928b"
+   "bytes": 38982,
+   "sha256": "782cfe3436b7b1bab42d4f4bb5be9a964ad8b1858358fed9462f0a23c185f55c"
   },
   "code/compose/EqualKitBridge.kt": {
    "bytes": 7472,
