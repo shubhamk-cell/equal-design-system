@@ -21,57 +21,18 @@
   "base": "HEAD",
   "notes": "Figma restore point: version 2437296896780734434. Avatar: a boolean option, In contacts, on the 35 Initials and Photo variants at 40 and up. Icons: the outlines are Apple's and Google's own. The component code has the same option. No token changes.",
   "summary": {
-    "component add": 6,
     "component change": 1,
     "icon add": 6
   },
   "items": [
     {
       "kind": "component",
-      "name": "Icon · Android/accountCircleFill",
-      "action": "add",
-      "page": "Iconography"
-    },
-    {
-      "kind": "component",
-      "name": "Icon · Android/flame",
-      "action": "add",
-      "page": "Iconography"
-    },
-    {
-      "kind": "component",
-      "name": "Icon · Android/minus",
-      "action": "add",
-      "page": "Iconography"
-    },
-    {
-      "kind": "component",
-      "name": "Icon · iOS/accountCircleFill",
-      "action": "add",
-      "page": "Iconography"
-    },
-    {
-      "kind": "component",
-      "name": "Icon · iOS/flame",
-      "action": "add",
-      "page": "Iconography"
-    },
-    {
-      "kind": "component",
-      "name": "Icon · iOS/minus",
-      "action": "add",
-      "page": "Iconography"
-    },
-    {
-      "kind": "component",
       "name": "Avatar",
       "action": "change",
       "page": "Avatars",
-      "before": {
-        "variants": 64
-      },
+      "before": {},
       "after": {
-        "variants": 64
+        "options added": "In contacts"
       }
     },
     {

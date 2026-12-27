@@ -36,17 +36,11 @@ Every change to the Equal design system, from Figma, this repository or an app b
 - **Decision:** D19
 - **Landed:** commit `3060b45`, Figma export 2026-12-27T13:31:00.448Z
 - **Notes:** Figma restore point: version 2437296896780734434. Avatar: a boolean option, In contacts, on the 35 Initials and Photo variants at 40 and up. Icons: the outlines are Apple's and Google's own. The component code has the same option. No token changes.
-- **Summary:** 6 component add, 1 component change, 6 icon add
+- **Summary:** 1 component change, 6 icon add
 
 | What | Name | Before | After |
 |---|---|---|---|
-| add component | `Icon · Android/accountCircleFill` |  |  |
-| add component | `Icon · Android/flame` |  |  |
-| add component | `Icon · Android/minus` |  |  |
-| add component | `Icon · iOS/accountCircleFill` |  |  |
-| add component | `Icon · iOS/flame` |  |  |
-| add component | `Icon · iOS/minus` |  |  |
-| change component | `Avatar` | variants: 64 | variants: 64 |
+| change component | `Avatar` |  | options added: In contacts |
 | add icon | `android/accountCircleFill` |  |  |
 | add icon | `android/flame` |  |  |
 | add icon | `android/minus` |  |  |
