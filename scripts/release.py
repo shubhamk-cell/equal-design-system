@@ -146,6 +146,14 @@ def deliver():
     print('plugin     its own copy is DS %s, checks pass' % bundled().get('version'))
 
 
+def carries(head, c):
+    """Does commit c hold the same design system as head? Commits that touch only scripts and docs change nothing people get."""
+    if same(head, c or ''):
+        return True
+    return bool(c) and subprocess.run(['git', '-C', ROOT, 'diff', '--quiet', c, head, '--', 'tokens', 'dist', 'components', 'code', 'assets', 'figma', 'apps', 'changes', 'package.json'],
+                                      capture_output=True).returncode == 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('id', nargs='?'); ap.add_argument('--only', default=''); ap.add_argument('--by', default='Shubham')
@@ -155,8 +163,8 @@ def main():
         head, l, b = git('rev-parse', 'HEAD'), live(), bundled()
         dirty = git('status', '--porcelain')
         rows = [('repository', version(), head[:7], not dirty), ('GitHub', '', git('rev-parse', 'origin/main')[:7], git('rev-parse', 'origin/main') == head),
-                ('live data', l.get('dsVersion') or l.get('error'), (l.get('commit') or '')[:7], same(head, l.get('commit') or '')),
-                ('plugin copy', b.get('version'), (b.get('commit') or '')[:7], same(head, b.get('commit') or ''))]
+                ('live data', l.get('dsVersion') or l.get('error'), (l.get('commit') or '')[:7], carries(head, l.get('commit'))),
+                ('plugin copy', b.get('version'), (b.get('commit') or '')[:7], carries(head, b.get('commit')))]
         for n, v, c, good in rows:
             print('%-12s %-8s %-8s %s' % (n, v or '', c, 'ok' if good else 'uncommitted changes' if n == 'repository' else 'behind'))
         sys.exit(0 if all(r[3] for r in rows) else 1)
