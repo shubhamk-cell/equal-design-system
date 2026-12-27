@@ -95,6 +95,7 @@ try:
     cur = os.path.join(MATE, '.equal-ds/ds/current'); ok('an installed plugin, older than this one, takes the new data', os.path.exists(cur) and open(cur).read().startswith(v1), o)
     c, o = sh([sys.executable, INST + '/skills/equal-ds/scripts/tokens.py', name], T, **mate)
     want = str(e['items'][0].get('after') or ''); n = re.findall(r'\d+', want)
+    ok('and the written motion guide, which quotes the value in a sentence, follows it', '`%s` (%s' % (name, n[-1] if (n := re.findall(r'\d+', str(e['items'][0].get('after') or ''))) else '?') in open(os.path.join(os.path.dirname(cur), open(cur).read().strip(), 'references/foundations/motion.md')).read())
     ok('and answers with the new value', c == 0 and n and n[-1] in o, (want, o))
     print('\n%s' % ('%d failed' % fails if fails else 'All passed'))
 finally:
