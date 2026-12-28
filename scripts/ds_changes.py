@@ -143,6 +143,8 @@ def diff(old_ref, new_ref=None):
             items.append({'kind': 'component', 'name': n, 'action': 'change', 'page': b['page'], 'before': before, 'after': after})
         elif a['description'] != b['description']:
             items.append({'kind': 'component', 'name': n, 'action': 'describe', 'page': b['page']})
+        elif a['page'] != b['page']:      # the same component on another page: its key and its instances stay as they were
+            items.append({'kind': 'component', 'name': n, 'action': 'move', 'page': b['page'], 'before': {'page': a['page']}, 'after': {'page': b['page']}})
     oi = {(i['family'], i['name']) for i in load_at(old_ref, FILES['icons'])}
     ni = {(i['family'], i['name']) for i in load_at(new_ref, FILES['icons'])}
     for f, n in sorted(ni - oi):

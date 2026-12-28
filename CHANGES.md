@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | [Components live with their kind, not with a feature](#2026-12-28-components-live-with-their-kind) | 3.3.3 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [No toast has a red background](#2026-12-28-no-toast-has-a-red-background) | 3.3.2 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [The Equal button in the tab bar follows light and dark](#2026-12-28-tab-bar-button-follows-theme) | 3.3.1 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [First hello: 15 components and 22 colours](#2026-12-28-first-hello-15-components-and-22-colours) | 3.3.0 | applied | figma | Shubham | Shubham |
@@ -29,6 +30,36 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## Components live with their kind, not with a feature
+<a id="2026-12-28-components-live-with-their-kind"></a>
+
+- **Id:** `2026-12-28-components-live-with-their-kind` · **Status:** applied · **Version:** 3.3.3 (patch)
+- **Why:** Shubham, 28 Dec 2026: “the DS should not have feature based components … new components should actually go where they should exist, like a page on cards, toasts, etc. no feature based pages.” The First hello page held 15 components of seven kinds, so nobody looking for a card or a button would have found them.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-28T10:44:58Z
+- **Approved by:** Shubham, 2026-12-28T10:44:58Z
+- **Decision:** D39
+- **Landed:** Figma export 2026-12-28T10:40:18.089Z
+- **Notes:** Every component keeps its key and its instances. The documentation sections moved with them; three sections that explained two kinds were split. A check now fails on a page that is not a kind.
+- **Summary:** 15 component move
+
+| What | Name | Before | After |
+|---|---|---|---|
+| move component | `Call seal` | page: First hello · Old UI | page: Chips, badges & tags |
+| move component | `Call stage` | page: First hello · Old UI | page: Call surfaces |
+| move component | `Call tile` | page: First hello · Old UI | page: Call surfaces |
+| move component | `Carousel progress` | page: First hello · Old UI | page: Cards & banners |
+| move component | `Equal mark with halo` | page: First hello · Old UI | page: Avatars |
+| move component | `Equal’s note` | page: First hello · Old UI | page: Call surfaces |
+| move component | `Hello heading` | page: First hello · Old UI | page: Cards & banners |
+| move component | `Hello on its way` | page: First hello · Old UI | page: Feedback & loading |
+| move component | `Intro card` | page: First hello · Old UI | page: Cards & banners |
+| move component | `Intro card deck` | page: First hello · Old UI | page: Cards & banners |
+| move component | `Intro picture` | page: First hello · Old UI | page: Cards & banners |
+| move component | `Mascot bubble` | page: First hello · Old UI | page: Cards & banners |
+| move component | `Mood rating` | page: First hello · Old UI | page: Selection controls |
+| move component | `Round call control` | page: First hello · Old UI | page: Buttons |
+| move component | `Voice meter` | page: First hello · Old UI | page: Feedback & loading |
 
 ## No toast has a red background
 <a id="2026-12-28-no-toast-has-a-red-background"></a>

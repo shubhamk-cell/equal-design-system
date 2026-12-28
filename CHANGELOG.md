@@ -2,6 +2,16 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 3.3.3 (2026-12-28)
+
+From the Figma export of 2026-12-28T10:40:18.089Z. A patch release: components moved in the Figma file, nothing redrawn. No values change: 792 tokens, 62 text styles, 318 icons, 145 components.
+
+- **Components live with their kind, never with a feature (D39).** The page First hello · Old UI is gone. Its 15 components, and the notes that explain them, are on the page for what they are.
+- **Where they are now:** Cards & banners has Intro card, Intro card deck, Intro picture, Mascot bubble, Carousel progress and Hello heading. Call surfaces has Call stage, Call tile and Equal’s note. Avatars has Equal mark with halo. Buttons has Round call control. Feedback & loading has Voice meter and Hello on its way. Selection controls has Mood rating. Chips, badges & tags has Call seal.
+- **Designs already made keep working:** each component keeps its name, its key and its variants, so every instance stays connected. Nothing to do.
+- **For new components:** put each on the page for its kind. A new page needs a new kind of component, never a new feature.
+- **Checked from now on:** `scripts/check_sync.py` fails when components sit on a page that isn’t in `scripts/component_pages.json`. The change log lists a moved component as moved.
+
 ## 3.3.2 (2026-12-28)
 
 From the Figma export of 2026-12-28T10:13:59.098Z. A patch release: one rule from the owner, and the component and code that broke it. No values change: 792 tokens, 62 text styles, 318 icons, 145 components.

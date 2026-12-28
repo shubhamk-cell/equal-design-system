@@ -1,0 +1,24 @@
+{
+  "note": "The Figma pages that may hold components (D39). Each is a kind of component, never a feature. A component goes on the page for its kind; a new page is added here only when the owner asks for a new kind.",
+  "pages": [
+    "Iconography",
+    "Illustrations",
+    "Buttons",
+    "Chips, badges & tags",
+    "Avatars",
+    "Inputs & composer",
+    "Selection controls",
+    "Lists, rows & cards",
+    "Cards & banners",
+    "Sheets, dialogs & toasts",
+    "Bottom sheets",
+    "Navigation",
+    "Messaging",
+    "Message types",
+    "Chat timeline · Old UI",
+    "Feedback & loading",
+    "Empty & error states",
+    "Call surfaces",
+    "Drafts · design review"
+  ]
+}

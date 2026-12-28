@@ -365,6 +365,43 @@
    }
   },
   {
+   "id": "674:80",
+   "name": "Round call control",
+   "page": "Buttons",
+   "pageSlug": "buttons",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 12,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
    "id": "25:20",
    "name": "Filter chip",
    "page": "Chips, badges & tags",
@@ -934,6 +971,43 @@
    }
   },
   {
+   "id": "675:54",
+   "name": "Call seal",
+   "page": "Chips, badges & tags",
+   "pageSlug": "chips-badges-and-tags",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
    "id": "27:122",
    "name": "Avatar",
    "page": "Avatars",
@@ -942,7 +1016,7 @@
     "messages"
    ],
    "state": "current",
-   "drawn": 135,
+   "drawn": 137,
    "code": {
     "swiftui": {
      "status": "built",
@@ -1087,6 +1161,43 @@
    ],
    "state": "current",
    "drawn": 5,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "674:38",
+   "name": "Equal mark with halo",
+   "page": "Avatars",
+   "pageSlug": "avatars",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 6,
    "code": {
     "swiftui": {
      "status": "none",
@@ -1735,6 +1846,43 @@
      "styles": [],
      "byStyle": {
       "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "674:103",
+   "name": "Mood rating",
+   "page": "Selection controls",
+   "pageSlug": "selection-controls",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
      },
      "symbols": []
     }
@@ -2652,6 +2800,228 @@
      "styles": [],
      "byStyle": {
       "messages": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "676:306",
+   "name": "Intro card deck",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 3,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "676:137",
+   "name": "Intro card",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 15,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "675:138",
+   "name": "Intro picture",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 15,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "675:99",
+   "name": "Mascot bubble",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 5,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "674:128",
+   "name": "Carousel progress",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 1,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "675:88",
+   "name": "Hello heading",
+   "page": "Cards & banners",
+   "pageSlug": "cards-and-banners",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
      },
      "symbols": []
     }
@@ -5644,6 +6014,80 @@
    }
   },
   {
+   "id": "674:19",
+   "name": "Voice meter",
+   "page": "Feedback & loading",
+   "pageSlug": "feedback-and-loading",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 8,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
+   "id": "675:75",
+   "name": "Hello on its way",
+   "page": "Feedback & loading",
+   "pageSlug": "feedback-and-loading",
+   "styles": [
+    "equal-ai"
+   ],
+   "state": "current",
+   "drawn": 4,
+   "code": {
+    "swiftui": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "compose": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    },
+    "react": {
+     "status": "none",
+     "styles": [],
+     "byStyle": {
+      "equal-ai": "none"
+     },
+     "symbols": []
+    }
+   }
+  },
+  {
    "id": "124:245",
    "name": "Empty state · Old UI",
    "page": "Empty & error states",
@@ -6165,52 +6609,15 @@
    }
   },
   {
-   "id": "674:19",
-   "name": "Voice meter",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
+   "id": "675:32",
+   "name": "Call stage",
+   "page": "Call surfaces",
+   "pageSlug": "call-surfaces",
    "styles": [
     "equal-ai"
    ],
    "state": "current",
-   "drawn": 8,
-   "code": {
-    "swiftui": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "compose": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "react": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    }
-   }
-  },
-  {
-   "id": "674:38",
-   "name": "Equal mark with halo",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
-   "styles": [
-    "equal-ai"
-   ],
-   "state": "current",
-   "drawn": 6,
+   "drawn": 2,
    "code": {
     "swiftui": {
      "status": "none",
@@ -6241,161 +6648,13 @@
   {
    "id": "674:69",
    "name": "Call tile",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
+   "page": "Call surfaces",
+   "pageSlug": "call-surfaces",
    "styles": [
     "equal-ai"
    ],
    "state": "current",
    "drawn": 4,
-   "code": {
-    "swiftui": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "compose": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "react": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    }
-   }
-  },
-  {
-   "id": "674:80",
-   "name": "Round call control",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
-   "styles": [
-    "equal-ai"
-   ],
-   "state": "current",
-   "drawn": 12,
-   "code": {
-    "swiftui": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "compose": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "react": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    }
-   }
-  },
-  {
-   "id": "674:103",
-   "name": "Mood rating",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
-   "styles": [
-    "equal-ai"
-   ],
-   "state": "current",
-   "drawn": 2,
-   "code": {
-    "swiftui": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "compose": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "react": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    }
-   }
-  },
-  {
-   "id": "674:128",
-   "name": "Carousel progress",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
-   "styles": [
-    "equal-ai"
-   ],
-   "state": "current",
-   "drawn": 1,
-   "code": {
-    "swiftui": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "compose": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "react": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    }
-   }
-  },
-  {
-   "id": "675:32",
-   "name": "Call stage",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
-   "styles": [
-    "equal-ai"
-   ],
-   "state": "current",
-   "drawn": 2,
    "code": {
     "swiftui": {
      "status": "none",
@@ -6426,267 +6685,8 @@
   {
    "id": "675:53",
    "name": "Equal’s note",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
-   "styles": [
-    "equal-ai"
-   ],
-   "state": "current",
-   "drawn": 3,
-   "code": {
-    "swiftui": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "compose": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "react": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    }
-   }
-  },
-  {
-   "id": "675:54",
-   "name": "Call seal",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
-   "styles": [
-    "equal-ai"
-   ],
-   "state": "current",
-   "drawn": 2,
-   "code": {
-    "swiftui": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "compose": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "react": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    }
-   }
-  },
-  {
-   "id": "675:75",
-   "name": "Hello on its way",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
-   "styles": [
-    "equal-ai"
-   ],
-   "state": "current",
-   "drawn": 4,
-   "code": {
-    "swiftui": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "compose": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "react": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    }
-   }
-  },
-  {
-   "id": "675:88",
-   "name": "Hello heading",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
-   "styles": [
-    "equal-ai"
-   ],
-   "state": "current",
-   "drawn": 4,
-   "code": {
-    "swiftui": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "compose": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "react": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    }
-   }
-  },
-  {
-   "id": "675:99",
-   "name": "Mascot bubble",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
-   "styles": [
-    "equal-ai"
-   ],
-   "state": "current",
-   "drawn": 5,
-   "code": {
-    "swiftui": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "compose": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "react": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    }
-   }
-  },
-  {
-   "id": "675:138",
-   "name": "Intro picture",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
-   "styles": [
-    "equal-ai"
-   ],
-   "state": "current",
-   "drawn": 15,
-   "code": {
-    "swiftui": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "compose": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "react": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    }
-   }
-  },
-  {
-   "id": "676:137",
-   "name": "Intro card",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
-   "styles": [
-    "equal-ai"
-   ],
-   "state": "current",
-   "drawn": 15,
-   "code": {
-    "swiftui": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "compose": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    },
-    "react": {
-     "status": "none",
-     "styles": [],
-     "byStyle": {
-      "equal-ai": "none"
-     },
-     "symbols": []
-    }
-   }
-  },
-  {
-   "id": "676:306",
-   "name": "Intro card deck",
-   "page": "First hello · Old UI",
-   "pageSlug": "first-hello-old-ui",
+   "page": "Call surfaces",
+   "pageSlug": "call-surfaces",
    "styles": [
     "equal-ai"
    ],

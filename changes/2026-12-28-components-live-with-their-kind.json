@@ -1,0 +1,209 @@
+{
+  "id": "2026-12-28-components-live-with-their-kind",
+  "title": "Components live with their kind, not with a feature",
+  "date": "2026-12-28T10:44:58Z",
+  "status": "applied",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Shubham, 28 Dec 2026: “the DS should not have feature based components … new components should actually go where they should exist, like a page on cards, toasts, etc. no feature based pages.” The First hello page held 15 components of seven kinds, so nobody looking for a card or a button would have found them.",
+  "decision": "D39",
+  "bump": "patch",
+  "version": "3.3.3",
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-28T10:44:58Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-28T10:40:18.089Z",
+    "previousExport": "2026-12-28T10:13:59.098Z"
+  },
+  "base": "HEAD",
+  "notes": "Every component keeps its key and its instances. The documentation sections moved with them; three sections that explained two kinds were split. A check now fails on a page that is not a kind.",
+  "summary": {
+    "component move": 15
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Call seal",
+      "action": "move",
+      "page": "Chips, badges & tags",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Chips, badges & tags"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Call stage",
+      "action": "move",
+      "page": "Call surfaces",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Call surfaces"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Call tile",
+      "action": "move",
+      "page": "Call surfaces",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Call surfaces"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Carousel progress",
+      "action": "move",
+      "page": "Cards & banners",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Cards & banners"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Equal mark with halo",
+      "action": "move",
+      "page": "Avatars",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Avatars"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Equal’s note",
+      "action": "move",
+      "page": "Call surfaces",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Call surfaces"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Hello heading",
+      "action": "move",
+      "page": "Cards & banners",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Cards & banners"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Hello on its way",
+      "action": "move",
+      "page": "Feedback & loading",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Feedback & loading"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Intro card",
+      "action": "move",
+      "page": "Cards & banners",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Cards & banners"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Intro card deck",
+      "action": "move",
+      "page": "Cards & banners",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Cards & banners"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Intro picture",
+      "action": "move",
+      "page": "Cards & banners",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Cards & banners"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Mascot bubble",
+      "action": "move",
+      "page": "Cards & banners",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Cards & banners"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Mood rating",
+      "action": "move",
+      "page": "Selection controls",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Selection controls"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Round call control",
+      "action": "move",
+      "page": "Buttons",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Buttons"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Voice meter",
+      "action": "move",
+      "page": "Feedback & loading",
+      "before": {
+        "page": "First hello · Old UI"
+      },
+      "after": {
+        "page": "Feedback & loading"
+      }
+    }
+  ],
+  "appliedAt": "2026-12-28T10:46:35Z"
+}

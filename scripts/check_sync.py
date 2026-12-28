@@ -19,6 +19,8 @@
   colour-roles  every exported component and documentation example uses each colour token for its job (D21):
               the 9 rules, the component map and the exceptions are in scripts/colour_roles.py and its two JSON files;
               python3 scripts/colour_roles.py prints the full list
+  pages       every component is on a Figma page for its kind, never on a page made for a feature (D39); the pages are
+              listed in scripts/component_pages.json
   code        the component code in code/: code/index.json is what scripts/code_index.py generates, every
               `// DS component:` line names a real component, every indexed symbol exists, every file under code/ is one
               the folder is meant to hold, and every token name the code uses is in dist/
@@ -449,6 +451,17 @@ def check_colour_roles():
     return result('colour-roles', 'Every exported component and example uses each colour token for its job (D21)', problems, detail)
 
 
+def check_pages():
+    """Components live with their kind (D39): no page is made for one feature."""
+    allowed = json.load(open(P('scripts/component_pages.json'), encoding='utf-8'))['pages']
+    pages = [p for p in json.load(open(P('components/components.json'), encoding='utf-8'))['pages'] if p['components']]
+    problems = ['%s holds %d components (%s) and is not a page for a kind of component: move each to the page for its kind'
+                % (p['name'], len(p['components']), ', '.join(c['name'] for c in p['components'][:4])) for p in pages if p['name'] not in allowed]
+    problems += ['%s is listed in scripts/component_pages.json but holds no component' % n for n in allowed if n not in {p['name'] for p in pages}]
+    return result('pages', 'Every component is on the page for its kind (D39)', problems,
+                  '%d components on %d pages' % (sum(len(p['components']) for p in pages), len(pages)))
+
+
 def check_code():
     """The component code in code/ and its index (scripts/code_index.py)."""
     import code_index
@@ -478,7 +491,7 @@ def check_code():
 
 def run(live=None):
     out = [check_generated(), check_figma(), check_tokens(), check_references(), check_outputs(), check_assets(), check_layers(), check_manifest(), check_apps(), check_changes(),
-           check_colour_roles(), check_code()]
+           check_colour_roles(), check_pages(), check_code()]
     if live:
         out.append(check_live(live))
     return out

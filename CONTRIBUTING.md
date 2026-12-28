@@ -5,6 +5,7 @@ Design decisions are made in the Figma file. This repository records them. So a 
 ## Changing a token, a style or a component
 
 1. Make the change in the [Figma file](https://www.figma.com/design/dgdJ6OjhdqxKsrFwo4qgby/). Give a new variable a description that starts with its tag (`[Core]` or `[Messages extension]`), and bind components to semantic tokens, never to the palette.
+   A new component goes on the page for its kind: a card on Cards & banners, a toast on Sheets, dialogs & toasts, a button on Buttons. Its documentation section goes there too. Never make a page for a feature (D39). The `pages` check fails on one.
 2. Export (see [figma/README.md](figma/README.md)) and regenerate:
 
    ```bash

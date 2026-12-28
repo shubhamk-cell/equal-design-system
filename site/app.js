@@ -713,7 +713,7 @@
       s.before && s.before.fw || s.after && s.after.fw ? h('p', { class: 'sub' }, 'Earlier pictures are kept at a reduced size.') : null, body);
     return box;
   }
-  var ACTION = { add: 'New', change: 'Changed', remove: 'Removed', deprecate: 'Retired' };
+  var ACTION = { add: 'New', change: 'Changed', remove: 'Removed', deprecate: 'Retired', move: 'Moved' };
   function fromToList(first, rows) {
     return h('div', { class: 'tokens vc-list', role: 'table' },
       h('div', { class: 'cmp head', role: 'row' }, h('span', { role: 'columnheader' }, first), h('span', { role: 'columnheader' }, 'From'), h('span', { role: 'columnheader' }, 'To')), rows);
