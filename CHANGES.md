@@ -36,7 +36,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 - **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-28T07:21:42Z
 - **Approved by:** Shubham, 2026-12-28T07:22:25Z
 - **Decision:** D37
-- **Landed:** Figma export 2026-12-28T07:19:30.750Z
+- **Landed:** commit `f137fe9`, Figma export 2026-12-28T07:19:30.750Z
 - **Notes:** Figma restore point: version 2437939105011666920. New page First hello · Old UI. Dashboard card gains Kind=First hello. No existing token, style or icon changes. The Android permission dialog stays out, and so does the mint of the Meet your assistant card, which is feature art. No component code yet.
 - **Summary:** 15 component add, 1 component change, 42 token add
 
