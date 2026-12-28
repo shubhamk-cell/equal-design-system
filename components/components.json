@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-28T10:40:18.089Z"
+  "exportedAt": "2026-12-28T12:34:49.247Z"
  },
  "pages": [
   {
@@ -17227,10 +17227,10 @@
      "id": "70:166",
      "name": "Voice note",
      "type": "component-set",
-     "description": "Voice note · Messages+revamp · NEW. A 248 bubble: a 34 ink play disc (bg/inverse) with the glyph in text/on-inverse, a 28-bar waveform (played bars text/primary, the rest text/secondary at 50%), duration and time in Footnote, and a 1× speed pill on bg/fill. Same fills, corners and tail as the Bubble. Android follows iOS.",
+     "description": "Voice note · Messages+revamp · NEW. A 248 bubble: a 34 ink play disc (bg/inverse) with the glyph in text/on-inverse, a 28-bar waveform (played bars text/primary, the rest text/secondary at 50%), duration and time in Footnote, and a 1× speed pill on bg/fill. Same fills, corners and tail as the Bubble: the square corner only when it is the first message of a run (Run=First), round corners after that (Run=Rest). Android follows iOS.",
      "size": {
       "width": 570,
-      "height": 112
+      "height": 199
      },
      "properties": {
       "Duration": {
@@ -17245,18 +17245,38 @@
         "Mine",
         "Theirs"
        ]
+      },
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
       }
      },
      "variants": [
       {
        "id": "70:83",
-       "name": "Side=Mine",
+       "name": "Side=Mine, Run=First",
        "width": 248,
        "height": 60
       },
       {
        "id": "70:126",
-       "name": "Side=Theirs",
+       "name": "Side=Theirs, Run=First",
+       "width": 248,
+       "height": 62
+      },
+      {
+       "id": "734:578",
+       "name": "Side=Mine, Run=Rest",
+       "width": 248,
+       "height": 60
+      },
+      {
+       "id": "734:621",
+       "name": "Side=Theirs, Run=Rest",
        "width": 248,
        "height": 62
       }
@@ -17544,10 +17564,10 @@
      "id": "92:68",
      "name": "Message · Media",
      "type": "component-set",
-     "description": "Message · Media · Messages+revamp · NEW · AlbumFace / CarouselBubble. A photo, video or album sent in a chat. 320 wide, the bubble’s own-look shape and fill (yours oat, theirs the surface with a 1 stroke/subtle edge), tiles inset 4 with radius 12. One photo is 200–360 tall by its aspect; several items are 300 tall and each tile is 80% of the row (about 250) so the next one peeks, 4 apart. Video: a 20 play glyph in a 44 scrim circle and a micro duration chip (h22) 8 from the corner. Time and ticks sit on the picture in a scrim capsule (h20, 8 padding, component/media/content). With a caption, the caption (Body 17) runs under the picture and the meta moves to its line. Uploading: scrim + 48 ring and a 16 ✕; failed: a Retry capsule (arrow_counterclockwise 16, h32).",
+     "description": "Message · Media · Messages+revamp · NEW · AlbumFace / CarouselBubble. A photo, video or album sent in a chat. 320 wide, the bubble’s own-look shape and fill (yours oat, theirs the surface with a 1 stroke/subtle edge), tiles inset 4 with radius 12. One photo is 200–360 tall by its aspect; several items are 300 tall and each tile is 80% of the row (about 250) so the next one peeks, 4 apart. Video: a 20 play glyph in a 44 scrim circle and a micro duration chip (h22) 8 from the corner. Time and ticks sit on the picture in a scrim capsule (h20, 8 padding, component/media/content). With a caption, the caption (Body 17) runs under the picture and the meta moves to its line. Uploading: scrim + 48 ring and a 16 ✕; failed: a Retry capsule (arrow_counterclockwise 16, h32). Run: First has the square corner on the sender’s side; Rest, for every later message in the same run, is round all over (D41).",
      "size": {
       "width": 720,
-      "height": 1042
+      "height": 2060
      },
      "properties": {
       "Kind": {
@@ -17566,42 +17586,86 @@
         "Mine",
         "Theirs"
        ]
+      },
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
       }
      },
      "variants": [
       {
        "id": "92:5",
-       "name": "Kind=Photo, Side=Mine",
+       "name": "Kind=Photo, Side=Mine, Run=First",
        "width": 320,
        "height": 368
       },
       {
        "id": "92:14",
-       "name": "Kind=Photo, Side=Theirs",
+       "name": "Kind=Photo, Side=Theirs, Run=First",
        "width": 320,
        "height": 370
       },
       {
        "id": "92:20",
-       "name": "Kind=Video, Side=Mine",
+       "name": "Kind=Video, Side=Mine, Run=First",
        "width": 320,
        "height": 248
       },
       {
        "id": "92:34",
-       "name": "Kind=Video, Side=Theirs",
+       "name": "Kind=Video, Side=Theirs, Run=First",
        "width": 320,
        "height": 250
       },
       {
        "id": "92:45",
-       "name": "Kind=Album, Side=Mine",
+       "name": "Kind=Album, Side=Mine, Run=First",
        "width": 320,
        "height": 308
       },
       {
        "id": "92:58",
-       "name": "Kind=Album, Side=Theirs",
+       "name": "Kind=Album, Side=Theirs, Run=First",
+       "width": 320,
+       "height": 310
+      },
+      {
+       "id": "733:1537",
+       "name": "Kind=Photo, Side=Mine, Run=Rest",
+       "width": 320,
+       "height": 368
+      },
+      {
+       "id": "733:1545",
+       "name": "Kind=Photo, Side=Theirs, Run=Rest",
+       "width": 320,
+       "height": 370
+      },
+      {
+       "id": "733:1550",
+       "name": "Kind=Video, Side=Mine, Run=Rest",
+       "width": 320,
+       "height": 248
+      },
+      {
+       "id": "733:1563",
+       "name": "Kind=Video, Side=Theirs, Run=Rest",
+       "width": 320,
+       "height": 250
+      },
+      {
+       "id": "733:1573",
+       "name": "Kind=Album, Side=Mine, Run=Rest",
+       "width": 320,
+       "height": 308
+      },
+      {
+       "id": "733:1585",
+       "name": "Kind=Album, Side=Theirs, Run=Rest",
        "width": 320,
        "height": 310
       }
@@ -17775,10 +17839,10 @@
      "id": "92:175",
      "name": "Message · Notice",
      "type": "component-set",
-     "description": "Message · Notice · Messages+revamp · NEW. Deleted (DeletedMessage): a 16 prohibited glyph and the line in italic Body, text/secondary: “You deleted this message” / “This message was deleted”. Forwarded (ForwardedLabel): a 16 arrow_up_right and “Forwarded” in italic Caption 13, text/secondary, above the text. View once: a 20 number_circle_1 and “Photo” / “Video” (theirs, in text/action until opened) or “Opened”, in bodyStrong, with the time inline. Not sent: the failed tick in feedback/error and “Not sent. Tap to retry.” (Caption 13, text/secondary, min 44 tap) under the bubble; tapping asks “This message wasn’t sent” with Retry / Delete / Cancel.",
+     "description": "Message · Notice · Messages+revamp · NEW. Deleted (DeletedMessage): a 16 prohibited glyph and the line in italic Body, text/secondary: “You deleted this message” / “This message was deleted”. Forwarded (ForwardedLabel): a 16 arrow_up_right and “Forwarded” in italic Caption 13, text/secondary, above the text. View once: a 20 number_circle_1 and “Photo” / “Video” (theirs, in text/action until opened) or “Opened”, in bodyStrong, with the time inline. Not sent: the failed tick in feedback/error and “Not sent. Tap to retry.” (Caption 13, text/secondary, min 44 tap) under the bubble; tapping asks “This message wasn’t sent” with Retry / Delete / Cancel. Run: First has the square corner on the sender’s side; Rest, for every later message in the same run, is round all over (D41).",
      "size": {
       "width": 570,
-      "height": 418
+      "height": 812
      },
      "properties": {
       "Kind": {
@@ -17798,48 +17862,98 @@
         "Mine",
         "Theirs"
        ]
+      },
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
       }
      },
      "variants": [
       {
        "id": "92:109",
-       "name": "Kind=Deleted, Side=Mine",
+       "name": "Kind=Deleted, Side=Mine, Run=First",
        "width": 216,
        "height": 54
       },
       {
        "id": "92:117",
-       "name": "Kind=Deleted, Side=Theirs",
+       "name": "Kind=Deleted, Side=Theirs, Run=First",
        "width": 223,
        "height": 56
       },
       {
        "id": "92:125",
-       "name": "Kind=Forwarded, Side=Mine",
+       "name": "Kind=Forwarded, Side=Mine, Run=First",
        "width": 244,
        "height": 98
       },
       {
        "id": "92:137",
-       "name": "Kind=Forwarded, Side=Theirs",
+       "name": "Kind=Forwarded, Side=Theirs, Run=First",
        "width": 246,
        "height": 100
       },
       {
        "id": "92:146",
-       "name": "Kind=View once, Side=Mine",
+       "name": "Kind=View once, Side=Mine, Run=First",
        "width": 158,
        "height": 36
       },
       {
        "id": "92:157",
-       "name": "Kind=View once, Side=Theirs",
+       "name": "Kind=View once, Side=Theirs, Run=First",
        "width": 124,
        "height": 38
       },
       {
        "id": "92:165",
-       "name": "Kind=Not sent, Side=Mine",
+       "name": "Kind=Not sent, Side=Mine, Run=First",
+       "width": 167,
+       "height": 78
+      },
+      {
+       "id": "733:1594",
+       "name": "Kind=Deleted, Side=Mine, Run=Rest",
+       "width": 216,
+       "height": 54
+      },
+      {
+       "id": "733:1602",
+       "name": "Kind=Deleted, Side=Theirs, Run=Rest",
+       "width": 223,
+       "height": 56
+      },
+      {
+       "id": "733:1610",
+       "name": "Kind=Forwarded, Side=Mine, Run=Rest",
+       "width": 244,
+       "height": 98
+      },
+      {
+       "id": "733:1622",
+       "name": "Kind=Forwarded, Side=Theirs, Run=Rest",
+       "width": 246,
+       "height": 100
+      },
+      {
+       "id": "733:1631",
+       "name": "Kind=View once, Side=Mine, Run=Rest",
+       "width": 158,
+       "height": 36
+      },
+      {
+       "id": "733:1642",
+       "name": "Kind=View once, Side=Theirs, Run=Rest",
+       "width": 124,
+       "height": 38
+      },
+      {
+       "id": "733:1650",
+       "name": "Kind=Not sent, Side=Mine, Run=Rest",
        "width": 167,
        "height": 78
       }
@@ -17883,10 +17997,10 @@
      "id": "95:57",
      "name": "Message · Document",
      "type": "component-set",
-     "description": "Message · Document · Messages+revamp · NEW · DocumentFace. A file sent in a chat. Inset 4 inside the own-look bubble; the file tile is 240 wide, radius 8, filled component/chat-bubble/user-tile, padding 8. File glyph 40×44 with the type tag (PDF red #E5252A is raw file-type art, not a token). Name in bodyStrong (2 lines max), meta “pages · size · type” in Caption at 60%. Time and ticks under the tile, right. Tap opens Quick Look; long-press opens the actions overlay.",
+     "description": "Message · Document · Messages+revamp · NEW · DocumentFace. A file sent in a chat. Inset 4 inside the own-look bubble; the file tile is 240 wide, radius 8, filled component/chat-bubble/user-tile, padding 8. File glyph 40×44 with the type tag (PDF red #E5252A is raw file-type art, not a token). Name in bodyStrong (2 lines max), meta “pages · size · type” in Caption at 60%. Time and ticks under the tile, right. Tap opens Quick Look; long-press opens the actions overlay. Run: First has the square corner on the sender’s side; Rest, for every later message in the same run, is round all over (D41).",
      "size": {
       "width": 578,
-      "height": 154
+      "height": 284
      },
      "properties": {
       "Side": {
@@ -17896,18 +18010,38 @@
         "Mine",
         "Theirs"
        ]
+      },
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
       }
      },
      "variants": [
       {
        "id": "95:30",
-       "name": "Side=Mine",
+       "name": "Side=Mine, Run=First",
        "width": 248,
        "height": 104
       },
       {
        "id": "95:45",
-       "name": "Side=Theirs",
+       "name": "Side=Theirs, Run=First",
+       "width": 250,
+       "height": 106
+      },
+      {
+       "id": "733:1660",
+       "name": "Side=Mine, Run=Rest",
+       "width": 248,
+       "height": 104
+      },
+      {
+       "id": "733:1675",
+       "name": "Side=Theirs, Run=Rest",
        "width": 250,
        "height": 106
       }
@@ -17954,10 +18088,10 @@
      "id": "95:89",
      "name": "Message · Link preview",
      "type": "component-set",
-     "description": "Message · Link preview · Messages+revamp · NEW · LinkPreviewFace. A message with a URL gets a preview tile above the text: padding 8, radius 8, component/chat-bubble/user-tile. Thumb 56 (radius 6), title bodyStrong 2 lines, description Caption at 80%, domain Micro at 60%. The URL in the text is text/action, underlined. If the site gives no preview the bubble is plain text.",
+     "description": "Message · Link preview · Messages+revamp · NEW · LinkPreviewFace. A message with a URL gets a preview tile above the text: padding 8, radius 8, component/chat-bubble/user-tile. Thumb 56 (radius 6), title bodyStrong 2 lines, description Caption at 80%, domain Micro at 60%. The URL in the text is text/action, underlined. If the site gives no preview the bubble is plain text. Run: First has the square corner on the sender’s side; Rest, for every later message in the same run, is round all over (D41).",
      "size": {
       "width": 626,
-      "height": 271
+      "height": 518
      },
      "properties": {
       "Side": {
@@ -17967,18 +18101,38 @@
         "Mine",
         "Theirs"
        ]
+      },
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
       }
      },
      "variants": [
       {
        "id": "95:58",
-       "name": "Side=Mine",
+       "name": "Side=Mine, Run=First",
        "width": 272,
        "height": 221
       },
       {
        "id": "95:75",
-       "name": "Side=Theirs",
+       "name": "Side=Theirs, Run=First",
+       "width": 274,
+       "height": 223
+      },
+      {
+       "id": "733:1687",
+       "name": "Side=Mine, Run=Rest",
+       "width": 272,
+       "height": 221
+      },
+      {
+       "id": "733:1704",
+       "name": "Side=Theirs, Run=Rest",
        "width": 274,
        "height": 223
       }
@@ -18027,10 +18181,10 @@
      "id": "95:174",
      "name": "Message · Location",
      "type": "component-set",
-     "description": "Message · Location · Messages+revamp · NEW · LocationFace. Map 280×140 (live 280×160), radius 8, inset 4 in the bubble. Pinned: a location pin; label bodyStrong + address Caption text/secondary. Live: your avatar 32 in a 72 brand halo, “Live until 7:30 PM”, and on your own share “Stop sharing” in feedback/error (captionStrong). The map here is a stand-in: the app draws an Apple Maps snapshot on iOS and a Google static map on Android.",
+     "description": "Message · Location · Messages+revamp · NEW · LocationFace. Map 280×140 (live 280×160), radius 8, inset 4 in the bubble. Pinned: a location pin; label bodyStrong + address Caption text/secondary. Live: your avatar 32 in a 72 brand halo, “Live until 7:30 PM”, and on your own share “Stop sharing” in feedback/error (captionStrong). The map here is a stand-in: the app draws an Apple Maps snapshot on iOS and a Google static map on Android. Run: First has the square corner on the sender’s side; Rest, for every later message in the same run, is round all over (D41).",
      "size": {
       "width": 1300,
-      "height": 286
+      "height": 548
      },
      "properties": {
       "Kind": {
@@ -18048,30 +18202,62 @@
         "Mine",
         "Theirs"
        ]
+      },
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
       }
      },
      "variants": [
       {
        "id": "95:90",
-       "name": "Kind=Pinned, Side=Mine",
+       "name": "Kind=Pinned, Side=Mine, Run=First",
        "width": 288,
        "height": 216
       },
       {
        "id": "95:109",
-       "name": "Kind=Pinned, Side=Theirs",
+       "name": "Kind=Pinned, Side=Theirs, Run=First",
        "width": 290,
        "height": 218
       },
       {
        "id": "95:125",
-       "name": "Kind=Live, Side=Mine",
+       "name": "Kind=Live, Side=Mine, Run=First",
        "width": 288,
        "height": 238
       },
       {
        "id": "95:153",
-       "name": "Kind=Live, Side=Theirs",
+       "name": "Kind=Live, Side=Theirs, Run=First",
+       "width": 290,
+       "height": 220
+      },
+      {
+       "id": "733:1718",
+       "name": "Kind=Pinned, Side=Mine, Run=Rest",
+       "width": 288,
+       "height": 216
+      },
+      {
+       "id": "733:1737",
+       "name": "Kind=Pinned, Side=Theirs, Run=Rest",
+       "width": 290,
+       "height": 218
+      },
+      {
+       "id": "733:1753",
+       "name": "Kind=Live, Side=Mine, Run=Rest",
+       "width": 288,
+       "height": 238
+      },
+      {
+       "id": "733:1774",
+       "name": "Kind=Live, Side=Theirs, Run=Rest",
        "width": 290,
        "height": 220
       }
@@ -18119,10 +18305,10 @@
      "id": "95:216",
      "name": "Message · Contact",
      "type": "component-set",
-     "description": "Message · Contact · Messages+revamp · NEW · ContactCardFace. 280 wide. Avatar 40, gap 10, name bodyStrong, number Caption text/secondary; padding 12 (bottom 10). Actions sit under a hairline, 44 tall: “Message” (text/primary on yours, text/action on theirs); theirs adds “Save contact” (or “View contact” if already saved).",
+     "description": "Message · Contact · Messages+revamp · NEW · ContactCardFace. 280 wide. Avatar 40, gap 10, name bodyStrong, number Caption text/secondary; padding 12 (bottom 10). Actions sit under a hairline, 44 tall: “Message” (text/primary on yours, text/action on theirs); theirs adds “Save contact” (or “View contact” if already saved). Run: First has the square corner on the sender’s side; Rest, for every later message in the same run, is round all over (D41).",
      "size": {
       "width": 640,
-      "height": 157
+      "height": 290
      },
      "properties": {
       "Side": {
@@ -18132,18 +18318,38 @@
         "Mine",
         "Theirs"
        ]
+      },
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
       }
      },
      "variants": [
       {
        "id": "95:175",
-       "name": "Side=Mine",
+       "name": "Side=Mine, Run=First",
        "width": 280,
        "height": 107
       },
       {
        "id": "95:197",
-       "name": "Side=Theirs",
+       "name": "Side=Theirs, Run=First",
+       "width": 280,
+       "height": 109
+      },
+      {
+       "id": "733:1791",
+       "name": "Side=Mine, Run=Rest",
+       "width": 280,
+       "height": 107
+      },
+      {
+       "id": "733:1808",
+       "name": "Side=Theirs, Run=Rest",
        "width": 280,
        "height": 109
       }
@@ -18186,10 +18392,10 @@
      "id": "95:271",
      "name": "Message · Poll",
      "type": "component-set",
-     "description": "Message · Poll · Messages+revamp · NEW · PollFace. 260 wide. Header: poll glyph + “Poll” captionStrong text/secondary; question bodyStrong. Options are 44 tall, padding 12, radius 8 on bg/fill; after voting a fill/brand-medium bar shows each share and the leading option gets a 1.5 text/primary edge. Unvoted mark: an 18 ring (1.5, text/secondary); your vote: an 18 check. Footer under a hairline: “N of M voted” (Footnote) + “View votes” (captionStrong text/action). Voter faces (16, two max) sit before the count.",
+     "description": "Message · Poll · Messages+revamp · NEW · PollFace. 260 wide. Header: poll glyph + “Poll” captionStrong text/secondary; question bodyStrong. Options are 44 tall, padding 12, radius 8 on bg/fill; after voting a fill/brand-medium bar shows each share and the leading option gets a 1.5 text/primary edge. Unvoted mark: an 18 ring (1.5, text/secondary); your vote: an 18 check. Footer under a hairline: “N of M voted” (Footnote) + “View votes” (captionStrong text/action). Voter faces (16, two max) sit before the count. Run: First has the square corner on the sender’s side; Rest, for every later message in the same run, is round all over (D41).",
      "size": {
       "width": 908,
-      "height": 369
+      "height": 714
      },
      "properties": {
       "State": {
@@ -18200,24 +18406,50 @@
         "Voted",
         "Voted · yours"
        ]
+      },
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
       }
      },
      "variants": [
       {
        "id": "95:217",
-       "name": "State=Not voted",
+       "name": "State=Not voted, Run=First",
        "width": 260,
        "height": 321
       },
       {
        "id": "95:241",
-       "name": "State=Voted",
+       "name": "State=Voted, Run=First",
        "width": 260,
        "height": 321
       },
       {
        "id": "187:316",
-       "name": "State=Voted · yours",
+       "name": "State=Voted · yours, Run=First",
+       "width": 260,
+       "height": 319
+      },
+      {
+       "id": "733:1824",
+       "name": "State=Not voted, Run=Rest",
+       "width": 260,
+       "height": 321
+      },
+      {
+       "id": "733:1849",
+       "name": "State=Voted, Run=Rest",
+       "width": 260,
+       "height": 321
+      },
+      {
+       "id": "733:1880",
+       "name": "State=Voted · yours, Run=Rest",
        "width": 260,
        "height": 319
       }
@@ -18268,10 +18500,10 @@
      "id": "97:287",
      "name": "Message card",
      "type": "component-set",
-     "description": "Message card · Messages+revamp · NEW · EqualCard. What Equal (or an expert) sends when a chat needs more than text. 280 wide, radius 16 with a 6 corner at the bottom on the sender side (this is the card shape, not the own-look bubble shape — flagged on the doc), component/chat-bubble/other-bg with a 1 stroke/subtle edge. Header 20 tall: 16 glyph + captionStrong text/secondary, plus a verified starburst in text/action. Body in bodyLarge; key/value rows 28 tall (label body text/secondary, value body or bodyStrong, right). Content padding 12/10, gap 8. Actions 44 tall under a hairline: the main action in text/action with a 16 glyph (green only on the newest waiting card), the second in body text/primary. Footer 44: state glyph 16 + “state · time” in Footnote, link in captionStrong text/action. Kinds: Expert intro, Handoff, List, Who’s coming, Split, Ask (1:1 share request), Approval (Payment / Booking / Message to send / Reminder / Call).\nCode check (EqualCard): max width 280; content 12 sides, 9 top and bottom; actions are full-width 44 rows stacked under a 1 hairline each — the first in button type (text/action, 16 icon) when it is the next step, the second in callout Medium text/primary; at most 2 (3 for reply cards). The footer is always last: a 16 state icon (clock by default), “state · time” in footnote text/secondary, then at most one link in captionStrong text/action. Handoff carries one action (“Chat with …”); Who’s coming adds “Add to calendar” as an action once you said Yes; RSVP chips are 32 tall, 16 sides, 8 apart (chosen: action tint with text/action).",
+     "description": "Message card · Messages+revamp · NEW · EqualCard. What Equal (or an expert) sends when a chat needs more than text. 280 wide, radius 16 with a 6 corner at the bottom on the sender side (this is the card shape, not the own-look bubble shape — flagged on the doc), component/chat-bubble/other-bg with a 1 stroke/subtle edge. Header 20 tall: 16 glyph + captionStrong text/secondary, plus a verified starburst in text/action. Body in bodyLarge; key/value rows 28 tall (label body text/secondary, value body or bodyStrong, right). Content padding 12/10, gap 8. Actions 44 tall under a hairline: the main action in text/action with a 16 glyph (green only on the newest waiting card), the second in body text/primary. Footer 44: state glyph 16 + “state · time” in Footnote, link in captionStrong text/action. Kinds: Expert intro, Handoff, List, Who’s coming, Split, Ask (1:1 share request), Approval (Payment / Booking / Message to send / Reminder / Call).\nCode check (EqualCard): max width 280; content 12 sides, 9 top and bottom; actions are full-width 44 rows stacked under a 1 hairline each — the first in button type (text/action, 16 icon) when it is the next step, the second in callout Medium text/primary; at most 2 (3 for reply cards). The footer is always last: a 16 state icon (clock by default), “state · time” in footnote text/secondary, then at most one link in captionStrong text/action. Handoff carries one action (“Chat with …”); Who’s coming adds “Add to calendar” as an action once you said Yes; RSVP chips are 32 tall, 16 sides, 8 apart (chosen: action tint with text/action). Run: First has the 6 corner on the sender’s side; Rest, for every later message in the same run, is 16 all round (D41).",
      "size": {
       "width": 2248,
-      "height": 345
+      "height": 666
      },
      "properties": {
       "Kind": {
@@ -18286,48 +18518,98 @@
         "Ask",
         "Approval"
        ]
+      },
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
       }
      },
      "variants": [
       {
        "id": "97:280",
-       "name": "Kind=Expert intro",
+       "name": "Kind=Expert intro, Run=First",
        "width": 280,
        "height": 243
       },
       {
        "id": "97:281",
-       "name": "Kind=Handoff",
+       "name": "Kind=Handoff, Run=First",
        "width": 280,
        "height": 169
       },
       {
        "id": "97:282",
-       "name": "Kind=List",
+       "name": "Kind=List, Run=First",
        "width": 280,
        "height": 297
       },
       {
        "id": "97:283",
-       "name": "Kind=Who's coming",
+       "name": "Kind=Who's coming, Run=First",
        "width": 280,
        "height": 241
       },
       {
        "id": "97:284",
-       "name": "Kind=Split",
+       "name": "Kind=Split, Run=First",
        "width": 280,
        "height": 259
       },
       {
        "id": "97:285",
-       "name": "Kind=Ask",
+       "name": "Kind=Ask, Run=First",
        "width": 280,
        "height": 267
       },
       {
        "id": "97:286",
-       "name": "Kind=Approval",
+       "name": "Kind=Approval, Run=First",
+       "width": 280,
+       "height": 271
+      },
+      {
+       "id": "733:1911",
+       "name": "Kind=Expert intro, Run=Rest",
+       "width": 280,
+       "height": 243
+      },
+      {
+       "id": "733:1935",
+       "name": "Kind=Handoff, Run=Rest",
+       "width": 280,
+       "height": 169
+      },
+      {
+       "id": "733:1953",
+       "name": "Kind=List, Run=Rest",
+       "width": 280,
+       "height": 297
+      },
+      {
+       "id": "733:1990",
+       "name": "Kind=Who's coming, Run=Rest",
+       "width": 280,
+       "height": 241
+      },
+      {
+       "id": "733:2028",
+       "name": "Kind=Split, Run=Rest",
+       "width": 280,
+       "height": 259
+      },
+      {
+       "id": "733:2063",
+       "name": "Kind=Ask, Run=Rest",
+       "width": 280,
+       "height": 267
+      },
+      {
+       "id": "733:2085",
+       "name": "Kind=Approval, Run=Rest",
        "width": 280,
        "height": 271
       }
@@ -18393,10 +18675,10 @@
      "id": "97:338",
      "name": "Call card",
      "type": "component-set",
-     "description": "Call card · Messages+revamp · NEW · CallCard. A call in the thread. 280 wide, radius 16 + 6 corner, inset 4. Header tile (min 50, padding 8, radius 8, component/chat-bubble/user-tile): a 34 disc — a play disc (text/primary) when Equal answered and there is a recording, a missed glyph on fill/danger-subtle when missed, else a call glyph — then the title in bodyStrong (feedback/error when missed) and “who · time” in Caption. Equal answered adds a 2-line summary and “Transcript ›” (captionStrong text/action, 32 tap). While the summary is written, two placeholder bars (86% / 58%) and “Writing the summary…”. Missed adds “Call back” under a hairline. Copy also used: “Declined”, “You took over”, “No summary for this call.”, “Called back”.",
+     "description": "Call card · Messages+revamp · NEW · CallCard. A call in the thread. 280 wide, radius 16 + 6 corner, inset 4. Header tile (min 50, padding 8, radius 8, component/chat-bubble/user-tile): a 34 disc — a play disc (text/primary) when Equal answered and there is a recording, a missed glyph on fill/danger-subtle when missed, else a call glyph — then the title in bodyStrong (feedback/error when missed) and “who · time” in Caption. Equal answered adds a 2-line summary and “Transcript ›” (captionStrong text/action, 32 tap). While the summary is written, two placeholder bars (86% / 58%) and “Writing the summary…”. Missed adds “Call back” under a hairline. Copy also used: “Declined”, “You took over”, “No summary for this call.”, “Called back”. Run: First has the 6 corner on the sender’s side; Rest, for every later message in the same run, is 16 all round (D41).",
      "size": {
       "width": 1264,
-      "height": 212
+      "height": 400
      },
      "properties": {
       "Kind": {
@@ -18408,30 +18690,62 @@
         "Missed",
         "Voice call"
        ]
+      },
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
       }
      },
      "variants": [
       {
        "id": "97:288",
-       "name": "Kind=Equal answered",
+       "name": "Kind=Equal answered, Run=First",
        "width": 280,
        "height": 164
       },
       {
        "id": "97:301",
-       "name": "Kind=Writing summary",
+       "name": "Kind=Writing summary, Run=First",
        "width": 280,
        "height": 130
       },
       {
        "id": "97:315",
-       "name": "Kind=Missed",
+       "name": "Kind=Missed, Run=First",
        "width": 280,
        "height": 104
       },
       {
        "id": "97:328",
-       "name": "Kind=Voice call",
+       "name": "Kind=Voice call, Run=First",
+       "width": 280,
+       "height": 64
+      },
+      {
+       "id": "733:2111",
+       "name": "Kind=Equal answered, Run=Rest",
+       "width": 280,
+       "height": 164
+      },
+      {
+       "id": "733:2124",
+       "name": "Kind=Writing summary, Run=Rest",
+       "width": 280,
+       "height": 130
+      },
+      {
+       "id": "733:2138",
+       "name": "Kind=Missed, Run=Rest",
+       "width": 280,
+       "height": 104
+      },
+      {
+       "id": "733:2151",
+       "name": "Kind=Voice call, Run=Rest",
        "width": 280,
        "height": 64
       }
@@ -18592,7 +18906,7 @@
    "documentationFrame": {
     "id": "175:140",
     "width": 1600,
-    "height": 3680
+    "height": 3768
    },
    "intro": [
     "COMPONENTS · OLD UI",
@@ -18611,12 +18925,12 @@
       "x": 80,
       "y": 318,
       "width": 1440,
-      "height": 1294
+      "height": 1362
      },
      "image": {
       "file": "assets/figma/chat-timeline-old-ui/175-150.png",
       "width": 1100,
-      "height": 1294
+      "height": 1362
      },
      "usesComponents": [
       "169:18",
@@ -18637,7 +18951,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1668,
+      "y": 1736,
       "width": 1440,
       "height": 807
      },
@@ -18658,14 +18972,14 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2531,
+      "y": 2599,
       "width": 1440,
-      "height": 536
+      "height": 556
      },
      "image": {
       "file": "assets/figma/chat-timeline-old-ui/175-534.png",
       "width": 1440,
-      "height": 536
+      "height": 556
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -18679,7 +18993,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3123,
+      "y": 3211,
       "width": 1440,
       "height": 461
      },
@@ -18985,6 +19299,7 @@
       "color.component.timeline.sender-user",
       "color.component.timeline.surface",
       "color.component.timeline.timestamp",
+      "color.text.on-action",
       "typography.family.base",
       "typography.ios.line-height.caption1",
       "typography.ios.line-height.caption2",
@@ -19005,10 +19320,10 @@
      "id": "172:194",
      "name": "Timeline call card · Old UI",
      "type": "component-set",
-     "description": "Timeline call card · Old UI · ChatCallRowView + ActionCardView (.call metrics). One per call event in the thread, from the system: Equal mark, “Equal AI”, a tailed bubble-other bubble (padding 12 top, 8 sides and bottom; label 4 in so it lines up 12 from the edge). Missed cards are 0.82 of the screen (286.3); every other status 0.70 (239.1). Inner box: component/timeline/card, radius 12, padding 12 / 14 / 8 / 8; a 42 well with the SF glyph fitted in 25, then title (Subheadline semibold) and subtitle (Footnote), both component/timeline/detail, 4 apart. Time: compact “03:31” in Caption 2, 8 from the box’s corner; the subtitle keeps room for it. Missed: phone.arrow.down.left in icon-missed, “<caller> called” (no name: “Missed Call”), “Assistant could not pick up”. With an intent: “LIKELY CALLS FOR” (Caption 2, detail-secondary) and the intent in Body, 12 above and below, then a 1 pt divider (inset 8) and the “Call back” footer (phone.fill 16 + Callout medium in component/timeline/action, 12 above and below); without one the footer has no rule. Feedback thumbs sit 8 under the bubble when the server asks. Forwarded (ASSISTANT_PATCH_CALL) and Joined (TAKE_OVER) use the action green on well-patched; Muted bell.slash in icon-muted on well-muted; Calling and On the call (a live outbound call) phone.arrow.up.right; Not connected phone.down in icon-missed, “Called <number>” (no number: “Outgoing call”). Not shown on develop: the caller-rejected copy (caller_rejected_copy_enabled, off) and the solid green “Ongoing” card (preview only). An outbound call nobody answered is the AI call card, not this.",
+     "description": "Timeline call card · Old UI · ChatCallRowView + ActionCardView (.call metrics). One per call event in the thread, from the system: Equal mark, “Equal AI”, a tailed bubble-other bubble (padding 12 top, 8 sides and bottom; label 4 in so it lines up 12 from the edge). Missed cards are 0.82 of the screen (286.3); every other status 0.70 (239.1). Inner box: component/timeline/card, radius 12, padding 12 / 14 / 8 / 8; a 42 well with the SF glyph fitted in 25, then title (Subheadline semibold) and subtitle (Footnote), both component/timeline/detail, 4 apart. Time: compact “03:31” in Caption 2, 8 from the box’s corner; the subtitle keeps room for it. Missed: phone.arrow.down.left in icon-missed, “<caller> called” (no name: “Missed Call”), “Assistant could not pick up”. With an intent: “LIKELY CALLS FOR” (Caption 2, detail-secondary) and the intent in Body, 12 above and below, then a 1 pt divider (inset 8) and the “Call back” footer (phone.fill 16 + Callout medium in component/timeline/action, 12 above and below); without one the footer has no rule. Feedback thumbs sit 8 under the bubble when the server asks. Forwarded (ASSISTANT_PATCH_CALL) and Joined (TAKE_OVER) use the action green on well-patched; Muted bell.slash in icon-muted on well-muted; Calling and On the call (a live outbound call) phone.arrow.up.right; Not connected phone.down in icon-missed, “Called <number>” (no number: “Outgoing call”). Not shown on develop: the caller-rejected copy (caller_rejected_copy_enabled, off) and the solid green “Ongoing” card (preview only). An outbound call nobody answered is the AI call card, not this. Run: First has the face, the label and the tail; Rest, for every later message from the same speaker, has none of them, 12 corners all round, and keeps the 24 face column (D41).",
      "size": {
       "width": 1395,
-      "height": 549
+      "height": 1058
      },
      "properties": {
       "Status": {
@@ -19024,56 +19339,112 @@
         "On the call",
         "Not connected"
        ]
+      },
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
       }
      },
      "variants": [
       {
        "id": "172:19",
-       "name": "Status=Missed · intent",
+       "name": "Status=Missed · intent, Run=First",
        "width": 322,
        "height": 279
       },
       {
        "id": "172:56",
-       "name": "Status=Missed",
+       "name": "Status=Missed, Run=First",
        "width": 322,
        "height": 147
       },
       {
        "id": "172:80",
-       "name": "Status=Forwarded",
+       "name": "Status=Forwarded, Run=First",
        "width": 275,
        "height": 100
       },
       {
        "id": "172:99",
-       "name": "Status=Joined",
+       "name": "Status=Joined, Run=First",
        "width": 275,
        "height": 100
       },
       {
        "id": "172:118",
-       "name": "Status=Muted",
+       "name": "Status=Muted, Run=First",
        "width": 275,
        "height": 100
       },
       {
        "id": "172:137",
-       "name": "Status=Calling",
+       "name": "Status=Calling, Run=First",
        "width": 275,
        "height": 100
       },
       {
        "id": "172:156",
-       "name": "Status=On the call",
+       "name": "Status=On the call, Run=First",
        "width": 275,
        "height": 100
       },
       {
        "id": "172:175",
-       "name": "Status=Not connected",
+       "name": "Status=Not connected, Run=First",
        "width": 275,
        "height": 150
+      },
+      {
+       "id": "733:1220",
+       "name": "Status=Missed · intent, Run=Rest",
+       "width": 322,
+       "height": 261
+      },
+      {
+       "id": "733:1249",
+       "name": "Status=Missed, Run=Rest",
+       "width": 322,
+       "height": 129
+      },
+      {
+       "id": "733:1273",
+       "name": "Status=Forwarded, Run=Rest",
+       "width": 275,
+       "height": 82
+      },
+      {
+       "id": "733:1292",
+       "name": "Status=Joined, Run=Rest",
+       "width": 275,
+       "height": 82
+      },
+      {
+       "id": "733:1311",
+       "name": "Status=Muted, Run=Rest",
+       "width": 275,
+       "height": 82
+      },
+      {
+       "id": "733:1330",
+       "name": "Status=Calling, Run=Rest",
+       "width": 275,
+       "height": 82
+      },
+      {
+       "id": "733:1349",
+       "name": "Status=On the call, Run=Rest",
+       "width": 275,
+       "height": 82
+      },
+      {
+       "id": "733:1368",
+       "name": "Status=Not connected, Run=Rest",
+       "width": 275,
+       "height": 132
       }
      ],
      "tokens": [
@@ -19116,10 +19487,10 @@
      "id": "173:175",
      "name": "Timeline summary · Old UI",
      "type": "component-set",
-     "description": "Timeline summary · Old UI · ChatSummaryRowView. The call summary after every call, from the system (Equal mark, “Equal AI”), 0.82 of the screen (286.3). Bubble: bubble-other, padding 8 top and sides, none at the bottom; content 8 apart with 8 below it. In order: for an outbound call the lead-in “I made the call on your behalf. Here’s the summary:” (Subheadline, 6 in, 4 above); the Audio player when the call has a recording (it fades and slides in); then the summary 6 in with 4 below: “SUMMARY” in Role/cardLabel (Caption 1 semibold, +0.5) in detail-secondary, with the “Outgoing call” outline tag beside it for outbound calls (phone.arrow.up.right 11, Caption 2 medium, a 1 pt tag-border capsule, padding 8 × 3); the text in Subheadline, component/timeline/message, keeping markdown bold and italics and line breaks, with “3:31 PM” pinned bottom-trailing (14 from the bubble edge). Last, a full-bleed 1 pt divider and the “Share” footer (square.and.arrow.up 16 + Callout medium in the action colour, 12 above and below), which is the bubble’s bottom. Search highlights the first match in bold on action at 22%. The locked summary and the “Unlock recording” pill (Freemium) are behind app_ios_freemium_lock_enabled, off by default.",
+     "description": "Timeline summary · Old UI · ChatSummaryRowView. The call summary after every call, from the system (Equal mark, “Equal AI”), 0.82 of the screen (286.3). Bubble: bubble-other, padding 8 top and sides, none at the bottom; content 8 apart with 8 below it. In order: for an outbound call the lead-in “I made the call on your behalf. Here’s the summary:” (Subheadline, 6 in, 4 above); the Audio player when the call has a recording (it fades and slides in); then the summary 6 in with 4 below: “SUMMARY” in Role/cardLabel (Caption 1 semibold, +0.5) in detail-secondary, with the “Outgoing call” outline tag beside it for outbound calls (phone.arrow.up.right 11, Caption 2 medium, a 1 pt tag-border capsule, padding 8 × 3); the text in Subheadline, component/timeline/message, keeping markdown bold and italics and line breaks, with “3:31 PM” pinned bottom-trailing (14 from the bubble edge). Last, a full-bleed 1 pt divider and the “Share” footer (square.and.arrow.up 16 + Callout medium in the action colour, 12 above and below), which is the bubble’s bottom. Search highlights the first match in bold on action at 22%. The locked summary and the “Unlock recording” pill (Freemium) are behind app_ios_freemium_lock_enabled, off by default. Run: First has the face, the label and the tail; Rest, for every later message from the same speaker, has none of them, 12 corners all round, and keeps the 24 face column (D41).",
      "size": {
       "width": 1143,
-      "height": 367
+      "height": 694
      },
      "properties": {
       "Kind": {
@@ -19130,26 +19501,52 @@
         "Outbound",
         "No recording"
        ]
+      },
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
       }
      },
      "variants": [
       {
        "id": "173:53",
-       "name": "Kind=Recording",
+       "name": "Kind=Recording, Run=First",
        "width": 322,
        "height": 287
       },
       {
        "id": "173:126",
-       "name": "Kind=Outbound",
+       "name": "Kind=Outbound, Run=First",
        "width": 322,
        "height": 265
       },
       {
        "id": "173:154",
-       "name": "Kind=No recording",
+       "name": "Kind=No recording, Run=First",
        "width": 322,
        "height": 208
+      },
+      {
+       "id": "733:1387",
+       "name": "Kind=Recording, Run=Rest",
+       "width": 322,
+       "height": 269
+      },
+      {
+       "id": "733:1460",
+       "name": "Kind=Outbound, Run=Rest",
+       "width": 322,
+       "height": 247
+      },
+      {
+       "id": "733:1488",
+       "name": "Kind=No recording, Run=Rest",
+       "width": 322,
+       "height": 190
       }
      ],
      "tokens": [
@@ -19167,7 +19564,6 @@
       "color.component.timeline.tag-border",
       "color.component.timeline.timestamp",
       "color.component.timeline.waveform-track",
-      "color.text.on-action",
       "platform.type.cardLabel.line-height",
       "platform.type.cardLabel.size",
       "platform.type.cardLabel.weight",
@@ -19265,16 +19661,38 @@
      "brands": []
     },
     {
-     "id": "173:276",
+     "id": "733:1528",
      "name": "Timeline AI call card · Old UI",
-     "type": "component",
-     "description": "Timeline AI call card · Old UI · ChatActionCardRowView + ActionCardView (default metrics, action-card palette). An outbound AI call nobody answered, drawn from the call record; not behind a flag. System row (Equal mark, “Equal AI”), 286.3 wide. Bubble component/timeline/action-card, padding 8 (0 at the bottom when it has footers), label 4 in. Box component/timeline/action-card-box, radius 12, padding 12: a 40 well (action-card) with phone.arrow.up.right fitted in 20 in icon-missed, then 12 across: title Subheadline semibold in action-card-title and detail lines in Footnote action-card-detail, 2 apart; the last line is “Did not answer”. Time “3:31 PM” 12 from the box’s corner. Every other action card (WhatsApp, reminder, calendar, contact, language, address, scheduled call; footers like “Open WhatsApp”, “Call back”) and the status lines that point at them are behind app_ios_actions_enabled, off by default.",
+     "type": "component-set",
+     "description": "Timeline AI call card · Old UI · ChatActionCardRowView + ActionCardView (default metrics, action-card palette). An outbound AI call nobody answered, drawn from the call record; not behind a flag. System row (Equal mark, “Equal AI”), 286.3 wide. Bubble component/timeline/action-card, padding 8 (0 at the bottom when it has footers), label 4 in. Box component/timeline/action-card-box, radius 12, padding 12: a 40 well (action-card) with phone.arrow.up.right fitted in 20 in icon-missed, then 12 across: title Subheadline semibold in action-card-title and detail lines in Footnote action-card-detail, 2 apart; the last line is “Did not answer”. Time “3:31 PM” 12 from the box’s corner. Every other action card (WhatsApp, reminder, calendar, contact, language, address, scheduled call; footers like “Open WhatsApp”, “Call back”) and the status lines that point at them are behind app_ios_actions_enabled, off by default. Run: First has the face, the label and the tail; Rest, for every later message from the same speaker, has none of them, 12 corners all round, and keeps the 24 face column (D41).",
      "size": {
-      "width": 322,
-      "height": 136
+      "width": 764,
+      "height": 216
      },
-     "properties": {},
-     "variants": [],
+     "properties": {
+      "Run": {
+       "type": "variant",
+       "default": "First",
+       "options": [
+        "First",
+        "Rest"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "173:276",
+       "name": "Run=First",
+       "width": 322,
+       "height": 136
+      },
+      {
+       "id": "733:1509",
+       "name": "Run=Rest",
+       "width": 322,
+       "height": 118
+      }
+     ],
      "tokens": [
       "color.button.primary",
       "color.component.timeline.action-card",
@@ -19282,6 +19700,7 @@
       "color.component.timeline.action-card-detail",
       "color.component.timeline.action-card-title",
       "color.component.timeline.sender-assistant",
+      "color.component.timeline.surface",
       "color.component.timeline.timestamp",
       "typography.family.base",
       "typography.ios.line-height.caption1",
@@ -19300,9 +19719,7 @@
       "text.scale-ios.subhead.emphasized"
      ],
      "elevation": [],
-     "brands": [
-      "equal-ai"
-     ]
+     "brands": []
     }
    ]
   },
@@ -21408,7 +21825,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 9959
+    "height": 10064
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -21446,12 +21863,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 3357
+      "height": 3462
      },
      "image": {
       "file": "assets/figma/old-ui-to-messages-revamp-changelog/157-88.png",
       "width": 1440,
-      "height": 3357
+      "height": 3462
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -21465,7 +21882,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3941,
+      "y": 4046,
       "width": 1440,
       "height": 716
      },
@@ -21486,7 +21903,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4713,
+      "y": 4818,
       "width": 1440,
       "height": 752
      },
@@ -21507,7 +21924,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5521,
+      "y": 5626,
       "width": 1440,
       "height": 916
      },
@@ -21528,7 +21945,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6493,
+      "y": 6598,
       "width": 1440,
       "height": 1816
      },
@@ -21549,7 +21966,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 8365,
+      "y": 8470,
       "width": 1440,
       "height": 756
      },
@@ -21570,7 +21987,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 9177,
+      "y": 9282,
       "width": 1440,
       "height": 686
      },

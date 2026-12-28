@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | [Face and pointer only on the first message of a run](#2026-12-28-face-and-pointer-first-only) | 3.4.0 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [Components live with their kind, not with a feature](#2026-12-28-components-live-with-their-kind) | 3.3.3 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [No toast has a red background](#2026-12-28-no-toast-has-a-red-background) | 3.3.2 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [The Equal button in the tab bar follows light and dark](#2026-12-28-tab-bar-button-follows-theme) | 3.3.1 | applied | figma | Shubham | Shubham |
@@ -30,6 +31,34 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## Face and pointer only on the first message of a run
+<a id="2026-12-28-face-and-pointer-first-only"></a>
+
+- **Id:** `2026-12-28-face-and-pointer-first-only` · **Status:** applied · **Version:** 3.4.0 (minor)
+- **Why:** Owner, 28 Dec 2026: "continuous messages from the same person/profile should never repeat the profile pic and message bubble pointer (either style). only the first message in the chain will have both and not the rest. for messages appearing either side, same rule". Cards, summaries and most message types drew them every time.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-28T12:38:18Z
+- **Approved by:** Shubham, 2026-12-28T12:39:06Z
+- **Decision:** D41
+- **Landed:** Figma export 2026-12-28T12:34:49.247Z
+- **Notes:** Figma restore point before the change: version 2438000669037446629. The variants that existed are now Run=First and keep their keys, so designs already made look the same; Run=Rest is new. Timeline AI call card was one component and is now a set (id 733:1528, was 173:276): its old component is the First variant. Text bubbles (Bubble, Timeline message) already had Run. A run ends when the sender changes, at a day or call marker, and between the call and after it. Message card and Call card keep their own 16 + 6 corner shape. No kit code draws the changed pieces.
+- **Summary:** 13 component change
+
+| What | Name | Before | After |
+|---|---|---|---|
+| change component | `Call card` | variants: 4 | variants: 8; options added: Run |
+| change component | `Message card` | variants: 7 | variants: 14; options added: Run |
+| change component | `Message · Contact` | variants: 2 | variants: 4; options added: Run |
+| change component | `Message · Document` | variants: 2 | variants: 4; options added: Run |
+| change component | `Message · Link preview` | variants: 2 | variants: 4; options added: Run |
+| change component | `Message · Location` | variants: 4 | variants: 8; options added: Run |
+| change component | `Message · Media` | variants: 6 | variants: 12; options added: Run |
+| change component | `Message · Notice` | variants: 7 | variants: 14; options added: Run |
+| change component | `Message · Poll` | variants: 3 | variants: 6; options added: Run |
+| change component | `Timeline AI call card · Old UI` | variants: 0 | variants: 2; options added: Run |
+| change component | `Timeline call card · Old UI` | variants: 8 | variants: 16; options added: Run |
+| change component | `Timeline summary · Old UI` | variants: 3 | variants: 6; options added: Run |
+| change component | `Voice note` | variants: 2 | variants: 4; options added: Run |
 
 ## Components live with their kind, not with a feature
 <a id="2026-12-28-components-live-with-their-kind"></a>

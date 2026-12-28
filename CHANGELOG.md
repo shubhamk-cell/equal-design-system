@@ -2,6 +2,18 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 3.4.0 (2026-12-28)
+
+From the Figma export of 2026-12-28T12:34:49.247Z. A minor release: one rule from the owner, and a new option on the 13 components that broke it. No values change: 792 tokens, 62 text styles, 318 icons, 145 components.
+
+- **The face and the pointer show only on the first message of a run (D41).** Messages in a row from the same sender show the profile picture, the sender name and the pointer (the tail, or the square corner) once, on the first. The rest have none. It holds on either side, in both styles, and for every kind of message: text, voice note, photo, file, card or summary.
+- **New option Run, First or Rest:** Voice note, Message · Media, Document, Link preview, Location, Contact, Poll and Notice, Message card and Call card (Messages+revamp); Timeline call card, Timeline summary and Timeline AI call card (Old UI). Bubble and Timeline message already had it.
+- **What Rest looks like:** Old UI has no face, no name and no tail, 12 corners all round, and keeps the 24 face column so the bubbles stay in line, 4 under the one above. Messages+revamp has round corners all round, 2 under the one above.
+- **A run ends** when the sender changes, at a day or call marker, and between the call and what comes after it.
+- **Designs already made look the same:** they are on First. Set Run to Rest on every later message of a run.
+- **The example chat in Old UI** now shows Equal's line followed by its summary, with one face.
+- **In code:** the starter code already takes the run for Timeline message. It has none of the 13 components that changed.
+
 ## 3.3.3 (2026-12-28)
 
 From the Figma export of 2026-12-28T10:40:18.089Z. A patch release: components moved in the Figma file, nothing redrawn. No values change: 792 tokens, 62 text styles, 318 icons, 145 components.

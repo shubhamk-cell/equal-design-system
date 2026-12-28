@@ -1,0 +1,198 @@
+{
+  "id": "2026-12-28-face-and-pointer-first-only",
+  "title": "Face and pointer only on the first message of a run",
+  "date": "2026-12-28T12:38:18Z",
+  "status": "applied",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Owner, 28 Dec 2026: \"continuous messages from the same person/profile should never repeat the profile pic and message bubble pointer (either style). only the first message in the chain will have both and not the rest. for messages appearing either side, same rule\". Cards, summaries and most message types drew them every time.",
+  "decision": "D41",
+  "bump": "minor",
+  "version": "3.4.0",
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-28T12:39:06Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-28T12:34:49.247Z",
+    "previousExport": "2026-12-28T10:40:18.089Z"
+  },
+  "base": "HEAD",
+  "notes": "Figma restore point before the change: version 2438000669037446629. The variants that existed are now Run=First and keep their keys, so designs already made look the same; Run=Rest is new. Timeline AI call card was one component and is now a set (id 733:1528, was 173:276): its old component is the First variant. Text bubbles (Bubble, Timeline message) already had Run. A run ends when the sender changes, at a day or call marker, and between the call and after it. Message card and Call card keep their own 16 + 6 corner shape. No kit code draws the changed pieces.",
+  "summary": {
+    "component change": 13
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Call card",
+      "action": "change",
+      "page": "Message types",
+      "before": {
+        "variants": 4
+      },
+      "after": {
+        "variants": 8,
+        "options added": "Run"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Message card",
+      "action": "change",
+      "page": "Message types",
+      "before": {
+        "variants": 7
+      },
+      "after": {
+        "variants": 14,
+        "options added": "Run"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Message · Contact",
+      "action": "change",
+      "page": "Message types",
+      "before": {
+        "variants": 2
+      },
+      "after": {
+        "variants": 4,
+        "options added": "Run"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Message · Document",
+      "action": "change",
+      "page": "Message types",
+      "before": {
+        "variants": 2
+      },
+      "after": {
+        "variants": 4,
+        "options added": "Run"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Message · Link preview",
+      "action": "change",
+      "page": "Message types",
+      "before": {
+        "variants": 2
+      },
+      "after": {
+        "variants": 4,
+        "options added": "Run"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Message · Location",
+      "action": "change",
+      "page": "Message types",
+      "before": {
+        "variants": 4
+      },
+      "after": {
+        "variants": 8,
+        "options added": "Run"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Message · Media",
+      "action": "change",
+      "page": "Message types",
+      "before": {
+        "variants": 6
+      },
+      "after": {
+        "variants": 12,
+        "options added": "Run"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Message · Notice",
+      "action": "change",
+      "page": "Message types",
+      "before": {
+        "variants": 7
+      },
+      "after": {
+        "variants": 14,
+        "options added": "Run"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Message · Poll",
+      "action": "change",
+      "page": "Message types",
+      "before": {
+        "variants": 3
+      },
+      "after": {
+        "variants": 6,
+        "options added": "Run"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Timeline AI call card · Old UI",
+      "action": "change",
+      "page": "Chat timeline · Old UI",
+      "before": {
+        "variants": 0
+      },
+      "after": {
+        "variants": 2,
+        "options added": "Run"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Timeline call card · Old UI",
+      "action": "change",
+      "page": "Chat timeline · Old UI",
+      "before": {
+        "variants": 8
+      },
+      "after": {
+        "variants": 16,
+        "options added": "Run"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Timeline summary · Old UI",
+      "action": "change",
+      "page": "Chat timeline · Old UI",
+      "before": {
+        "variants": 3
+      },
+      "after": {
+        "variants": 6,
+        "options added": "Run"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Voice note",
+      "action": "change",
+      "page": "Messaging",
+      "before": {
+        "variants": 2
+      },
+      "after": {
+        "variants": 4,
+        "options added": "Run"
+      }
+    }
+  ],
+  "appliedAt": "2026-12-28T12:39:06Z"
+}
