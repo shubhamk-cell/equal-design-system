@@ -39,7 +39,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 - **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-28T10:44:58Z
 - **Approved by:** Shubham, 2026-12-28T10:44:58Z
 - **Decision:** D39
-- **Landed:** Figma export 2026-12-28T10:40:18.089Z
+- **Landed:** commit `40cb4a3`, Figma export 2026-12-28T10:40:18.089Z
 - **Notes:** Every component keeps its key and its instances. The documentation sections moved with them; three sections that explained two kinds were split. A check now fails on a page that is not a kind.
 - **Summary:** 15 component move
 
