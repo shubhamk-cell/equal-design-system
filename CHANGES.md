@@ -35,7 +35,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 - **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-28T05:25:28Z
 - **Approved by:** Shubham, 2026-12-28T05:25:46Z
 - **Decision:** D35, D36
-- **Landed:** Figma export 2026-12-28T05:21:23.580Z
+- **Landed:** commit `dac33b4`, Figma export 2026-12-28T05:21:23.580Z
 - **Notes:** Figma restore point: version 2437892298985775736. No token changes. The arrow in Setting row and Entry card, and the close icon on Info, Choice, Announcement and Snooze error sheets, are text/secondary now. The grabber is removed from Snooze error sheet. Checks 10 and 11 in colour_roles.py keep both rules.
 - **Summary:** 3 component describe
 
