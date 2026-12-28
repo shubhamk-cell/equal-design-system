@@ -1,17 +1,17 @@
 # Status
 
-Generated from the Figma export of 2026-12-28T05:21:23.580Z by `scripts/ingest.py`. Do not edit by hand.
+Generated from the Figma export of 2026-12-28T07:19:30.750Z by `scripts/ingest.py`. Do not edit by hand.
 
 ## What the export contains
 
 | Item | Count |
 |---|---|
-| Tokens (Figma variables) | 750 |
-| of which palette colours (not for direct use) | 261 |
+| Tokens (Figma variables) | 792 |
+| of which palette colours (not for direct use) | 281 |
 | Text styles | 62 |
 | Elevation styles | 9 |
-| Components and component sets | 132 |
-| Documentation sections | 188 |
+| Components and component sets | 147 |
+| Documentation sections | 197 |
 
 ## What differs, and by what
 
@@ -19,7 +19,7 @@ Every token has one name and, unless listed here, one value everywhere.
 
 | Differs by | Tokens | What they are |
 |---|---|---|
-| Theme (light or dark) | 152 | Colours |
+| Theme (light or dark) | 173 | Colours |
 | Style (Old UI or Messages+revamp) | 42 | The action colour and what follows it, and a few button settings |
 | Platform (iOS or Android) | 36 | The type scale, the minimum tap target and system bar sizes |
 
@@ -29,7 +29,7 @@ The tokens are the same for both platforms. This table shows how many of them ea
 
 | Tokens | In the iOS apps | In the Android app |
 |---|---|---|
-| 489 | 395 | 213 |
+| 511 | 417 | 213 |
 
 ## Open questions in the Figma file
 

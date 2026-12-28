@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Equal design tokens for Equal AI with Messages+revamp on Android. -->
-<!-- Generated from the Figma export of 2026-12-28T05:21:23.580Z by scripts/ingest.py. Do not edit. -->
+<!-- Generated from the Figma export of 2026-12-28T07:19:30.750Z by scripts/ingest.py. Do not edit. -->
 <!-- Lengths are dp, text sizes sp, durations milliseconds, opacity 0 to 1. A colour's alpha is rounded to 1/255, as Android resources require. -->
 <resources>
     <color name="eq_brand_action_light">#FF007A2C</color>
@@ -492,4 +492,26 @@
     <dimen name="eq_size_layout_state_text_width">320dp</dimen>
     <dimen name="eq_size_layout_tag_height">20dp</dimen>
     <dimen name="eq_size_layout_field_height">48dp</dimen>
+    <color name="eq_color_component_intro_card_lilac_top">#FFF4F0FF</color>
+    <color name="eq_color_component_intro_card_lilac_bottom">#FFDAD0F6</color>
+    <color name="eq_color_component_intro_card_lilac_edge">#FF7C5CFF</color>
+    <color name="eq_color_component_intro_card_lilac_glow">#D9FFC9EA</color>
+    <color name="eq_color_component_intro_card_sky_top">#FFEDF7FF</color>
+    <color name="eq_color_component_intro_card_sky_bottom">#FFCDE6FB</color>
+    <color name="eq_color_component_intro_card_sky_glow">#CCBDEDCD</color>
+    <color name="eq_color_component_intro_card_blush_top">#FFFFF0F5</color>
+    <color name="eq_color_component_intro_card_blush_bottom">#FFFAD6E4</color>
+    <color name="eq_color_component_intro_card_blush_glow">#FFF8D6B6</color>
+    <color name="eq_color_component_intro_card_bloom">#CCFFFFFF</color>
+    <color name="eq_color_component_intro_card_ripple">#CCFFFFFF</color>
+    <color name="eq_color_component_intro_card_grain_light">#99FFFFFF</color>
+    <color name="eq_color_component_intro_card_grain_dark">#14000000</color>
+    <color name="eq_color_component_intro_card_scrim">#99000000</color>
+    <color name="eq_color_component_call_stage_top">#FFEFFFF5</color>
+    <color name="eq_color_component_call_stage_bottom">#FFFFFFFF</color>
+    <color name="eq_color_component_call_stage_bloom_a">#FFBDEDCD</color>
+    <color name="eq_color_component_call_stage_bloom_b">#E6EAF9B6</color>
+    <color name="eq_color_component_call_stage_bloom_c">#66BFE1FF</color>
+    <color name="eq_color_component_call_stage_panel">#99FFFFFF</color>
+    <color name="eq_color_component_call_stage_panel_edge">#CCFFFFFF</color>
 </resources>

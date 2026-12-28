@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-28T05:21:23.580Z"
+  "exportedAt": "2026-12-28T07:19:30.750Z"
  },
  "pages": [
   {
@@ -12657,10 +12657,10 @@
      "id": "108:290",
      "name": "Dashboard card",
      "type": "component-set",
-     "description": "Dashboard card · Old UI · DashboardCardView, in the home carousel (CardPagerView, 200 tall). 361 wide (screen − 2 × 16), min 160, padding 20; text column + 10 + art 100 (crowns 120). Title: DM Sans 17 Bold (headline bold), one line, 12 above; description Footnote 13, 2 lines, text/primary at 70%; CTA capsule 6 above / 12 below: optional SF glyph (footnote semibold) + Caption 12 semibold, padding 18 × 10. Background: a top-left→bottom-right gradient, a 140 accent circle at the top right (+30, −40), and for the trial cards a 118 glow blurred 60 at the bottom right (+30, +45). Edge: 1 gradient stroke (stroke → white 80% → stroke 80%) at radius 20, or a solid 1 at radius 16 on trial cards. Optional dismiss: SF xmark (footnote semibold, text/primary 40%) in a 28 white-50% circle, 10 in. All card colours are raw feature art (DashboardCardType.swift), not tokens. Kinds and copy match develop; free plan and Diwali cards are gated off.",
+     "description": "Dashboard card · Old UI · DashboardCardView, in the home carousel (CardPagerView, 200 tall). 361 wide (screen − 2 × 16), min 160, padding 20; text column + 10 + art 100 (crowns 120). Title: DM Sans 17 Bold (headline bold), one line, 12 above; description Footnote 13, 2 lines, text/primary at 70%; CTA capsule 6 above / 12 below: optional SF glyph (footnote semibold) + Caption 12 semibold, padding 18 × 10. Background: a top-left→bottom-right gradient, a 140 accent circle at the top right (+30, −40), and for the trial cards a 118 glow blurred 60 at the bottom right (+30, +45). Edge: 1 gradient stroke (stroke → white 80% → stroke 80%) at radius 20, or a solid 1 at radius 16 on trial cards. Optional dismiss: SF xmark (footnote semibold, text/primary 40%) in a 28 white-50% circle, 10 in. All card colours are raw feature art (DashboardCardType.swift), not tokens. Kinds and copy match develop; free plan and Diwali cards are gated off. First hello (28 Dec 2026, D37): the lilac card that opens the Intro cards. Its colours are tokens: component/intro-card/lilac-top to lilac-bottom, an accent circle of 160 in lilac-bottom, and a 2 gradient edge in lilac-edge. It has no dismiss; it leaves when everyone has met Equal.",
      "size": {
       "width": 802,
-      "height": 1696
+      "height": 1906
      },
      "properties": {
       "Dismiss": {
@@ -12679,7 +12679,8 @@
         "Expired",
         "Soft trial",
         "Last day",
-        "Trial ended"
+        "Trial ended",
+        "First hello"
        ]
       },
       "Theme": {
@@ -12787,12 +12788,39 @@
        "name": "Kind=Trial ended, Theme=Dark",
        "width": 361,
        "height": 178
+      },
+      {
+       "id": "676:816",
+       "name": "Kind=First hello, Theme=Light",
+       "width": 361,
+       "height": 180
+      },
+      {
+       "id": "676:836",
+       "name": "Kind=First hello, Theme=Dark",
+       "width": 361,
+       "height": 180
       }
      ],
      "tokens": [
+      "color.bg.surface",
+      "color.button.primary",
+      "color.component.intro-card.lilac-bottom",
+      "color.component.intro-card.lilac-edge",
+      "color.component.intro-card.lilac-top",
+      "color.fill.brand-subtle",
       "color.stroke.medium",
+      "color.stroke.subtle",
+      "color.text.on-action",
       "color.text.primary",
       "color.text.secondary",
+      "palette.alpha.white.80",
+      "radius.layout.bubble-own",
+      "radius.layout.bubble-tail",
+      "spacing.scale.small",
+      "spacing.scale.xs",
+      "stroke.thick",
+      "stroke.thin",
       "typography.family.base",
       "typography.ios.line-height.body",
       "typography.ios.line-height.caption1",
@@ -19968,6 +19996,1185 @@
    ]
   },
   {
+   "id": "673:190",
+   "name": "First hello · Old UI",
+   "slug": "first-hello-old-ui",
+   "group": "Components",
+   "documentationFrame": {
+    "id": "677:207",
+    "width": 1600,
+    "height": 6138
+   },
+   "intro": [
+    "COMPONENTS · FIRST HELLO",
+    "First hello · Old UI",
+    "What a new user meets after onboarding: cards that offer a first call, the call itself with Equal and the person side by side, and the page after it. These are the pieces the flow needed that the system did not have. Everything else in the flow is an existing component. Old UI only, light and dark. Decision D37, 28 Dec 2026."
+   ],
+   "sections": [
+    {
+     "id": "677:212",
+     "title": "Intro card deck",
+     "tag": "OLD UI · NEW",
+     "lead": [
+      "The first things a new user can do, as a small hand of large cards on Home, or over Home on a dim. One card is up at a time; the rest wait behind it in their own colour.",
+      "• Three to five cards. A swipe either way sends the front card to the back in plain sight; a small hint shows once that they swipe.",
+      "• The front card has the floating shadow (Elevation/toast), the others Elevation/level1. Only the front card can be tapped or read aloud.",
+      "• The carousel moves on every 4 s, with Carousel progress below. A touch holds it, and Reduce Motion stops it."
+     ],
+     "frame": {
+      "x": 80,
+      "y": 284,
+      "width": 1440,
+      "height": 782
+     },
+     "image": {
+      "file": "assets/figma/first-hello-old-ui/677-212.png",
+      "width": 1440,
+      "height": 782
+     },
+     "usesComponents": [
+      "676:306"
+     ],
+     "usesRemovedComponents": []
+    },
+    {
+     "id": "677:408",
+     "title": "Intro card",
+     "tag": "OLD UI · NEW",
+     "lead": [
+      "A moving picture, a title, one or two lines and one Primary button, on a pastel ground. Lilac is for one person, Blush for favourites, Sky for inviting a friend.",
+      "• radius/scale/xl corners, 24 inside (16 on a short screen), up to 600 tall and at most 1.45 times its width. It is the one card with 28 corners and a shadow, because it floats; Card stays 16 and flat.",
+      "• Tints only tell the cards apart. They never mean success, error or a category.",
+      "• Meet your assistant keeps the mint of its Dashboard card. That mint is feature art, not a token."
+     ],
+     "frame": {
+      "x": 80,
+      "y": 1122,
+      "width": 1440,
+      "height": 1253
+     },
+     "image": {
+      "file": "assets/figma/first-hello-old-ui/677-408.png",
+      "width": 1440,
+      "height": 1253
+     },
+     "usesComponents": [
+      "676:137"
+     ],
+     "usesRemovedComponents": []
+    },
+    {
+     "id": "677:596",
+     "title": "Intro picture",
+     "tag": "OLD UI · NEW",
+     "lead": [
+      "What makes a card worth stopping at: a face, a ring of favourites, or the mascot. Mascot bubble sits beside its head, for a wave or a voice.",
+      "• Only the front card’s picture moves. A rise and fall takes seconds, never less.",
+      "• A new pose keeps the app mascot’s look: floating green cube head, antenna, ears and cream face.",
+      "• Pictures are decoration: hidden from screen readers, still under Reduce Motion."
+     ],
+     "frame": {
+      "x": 80,
+      "y": 2431,
+      "width": 1440,
+      "height": 585
+     },
+     "image": {
+      "file": "assets/figma/first-hello-old-ui/677-596.png",
+      "width": 1440,
+      "height": 585
+     },
+     "usesComponents": [
+      "675:138",
+      "675:99"
+     ],
+     "usesRemovedComponents": []
+    },
+    {
+     "id": "677:673",
+     "title": "Hello heading",
+     "tag": "OLD UI · NEW",
+     "lead": [
+      "The heading over the cards. One word is in the action colour with a pen stroke under it that draws itself once.",
+      "• On the dim the word uses text/action-on-dark: 3.1:1 or more, enough for a heading this size, not for small text.",
+      "• One heading like this in a flow. Every other screen uses Role/screenTitle."
+     ],
+     "frame": {
+      "x": 80,
+      "y": 3072,
+      "width": 1440,
+      "height": 294
+     },
+     "image": {
+      "file": "assets/figma/first-hello-old-ui/677-673.png",
+      "width": 1440,
+      "height": 294
+     },
+     "usesComponents": [
+      "675:88"
+     ],
+     "usesRemovedComponents": []
+    },
+    {
+     "id": "677:718",
+     "title": "Call stage and Call tile",
+     "tag": "OLD UI · NEW",
+     "lead": [
+      "The ground for a live call, with one tile for Equal and one for the person. Whoever has the floor is lit: the edge, a glow from below and a ring round the face. The Voice meter under each name moves only while words are being said.",
+      "• Tiles, cards and controls on the stage use component/call-stage/panel with a panel-edge line, over a blur in light.",
+      "• The edge and the glow are one light: they slide across when the turn passes.",
+      "• component/call/* stays for the call surfaces that are always dark (Live Activity, Green Card)."
+     ],
+     "frame": {
+      "x": 80,
+      "y": 3422,
+      "width": 1440,
+      "height": 698
+     },
+     "image": {
+      "file": "assets/figma/first-hello-old-ui/677-718.png",
+      "width": 1440,
+      "height": 698
+     },
+     "usesComponents": [
+      "674:19",
+      "674:69",
+      "674:80",
+      "675:32"
+     ],
+     "usesRemovedComponents": []
+    },
+    {
+     "id": "677:846",
+     "title": "Equal mark with halo",
+     "tag": "OLD UI · NEW",
+     "lead": [
+      "Equal while it calls, talks or waits. The halo breathes with the voice; rings go out while the phone rings.",
+      "• The mark never spins here. Turning dots mean loading."
+     ],
+     "frame": {
+      "x": 80,
+      "y": 4176,
+      "width": 1440,
+      "height": 397
+     },
+     "image": {
+      "file": "assets/figma/first-hello-old-ui/677-846.png",
+      "width": 1440,
+      "height": 397
+     },
+     "usesComponents": [
+      "674:38"
+     ],
+     "usesRemovedComponents": []
+    },
+    {
+     "id": "677:896",
+     "title": "Round call control",
+     "tag": "OLD UI · NEW",
+     "lead": [
+      "Hang up and speaker on a live call.",
+      "• 64 when Hang up stands alone at the bottom, 44 beside other controls. Tap area 44 or more.",
+      "• This answers D6 for Old UI. The Messages+revamp call bar is still open.",
+      "• The speaker drawing is not in the icon set yet: use speaker.wave.2 on iOS and volume_up on Android."
+     ],
+     "frame": {
+      "x": 80,
+      "y": 4629,
+      "width": 1440,
+      "height": 349
+     },
+     "image": {
+      "file": "assets/figma/first-hello-old-ui/677-896.png",
+      "width": 1440,
+      "height": 349
+     },
+     "usesComponents": [
+      "674:80"
+     ],
+     "usesRemovedComponents": []
+    },
+    {
+     "id": "677:932",
+     "title": "Hello on its way",
+     "tag": "OLD UI · NEW",
+     "lead": [
+      "For a greeting sent as a message. A hand crosses from Equal to the person, and the person lights up when it lands.",
+      "• One crossing takes 3.2 s, then a rest. Under it: a title, one line and Send it again. The message itself is not shown again."
+     ],
+     "frame": {
+      "x": 80,
+      "y": 5034,
+      "width": 1440,
+      "height": 341
+     },
+     "image": {
+      "file": "assets/figma/first-hello-old-ui/677-932.png",
+      "width": 1440,
+      "height": 341
+     },
+     "usesComponents": [
+      "675:75"
+     ],
+     "usesRemovedComponents": []
+    },
+    {
+     "id": "677:972",
+     "title": "After the call",
+     "tag": "OLD UI · NEW",
+     "lead": [
+      "How it went, from the top of the page down: Call seal, Equal’s note, then Mood rating above the main button.",
+      "• Equal’s note is written on the page, never in a card, and says only what the call supports.",
+      "• Mood rating is for how a call felt. A summary still uses Feedback thumbs.",
+      "• The seal shows only when a call ended well."
+     ],
+     "frame": {
+      "x": 80,
+      "y": 5431,
+      "width": 1440,
+      "height": 627
+     },
+     "image": {
+      "file": "assets/figma/first-hello-old-ui/677-972.png",
+      "width": 1440,
+      "height": 627
+     },
+     "usesComponents": [
+      "674:103",
+      "675:53",
+      "675:54"
+     ],
+     "usesRemovedComponents": []
+    }
+   ],
+   "components": [
+    {
+     "id": "674:19",
+     "name": "Voice meter",
+     "type": "component-set",
+     "description": "Voice meter · Old UI · NEW. Five bars under a name on a call. Talking: the bars rise and fall with the voice, in button/primary. Resting: five dots in fill/strong. 36 × 20, bars and gaps 4. It eases between the two in motion/duration/slow. Under Reduce Motion it holds still, raised for whoever has the floor. For live calls only; a recording uses the Voice note waveform. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 300,
+      "height": 100
+     },
+     "properties": {
+      "State": {
+       "type": "variant",
+       "default": "Talking",
+       "options": [
+        "Talking",
+        "Resting"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "674:7",
+       "name": "State=Talking",
+       "width": 36,
+       "height": 20
+      },
+      {
+       "id": "674:13",
+       "name": "State=Resting",
+       "width": 36,
+       "height": 20
+      }
+     ],
+     "tokens": [
+      "color.button.primary",
+      "color.fill.strong",
+      "radius.scale.full",
+      "spacing.scale.xs"
+     ],
+     "textStyles": [],
+     "elevation": [],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "674:38",
+     "name": "Equal mark with halo",
+     "type": "component-set",
+     "description": "Equal mark with halo · Old UI · NEW. Equal while it calls, talks or waits: the Equal mark (Avatar, size/avatar/xl) over a soft halo in button/primary, 1.15 times the mark, blurred 24. Resting: halo at 40%. Speaking: halo at 60%, breathing up to 0.2 wider. Ringing: three rings in text/action, 1 thick, grow to 2.1 times and fade, one loop every 2.4 s. The mark itself never spins: turning dots mean loading. Everything holds still under Reduce Motion. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 736,
+      "height": 272
+     },
+     "properties": {
+      "State": {
+       "type": "variant",
+       "default": "Resting",
+       "options": [
+        "Resting",
+        "Speaking",
+        "Ringing"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "674:20",
+       "name": "State=Resting",
+       "width": 192,
+       "height": 192
+      },
+      {
+       "id": "674:25",
+       "name": "State=Speaking",
+       "width": 192,
+       "height": 192
+      },
+      {
+       "id": "674:30",
+       "name": "State=Ringing",
+       "width": 192,
+       "height": 192
+      }
+     ],
+     "tokens": [
+      "color.button.primary",
+      "color.text.action",
+      "color.text.on-action",
+      "stroke.thin"
+     ],
+     "textStyles": [],
+     "elevation": [],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "674:69",
+     "name": "Call tile",
+     "type": "component-set",
+     "description": "Call tile · Old UI · NEW. One side of a live call: a face (size/avatar/xl), the name and a Voice meter, on a Call stage panel with radius/layout/tile corners. Two sit side by side, spacing/layout/card-spacing apart. Speaking=On: the edge turns text/action, a brand glow rises from the bottom and the face gets a speaking ring, 2 thick with a gap of 4. The edge and glow slide across when the turn passes. Speaking=Off: the tile rests at 0.96. Only on the Call stage. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 456,
+      "height": 291
+     },
+     "properties": {
+      "Speaking": {
+       "type": "variant",
+       "default": "On",
+       "options": [
+        "On",
+        "Off"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "674:39",
+       "name": "Speaking=On",
+       "width": 168,
+       "height": 211
+      },
+      {
+       "id": "674:54",
+       "name": "Speaking=Off",
+       "width": 168,
+       "height": 210
+      }
+     ],
+     "tokens": [
+      "color.brand.green",
+      "color.button.primary",
+      "color.component.call-stage.panel",
+      "color.component.call-stage.panel-edge",
+      "color.fill.strong",
+      "color.text.action",
+      "color.text.on-action",
+      "color.text.primary",
+      "platform.type.rowTitle.line-height",
+      "platform.type.rowTitle.size",
+      "platform.type.rowTitle.weight",
+      "radius.layout.tile",
+      "radius.scale.full",
+      "spacing.layout.card-padding",
+      "spacing.scale.large",
+      "spacing.scale.medium",
+      "spacing.scale.small",
+      "spacing.scale.xs",
+      "stroke.selection",
+      "stroke.thick",
+      "stroke.thin",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.rowTitle"
+     ],
+     "elevation": [],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "674:80",
+     "name": "Round call control",
+     "type": "component-set",
+     "description": "Round call control · Old UI · NEW. The round buttons on a live call. Hang up: button/danger with the icon in text/on-danger, 64 (size/avatar/large) with a 24 icon when it stands alone at the bottom, 44 with a 20 icon beside other controls. Speaker: 44, component/call-stage/panel with a stroke/medium edge; when on, bg/inverse with text/on-inverse. Tap area 44 or more, and each has a spoken name. This answers D6 for Old UI; the Messages+revamp call bar is still open. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 420,
+      "height": 144
+     },
+     "properties": {
+      "Kind": {
+       "type": "variant",
+       "default": "Hang up",
+       "options": [
+        "Hang up",
+        "Speaker"
+       ]
+      },
+      "Size": {
+       "type": "variant",
+       "default": "64",
+       "options": [
+        "64",
+        "44"
+       ]
+      },
+      "State": {
+       "type": "variant",
+       "default": "Default",
+       "options": [
+        "Default",
+        "On"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "674:70",
+       "name": "Kind=Hang up, Size=64, State=Default",
+       "width": 64,
+       "height": 64
+      },
+      {
+       "id": "674:73",
+       "name": "Kind=Hang up, Size=44, State=Default",
+       "width": 44,
+       "height": 44
+      },
+      {
+       "id": "674:76",
+       "name": "Kind=Speaker, Size=44, State=Default",
+       "width": 44,
+       "height": 44
+      },
+      {
+       "id": "674:78",
+       "name": "Kind=Speaker, Size=44, State=On",
+       "width": 44,
+       "height": 44
+      }
+     ],
+     "tokens": [
+      "color.bg.inverse",
+      "color.button.danger",
+      "color.component.call-stage.panel",
+      "color.stroke.medium",
+      "color.text.on-danger",
+      "color.text.on-inverse",
+      "color.text.primary",
+      "radius.scale.full",
+      "size.avatar.large",
+      "size.control.height-medium",
+      "stroke.thin"
+     ],
+     "textStyles": [],
+     "elevation": [],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "674:103",
+     "name": "Mood rating",
+     "type": "component-set",
+     "description": "Mood rating · Old UI · NEW. One tap to say how a call felt, on the page after it ends: a question in Role/label and four emoji faces from unhappy to delighted. Faces are 56 (size/control/height-large), 12 apart, on a Call stage panel. Picked: fill/brand-subtle, a text/action edge and a 1.15 pop. The same emoji on iOS and Android. Read aloud as 1 of 4 to 4 of 4. For how a call felt; a summary still uses Feedback thumbs. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 660,
+      "height": 164
+     },
+     "properties": {
+      "State": {
+       "type": "variant",
+       "default": "Default",
+       "options": [
+        "Default",
+        "Picked"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "674:81",
+       "name": "State=Default",
+       "width": 260,
+       "height": 84
+      },
+      {
+       "id": "674:92",
+       "name": "State=Picked",
+       "width": 260,
+       "height": 84
+      }
+     ],
+     "tokens": [
+      "color.component.call-stage.panel",
+      "color.component.call-stage.panel-edge",
+      "color.fill.brand-subtle",
+      "color.text.action",
+      "color.text.primary",
+      "color.text.secondary",
+      "platform.type.label.line-height",
+      "platform.type.label.size",
+      "platform.type.label.weight",
+      "platform.type.sheetTitle.line-height",
+      "platform.type.sheetTitle.size",
+      "platform.type.sheetTitle.weight",
+      "radius.scale.full",
+      "size.control.height-large",
+      "spacing.scale.compact",
+      "stroke.selection",
+      "stroke.thin",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.label",
+      "text.role.sheetTitle"
+     ],
+     "elevation": [],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "674:128",
+     "name": "Carousel progress",
+     "type": "component-set",
+     "description": "Carousel progress · Old UI · NEW. Shows which card of a carousel that moves by itself is up, and how long it stays. Dots of 6 in fill/strong, 6 apart; the current one is a 24 × 8 pill that fills with button/primary over 4 s, then the carousel moves on. Touching the cards holds the fill. For a carousel that waits for the person, use Pager dots. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 420,
+      "height": 136
+     },
+     "properties": {
+      "Step": {
+       "type": "variant",
+       "default": "1",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "674:104",
+       "name": "Step=1",
+       "width": 60,
+       "height": 8
+      },
+      {
+       "id": "674:110",
+       "name": "Step=2",
+       "width": 60,
+       "height": 8
+      },
+      {
+       "id": "674:116",
+       "name": "Step=3",
+       "width": 60,
+       "height": 8
+      },
+      {
+       "id": "674:122",
+       "name": "Step=4",
+       "width": 60,
+       "height": 8
+      }
+     ],
+     "tokens": [
+      "color.button.primary",
+      "color.fill.strong",
+      "radius.scale.full",
+      "spacing.optical.6"
+     ],
+     "textStyles": [],
+     "elevation": [],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "675:32",
+     "name": "Call stage",
+     "type": "component",
+     "description": "Call stage · Old UI · NEW. The ground a live call plays on, and the pages around it: greeting, on its way, how it went. A gradient from component/call-stage/top to bottom, three soft lights (bloom-a, bloom-b, bloom-c) that drift slowly, and a fine grain. Light and dark both; the only call ground with a light theme, component/call/* is always dark. Everything on it sits on component/call-stage/panel with a panel-edge line, over a blur in light. Runs to the screen edges; corners here are for the page only. Still under Reduce Motion. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 361,
+      "height": 440
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [
+      "color.component.call-stage.bloom-a",
+      "color.component.call-stage.bloom-b",
+      "color.component.call-stage.bloom-c",
+      "color.component.call-stage.bottom",
+      "color.component.call-stage.top",
+      "color.component.intro-card.grain-dark",
+      "color.component.intro-card.grain-light",
+      "radius.scale.xl"
+     ],
+     "textStyles": [],
+     "elevation": [],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "675:53",
+     "name": "Equal’s note",
+     "type": "component-set",
+     "description": "Equal’s note · Old UI · NEW. One kind line from Equal after a call, written straight on the page with no card: Role/cardTitle, centred, in curly quotes, signed with the Equal mark (20) and name in Role/label. One or two warm words take text/action, the rest text/primary. Speaking: words light up one after another, 70 ms apart after a 350 ms pause; the ones still to come are text/placeholder. Words Equal reads out from a recording light up the same way, at the pace of the voice. At most two sentences, and only something the call supports. All words show at once under Reduce Motion. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 780,
+      "height": 162
+     },
+     "properties": {
+      "State": {
+       "type": "variant",
+       "default": "Said",
+       "options": [
+        "Said",
+        "Speaking"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "675:38",
+       "name": "State=Said",
+       "width": 329,
+       "height": 82
+      },
+      {
+       "id": "675:46",
+       "name": "State=Speaking",
+       "width": 329,
+       "height": 82
+      }
+     ],
+     "tokens": [
+      "color.button.primary",
+      "color.text.action",
+      "color.text.on-action",
+      "color.text.placeholder",
+      "color.text.primary",
+      "color.text.secondary",
+      "platform.type.cardTitle.line-height",
+      "platform.type.cardTitle.size",
+      "platform.type.cardTitle.weight",
+      "platform.type.label.line-height",
+      "platform.type.label.size",
+      "platform.type.label.weight",
+      "spacing.scale.compact",
+      "spacing.scale.small",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.cardTitle",
+      "text.role.label"
+     ],
+     "elevation": [],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "675:54",
+     "name": "Call seal",
+     "type": "component",
+     "description": "Call seal · Old UI · NEW. Two people have met: the Equal mark and a face, both size/avatar/xl, overlapping by 16, with a tick between them. The rings that part them are stroke/thick in component/call-stage/top, the ground behind. The tick is 32 (size/icon/xl) in button/primary with a 16 checkmark in text/on-action, 12 below the faces. It lands once with a small bounce when a call ends well, never for a call that failed. It is not a verified badge. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 180,
+      "height": 112
+     },
+     "properties": {},
+     "variants": [],
+     "tokens": [
+      "color.button.primary",
+      "color.component.call-stage.top",
+      "color.text.on-action",
+      "radius.scale.full",
+      "size.icon.xl",
+      "stroke.thick"
+     ],
+     "textStyles": [],
+     "elevation": [],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "675:75",
+     "name": "Hello on its way",
+     "type": "component-set",
+     "description": "Hello on its way · Old UI · NEW. A greeting sent as a message, not yet answered: the Equal mark and the person, both size/avatar/xl and 64 apart (spacing/scale/xxxl), with a waving hand that crosses between them in a low arc. Landed: the person gets a ring in text/action, 2 thick with a gap of 4, for a moment. One crossing takes 3.2 s, then it rests and goes again. Use it on the page after the greeting is shared, with a title, one line and Send it again. Under Reduce Motion the hand rests in the middle. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 664,
+      "height": 216
+     },
+     "properties": {
+      "State": {
+       "type": "variant",
+       "default": "Crossing",
+       "options": [
+        "Crossing",
+        "Landed"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "675:62",
+       "name": "State=Crossing",
+       "width": 272,
+       "height": 136
+      },
+      {
+       "id": "675:68",
+       "name": "State=Landed",
+       "width": 272,
+       "height": 136
+      }
+     ],
+     "tokens": [
+      "color.button.primary",
+      "color.text.action",
+      "color.text.on-action",
+      "color.text.primary",
+      "platform.type.hero.line-height",
+      "platform.type.hero.size",
+      "platform.type.hero.weight",
+      "stroke.thick",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.hero"
+     ],
+     "elevation": [],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "675:88",
+     "name": "Hello heading",
+     "type": "component-set",
+     "description": "Hello heading · Old UI · NEW. The heading over the Intro cards: Role/hero on one line, with the word hello in the action colour and one pen stroke under it. The stroke is stroke/heavy (3), 12 high, 2 wider than the word on each side, and it draws itself once. Ground=Page: text/primary and text/action. Ground=Scrim: over the dim on Home (component/intro-card/scrim), text/on-overlay and text/action-on-dark, 3.1:1 or more. One marked word, one heading like this in a flow; every other screen uses Role/screenTitle. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 620,
+      "height": 129
+     },
+     "properties": {
+      "Ground": {
+       "type": "variant",
+       "default": "Page",
+       "options": [
+        "Page",
+        "Scrim"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "675:76",
+       "name": "Ground=Page",
+       "width": 227,
+       "height": 49
+      },
+      {
+       "id": "675:82",
+       "name": "Ground=Scrim",
+       "width": 227,
+       "height": 49
+      }
+     ],
+     "tokens": [
+      "color.text.action",
+      "color.text.action-on-dark",
+      "color.text.on-overlay",
+      "color.text.primary",
+      "platform.type.hero.line-height",
+      "platform.type.hero.size",
+      "platform.type.hero.weight",
+      "spacing.scale.small",
+      "stroke.heavy",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.hero"
+     ],
+     "elevation": [],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "675:99",
+     "name": "Mascot bubble",
+     "type": "component-set",
+     "description": "Mascot bubble · Old UI · NEW. What the Equal mascot is saying, small, beside its head: fill/brand-subtle over bg/surface with a stroke/subtle edge, the chat bubble’s corners with the square one at the bottom leading corner. Hello: a waving hand that waves when the card comes up. Voice: seven bars in button/primary, tallest in the middle, moving like speech. Art, not a message: never put words in it, and hide it from screen readers. Still under Reduce Motion. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 240,
+      "height": 112
+     },
+     "properties": {
+      "Kind": {
+       "type": "variant",
+       "default": "Hello",
+       "options": [
+        "Hello",
+        "Voice"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "675:89",
+       "name": "Kind=Hello",
+       "width": 33,
+       "height": 30
+      },
+      {
+       "id": "675:91",
+       "name": "Kind=Voice",
+       "width": 44,
+       "height": 32
+      }
+     ],
+     "tokens": [
+      "color.bg.surface",
+      "color.button.primary",
+      "color.fill.brand-subtle",
+      "color.stroke.subtle",
+      "color.text.primary",
+      "platform.type.rowTitle.line-height",
+      "platform.type.rowTitle.size",
+      "platform.type.rowTitle.weight",
+      "radius.layout.bubble-own",
+      "radius.layout.bubble-tail",
+      "radius.scale.full",
+      "spacing.scale.small",
+      "spacing.scale.xs",
+      "spacing.scale.xxs",
+      "stroke.thin",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.rowTitle"
+     ],
+     "elevation": [],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "675:138",
+     "name": "Intro picture",
+     "type": "component-set",
+     "description": "Intro picture · Old UI · NEW. The moving picture on an Intro card. Person: the face, with a greeting bubble off its top corner (the chat bubble’s corners and padding). Favourites: a small ring of faces, one in front and one each side at 55%, moving round a seat every 2 s; the greeting follows the face in front. Invite: the mascot with a gift, and friends arriving one by one with a plus. Assistant: the mascot on a call, with a Mascot bubble. Photos have a stroke/thick ring in bg/surface. Only the card in front moves, a rise and fall takes seconds, and everything is still under Reduce Motion. New poses keep the look of the app’s mascot. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 704,
+      "height": 440
+     },
+     "properties": {
+      "Kind": {
+       "type": "variant",
+       "default": "Person",
+       "options": [
+        "Person",
+        "Favourites",
+        "Invite",
+        "Assistant"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "675:100",
+       "name": "Kind=Person",
+       "width": 272,
+       "height": 160
+      },
+      {
+       "id": "675:104",
+       "name": "Kind=Favourites",
+       "width": 272,
+       "height": 160
+      },
+      {
+       "id": "675:110",
+       "name": "Kind=Invite",
+       "width": 272,
+       "height": 160
+      },
+      {
+       "id": "675:126",
+       "name": "Kind=Assistant",
+       "width": 272,
+       "height": 160
+      }
+     ],
+     "tokens": [
+      "color.bg.surface",
+      "color.brand.black",
+      "color.button.primary",
+      "color.component.intro-card.sky-glow",
+      "color.fill.brand-medium",
+      "color.fill.brand-subtle",
+      "color.stroke.subtle",
+      "color.text.on-action",
+      "color.text.primary",
+      "platform.type.body.line-height",
+      "platform.type.body.size",
+      "platform.type.body.weight",
+      "radius.layout.bubble-own",
+      "radius.layout.bubble-tail",
+      "radius.scale.full",
+      "spacing.layout.bubble-padding-h",
+      "spacing.layout.bubble-padding-v",
+      "spacing.scale.xxs",
+      "stroke.medium",
+      "stroke.thick",
+      "stroke.thin",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.body"
+     ],
+     "elevation": [
+      "elevation.level1"
+     ],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "676:137",
+     "name": "Intro card",
+     "type": "component-set",
+     "description": "Intro card · Old UI · NEW. One thing a new user can do first, as a large card: a moving Intro picture, a title (Role/sheetTitle), one or two lines (Role/description) and one Primary button. radius/scale/xl corners, padding 24 (16 on a short screen), title gap 8, up to 600 tall and at most 1.45 times its width. The ground is a pastel tint from component/intro-card, a glow in the lower corner, light and four rings behind the picture, and a fine grain. Lilac: say hello to one person. Blush: favourites. Sky: invite a friend. Tints carry no meaning beyond telling cards apart. Always in an Intro card deck; a card in a list is Card. The Meet your assistant card keeps the mint of its Dashboard card, which is feature art and not a token. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 1120,
+      "height": 500
+     },
+     "properties": {
+      "Tint": {
+       "type": "variant",
+       "default": "Lilac",
+       "options": [
+        "Lilac",
+        "Blush",
+        "Sky"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "676:49",
+       "name": "Tint=Lilac",
+       "width": 320,
+       "height": 420
+      },
+      {
+       "id": "676:75",
+       "name": "Tint=Blush",
+       "width": 320,
+       "height": 420
+      },
+      {
+       "id": "676:101",
+       "name": "Tint=Sky",
+       "width": 320,
+       "height": 420
+      }
+     ],
+     "tokens": [
+      "brand.component.button.label-style-large",
+      "brand.component.button.padding-h-large",
+      "color.bg.primary",
+      "color.bg.surface",
+      "color.brand.black",
+      "color.button.primary",
+      "color.component.intro-card.bloom",
+      "color.component.intro-card.blush-bottom",
+      "color.component.intro-card.blush-glow",
+      "color.component.intro-card.blush-top",
+      "color.component.intro-card.grain-dark",
+      "color.component.intro-card.grain-light",
+      "color.component.intro-card.lilac-bottom",
+      "color.component.intro-card.lilac-glow",
+      "color.component.intro-card.lilac-top",
+      "color.component.intro-card.ripple",
+      "color.component.intro-card.sky-bottom",
+      "color.component.intro-card.sky-glow",
+      "color.component.intro-card.sky-top",
+      "color.stroke.subtle",
+      "color.text.on-action",
+      "color.text.primary",
+      "color.text.secondary",
+      "platform.type.body.line-height",
+      "platform.type.body.size",
+      "platform.type.body.weight",
+      "platform.type.description.line-height",
+      "platform.type.description.size",
+      "platform.type.description.weight",
+      "platform.type.sheetTitle.line-height",
+      "platform.type.sheetTitle.size",
+      "platform.type.sheetTitle.weight",
+      "radius.layout.bubble-own",
+      "radius.layout.bubble-tail",
+      "radius.scale.full",
+      "radius.scale.xl",
+      "spacing.layout.bubble-padding-h",
+      "spacing.layout.bubble-padding-v",
+      "spacing.layout.title-gap",
+      "spacing.scale.large",
+      "spacing.scale.medium",
+      "spacing.scale.small",
+      "stroke.border",
+      "stroke.medium",
+      "stroke.thick",
+      "stroke.thin",
+      "typography.family.base",
+      "typography.ios.line-height.body",
+      "typography.ios.size.body"
+     ],
+     "textStyles": [
+      "text.role.body",
+      "text.role.description",
+      "text.role.sheetTitle",
+      "text.scale-ios.body.emphasized"
+     ],
+     "elevation": [
+      "elevation.level1",
+      "elevation.toast"
+     ],
+     "brands": [
+      "equal-ai"
+     ]
+    },
+    {
+     "id": "676:306",
+     "name": "Intro card deck",
+     "type": "component-set",
+     "description": "Intro card deck · Old UI · NEW. How the Intro cards sit together, on Home or over it on component/intro-card/scrim. Fan: the front card is straight and the others lean out behind it, a little to each side, showing only their tint and edge; a swipe either way sends the front card to the back in plain sight and the next one straightens. Carousel: neighbours at 0.94 with a 16 sliver and an 8 gap, moving on every 4 s with Carousel progress below. In both, the front card has the floating shadow (Elevation/toast), the others Elevation/level1, and only the front card can be tapped or read aloud. A small hint shows once that the cards swipe. Reduce Motion swaps cards with a fade and stops the timer. Three to five cards. Added 28 Dec 2026 (D37), from the First hello flow.",
+     "size": {
+      "width": 920,
+      "height": 556
+     },
+     "properties": {
+      "Layout": {
+       "type": "variant",
+       "default": "Fan",
+       "options": [
+        "Fan",
+        "Carousel"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "676:138",
+       "name": "Layout=Fan",
+       "width": 393,
+       "height": 476
+      },
+      {
+       "id": "676:219",
+       "name": "Layout=Carousel",
+       "width": 368,
+       "height": 476
+      }
+     ],
+     "tokens": [
+      "brand.component.button.label-style-large",
+      "brand.component.button.padding-h-large",
+      "color.bg.primary",
+      "color.bg.surface",
+      "color.brand.black",
+      "color.button.primary",
+      "color.component.intro-card.bloom",
+      "color.component.intro-card.blush-bottom",
+      "color.component.intro-card.blush-glow",
+      "color.component.intro-card.blush-top",
+      "color.component.intro-card.grain-dark",
+      "color.component.intro-card.grain-light",
+      "color.component.intro-card.lilac-bottom",
+      "color.component.intro-card.lilac-glow",
+      "color.component.intro-card.lilac-top",
+      "color.component.intro-card.ripple",
+      "color.component.intro-card.sky-bottom",
+      "color.component.intro-card.sky-glow",
+      "color.component.intro-card.sky-top",
+      "color.fill.strong",
+      "color.stroke.subtle",
+      "color.text.on-action",
+      "color.text.primary",
+      "color.text.secondary",
+      "platform.type.body.line-height",
+      "platform.type.body.size",
+      "platform.type.body.weight",
+      "platform.type.description.line-height",
+      "platform.type.description.size",
+      "platform.type.description.weight",
+      "platform.type.sheetTitle.line-height",
+      "platform.type.sheetTitle.size",
+      "platform.type.sheetTitle.weight",
+      "radius.layout.bubble-own",
+      "radius.layout.bubble-tail",
+      "radius.scale.full",
+      "radius.scale.xl",
+      "spacing.layout.bubble-padding-h",
+      "spacing.layout.bubble-padding-v",
+      "spacing.layout.title-gap",
+      "spacing.optical.6",
+      "spacing.scale.large",
+      "spacing.scale.medium",
+      "spacing.scale.small",
+      "stroke.border",
+      "stroke.medium",
+      "stroke.thick",
+      "stroke.thin",
+      "typography.family.base",
+      "typography.ios.line-height.body",
+      "typography.ios.size.body"
+     ],
+     "textStyles": [
+      "text.role.body",
+      "text.role.description",
+      "text.role.sheetTitle",
+      "text.scale-ios.body.emphasized"
+     ],
+     "elevation": [
+      "elevation.level1",
+      "elevation.toast"
+     ],
+     "brands": [
+      "equal-ai"
+     ]
+    }
+   ]
+  },
+  {
    "id": "5:233",
    "name": "Surfaces & layering",
    "slug": "surfaces-and-layering",
@@ -20153,7 +21360,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 9494
+    "height": 9704
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -20191,12 +21398,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 2892
+      "height": 3102
      },
      "image": {
       "file": "assets/figma/old-ui-to-messages-revamp-changelog/157-88.png",
       "width": 1440,
-      "height": 2892
+      "height": 3102
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20210,7 +21417,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3476,
+      "y": 3686,
       "width": 1440,
       "height": 716
      },
@@ -20231,7 +21438,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4248,
+      "y": 4458,
       "width": 1440,
       "height": 752
      },
@@ -20252,7 +21459,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5056,
+      "y": 5266,
       "width": 1440,
       "height": 916
      },
@@ -20273,7 +21480,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6028,
+      "y": 6238,
       "width": 1440,
       "height": 1816
      },
@@ -20294,7 +21501,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7900,
+      "y": 8110,
       "width": 1440,
       "height": 756
      },
@@ -20315,7 +21522,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 8712,
+      "y": 8922,
       "width": 1440,
       "height": 686
      },

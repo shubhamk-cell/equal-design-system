@@ -17,7 +17,7 @@ has the set-up steps and the notes for that platform.
 
 ## Find the code for a component
 
-`index.json` lists every component of `components/components.json` (130; icons and illustrations are assets and are not
+`index.json` lists every component of `components/components.json` (145; icons and illustrations are assets and are not
 counted) with, per platform, the file, the symbol and a status:
 
 | Status | Meaning |

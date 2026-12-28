@@ -2,6 +2,20 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 3.3.0 (2026-12-28)
+
+From the Figma export of 2026-12-28T07:19:30.750Z. A minor release: the pieces of the First hello flow, what a new user meets after onboarding, join the system (D37). Old UI, light and dark. Nothing existing changes value: 792 tokens (42 new), 62 text styles, 318 icons, 145 components (15 new).
+
+- **For the cards:** Intro card (Lilac, Blush, Sky), Intro card deck (Fan, Carousel), Intro picture (Person, Favourites, Invite, Assistant), Mascot bubble, Hello heading (on the page and on the dim) and Carousel progress.
+- **For a live call:** Call stage, its ground, the first call ground with a light theme; Call tile; Equal mark with halo; Voice meter; Round call control (Hang up 64 and 44, Speaker). Round call control is the answer to D6 for Old UI. The Messages+revamp call bar is still open.
+- **For after it:** Hello on its way, Equal’s note, Call seal and Mood rating.
+- **Dashboard card** has a new kind, First hello, light and dark: the way back to the cards from Home.
+- **22 new colours:** `color.component.intro-card.*` (15) and `color.component.call-stage.*` (7). Where an existing colour matched, the token points to it. 20 palette colours are new: 13 solid ones, 3 see-through ones and 4 new strengths of colours the system had.
+- **The dim behind the cards** is `color.component.intro-card.scrim`, black at 60% in both themes, so a white or green heading can be read on it: 6.0:1 for white and 3.1:1 for the green word over the light page. The green is for a heading of that size only.
+- **Left out on purpose:** the Android permission dialog, which is the phone’s own, and the mint of the Meet your assistant card, which stays feature art.
+- **Not yet:** there is no component code for the 15 new components, and the icon set has no speaker icon. Use `speaker.wave.2` on iOS and `volume_up` on Android.
+- **In the checks:** `scripts/colour_roles_map.json` says where the two new colour groups may be used, and lets the First hello page use the brand colours it glows with.
+
 ## 3.2.1 (2026-12-28)
 
 From the Figma export of 2026-12-28T05:21:23.580Z. A patch release: two rules from the owner, and the drawings and code that broke them. No token changes: 750 tokens, 62 text styles, 318 icons, 130 components.

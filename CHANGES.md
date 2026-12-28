@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | [First hello: 15 components and 22 colours](#2026-12-28-first-hello-15-components-and-22-colours) | 3.3.0 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [Icons take a text colour; no grabber on Old UI sheets](#2026-12-28-icon-colour-old-ui-grabber) | 3.2.1 | applied | figma | Shubham | Shubham |
 | 2026-12-27 | [Avatar shows saved contacts; minus, flame and contact icons](#2026-12-27-contact-badge-icons) | 3.2.0 | applied | figma | Shubham | Shubham |
 | 2026-12-25 | [The repository holds the component code](#2026-12-25-component-code) | 3.1.0 | applied | repo | Shubham | Shubham |
@@ -26,6 +27,79 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## First hello: 15 components and 22 colours
+<a id="2026-12-28-first-hello-15-components-and-22-colours"></a>
+
+- **Id:** `2026-12-28-first-hello-15-components-and-22-colours` · **Status:** applied · **Version:** 3.3.0 (minor)
+- **Why:** Owner, 28 Dec 2026: add the new elements of the First hello flow to the system, except the Android permission dialog, which is the phone's own; match its colours to existing primitives where one fits and add the rest.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-28T07:21:42Z
+- **Approved by:** Shubham, 2026-12-28T07:22:25Z
+- **Decision:** D37
+- **Landed:** Figma export 2026-12-28T07:19:30.750Z
+- **Notes:** Figma restore point: version 2437939105011666920. New page First hello · Old UI. Dashboard card gains Kind=First hello. No existing token, style or icon changes. The Android permission dialog stays out, and so does the mint of the Meet your assistant card, which is feature art. No component code yet.
+- **Summary:** 15 component add, 1 component change, 42 token add
+
+| What | Name | Before | After |
+|---|---|---|---|
+| add token | `color.component.call-stage.bloom-a` |  | equal-ai.light.ios: #BDEDCD; equal-ai.light.android: #BDEDCD; equal-ai.dark.ios: #1FD661 @0.36; equal-ai.dark.android: #1FD661 @0.36; messages.light.ios: #BDEDCD; messages.light.android: #BDEDCD; messages.dark.ios: #1FD661 @0.36; messages.dark.android: #1FD661 @0.36 |
+| add token | `color.component.call-stage.bloom-b` |  | equal-ai.light.ios: #EAF9B6 @0.902; equal-ai.light.android: #EAF9B6 @0.902; equal-ai.dark.ios: #BAFF29 @0.12; equal-ai.dark.android: #BAFF29 @0.12; messages.light.ios: #EAF9B6 @0.902; messages.light.android: #EAF9B6 @0.902; messages.dark.ios: #BAFF29 @0.12; messages.dark.android: #BAFF29 @0.12 |
+| add token | `color.component.call-stage.bloom-c` |  | equal-ai.light.ios: #BFE1FF @0.4; equal-ai.light.android: #BFE1FF @0.4; equal-ai.dark.ios: #1F7945 @0.4; equal-ai.dark.android: #1F7945 @0.4; messages.light.ios: #BFE1FF @0.4; messages.light.android: #BFE1FF @0.4; messages.dark.ios: #1F7945 @0.4; messages.dark.android: #1F7945 @0.4 |
+| add token | `color.component.call-stage.bottom` |  | equal-ai.light.ios: #FFFFFF; equal-ai.light.android: #FFFFFF; equal-ai.dark.ios: #041A0C; equal-ai.dark.android: #041A0C; messages.light.ios: #FFFFFF; messages.light.android: #FFFFFF; messages.dark.ios: #041A0C; messages.dark.android: #041A0C |
+| add token | `color.component.call-stage.panel` |  | equal-ai.light.ios: #FFFFFF @0.6; equal-ai.light.android: #FFFFFF @0.6; equal-ai.dark.ios: #FFFFFF @0.08; equal-ai.dark.android: #FFFFFF @0.08; messages.light.ios: #FFFFFF @0.6; messages.light.android: #FFFFFF @0.6; messages.dark.ios: #FFFFFF @0.08; messages.dark.android: #FFFFFF @0.08 |
+| add token | `color.component.call-stage.panel-edge` |  | equal-ai.light.ios: #FFFFFF @0.8; equal-ai.light.android: #FFFFFF @0.8; equal-ai.dark.ios: #FFFFFF @0.16; equal-ai.dark.android: #FFFFFF @0.16; messages.light.ios: #FFFFFF @0.8; messages.light.android: #FFFFFF @0.8; messages.dark.ios: #FFFFFF @0.16; messages.dark.android: #FFFFFF @0.16 |
+| add token | `color.component.call-stage.top` |  | equal-ai.light.ios: #EFFFF5; equal-ai.light.android: #EFFFF5; equal-ai.dark.ios: #12512A; equal-ai.dark.android: #12512A; messages.light.ios: #EFFFF5; messages.light.android: #EFFFF5; messages.dark.ios: #12512A; messages.dark.android: #12512A |
+| add token | `color.component.intro-card.bloom` |  | equal-ai.light.ios: #FFFFFF @0.8; equal-ai.light.android: #FFFFFF @0.8; equal-ai.dark.ios: #FFFFFF @0.08; equal-ai.dark.android: #FFFFFF @0.08; messages.light.ios: #FFFFFF @0.8; messages.light.android: #FFFFFF @0.8; messages.dark.ios: #FFFFFF @0.08; messages.dark.android: #FFFFFF @0.08 |
+| add token | `color.component.intro-card.blush-bottom` |  | equal-ai.light.ios: #FAD6E4; equal-ai.light.android: #FAD6E4; equal-ai.dark.ios: #2B1924; equal-ai.dark.android: #2B1924; messages.light.ios: #FAD6E4; messages.light.android: #FAD6E4; messages.dark.ios: #2B1924; messages.dark.android: #2B1924 |
+| add token | `color.component.intro-card.blush-glow` |  | equal-ai.light.ios: #F8D6B6; equal-ai.light.android: #F8D6B6; equal-ai.dark.ios: #A1551C @0.4; equal-ai.dark.android: #A1551C @0.4; messages.light.ios: #F8D6B6; messages.light.android: #F8D6B6; messages.dark.ios: #A1551C @0.4; messages.dark.android: #A1551C @0.4 |
+| add token | `color.component.intro-card.blush-top` |  | equal-ai.light.ios: #FFF0F5; equal-ai.light.android: #FFF0F5; equal-ai.dark.ios: #3B2331; equal-ai.dark.android: #3B2331; messages.light.ios: #FFF0F5; messages.light.android: #FFF0F5; messages.dark.ios: #3B2331; messages.dark.android: #3B2331 |
+| add token | `color.component.intro-card.grain-dark` |  | equal-ai.light.ios: #000000 @0.08; equal-ai.light.android: #000000 @0.08; equal-ai.dark.ios: #000000 @0.2; equal-ai.dark.android: #000000 @0.2; messages.light.ios: #000000 @0.08; messages.light.android: #000000 @0.08; messages.dark.ios: #000000 @0.2; messages.dark.android: #000000 @0.2 |
+| add token | `color.component.intro-card.grain-light` |  | equal-ai.light.ios: #FFFFFF @0.6; equal-ai.light.android: #FFFFFF @0.6; equal-ai.dark.ios: #FFFFFF @0.08; equal-ai.dark.android: #FFFFFF @0.08; messages.light.ios: #FFFFFF @0.6; messages.light.android: #FFFFFF @0.6; messages.dark.ios: #FFFFFF @0.08; messages.dark.android: #FFFFFF @0.08 |
+| add token | `color.component.intro-card.lilac-bottom` |  | equal-ai.light.ios: #DAD0F6; equal-ai.light.android: #DAD0F6; equal-ai.dark.ios: #1D1930; equal-ai.dark.android: #1D1930; messages.light.ios: #DAD0F6; messages.light.android: #DAD0F6; messages.dark.ios: #1D1930; messages.dark.android: #1D1930 |
+| add token | `color.component.intro-card.lilac-edge` |  | equal-ai.light.ios: #7C5CFF; equal-ai.light.android: #7C5CFF; equal-ai.dark.ios: #A996FF; equal-ai.dark.android: #A996FF; messages.light.ios: #7C5CFF; messages.light.android: #7C5CFF; messages.dark.ios: #A996FF; messages.dark.android: #A996FF |
+| add token | `color.component.intro-card.lilac-glow` |  | equal-ai.light.ios: #FFC9EA @0.85; equal-ai.light.android: #FFC9EA @0.85; equal-ai.dark.ios: #7A3A8A @0.55; equal-ai.dark.android: #7A3A8A @0.55; messages.light.ios: #FFC9EA @0.85; messages.light.android: #FFC9EA @0.85; messages.dark.ios: #7A3A8A @0.55; messages.dark.android: #7A3A8A @0.55 |
+| add token | `color.component.intro-card.lilac-top` |  | equal-ai.light.ios: #F4F0FF; equal-ai.light.android: #F4F0FF; equal-ai.dark.ios: #2C2644; equal-ai.dark.android: #2C2644; messages.light.ios: #F4F0FF; messages.light.android: #F4F0FF; messages.dark.ios: #2C2644; messages.dark.android: #2C2644 |
+| add token | `color.component.intro-card.ripple` |  | equal-ai.light.ios: #FFFFFF @0.8; equal-ai.light.android: #FFFFFF @0.8; equal-ai.dark.ios: #FFFFFF @0.16; equal-ai.dark.android: #FFFFFF @0.16; messages.light.ios: #FFFFFF @0.8; messages.light.android: #FFFFFF @0.8; messages.dark.ios: #FFFFFF @0.16; messages.dark.android: #FFFFFF @0.16 |
+| add token | `color.component.intro-card.scrim` |  | *: #000000 @0.6 |
+| add token | `color.component.intro-card.sky-bottom` |  | equal-ai.light.ios: #CDE6FB; equal-ai.light.android: #CDE6FB; equal-ai.dark.ios: #14202C; equal-ai.dark.android: #14202C; messages.light.ios: #CDE6FB; messages.light.android: #CDE6FB; messages.dark.ios: #14202C; messages.dark.android: #14202C |
+| add token | `color.component.intro-card.sky-glow` |  | equal-ai.light.ios: #BDEDCD @0.8; equal-ai.light.android: #BDEDCD @0.8; equal-ai.dark.ios: #3DBE8B @0.3; equal-ai.dark.android: #3DBE8B @0.3; messages.light.ios: #BDEDCD @0.8; messages.light.android: #BDEDCD @0.8; messages.dark.ios: #3DBE8B @0.3; messages.dark.android: #3DBE8B @0.3 |
+| add token | `color.component.intro-card.sky-top` |  | equal-ai.light.ios: #EDF7FF; equal-ai.light.android: #EDF7FF; equal-ai.dark.ios: #1D2D3D; equal-ai.dark.android: #1D2D3D; messages.light.ios: #EDF7FF; messages.light.android: #EDF7FF; messages.dark.ios: #1D2D3D; messages.dark.android: #1D2D3D |
+| add token | `palette.alpha.attach-green.30` |  | *: #3DBE8B @0.3 |
+| add token | `palette.alpha.avatar-green-ink-dark.80` |  | *: #BDEDCD @0.8 |
+| add token | `palette.alpha.avatar-green-ink-light.40` |  | *: #1F7945 @0.4 |
+| add token | `palette.alpha.avatar-orange-ink-light.40` |  | *: #A1551C @0.4 |
+| add token | `palette.direct.call-stage-bloom-light` |  | *: #EAF9B6 @0.902 |
+| add token | `palette.direct.call-stage-bottom-dark` |  | *: #041A0C |
+| add token | `palette.direct.call-stage-top-dark` |  | *: #12512A |
+| add token | `palette.direct.intro-blush-bottom-dark` |  | *: #2B1924 |
+| add token | `palette.direct.intro-blush-bottom-light` |  | *: #FAD6E4 |
+| add token | `palette.direct.intro-blush-top-dark` |  | *: #3B2331 |
+| add token | `palette.direct.intro-blush-top-light` |  | *: #FFF0F5 |
+| add token | `palette.direct.intro-lilac-bottom-dark` |  | *: #1D1930 |
+| add token | `palette.direct.intro-lilac-glow-dark` |  | *: #7A3A8A @0.55 |
+| add token | `palette.direct.intro-lilac-glow-light` |  | *: #FFC9EA @0.85 |
+| add token | `palette.direct.intro-lilac-top-dark` |  | *: #2C2644 |
+| add token | `palette.direct.intro-lilac-top-light` |  | *: #F4F0FF |
+| add token | `palette.direct.intro-sky-bottom-dark` |  | *: #14202C |
+| add token | `palette.direct.intro-sky-bottom-light` |  | *: #CDE6FB |
+| add token | `palette.direct.intro-sky-top-dark` |  | *: #1D2D3D |
+| add token | `palette.direct.intro-sky-top-light` |  | *: #EDF7FF |
+| add component | `Call seal` |  |  |
+| add component | `Call stage` |  |  |
+| add component | `Call tile` |  |  |
+| add component | `Carousel progress` |  |  |
+| add component | `Equal mark with halo` |  |  |
+| add component | `Equal’s note` |  |  |
+| add component | `Hello heading` |  |  |
+| add component | `Hello on its way` |  |  |
+| add component | `Intro card` |  |  |
+| add component | `Intro card deck` |  |  |
+| add component | `Intro picture` |  |  |
+| add component | `Mascot bubble` |  |  |
+| add component | `Mood rating` |  |  |
+| add component | `Round call control` |  |  |
+| add component | `Voice meter` |  |  |
+| change component | `Dashboard card` | variants: 16 | variants: 18 |
 
 ## Icons take a text colour; no grabber on Old UI sheets
 <a id="2026-12-28-icon-colour-old-ui-grabber"></a>

@@ -17,9 +17,11 @@
     "avatar-tone": {"components": ["Avatar", "Avatar group", "Chat row", "Chat header"]},
     "badge": {"components": ["Badge"]},
     "call": {"componentPages": ["Call surfaces"]},
+    "call-stage": {"componentPages": ["First hello · Old UI"], "note": "the ground of a live call and the panels on it (D37)"},
     "chat-bubble": {"components": ["Bubble", "Quote", "Voice note", "Typing indicator"], "componentPages": ["Message types"]},
     "field": {"components": ["Text field", "Text area"]},
     "glass-button": {"components": ["Glass button"]},
+    "intro-card": {"components": ["Dashboard card"], "componentPages": ["First hello · Old UI"], "note": "the card grounds, their glow and grain, and the dim behind the deck (D37)"},
     "media": {"components": ["Message · Media"]},
     "message-card": {"components": ["Message card"]},
     "noticed-card": {"components": [], "note": "feature art; no component in the DS file draws it yet"},
@@ -36,7 +38,7 @@
     "weather": {"components": [], "note": "feature art; no component in the DS file draws it yet"}
   },
   "brand": {
-    "pages": ["Call surfaces", "Illustrations", "Iconography"],
+    "pages": ["Call surfaces", "First hello · Old UI", "Illustrations", "Iconography"],
     "components": ["Brand/*", "Illustration/*"]
   },
   "sheets": {

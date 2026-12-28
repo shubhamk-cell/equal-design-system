@@ -4299,6 +4299,538 @@
       }
      }
     }
+   },
+   "intro-card": {
+    "lilac-top": {
+     "$type": "color",
+     "$value": "{palette.direct.intro-lilac-top-light}",
+     "$description": "Use for: the top of a lilac Intro card and the First hello Dashboard card. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:27",
+       "figmaName": "component/intro-card/lilac-top",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.lilacTop",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "lilac-bottom": {
+     "$type": "color",
+     "$value": "{palette.messages.avatar-purple-ink-dark}",
+     "$description": "Use for: the bottom of a lilac Intro card and the First hello Dashboard card. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:28",
+       "figmaName": "component/intro-card/lilac-bottom",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.lilacBottom",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "lilac-edge": {
+     "$type": "color",
+     "$value": "{palette.messages.ai-violet-light}",
+     "$description": "Use for: the gradient edge of the First hello Dashboard card. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:29",
+       "figmaName": "component/intro-card/lilac-edge",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.lilacEdge",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "lilac-glow": {
+     "$type": "color",
+     "$value": "{palette.direct.intro-lilac-glow-light}",
+     "$description": "Use for: the glow in the corner of a lilac Intro card. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:30",
+       "figmaName": "component/intro-card/lilac-glow",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.lilacGlow",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "sky-top": {
+     "$type": "color",
+     "$value": "{palette.direct.intro-sky-top-light}",
+     "$description": "Use for: the top of a sky Intro card. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:31",
+       "figmaName": "component/intro-card/sky-top",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.skyTop",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "sky-bottom": {
+     "$type": "color",
+     "$value": "{palette.direct.intro-sky-bottom-light}",
+     "$description": "Use for: the bottom of a sky Intro card. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:32",
+       "figmaName": "component/intro-card/sky-bottom",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.skyBottom",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "sky-glow": {
+     "$type": "color",
+     "$value": "{palette.alpha.avatar-green-ink-dark.80}",
+     "$description": "Use for: the glow in the corner of a sky Intro card. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:33",
+       "figmaName": "component/intro-card/sky-glow",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.skyGlow",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "blush-top": {
+     "$type": "color",
+     "$value": "{palette.direct.intro-blush-top-light}",
+     "$description": "Use for: the top of a blush Intro card. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:34",
+       "figmaName": "component/intro-card/blush-top",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.blushTop",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "blush-bottom": {
+     "$type": "color",
+     "$value": "{palette.direct.intro-blush-bottom-light}",
+     "$description": "Use for: the bottom of a blush Intro card. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:35",
+       "figmaName": "component/intro-card/blush-bottom",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.blushBottom",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "blush-glow": {
+     "$type": "color",
+     "$value": "{palette.messages.avatar-orange-ink-dark}",
+     "$description": "Use for: the glow in the corner of a blush Intro card. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:36",
+       "figmaName": "component/intro-card/blush-glow",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.blushGlow",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "bloom": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.80}",
+     "$description": "Use for: the light behind the picture on an Intro card. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:37",
+       "figmaName": "component/intro-card/bloom",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.bloom",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "ripple": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.80}",
+     "$description": "Use for: the rings around the picture on an Intro card. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:38",
+       "figmaName": "component/intro-card/ripple",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.ripple",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "grain-light": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.60}",
+     "$description": "Use for: the light specks of the paper grain on an Intro card and the Call stage. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:39",
+       "figmaName": "component/intro-card/grain-light",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.grainLight",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "grain-dark": {
+     "$type": "color",
+     "$value": "{palette.alpha.black.08}",
+     "$description": "Use for: the dark specks of the paper grain on an Intro card and the Call stage. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:40",
+       "figmaName": "component/intro-card/grain-dark",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.grainDark",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "scrim": {
+     "$type": "color",
+     "$value": "{palette.alpha.black.60}",
+     "$description": "Use for: the dim over Home when the Intro cards open on top of it. It is darker than bg/overlay because the heading sits straight on it. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:41",
+       "figmaName": "component/intro-card/scrim",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.introCard.scrim",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    }
+   },
+   "call-stage": {
+    "top": {
+     "$type": "color",
+     "$value": "{palette.direct.timeline-bubble-own-light}",
+     "$description": "Use for: the top of the Call stage, and the ring that cuts one face from another on it. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:42",
+       "figmaName": "component/call-stage/top",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.callStage.top",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "bottom": {
+     "$type": "color",
+     "$value": "{palette.base.white}",
+     "$description": "Use for: the bottom of the Call stage. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:43",
+       "figmaName": "component/call-stage/bottom",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.callStage.bottom",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "bloom-a": {
+     "$type": "color",
+     "$value": "{palette.messages.avatar-green-ink-dark}",
+     "$description": "Use for: the green light at the top of the Call stage. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:44",
+       "figmaName": "component/call-stage/bloom-a",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.callStage.bloomA",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "bloom-b": {
+     "$type": "color",
+     "$value": "{palette.direct.call-stage-bloom-light}",
+     "$description": "Use for: the lime light at the side of the Call stage. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:45",
+       "figmaName": "component/call-stage/bloom-b",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.callStage.bloomB",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "bloom-c": {
+     "$type": "color",
+     "$value": "{palette.alpha.sky-day-light.40}",
+     "$description": "Use for: the cool light low on the Call stage. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:46",
+       "figmaName": "component/call-stage/bloom-c",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.callStage.bloomC",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "panel": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.60}",
+     "$description": "Use for: cards, tiles and round controls that sit on the Call stage, over a blur. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:47",
+       "figmaName": "component/call-stage/panel",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.callStage.panel",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "panel-edge": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.80}",
+     "$description": "Use for: the edge of a Call stage panel. Never for: other cards, sheets or controls. Added 28 Dec 2026 (D37).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "672:48",
+       "figmaName": "component/call-stage/panel-edge",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": "DSColors.component.callStage.panelEdge",
+        "android": null
+       },
+       "appCodeNote": {
+        "android": "not built yet"
+       }
+      }
+     }
+    }
    }
   }
  }

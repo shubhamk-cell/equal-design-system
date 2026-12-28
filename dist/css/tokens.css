@@ -1,4 +1,4 @@
-/* Equal design tokens. Generated from the Figma export of 2026-12-28T05:21:23.580Z by scripts/ingest.py. Do not edit. */
+/* Equal design tokens. Generated from the Figma export of 2026-12-28T07:19:30.750Z by scripts/ingest.py. Do not edit. */
 /* Set data-brand="equal-ai|messages", data-theme="light|dark" and data-platform="ios|android" on any ancestor. */
 /* The default is Equal AI with Old UI (equal-ai), light, iOS. Lengths are px: 1 px is 1 pt on iOS and 1 dp (or sp for text) on Android. */
 
@@ -492,6 +492,28 @@
   --eq-size-layout-state-text-width: 320px;
   --eq-size-layout-tag-height: 20px;
   --eq-size-layout-field-height: 48px;
+  --eq-color-component-intro-card-lilac-top: #F4F0FF;
+  --eq-color-component-intro-card-lilac-bottom: #DAD0F6;
+  --eq-color-component-intro-card-lilac-edge: #7C5CFF;
+  --eq-color-component-intro-card-lilac-glow: rgba(255, 201, 234, 0.85);
+  --eq-color-component-intro-card-sky-top: #EDF7FF;
+  --eq-color-component-intro-card-sky-bottom: #CDE6FB;
+  --eq-color-component-intro-card-sky-glow: rgba(189, 237, 205, 0.8);
+  --eq-color-component-intro-card-blush-top: #FFF0F5;
+  --eq-color-component-intro-card-blush-bottom: #FAD6E4;
+  --eq-color-component-intro-card-blush-glow: #F8D6B6;
+  --eq-color-component-intro-card-bloom: rgba(255, 255, 255, 0.8);
+  --eq-color-component-intro-card-ripple: rgba(255, 255, 255, 0.8);
+  --eq-color-component-intro-card-grain-light: rgba(255, 255, 255, 0.6);
+  --eq-color-component-intro-card-grain-dark: rgba(0, 0, 0, 0.08);
+  --eq-color-component-intro-card-scrim: rgba(0, 0, 0, 0.6);
+  --eq-color-component-call-stage-top: #EFFFF5;
+  --eq-color-component-call-stage-bottom: #FFFFFF;
+  --eq-color-component-call-stage-bloom-a: #BDEDCD;
+  --eq-color-component-call-stage-bloom-b: rgba(234, 249, 182, 0.901961);
+  --eq-color-component-call-stage-bloom-c: rgba(191, 225, 255, 0.4);
+  --eq-color-component-call-stage-panel: rgba(255, 255, 255, 0.6);
+  --eq-color-component-call-stage-panel-edge: rgba(255, 255, 255, 0.8);
 }
 
 [data-theme="dark"] {
@@ -675,6 +697,27 @@
   --eq-brand-component-button-on-tonal-dark: #BAFF29;
   --eq-color-component-button-tonal: rgba(186, 255, 41, 0.08);
   --eq-color-component-button-on-tonal: #BAFF29;
+  --eq-color-component-intro-card-lilac-top: #2C2644;
+  --eq-color-component-intro-card-lilac-bottom: #1D1930;
+  --eq-color-component-intro-card-lilac-edge: #A996FF;
+  --eq-color-component-intro-card-lilac-glow: rgba(122, 58, 138, 0.55);
+  --eq-color-component-intro-card-sky-top: #1D2D3D;
+  --eq-color-component-intro-card-sky-bottom: #14202C;
+  --eq-color-component-intro-card-sky-glow: rgba(61, 190, 139, 0.3);
+  --eq-color-component-intro-card-blush-top: #3B2331;
+  --eq-color-component-intro-card-blush-bottom: #2B1924;
+  --eq-color-component-intro-card-blush-glow: rgba(161, 85, 28, 0.4);
+  --eq-color-component-intro-card-bloom: rgba(255, 255, 255, 0.08);
+  --eq-color-component-intro-card-ripple: rgba(255, 255, 255, 0.16);
+  --eq-color-component-intro-card-grain-light: rgba(255, 255, 255, 0.08);
+  --eq-color-component-intro-card-grain-dark: rgba(0, 0, 0, 0.2);
+  --eq-color-component-call-stage-top: #12512A;
+  --eq-color-component-call-stage-bottom: #041A0C;
+  --eq-color-component-call-stage-bloom-a: rgba(31, 214, 97, 0.36);
+  --eq-color-component-call-stage-bloom-b: rgba(186, 255, 41, 0.12);
+  --eq-color-component-call-stage-bloom-c: rgba(31, 121, 69, 0.4);
+  --eq-color-component-call-stage-panel: rgba(255, 255, 255, 0.08);
+  --eq-color-component-call-stage-panel-edge: rgba(255, 255, 255, 0.16);
 }
 
 [data-brand="messages"] {
@@ -858,6 +901,27 @@
   --eq-brand-component-button-on-tonal-dark: #F7F7F7;
   --eq-color-component-button-tonal: #EBEBEB;
   --eq-color-component-button-on-tonal: #111111;
+  --eq-color-component-intro-card-lilac-top: #F4F0FF;
+  --eq-color-component-intro-card-lilac-bottom: #DAD0F6;
+  --eq-color-component-intro-card-lilac-edge: #7C5CFF;
+  --eq-color-component-intro-card-lilac-glow: rgba(255, 201, 234, 0.85);
+  --eq-color-component-intro-card-sky-top: #EDF7FF;
+  --eq-color-component-intro-card-sky-bottom: #CDE6FB;
+  --eq-color-component-intro-card-sky-glow: rgba(189, 237, 205, 0.8);
+  --eq-color-component-intro-card-blush-top: #FFF0F5;
+  --eq-color-component-intro-card-blush-bottom: #FAD6E4;
+  --eq-color-component-intro-card-blush-glow: #F8D6B6;
+  --eq-color-component-intro-card-bloom: rgba(255, 255, 255, 0.8);
+  --eq-color-component-intro-card-ripple: rgba(255, 255, 255, 0.8);
+  --eq-color-component-intro-card-grain-light: rgba(255, 255, 255, 0.6);
+  --eq-color-component-intro-card-grain-dark: rgba(0, 0, 0, 0.08);
+  --eq-color-component-call-stage-top: #EFFFF5;
+  --eq-color-component-call-stage-bottom: #FFFFFF;
+  --eq-color-component-call-stage-bloom-a: #BDEDCD;
+  --eq-color-component-call-stage-bloom-b: rgba(234, 249, 182, 0.901961);
+  --eq-color-component-call-stage-bloom-c: rgba(191, 225, 255, 0.4);
+  --eq-color-component-call-stage-panel: rgba(255, 255, 255, 0.6);
+  --eq-color-component-call-stage-panel-edge: rgba(255, 255, 255, 0.8);
 }
 
 [data-brand="messages"][data-theme="dark"], [data-theme="dark"] [data-brand="messages"], [data-brand="messages"] [data-theme="dark"] {
@@ -1041,6 +1105,27 @@
   --eq-brand-component-button-on-tonal-dark: #F7F7F7;
   --eq-color-component-button-tonal: #333333;
   --eq-color-component-button-on-tonal: #F7F7F7;
+  --eq-color-component-intro-card-lilac-top: #2C2644;
+  --eq-color-component-intro-card-lilac-bottom: #1D1930;
+  --eq-color-component-intro-card-lilac-edge: #A996FF;
+  --eq-color-component-intro-card-lilac-glow: rgba(122, 58, 138, 0.55);
+  --eq-color-component-intro-card-sky-top: #1D2D3D;
+  --eq-color-component-intro-card-sky-bottom: #14202C;
+  --eq-color-component-intro-card-sky-glow: rgba(61, 190, 139, 0.3);
+  --eq-color-component-intro-card-blush-top: #3B2331;
+  --eq-color-component-intro-card-blush-bottom: #2B1924;
+  --eq-color-component-intro-card-blush-glow: rgba(161, 85, 28, 0.4);
+  --eq-color-component-intro-card-bloom: rgba(255, 255, 255, 0.08);
+  --eq-color-component-intro-card-ripple: rgba(255, 255, 255, 0.16);
+  --eq-color-component-intro-card-grain-light: rgba(255, 255, 255, 0.08);
+  --eq-color-component-intro-card-grain-dark: rgba(0, 0, 0, 0.2);
+  --eq-color-component-call-stage-top: #12512A;
+  --eq-color-component-call-stage-bottom: #041A0C;
+  --eq-color-component-call-stage-bloom-a: rgba(31, 214, 97, 0.36);
+  --eq-color-component-call-stage-bloom-b: rgba(186, 255, 41, 0.12);
+  --eq-color-component-call-stage-bloom-c: rgba(31, 121, 69, 0.4);
+  --eq-color-component-call-stage-panel: rgba(255, 255, 255, 0.08);
+  --eq-color-component-call-stage-panel-edge: rgba(255, 255, 255, 0.16);
 }
 
 [data-brand="equal-ai"][data-theme="light"], [data-theme="light"] [data-brand="equal-ai"], [data-brand="equal-ai"] [data-theme="light"] {
@@ -1224,6 +1309,27 @@
   --eq-brand-component-button-on-tonal-dark: #BAFF29;
   --eq-color-component-button-tonal: rgba(0, 177, 64, 0.08);
   --eq-color-component-button-on-tonal: #00B140;
+  --eq-color-component-intro-card-lilac-top: #F4F0FF;
+  --eq-color-component-intro-card-lilac-bottom: #DAD0F6;
+  --eq-color-component-intro-card-lilac-edge: #7C5CFF;
+  --eq-color-component-intro-card-lilac-glow: rgba(255, 201, 234, 0.85);
+  --eq-color-component-intro-card-sky-top: #EDF7FF;
+  --eq-color-component-intro-card-sky-bottom: #CDE6FB;
+  --eq-color-component-intro-card-sky-glow: rgba(189, 237, 205, 0.8);
+  --eq-color-component-intro-card-blush-top: #FFF0F5;
+  --eq-color-component-intro-card-blush-bottom: #FAD6E4;
+  --eq-color-component-intro-card-blush-glow: #F8D6B6;
+  --eq-color-component-intro-card-bloom: rgba(255, 255, 255, 0.8);
+  --eq-color-component-intro-card-ripple: rgba(255, 255, 255, 0.8);
+  --eq-color-component-intro-card-grain-light: rgba(255, 255, 255, 0.6);
+  --eq-color-component-intro-card-grain-dark: rgba(0, 0, 0, 0.08);
+  --eq-color-component-call-stage-top: #EFFFF5;
+  --eq-color-component-call-stage-bottom: #FFFFFF;
+  --eq-color-component-call-stage-bloom-a: #BDEDCD;
+  --eq-color-component-call-stage-bloom-b: rgba(234, 249, 182, 0.901961);
+  --eq-color-component-call-stage-bloom-c: rgba(191, 225, 255, 0.4);
+  --eq-color-component-call-stage-panel: rgba(255, 255, 255, 0.6);
+  --eq-color-component-call-stage-panel-edge: rgba(255, 255, 255, 0.8);
 }
 
 [data-brand="equal-ai"][data-theme="dark"], [data-theme="dark"] [data-brand="equal-ai"], [data-brand="equal-ai"] [data-theme="dark"] {
@@ -1407,6 +1513,27 @@
   --eq-brand-component-button-on-tonal-dark: #BAFF29;
   --eq-color-component-button-tonal: rgba(186, 255, 41, 0.08);
   --eq-color-component-button-on-tonal: #BAFF29;
+  --eq-color-component-intro-card-lilac-top: #2C2644;
+  --eq-color-component-intro-card-lilac-bottom: #1D1930;
+  --eq-color-component-intro-card-lilac-edge: #A996FF;
+  --eq-color-component-intro-card-lilac-glow: rgba(122, 58, 138, 0.55);
+  --eq-color-component-intro-card-sky-top: #1D2D3D;
+  --eq-color-component-intro-card-sky-bottom: #14202C;
+  --eq-color-component-intro-card-sky-glow: rgba(61, 190, 139, 0.3);
+  --eq-color-component-intro-card-blush-top: #3B2331;
+  --eq-color-component-intro-card-blush-bottom: #2B1924;
+  --eq-color-component-intro-card-blush-glow: rgba(161, 85, 28, 0.4);
+  --eq-color-component-intro-card-bloom: rgba(255, 255, 255, 0.08);
+  --eq-color-component-intro-card-ripple: rgba(255, 255, 255, 0.16);
+  --eq-color-component-intro-card-grain-light: rgba(255, 255, 255, 0.08);
+  --eq-color-component-intro-card-grain-dark: rgba(0, 0, 0, 0.2);
+  --eq-color-component-call-stage-top: #12512A;
+  --eq-color-component-call-stage-bottom: #041A0C;
+  --eq-color-component-call-stage-bloom-a: rgba(31, 214, 97, 0.36);
+  --eq-color-component-call-stage-bloom-b: rgba(186, 255, 41, 0.12);
+  --eq-color-component-call-stage-bloom-c: rgba(31, 121, 69, 0.4);
+  --eq-color-component-call-stage-panel: rgba(255, 255, 255, 0.08);
+  --eq-color-component-call-stage-panel-edge: rgba(255, 255, 255, 0.16);
 }
 
 [data-platform="android"] {

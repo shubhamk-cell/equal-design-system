@@ -1,5 +1,5 @@
 // Equal design tokens for Equal AI with Messages+revamp on iOS.
-// Generated from the Figma export of 2026-12-28T05:21:23.580Z by scripts/ingest.py. Do not edit.
+// Generated from the Figma export of 2026-12-28T07:19:30.750Z by scripts/ingest.py. Do not edit.
 // Lengths are points. Durations are seconds. Colours follow the light or dark appearance.
 // swiftlint:disable all
 
@@ -483,6 +483,50 @@ public enum EqualTokens {
         public static let componentButtonTonal = EqualTokens.color(0xEBEBEB, 1, dark: 0x333333, 1)
         /// color.component.button.on-tonal
         public static let componentButtonOnTonal = EqualTokens.color(0x111111, 1, dark: 0xF7F7F7, 1)
+        /// color.component.intro-card.lilac-top
+        public static let componentIntroCardLilacTop = EqualTokens.color(0xF4F0FF, 1, dark: 0x2C2644, 1)
+        /// color.component.intro-card.lilac-bottom
+        public static let componentIntroCardLilacBottom = EqualTokens.color(0xDAD0F6, 1, dark: 0x1D1930, 1)
+        /// color.component.intro-card.lilac-edge
+        public static let componentIntroCardLilacEdge = EqualTokens.color(0x7C5CFF, 1, dark: 0xA996FF, 1)
+        /// color.component.intro-card.lilac-glow
+        public static let componentIntroCardLilacGlow = EqualTokens.color(0xFFC9EA, 0.85, dark: 0x7A3A8A, 0.55)
+        /// color.component.intro-card.sky-top
+        public static let componentIntroCardSkyTop = EqualTokens.color(0xEDF7FF, 1, dark: 0x1D2D3D, 1)
+        /// color.component.intro-card.sky-bottom
+        public static let componentIntroCardSkyBottom = EqualTokens.color(0xCDE6FB, 1, dark: 0x14202C, 1)
+        /// color.component.intro-card.sky-glow
+        public static let componentIntroCardSkyGlow = EqualTokens.color(0xBDEDCD, 0.8, dark: 0x3DBE8B, 0.3)
+        /// color.component.intro-card.blush-top
+        public static let componentIntroCardBlushTop = EqualTokens.color(0xFFF0F5, 1, dark: 0x3B2331, 1)
+        /// color.component.intro-card.blush-bottom
+        public static let componentIntroCardBlushBottom = EqualTokens.color(0xFAD6E4, 1, dark: 0x2B1924, 1)
+        /// color.component.intro-card.blush-glow
+        public static let componentIntroCardBlushGlow = EqualTokens.color(0xF8D6B6, 1, dark: 0xA1551C, 0.4)
+        /// color.component.intro-card.bloom
+        public static let componentIntroCardBloom = EqualTokens.color(0xFFFFFF, 0.8, dark: 0xFFFFFF, 0.08)
+        /// color.component.intro-card.ripple
+        public static let componentIntroCardRipple = EqualTokens.color(0xFFFFFF, 0.8, dark: 0xFFFFFF, 0.16)
+        /// color.component.intro-card.grain-light
+        public static let componentIntroCardGrainLight = EqualTokens.color(0xFFFFFF, 0.6, dark: 0xFFFFFF, 0.08)
+        /// color.component.intro-card.grain-dark
+        public static let componentIntroCardGrainDark = EqualTokens.color(0x000000, 0.08, dark: 0x000000, 0.2)
+        /// color.component.intro-card.scrim
+        public static let componentIntroCardScrim = EqualTokens.color(0x000000, 0.6, dark: 0x000000, 0.6)
+        /// color.component.call-stage.top
+        public static let componentCallStageTop = EqualTokens.color(0xEFFFF5, 1, dark: 0x12512A, 1)
+        /// color.component.call-stage.bottom
+        public static let componentCallStageBottom = EqualTokens.color(0xFFFFFF, 1, dark: 0x041A0C, 1)
+        /// color.component.call-stage.bloom-a
+        public static let componentCallStageBloomA = EqualTokens.color(0xBDEDCD, 1, dark: 0x1FD661, 0.36)
+        /// color.component.call-stage.bloom-b
+        public static let componentCallStageBloomB = EqualTokens.color(0xEAF9B6, 0.901961, dark: 0xBAFF29, 0.12)
+        /// color.component.call-stage.bloom-c
+        public static let componentCallStageBloomC = EqualTokens.color(0xBFE1FF, 0.4, dark: 0x1F7945, 0.4)
+        /// color.component.call-stage.panel
+        public static let componentCallStagePanel = EqualTokens.color(0xFFFFFF, 0.6, dark: 0xFFFFFF, 0.08)
+        /// color.component.call-stage.panel-edge
+        public static let componentCallStagePanelEdge = EqualTokens.color(0xFFFFFF, 0.8, dark: 0xFFFFFF, 0.16)
     }
 
     public enum Elevation {
