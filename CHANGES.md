@@ -38,7 +38,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 - **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-28T10:16:37Z
 - **Approved by:** Shubham, 2026-12-28T10:17:52Z
 - **Decision:** D38
-- **Landed:** Figma export 2026-12-28T10:13:59.098Z
+- **Landed:** commit `5e1fd4b`, Figma export 2026-12-28T10:13:59.098Z
 - **Notes:** Figma restore point before the change: version 2437980152551345327. The Error toast keeps its place as a style, with the cross; only its colour changed. color.component.toast.error keeps its value until the next major version. The app still fills an Error toast with DSColors.error (#FF0000): its toast needs the same change. scripts/colour_roles.py rule 12 now fails the checks if a toast or snackbar is filled with a status colour.
 - **Summary:** 1 component describe, 1 token deprecate, 1 token describe
 
