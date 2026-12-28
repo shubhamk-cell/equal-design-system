@@ -40,7 +40,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 - **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-28T12:38:18Z
 - **Approved by:** Shubham, 2026-12-28T12:39:06Z
 - **Decision:** D41
-- **Landed:** Figma export 2026-12-28T12:34:49.247Z
+- **Landed:** commit `01c4734`, Figma export 2026-12-28T12:34:49.247Z
 - **Notes:** Figma restore point before the change: version 2438000669037446629. The variants that existed are now Run=First and keep their keys, so designs already made look the same; Run=Rest is new. Timeline AI call card was one component and is now a set (id 733:1528, was 173:276): its old component is the First variant. Text bubbles (Bubble, Timeline message) already had Run. A run ends when the sender changes, at a day or call marker, and between the call and after it. Message card and Call card keep their own 16 + 6 corner shape. No kit code draws the changed pieces.
 - **Summary:** 13 component change
 
