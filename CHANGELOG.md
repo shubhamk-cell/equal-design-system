@@ -2,6 +2,15 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 3.2.1 (2026-12-28)
+
+From the Figma export of 2026-12-28T05:21:23.580Z. A patch release: two rules from the owner, and the drawings and code that broke them. No token changes: 750 tokens, 62 text styles, 318 icons, 130 components.
+
+- **An icon always takes a text colour (D35),** or `feedback/*` for a status. Never a fill, an edge or a faded colour. Row arrows and close icons are `color.text.secondary`, which is easier to see than before. Changed: the arrow in Setting row (was `fill/strong`) and Entry card (was `text/primary` at 24%), and the close icon on the Old UI sheets (was `fill/strong`; the code already had it right).
+- **Old UI sheets have no grabber (D36).** Only the old assistant chat sheet, the global MYA sheet, keeps one. Removed from Snooze error sheet. Messages+revamp sheets keep the system grabber.
+- **In code:** the arrow colour in SwiftUI, Compose and React. `grabber` stays an option on the Old UI sheet in Compose and React, off by default, for the old assistant chat sheet.
+- **Checked from now on:** `scripts/colour_roles.py` has rules 10 (an icon in a fill, area, button or edge colour) and 11 (a grabber in an Old UI sheet). On the previous export they find the 27 places fixed here; on this one, none.
+
 ## 3.2.0 (2026-12-27)
 
 From the Figma export of 2026-12-27T13:31:00.448Z. A minor release: three icons and one component option are added. No token changes: 750 tokens, 62 text styles, 318 icons, 130 components.

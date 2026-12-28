@@ -28,6 +28,8 @@ A layer breaks a rule when:
   8  it binds a component/<group>/* variable outside that group's components (colour_roles_map.json, "componentGroups")
   9  it binds a brand/* variable outside the call surfaces, Brand/ and Illustration/ components, illustrations and
      iconography (colour_roles_map.json, "brand")
+ 10  it is an icon coloured with a fill/*, bg/*, button/* or stroke/* variable (D35: an icon takes a text/* colour)
+ 11  it is a grabber inside an Old UI sheet (D36: only the old assistant chat sheet, the global MYA sheet, has one)
 
 Exceptions are listed in scripts/colour_roles_allow.json, each with the layer's path and a one-line reason.
 
@@ -55,10 +57,13 @@ WHY = {
     6: 'a raised or elevated layer has an edge: stroke/medium on controls, stroke/subtle on option cards and tiles',
     7: 'text faded by hand: use text/secondary or text/placeholder at 100%',
     8: 'a component token outside its component',
+    10: 'an icon takes a text/* token (row arrows and close icons text/secondary; feedback/* for status), never fill/*, bg/*, button/* or stroke/*',
+    11: 'Old UI sheets have no grabber; only the old assistant chat sheet (the global MYA sheet) keeps one',
     9: 'brand/* is only for art, logos, illustrations, iconography and the call surfaces',
 }
 USUAL_TYPE = {'F': 'FRAME', 'S': 'VECTOR', 'T': 'TEXT', 'R': 'RECTANGLE', 'E': 'ELLIPSE', 'A': 'INSTANCE'}
 KIND_WORD = {'F': 'frame', 'S': 'vector', 'T': 'text', 'R': 'rectangle', 'E': 'ellipse', 'A': 'illustration'}
+GLYPH = {'VECTOR', 'BOOLEAN_OPERATION', 'STAR', 'POLYGON', 'LINE'}   # rule 10
 AREA = {'FRAME', 'RECTANGLE', 'COMPONENT', 'INSTANCE'}       # rule 3; glyph shapes may take text/*
 NOT_FOR_TEXT = ('bg', 'fill', 'button', 'stroke')             # rule 2
 DIVIDER = re.compile(r'divider|separator|hairline|\brule\b', re.I)
@@ -305,6 +310,8 @@ class Check:
                 rule = self.groups.get(g)
                 if rule and not (any(self.owns(o, rule[0], rule[1]) for o in owners) or ctx['page'] in rule[2]):
                     add(8, prop, name, 'component/%s/* belongs to %s' % (g, ', '.join(rule[3]) or 'no component in the DS file yet'))
+            if t in GLYPH and fam in NOT_FOR_TEXT and any(o[0].startswith('Icon') for o in owners):
+                add(10, prop, name)
             if fam == 'brand' and not (ctx['page'] in self.brand_pages or any(p.match(o[0]) for o in owners for p in self.brand_comps)):
                 add(9, prop, name)
             if prop.startswith('text fill'):
@@ -315,6 +322,10 @@ class Check:
                     add(3, prop, name)
                 if fam == 'stroke' and not (th <= 1 or (self.fresh and DIVIDER.search(nm or ''))):
                     add(4, prop, name)
+
+        # rule 11: a grabber in an Old UI sheet
+        if own == 'Grabber' and any('sheet' in o[0].lower() and 'Old UI' in o[0] and 'MYA' not in o[0] for o in owners):
+            add(11, 'layer', 'Grabber')
 
         # rule 6: a raised or elevated layer has an edge
         if k != 'S' and 'st' not in n:

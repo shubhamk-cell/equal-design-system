@@ -17,7 +17,8 @@ import SwiftUI
 /// Equal AI sheet surface (DSSheetSurface): bg.sheet with 28 top corners and an optional close button
 /// (xmark.circle.fill in text.secondary, 16 in). Every bottom sheet, both brands, every kind, is bg.sheet (D21).
 /// Present it with `.equalSheet(isPresented:)`, which sets the system sheet's background and corner radius to the
-/// same tokens. Layers on a sheet are bg.raised, with an edge.
+/// same tokens. Layers on a sheet are bg.raised, with an edge. Old UI sheets have no grabber (D36), except the old
+/// assistant chat sheet (the global MYA sheet).
 public struct EqualBottomSheet<Content: View>: View {
     public enum Surface: Sendable { case plain, opaque }
 

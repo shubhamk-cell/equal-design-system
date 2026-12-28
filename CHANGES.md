@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | [Icons take a text colour; no grabber on Old UI sheets](#2026-12-28-icon-colour-old-ui-grabber) | 3.2.1 | applied | figma | Shubham | Shubham |
 | 2026-12-27 | [Avatar shows saved contacts; minus, flame and contact icons](#2026-12-27-contact-badge-icons) | 3.2.0 | applied | figma | Shubham | Shubham |
 | 2026-12-25 | [The repository holds the component code](#2026-12-25-component-code) | 3.1.0 | applied | repo | Shubham | Shubham |
 | 2026-12-24 | [The two styles are named Old UI and Messages+revamp](#2026-12-24-style-names) | 3.0.0 | applied | figma | Shubham | Shubham |
@@ -25,6 +26,24 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## Icons take a text colour; no grabber on Old UI sheets
+<a id="2026-12-28-icon-colour-old-ui-grabber"></a>
+
+- **Id:** `2026-12-28-icon-colour-old-ui-grabber` · **Status:** applied · **Version:** 3.2.1 (patch)
+- **Why:** Owner, 28 Dec 2026: Setting row's arrow should use a text colour, as a general rule for icons; and Old UI bottom sheets do not use a grab bar, only the old assistant chat sheet (global MYA) does.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-28T05:25:28Z
+- **Approved by:** Shubham, 2026-12-28T05:25:46Z
+- **Decision:** D35, D36
+- **Landed:** Figma export 2026-12-28T05:21:23.580Z
+- **Notes:** Figma restore point: version 2437892298985775736. No token changes. The arrow in Setting row and Entry card, and the close icon on Info, Choice, Announcement and Snooze error sheets, are text/secondary now. The grabber is removed from Snooze error sheet. Checks 10 and 11 in colour_roles.py keep both rules.
+- **Summary:** 3 component describe
+
+| What | Name | Before | After |
+|---|---|---|---|
+| describe component | `Entry card` |  |  |
+| describe component | `Setting row` |  |  |
+| describe component | `Snooze error sheet · Old UI` |  |  |
 
 ## Avatar shows saved contacts; minus, flame and contact icons
 <a id="2026-12-27-contact-badge-icons"></a>

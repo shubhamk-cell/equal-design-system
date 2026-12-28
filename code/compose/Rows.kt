@@ -70,8 +70,8 @@ enum class SettingRowTone { Default, Destructive }
  * Setting row (Equal AI SettingRowView). Only the chevron row ships. spacing.optical.10 above and below a 36 × 36 icon
  * slot, so the row is 56 high with or without an icon (the text block is at least 36 high); icon 24
  * (size.layout.row-icon, D23) with no tile, 12 to the text; title 16 SemiBold (iOS Callout emphasized → Android Title
- * Medium) in text/primary, optional detail rowDetail in text/secondary; chevron in a 16 frame in fill/strong (decoration,
- * not a text colour). Text is never faded by hand (D21). New badge: Tag · New after the title. Destructive: title
+ * Medium) in text/primary, optional detail rowDetail in text/secondary; chevron in a 16 frame in text/secondary (an icon
+ * takes a text colour, D35). Text is never faded by hand (D21). New badge: Tag · New after the title. Destructive: title
  * and icon in feedback/error (destructive text is a status colour, not the button/danger fill).
  */
 @Composable
@@ -116,7 +116,7 @@ fun SettingRow(
             }
         }
         Box(Modifier.size(d.sizeIconSmall), contentAlignment = Alignment.Center) {
-            Icon(Icons.Filled.ChevronRight, contentDescription = null, tint = c.fillStrong, modifier = Modifier.size(d.sizeIconSmall)) // decoration: fill/strong, not a text colour
+            Icon(Icons.Filled.ChevronRight, contentDescription = null, tint = c.textSecondary, modifier = Modifier.size(d.sizeIconSmall)) // an icon takes a text colour (D35)
         }
     }
 }
@@ -211,7 +211,7 @@ fun ToggleRow(
 /**
  * Entry card (Equal AI DSEntryCard): a card that opens a feature. bg/surface with a stroke/subtle edge, radius
  * layout/card 16, padding 16, a 24 icon slot (glyph 20, text/action), 12 to the text; title 14 SemiBold and detail
- * both in text/secondary, as Figma draws them; chevron 12 in stroke/strong (no faded text, D21). No pressed state.
+ * both in text/secondary, as Figma draws them; chevron 12 in text/secondary (D35). No pressed state.
  */
 @Composable
 fun EntryCard(
@@ -247,7 +247,7 @@ fun EntryCard(
         Icon(
             Icons.Filled.ChevronRight,
             contentDescription = null,
-            tint = c.strokeStrong, // the chevron is decoration: stroke/strong
+            tint = c.textSecondary, // an icon takes a text colour (D35)
             modifier = Modifier.size(d.sizeIconXs),
         )
     }

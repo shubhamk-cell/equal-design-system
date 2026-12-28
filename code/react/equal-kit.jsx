@@ -378,7 +378,7 @@ export const KIT_CSS = String.raw`
 .eqk-setrow__text { flex: 1; min-width: 0; min-height: 36px; /* DS: no token (the row is 56 with or without an icon) */ display: flex; flex-direction: column; justify-content: center; gap: var(--eq-spacing-scale-xxs); }
 .eqk-setrow__title { display: flex; align-items: center; gap: var(--eq-spacing-scale-small); }
 .eqk-setrow__detail { color: var(--eq-color-text-secondary); }
-.eqk-setrow__chevron { color: var(--eq-color-fill-strong); flex: none; } /* the chevron is decoration: fill/strong, not a text colour */
+.eqk-setrow__chevron { color: var(--eq-color-text-secondary); flex: none; } /* an icon takes a text colour (D35) */
 .eqk-setrow--destructive { color: var(--eq-color-feedback-error); }
 .eqk-togglerow { display: flex; align-items: center; gap: var(--eq-spacing-layout-row-gap); padding: var(--eq-spacing-scale-compact) var(--eq-spacing-scale-medium); }
 /* Rows have no fill: they take the colour of what they sit on (D21). */
@@ -394,7 +394,7 @@ export const KIT_CSS = String.raw`
   font-weight: var(--eq-platform-type-row-title-weight); letter-spacing: var(--eqk-tracking);
   color: var(--eq-color-text-secondary); } /* title and detail are both text/secondary, as Figma draws them */
 .eqk-entry__detail { color: var(--eq-color-text-secondary); }
-.eqk-entry__chevron { color: var(--eq-color-stroke-strong); flex: none; }
+.eqk-entry__chevron { color: var(--eq-color-text-secondary); flex: none; }
 
 /* ── Navigation ────────────────────────────────────────────────────────────────────────────────────────────── */
 .eqk-topbar { position: relative; display: flex; align-items: center; justify-content: space-between; height: var(--eq-platform-top-bar-height);
@@ -1201,7 +1201,7 @@ function AvatarFace({ name = "", type, src, size = 40, tone, label }) {
 // DS component: Setting row
  * Lists, rows & cards
  * ──────────────────────────────────────────────────────────────────────────────────────────────────────────────── */
-/** Setting row · Old UI (SettingRowView): 56 high (10 above and below the 36 icon slot), icon 24 (D23), title 16 SemiBold + optional detail, a fill/strong chevron. tone: default | destructive. */
+/** Setting row · Old UI (SettingRowView): 56 high (10 above and below the 36 icon slot), icon 24 (D23), title 16 SemiBold + optional detail, a text/secondary chevron. tone: default | destructive. */
 export function SettingRow({ title, detail, icon, tone = "default", newBadge, newBadgeLabel, onClick, chevron = true }) {
   const tr = useStrings();
   return (
@@ -1353,7 +1353,7 @@ function useEscape(open, onClose) {
 // DS component: none (the surface every bottom sheet sits on)
 /**
  * Bottom sheet · Equal AI (DSSheetSurface): bg/sheet (every sheet, both brands; component/sheet/plain and opaque are deprecated), 28 top corners,
- * close xmark.circle.fill 16 in, in text/secondary.
+ * close xmark.circle.fill 16 in, in text/secondary. No grabber (D36): pass grabber only for the old assistant chat sheet (the global MYA sheet).
  * Renders inside the nearest positioned ancestor (the DeviceFrame screen). inline renders the surface only (for specs).
  */
 export function BottomSheet({ open = true, onClose, label, closeLabel, showClose = true, grabber = false, inline, children }) {

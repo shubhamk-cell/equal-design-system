@@ -79,7 +79,8 @@ import androidx.compose.ui.window.DialogProperties
 /**
  * Equal AI sheet surface (DSSheetSurface): bg/sheet, as every bottom sheet in both brands (component/sheet/plain and
  * /opaque are deprecated aliases, D21), 28 top corners (radius.layout.sheet), optional close (xmark.circle.fill →
- * Material Cancel, text/secondary) 16 in, optional grabber in fill/strong (only Snooze error has one).
+ * Material Cancel, text/secondary) 16 in, optional grabber in fill/strong. Old UI sheets have
+ * none (D36): pass grabber = true only for the old assistant chat sheet (the global MYA sheet).
  */
 @Composable
 fun EqualBottomSheetSurface(

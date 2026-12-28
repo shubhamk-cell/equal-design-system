@@ -18,7 +18,7 @@ import SwiftUI
 /// slot inside the group card, so the row is 56 high with or without an icon (the text block is at least 36 high); an
 /// SF icon at 24 (size.layout.row-icon, D23) in the slot (no tile), 12 to the text; title 16 SemiBold (iOS Callout
 /// emphasized) in text.primary; optional detail roleRowDetail in text.secondary; chevron 16 (size.icon.small) in
-/// fill.strong. New badge: Tag · New after the title. Destructive: title and icon in feedback.error. No faded text (D21).
+/// text.secondary (D35). New badge: Tag · New after the title. Destructive: title and icon in feedback.error. No faded text (D21).
 public struct SettingRow: View {
     public enum Tone: Sendable { case `default`, destructive }
 
@@ -71,7 +71,7 @@ public struct SettingRow: View {
                 Spacer(minLength: EqualTokens.Spacing.scaleSmall)
                 Image(dsIcon: .chevronForward)
                     .resizable().scaledToFit().frame(width: chevron, height: chevron)
-                    .foregroundStyle(EqualTokens.Color.fillStrong) // the chevron as Figma draws it
+                    .foregroundStyle(EqualTokens.Color.textSecondary) // an icon takes a text colour (D35)
                     .accessibilityHidden(true)
             }
             .padding(.vertical, EqualTokens.Spacing.optical10)
@@ -184,7 +184,7 @@ public struct ToggleRow: View {
 // DS component: Entry card
 /// Entry card · Equal AI DSEntryCard. bg.surface with a stroke.subtle edge, radius 16, padding 16, a 24 icon slot
 /// (glyph 20) in text.action, 12 to the text; title 14 SemiBold (tracking -0.364) in text.secondary, detail Caption 12 in
-/// text.secondary; chevron 12 in stroke.strong. No faded text (D21). No pressed state (plain button).
+/// text.secondary; chevron 12 in text.secondary (D35). No faded text (D21). No pressed state (plain button).
 public struct EntryCard: View {
     let title: String
     var detail: String?
@@ -217,7 +217,7 @@ public struct EntryCard: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 Image(dsIcon: .chevronForward)
                     .font(.system(size: EqualTokens.Size.iconXs, weight: .semibold))
-                    .foregroundStyle(EqualTokens.Color.strokeStrong)
+                    .foregroundStyle(EqualTokens.Color.textSecondary) // an icon takes a text colour (D35)
                     .accessibilityHidden(true)
             }
             .padding(EqualTokens.Spacing.layoutCardPadding)

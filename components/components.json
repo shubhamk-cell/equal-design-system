@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-27T13:31:00.448Z"
+  "exportedAt": "2026-12-28T05:21:23.580Z"
  },
  "pages": [
   {
@@ -11938,7 +11938,7 @@
      "id": "56:18",
      "name": "Entry card",
      "type": "component-set",
-     "description": "Entry card · Old UI · DSEntryCard. A card that opens a feature: bg/surface, radius 16, padding 16, a 24 icon slot (glyph 20), 12 to the text; title 14 SemiBold (tracking -0.364) at 80% text/primary, detail Caption 12 at 60%; chevron 12 at 24%. No pressed state (plain button). Only call site (instruction packs) overrides it: icon slot 48 / glyph 36, title 15, raw InstructionsPalette colours. A stacked layout exists in code but no screen uses it.",
+     "description": "Entry card · Old UI · DSEntryCard. A card that opens a feature: bg/surface, radius 16, padding 16, a 24 icon slot (glyph 20), 12 to the text; title 14 SemiBold (tracking -0.364) at 80% text/primary, detail Caption 12 at 60%; chevron 12 in text/secondary at full strength (ships at 24%): an icon always takes a text colour (owner, 28 Dec 2026). No pressed state (plain button). Only call site (instruction packs) overrides it: icon slot 48 / glyph 36, title 15, raw InstructionsPalette colours. A stacked layout exists in code but no screen uses it.",
      "size": {
       "width": 395,
       "height": 108
@@ -11990,7 +11990,6 @@
       "color.stroke.medium",
       "color.stroke.subtle",
       "color.text.action",
-      "color.text.primary",
       "color.text.secondary",
       "platform.type.rowDetail.line-height",
       "platform.type.rowDetail.size",
@@ -12013,7 +12012,7 @@
      "id": "56:58",
      "name": "Setting row",
      "type": "component-set",
-     "description": "Setting row · Old UI · SettingRowView. Only the chevron row ships (toggle rows are their own views). 10 above and below inside the group card; an SF icon at 24 (layout/row-icon, D23; ships ≈21) in a 36 slot with no tile fill, 12 to the text; title 16 SemiBold (tracking -0.416) in text/primary (ships at 80%), optional subtitle Caption 12 in text/secondary (ships text/primary at 60%); no faded text (D21); chevron 16 (icon/small, D23; ships 13) in fill/strong. New badge: the Tag/New after the title when remote config sends one. Destructive tone: title and icon in feedback/error (ships button/danger #C50000 / #FF5A5A; button/* never colours text, D21) — Delete account. 3 call sites: Settings, Account & data, AI personalisation. Removed: Toggle, Value, None trailing (never shipped).",
+     "description": "Setting row · Old UI · SettingRowView. Only the chevron row ships (toggle rows are their own views). 10 above and below inside the group card; an SF icon at 24 (layout/row-icon, D23; ships ≈21) in a 36 slot with no tile fill, 12 to the text; title 16 SemiBold (tracking -0.416) in text/primary (ships at 80%), optional subtitle Caption 12 in text/secondary (ships text/primary at 60%); no faded text (D21); chevron 16 (icon/small, D23; ships 13) in text/secondary: an icon always takes a text colour (owner, 28 Dec 2026). New badge: the Tag/New after the title when remote config sends one. Destructive tone: title and icon in feedback/error (ships button/danger #C50000 / #FF5A5A; button/* never colours text, D21) — Delete account. 3 call sites: Settings, Account & data, AI personalisation. Removed: Toggle, Value, None trailing (never shipped).",
      "size": {
       "width": 363,
       "height": 162
@@ -12079,7 +12078,6 @@
      ],
      "tokens": [
       "color.feedback.error",
-      "color.fill.strong",
       "color.stroke.medium",
       "color.text.on-action",
       "color.text.primary",
@@ -12132,7 +12130,6 @@
      "variants": [],
      "tokens": [
       "color.bg.surface",
-      "color.fill.strong",
       "color.stroke.medium",
       "color.text.primary",
       "color.text.secondary",
@@ -14099,12 +14096,12 @@
    "documentationFrame": {
     "id": "153:139",
     "width": 1600,
-    "height": 9855
+    "height": 9834
    },
    "intro": [
     "COMPONENTS · OLD UI + MESSAGES+REVAMP",
     "Bottom sheets",
-    "Every bottom sheet both styles ship, drawn from code (Old UI: origin/develop; Messages+revamp: its own look). Old UI sheets sit on DSSheetSurface with 28 top corners, a 3D illustration and full-width Sheet actions. Messages+revamp sheets use the system sheet shape, Role type and the shared Button. Every sheet, in both brands, is bg/sheet (D21). Android follows iOS for every sheet. Every sheet has the same anatomy (D23): grabber always, sheetTitle, sheet-margin 24 on every side, sheet-top 24 under the grabber, block-gap 24 before the actions, leading-aligned unless it leads with art. Content sheets close with the Sheet close button, top trailing; decision sheets close by swipe and their Text way-out."
+    "Every bottom sheet both styles ship, drawn from code (Old UI: origin/develop; Messages+revamp: its own look). Old UI sheets sit on DSSheetSurface with 28 top corners, a 3D illustration and full-width Sheet actions. Messages+revamp sheets use the system sheet shape, Role type and the shared Button. Every sheet, in both brands, is bg/sheet (D21). Android follows iOS for every sheet. Every sheet has the same anatomy (D23): sheetTitle, sheet-margin 24 on every side, sheet-top 24 above the title or art, block-gap 24 before the actions, leading-aligned unless it leads with art. Content sheets close with the Sheet close button, top trailing; decision sheets close by swipe and their Text way-out."
    ],
    "sections": [
     {
@@ -14116,7 +14113,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 347,
+      "y": 326,
       "width": 1440,
       "height": 798
      },
@@ -14140,7 +14137,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1201,
+      "y": 1180,
       "width": 1440,
       "height": 1217
      },
@@ -14159,11 +14156,11 @@
      "title": "Choice, Announcement, Upgrade & Snooze error · Old UI",
      "tag": "OLD UI",
      "lead": [
-      "The rest of Old UI’s sheets. Choice asks for one of two equal paths; Announcement introduces a feature with a content slot; Upgrade gates a plan feature; Snooze error is the one sheet with a grabber."
+      "The rest of Old UI’s sheets. Choice asks for one of two equal paths; Announcement introduces a feature with a content slot; Upgrade gates a plan feature. No Old UI sheet has a grabber; only the old assistant chat sheet (the global MYA sheet) keeps one (owner, 28 Dec 2026)."
      ],
      "frame": {
       "x": 80,
-      "y": 2474,
+      "y": 2453,
       "width": 1440,
       "height": 1782
      },
@@ -14189,7 +14186,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4312,
+      "y": 4291,
       "width": 1440,
       "height": 4847
      },
@@ -14222,7 +14219,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 9215,
+      "y": 9194,
       "width": 1440,
       "height": 544
      },
@@ -14389,7 +14386,6 @@
       "color.button.primary",
       "color.component.sheet-action.destructive",
       "color.component.sheet-action.on-destructive",
-      "color.fill.strong",
       "color.stroke.medium",
       "color.text.on-action",
       "color.text.primary",
@@ -14413,7 +14409,7 @@
      "id": "145:260",
      "name": "Snooze error sheet · Old UI",
      "type": "component",
-     "description": "Snooze error sheet · Old UI. The one Old UI sheet with a grabber; it also shows the close button (every other Old UI sheet shows only the close button). Title in Title 3, body in Callout. Android follows iOS.",
+     "description": "Snooze error sheet · Old UI. It shows the close button and no grabber, like every Old UI sheet; only the old assistant chat sheet (the global MYA sheet) keeps a grabber (owner, 28 Dec 2026). It ships with one: remove it. Title in Title 3, body in Callout. Android follows iOS.",
      "size": {
       "width": 393,
       "height": 331
@@ -14425,7 +14421,6 @@
       "brand.component.button.padding-h-large",
       "color.bg.sheet",
       "color.button.primary",
-      "color.fill.strong",
       "color.text.on-action",
       "color.text.primary",
       "color.text.secondary",
@@ -14464,7 +14459,6 @@
      "tokens": [
       "color.bg.sheet",
       "color.button.primary",
-      "color.fill.strong",
       "color.fill.subtle",
       "color.text.action",
       "color.text.on-action",
@@ -14531,7 +14525,6 @@
      "tokens": [
       "color.bg.sheet",
       "color.button.primary",
-      "color.fill.strong",
       "color.text.on-action",
       "color.text.primary",
       "color.text.secondary",
@@ -19982,7 +19975,7 @@
    "documentationFrame": {
     "id": "77:2",
     "width": 1600,
-    "height": 2960
+    "height": 2981
    },
    "intro": [
     "GUIDE · BOTH APPS",
@@ -19995,18 +19988,18 @@
      "title": "The stack",
      "tag": "OLD UI",
      "lead": [
-      "A chat-list screen with a sheet open, every layer labelled. Same tokens on iOS and Android."
+      "A chat-list screen with a sheet open, every layer labelled. Same tokens on iOS and Android. The grabber is drawn for Messages+revamp; Old UI sheets have none."
      ],
      "frame": {
       "x": 80,
       "y": 263,
       "width": 1440,
-      "height": 815
+      "height": 836
      },
      "image": {
       "file": "assets/figma/surfaces-and-layering/77-7.png",
       "width": 1100,
-      "height": 815
+      "height": 836
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20020,7 +20013,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1134,
+      "y": 1155,
       "width": 1440,
       "height": 495
      },
@@ -20039,7 +20032,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 1685,
+      "y": 1706,
       "width": 1440,
       "height": 705
      },
@@ -20058,7 +20051,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2446,
+      "y": 2467,
       "width": 1440,
       "height": 418
      },
@@ -20081,7 +20074,7 @@
    "documentationFrame": {
     "id": "557:8",
     "width": 1600,
-    "height": 2594
+    "height": 2614
    },
    "intro": [
     "GUIDE · BOTH APPS · D23",
@@ -20098,12 +20091,12 @@
       "x": 80,
       "y": 263,
       "width": 1440,
-      "height": 1160
+      "height": 1180
      },
      "image": {
       "file": "assets/figma/element-contract-and-placement/557-189.png",
       "width": 1440,
-      "height": 1160
+      "height": 1180
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20115,7 +20108,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 1479,
+      "y": 1499,
       "width": 1440,
       "height": 488
      },
@@ -20134,7 +20127,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2023,
+      "y": 2043,
       "width": 1440,
       "height": 475
      },
@@ -20160,7 +20153,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 9324
+    "height": 9494
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -20198,12 +20191,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 2722
+      "height": 2892
      },
      "image": {
       "file": "assets/figma/old-ui-to-messages-revamp-changelog/157-88.png",
       "width": 1440,
-      "height": 2722
+      "height": 2892
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -20217,7 +20210,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3306,
+      "y": 3476,
       "width": 1440,
       "height": 716
      },
@@ -20238,7 +20231,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4078,
+      "y": 4248,
       "width": 1440,
       "height": 752
      },
@@ -20259,7 +20252,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4886,
+      "y": 5056,
       "width": 1440,
       "height": 916
      },
@@ -20280,7 +20273,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5858,
+      "y": 6028,
       "width": 1440,
       "height": 1816
      },
@@ -20301,7 +20294,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 7730,
+      "y": 7900,
       "width": 1440,
       "height": 756
      },
@@ -20322,7 +20315,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 8542,
+      "y": 8712,
       "width": 1440,
       "height": 686
      },

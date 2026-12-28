@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-28-icon-colour-old-ui-grabber",
+  "title": "Icons take a text colour; no grabber on Old UI sheets",
+  "date": "2026-12-28T05:25:28Z",
+  "status": "applied",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Owner, 28 Dec 2026: Setting row's arrow should use a text colour, as a general rule for icons; and Old UI bottom sheets do not use a grab bar, only the old assistant chat sheet (global MYA) does.",
+  "decision": "D35, D36",
+  "bump": "patch",
+  "version": "3.2.1",
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-28T05:25:46Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-28T05:21:23.580Z",
+    "previousExport": "2026-12-27T13:31:00.448Z"
+  },
+  "base": "HEAD",
+  "notes": "Figma restore point: version 2437892298985775736. No token changes. The arrow in Setting row and Entry card, and the close icon on Info, Choice, Announcement and Snooze error sheets, are text/secondary now. The grabber is removed from Snooze error sheet. Checks 10 and 11 in colour_roles.py keep both rules.",
+  "summary": {
+    "component describe": 3
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Entry card",
+      "action": "describe",
+      "page": "Lists, rows & cards"
+    },
+    {
+      "kind": "component",
+      "name": "Setting row",
+      "action": "describe",
+      "page": "Lists, rows & cards"
+    },
+    {
+      "kind": "component",
+      "name": "Snooze error sheet · Old UI",
+      "action": "describe",
+      "page": "Bottom sheets"
+    }
+  ],
+  "appliedAt": "2026-12-28T05:25:46Z"
+}
