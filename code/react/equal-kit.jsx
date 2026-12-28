@@ -484,7 +484,6 @@ export const KIT_CSS = String.raw`
   padding: var(--eq-spacing-optical-14) var(--eq-spacing-scale-comfortable); border-radius: var(--eq-radius-scale-full);
   background: var(--eq-color-component-toast-background); color: var(--eq-color-component-toast-content); box-shadow: var(--eq-elevation-toast);
   font-weight: 500; /* DS: no token (Footnote Medium) */ animation: eqk-fade var(--eq-motion-duration-moderate) ease-in-out both; }
-.eqk-toast--error { background: var(--eq-color-component-toast-error); }
 .eqk-toast__msg { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .eqk-toast.is-leaving { animation: eqk-fadeout var(--eq-motion-duration-moderate) ease-in-out both; }
 
@@ -1495,7 +1494,7 @@ export function Toast({ open = true, message, variant = "default", icon, onDismi
   }, [open, inline, duration, onDismiss, message]);
   if (!open) return null;
   const toast = (
-    <div className={cx("eqk-toast eq-text-scale-ios-footnote-regular", variant === "error" && "eqk-toast--error", leaving && "is-leaving")}
+    <div className={cx("eqk-toast eq-text-scale-ios-footnote-regular", leaving && "is-leaving")}
       role={variant === "error" ? "alert" : "status"} aria-live={variant === "error" ? "assertive" : "polite"}>
       <Icon name={icon || TOAST_ICON[variant]} size={14 /* DS: no token (glyph 14) */} />
       <span className="eqk-toast__msg">{message}</span>

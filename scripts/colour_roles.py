@@ -30,6 +30,7 @@ A layer breaks a rule when:
      iconography (colour_roles_map.json, "brand")
  10  it is an icon coloured with a fill/*, bg/*, button/* or stroke/* variable (D35: an icon takes a text/* colour)
  11  it is a grabber inside an Old UI sheet (D36: only the old assistant chat sheet, the global MYA sheet, has one)
+ 12  it is a toast or a snackbar filled with a red or any other status colour (D38: always the dark capsule)
 
 Exceptions are listed in scripts/colour_roles_allow.json, each with the layer's path and a one-line reason.
 
@@ -59,6 +60,7 @@ WHY = {
     8: 'a component token outside its component',
     10: 'an icon takes a text/* token (row arrows and close icons text/secondary; feedback/* for status), never fill/*, bg/*, button/* or stroke/*',
     11: 'Old UI sheets have no grabber; only the old assistant chat sheet (the global MYA sheet) keeps one',
+    12: 'no toast has a red background, or any status colour: the dark capsule, with an icon and words that say how it went',
     9: 'brand/* is only for art, logos, illustrations, iconography and the call surfaces',
 }
 USUAL_TYPE = {'F': 'FRAME', 'S': 'VECTOR', 'T': 'TEXT', 'R': 'RECTANGLE', 'E': 'ELLIPSE', 'A': 'INSTANCE'}
@@ -326,6 +328,13 @@ class Check:
         # rule 11: a grabber in an Old UI sheet
         if own == 'Grabber' and any('sheet' in o[0].lower() and 'Old UI' in o[0] and 'MYA' not in o[0] for o in owners):
             add(11, 'layer', 'Grabber')
+
+        # rule 12: a toast is always the dark capsule
+        if re.match(r'(Toast|Snackbar)\b', n.get('mc', '')):
+            for x in n.get('f', []):
+                nm = self.var.get(x.get('v'), '')
+                if not nm or nm.startswith(('feedback/', 'button/', 'state/', 'component/toast/error', 'component/sheet-action/')):
+                    add(12, 'fill', label(x))
 
         # rule 6: a raised or elevated layer has an edge
         if k != 'S' and 'st' not in n:

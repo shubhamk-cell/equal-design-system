@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-28-no-toast-has-a-red-background",
+  "title": "No toast has a red background",
+  "date": "2026-12-28T10:16:37Z",
+  "status": "applied",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Owner, 28 Dec 2026: \"no red background toast messages should exist. update this rule\". The Error toast was a red capsule, copied from today's app code, and designs built from the system came out with red toasts.",
+  "decision": "D38",
+  "bump": "patch",
+  "version": "3.3.2",
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-28T10:17:52Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-28T10:13:59.098Z",
+    "previousExport": "2026-12-28T09:49:41.539Z"
+  },
+  "base": "HEAD",
+  "notes": "Figma restore point before the change: version 2437980152551345327. The Error toast keeps its place as a style, with the cross; only its colour changed. color.component.toast.error keeps its value until the next major version. The app still fills an Error toast with DSColors.error (#FF0000): its toast needs the same change. scripts/colour_roles.py rule 12 now fails the checks if a toast or snackbar is filled with a status colour.",
+  "summary": {
+    "component describe": 1,
+    "token deprecate": 1,
+    "token describe": 1
+  },
+  "items": [
+    {
+      "kind": "token",
+      "name": "color.component.toast.error",
+      "action": "deprecate"
+    },
+    {
+      "kind": "token",
+      "name": "color.component.toast.error",
+      "action": "describe"
+    },
+    {
+      "kind": "component",
+      "name": "Toast · Old UI",
+      "action": "describe",
+      "page": "Sheets, dialogs & toasts"
+    }
+  ],
+  "appliedAt": "2026-12-28T10:17:52Z"
+}

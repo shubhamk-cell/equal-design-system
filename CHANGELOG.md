@@ -2,6 +2,17 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 3.3.2 (2026-12-28)
+
+From the Figma export of 2026-12-28T10:13:59.098Z. A patch release: one rule from the owner, and the component and code that broke it. No values change: 792 tokens, 62 text styles, 318 icons, 145 components.
+
+- **No toast has a red background (D38).** Every toast is the same dark capsule, in both styles and both themes. The icon and the words say how it went. The Error toast was a red capsule, copied from today's app; it is now the dark capsule with the cross (`xmark.circle.fill` on iOS, Material `cancel` on Android).
+- **Retired:** `color.component.toast.error`. Use `color.component.toast.background`. It keeps its value until the next major version.
+- **Say what failed and what to do:** "The instruction didn't save. Try again." An error the person has to fix is also shown inline, never only in a toast.
+- **In code:** the Error toast in SwiftUI, Compose and React uses the dark capsule. The `error` style stays, for its icon and for screen readers.
+- **Still to do in the apps:** today's app fills an Error toast with `DSColors.error` (#FF0000).
+- **Checked from now on:** `scripts/colour_roles.py` has rule 12 (a toast or snackbar in a status colour). On the previous export it finds the 2 red toasts fixed here; on this one, none.
+
 ## 3.3.1 (2026-12-28)
 
 From the Figma export of 2026-12-28T09:49:41.539Z. A patch release: one Figma fix. No token changes: 792 tokens, 62 text styles, 318 icons, 145 components.

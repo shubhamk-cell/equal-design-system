@@ -102,7 +102,8 @@ enum class EqualToastStyle { Default, Success, Error }
 /**
  * Toast · Old UI (DSToast): a capsule, padding 20 × 14, gap 8, a 14 glyph and Footnote Medium, both white, max 2
  * lines; elevation.toast. Default: component/toast/background with the screen's glyph (falls back to the bin, as
- * shipped, flagged). Success: + check circle. Error: component/toast/error + cancel (xmark.circle.fill).
+ * shipped, flagged). Success: + check circle. Error: + cancel (xmark.circle.fill). Always the dark capsule: no toast
+ * is red (D38).
  */
 @Composable
 fun EqualToast(
@@ -122,7 +123,7 @@ fun EqualToast(
     Row(
         modifier = modifier
             .equalShadow(EqualElevation.Toast, shape)
-            .background(if (style == EqualToastStyle.Error) c.componentToastError else c.componentToastBackground, shape)
+            .background(c.componentToastBackground, shape)
             .padding(horizontal = d.spacingScaleComfortable, vertical = d.spacingOptical14)
             .semantics(mergeDescendants = true) { liveRegion = LiveRegionMode.Polite },
         horizontalArrangement = Arrangement.spacedBy(d.spacingScaleSmall),

@@ -17,7 +17,7 @@ import SwiftUI
 /// Toast · Old UI DSToast. A capsule that rises from the bottom of its screen (16 sides, 20 above the bottom), stays
 /// 2.5 s and fades (0.3 s ease-in-out). Padding 20 × 14, gap 8: a 14 SF glyph (medium) and Footnote Medium, both white,
 /// max 2 lines. Elevation toast. Default: the dark capsule with the screen's glyph (falls back to trash, as shipped);
-/// Success: checkmark.circle.fill; Error: toast.error + xmark.circle.fill.
+/// Success: checkmark.circle.fill; Error: xmark.circle.fill. Always the dark capsule: no toast is red (D38).
 public struct EqualToast: View {
     public enum Style: Equatable, Sendable { case `default`(DSIcon?), success, error }
 
@@ -45,8 +45,7 @@ public struct EqualToast: View {
         .foregroundStyle(EqualTokens.Color.componentToastContent)
         .padding(.horizontal, EqualTokens.Spacing.scaleComfortable)
         .padding(.vertical, EqualTokens.Spacing.optical14)
-        .background(Capsule(style: .continuous).fill(style == .error ? EqualTokens.Color.componentToastError
-                                                                      : EqualTokens.Color.componentToastBackground))
+        .background(Capsule(style: .continuous).fill(EqualTokens.Color.componentToastBackground))
         .equalShadow(EqualTokens.Elevation.toast)
         .accessibilityElement(children: .combine)
     }

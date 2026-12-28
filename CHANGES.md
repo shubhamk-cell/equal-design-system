@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | [No toast has a red background](#2026-12-28-no-toast-has-a-red-background) | 3.3.2 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [The Equal button in the tab bar follows light and dark](#2026-12-28-tab-bar-button-follows-theme) | 3.3.1 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [First hello: 15 components and 22 colours](#2026-12-28-first-hello-15-components-and-22-colours) | 3.3.0 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [Icons take a text colour; no grabber on Old UI sheets](#2026-12-28-icon-colour-old-ui-grabber) | 3.2.1 | applied | figma | Shubham | Shubham |
@@ -28,6 +29,24 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## No toast has a red background
+<a id="2026-12-28-no-toast-has-a-red-background"></a>
+
+- **Id:** `2026-12-28-no-toast-has-a-red-background` · **Status:** applied · **Version:** 3.3.2 (patch)
+- **Why:** Owner, 28 Dec 2026: "no red background toast messages should exist. update this rule". The Error toast was a red capsule, copied from today's app code, and designs built from the system came out with red toasts.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-28T10:16:37Z
+- **Approved by:** Shubham, 2026-12-28T10:17:52Z
+- **Decision:** D38
+- **Landed:** Figma export 2026-12-28T10:13:59.098Z
+- **Notes:** Figma restore point before the change: version 2437980152551345327. The Error toast keeps its place as a style, with the cross; only its colour changed. color.component.toast.error keeps its value until the next major version. The app still fills an Error toast with DSColors.error (#FF0000): its toast needs the same change. scripts/colour_roles.py rule 12 now fails the checks if a toast or snackbar is filled with a status colour.
+- **Summary:** 1 component describe, 1 token deprecate, 1 token describe
+
+| What | Name | Before | After |
+|---|---|---|---|
+| deprecate token | `color.component.toast.error` |  |  |
+| describe token | `color.component.toast.error` |  |  |
+| describe component | `Toast · Old UI` |  |  |
 
 ## The Equal button in the tab bar follows light and dark
 <a id="2026-12-28-tab-bar-button-follows-theme"></a>

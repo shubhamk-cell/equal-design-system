@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-28T09:49:41.539Z"
+  "exportedAt": "2026-12-28T10:13:59.098Z"
  },
  "pages": [
   {
@@ -13623,7 +13623,7 @@
      "title": "Toast · Old UI",
      "tag": "OLD UI",
      "lead": [
-      "DSToast. Confirms something happened, or that a quick action failed, without stopping the user. A capsule rising from the bottom of the screen it belongs to (16 from the sides, 20 above the bottom); 2.5 s, then it fades. One style per outcome — Default is the dark capsule with the glyph the screen passes, Success adds the check, Error is #FF0000."
+      "DSToast. Confirms something happened, or that a quick action failed, without stopping the user. A capsule rising from the bottom of the screen it belongs to (16 from the sides, 20 above the bottom); 2.5 s, then it fades. Every toast is the same dark capsule. No toast has a red background: the icon and the words say how it went. Default takes the icon the screen passes, Success the check, Error the cross."
      ],
      "frame": {
       "x": 80,
@@ -13954,7 +13954,7 @@
      "id": "138:407",
      "name": "Toast · Old UI",
      "type": "component-set",
-     "description": "Toast · Old UI · DSToast. A capsule that rises from the bottom of the screen it belongs to (16 sides, 20 above the bottom), stays 2.5 s and fades (0.3 s ease-in-out). Padding 20 × 14, gap 8: a 14 SF glyph (medium) and Footnote Medium, both white, max 2 lines. Shadow Elevation/toast. Default — the dark capsule (component/toast/background #2C2C2C / #3C3C3C) with the glyph the screen passes; with none it falls back to trash (flagged: “Marked as read” shows a bin). Success — dark capsule + checkmark.circle.fill. Error — component/toast/error (#C50000 both themes) + xmark.circle.fill. Swap the nested Icon for the screen’s glyph (info.circle.fill, hand.thumbsup.fill, exclamationmark.triangle…). The code also has warning (system orange) and an action button; neither ships, so neither is drawn. Android follows iOS with Material glyphs.",
+     "description": "Toast · Old UI · DSToast. A capsule that rises from the bottom of the screen it belongs to (16 sides, 20 above the bottom), stays 2.5 s and fades (0.3 s ease-in-out). Padding 20 × 14, gap 8: a 14 SF glyph (medium) and Footnote Medium, both white, max 2 lines. Shadow Elevation/toast. One look: always the dark capsule (component/toast/background #2C2C2C / #3C3C3C). No toast ever has a red background, or any other colour, in either style (owner’s rule, 28 Dec 2026, D38). The glyph and the words carry the outcome. Default: the glyph the screen passes; with none it falls back to trash (flagged: “Marked as read” shows a bin). Success: checkmark.circle.fill. Error: xmark.circle.fill, and words that say what failed and what to do. A toast is never the only sign of an error that needs fixing: show that inline too. Swap the nested Icon for the screen’s glyph (info.circle.fill, hand.thumbsup.fill, exclamationmark.triangle…). The shipped app still draws Error on red (DSColors.error); it moves to the dark capsule. The code also has warning (system orange) and an action button; neither ships, so neither is drawn. Android follows iOS with Material glyphs.",
      "size": {
       "width": 616,
       "height": 126
@@ -13998,7 +13998,6 @@
      "tokens": [
       "color.component.toast.background",
       "color.component.toast.content",
-      "color.component.toast.error",
       "color.stroke.medium",
       "typography.family.base",
       "typography.ios.line-height.footnote",
@@ -21360,7 +21359,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 9789
+    "height": 9874
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -21398,12 +21397,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 3187
+      "height": 3272
      },
      "image": {
       "file": "assets/figma/old-ui-to-messages-revamp-changelog/157-88.png",
       "width": 1440,
-      "height": 3187
+      "height": 3272
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -21417,7 +21416,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3771,
+      "y": 3856,
       "width": 1440,
       "height": 716
      },
@@ -21438,7 +21437,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4543,
+      "y": 4628,
       "width": 1440,
       "height": 752
      },
@@ -21459,7 +21458,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5351,
+      "y": 5436,
       "width": 1440,
       "height": 916
      },
@@ -21480,7 +21479,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6323,
+      "y": 6408,
       "width": 1440,
       "height": 1816
      },
@@ -21501,7 +21500,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 8195,
+      "y": 8280,
       "width": 1440,
       "height": 756
      },
@@ -21522,7 +21521,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 9007,
+      "y": 9092,
       "width": 1440,
       "height": 686
      },
