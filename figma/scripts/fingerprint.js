@@ -2,7 +2,7 @@
 // Returns one fingerprint per non-primitive variable (name + every mode's value resolved through aliases + iOS code
 // syntax) and per text style. Compare with baseline.json: a changed or new id is something edited in Figma since the
 // baseline; a missing id was deleted. Primitives are covered through the variables that alias them, plus primHash.
-const vars = await figma.variables.getLocalVariablesAsync();
+const vars = (await figma.variables.getLocalVariablesAsync()).filter(v => !v.name.startsWith('_figma/')); // _figma/… are Figma-only helpers, not tokens
 const byId = new Map(vars.map(v=>[v.id,v]));
 function h(s){ let x=2166136261; for(let i=0;i<s.length;i++){ x^=s.charCodeAt(i); x=Math.imul(x,16777619);} return (x>>>0).toString(36); }
 function res(val,depth){ if(val && val.type==='VARIABLE_ALIAS' && depth<8){ const t=byId.get(val.id); if(!t) return 'missing'; const m=Object.keys(t.valuesByMode)[0]; return res(t.valuesByMode[m],depth+1); }

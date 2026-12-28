@@ -23,6 +23,14 @@ python3 scripts/decode_channel.py screenshot.png figma/snapshot/variables.raw.js
 
 The three files from `export.js` must come from the same run. `ingest.py` refuses to mix exports.
 
+## Helpers that stay in Figma
+
+A variable whose name starts with `_figma/` is a helper, not a token: hidden from publishing, no scopes, and left out by
+`export.js`, `fingerprint.js` and `set-web-names.js`. There is one, `_figma/theme` in the Color collection: the text
+`Light` or `Dark`. A nested piece with a Theme option takes that option from it, so it follows the colour mode: the Equal
+button in both variants of Tab bar (Old UI). Connect the next one the same way: `instance.setProperties({ Theme:
+figma.variables.createVariableAlias(variable) })`, on the instance inside the main component.
+
 ## Steps
 
 1. Run `_channel.js` + `export.js`. Screenshot each of the three channel images at exactly its own width and height and decode it into `figma/snapshot/`.

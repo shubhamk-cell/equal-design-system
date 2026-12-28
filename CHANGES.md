@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | [The Equal button in the tab bar follows light and dark](#2026-12-28-tab-bar-button-follows-theme) | 3.3.1 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [First hello: 15 components and 22 colours](#2026-12-28-first-hello-15-components-and-22-colours) | 3.3.0 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [Icons take a text colour; no grabber on Old UI sheets](#2026-12-28-icon-colour-old-ui-grabber) | 3.2.1 | applied | figma | Shubham | Shubham |
 | 2026-12-27 | [Avatar shows saved contacts; minus, flame and contact icons](#2026-12-27-contact-badge-icons) | 3.2.0 | applied | figma | Shubham | Shubham |
@@ -27,6 +28,21 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## The Equal button in the tab bar follows light and dark
+<a id="2026-12-28-tab-bar-button-follows-theme"></a>
+
+- **Id:** `2026-12-28-tab-bar-button-follows-theme` · **Status:** applied · **Version:** 3.3.1 (patch)
+- **Why:** Owner, 28 Dec 2026: the bottom nav was drawn wrong in dark mode. The Equal button nested in Tab bar (Old UI) stayed the light version until someone set its Theme by hand.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-28T09:52:41Z
+- **Approved by:** Shubham, 2026-12-28T09:53:07Z
+- **Landed:** Figma export 2026-12-28T09:49:41.539Z
+- **Notes:** Figma restore point: version 2437962148022262296. No token changes. A hidden Figma-only variable, _figma/theme (Light or Dark with the Color mode), drives the Theme of the Equal button in both variants; the export leaves it out. Tested with untouched instances in light, in dark, and switched from light to dark.
+- **Summary:** 1 component describe
+
+| What | Name | Before | After |
+|---|---|---|---|
+| describe component | `Tab bar (Old UI)` |  |  |
 
 ## First hello: 15 components and 22 colours
 <a id="2026-12-28-first-hello-15-components-and-22-colours"></a>

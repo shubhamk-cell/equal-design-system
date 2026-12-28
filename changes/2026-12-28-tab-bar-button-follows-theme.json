@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-28-tab-bar-button-follows-theme",
+  "title": "The Equal button in the tab bar follows light and dark",
+  "date": "2026-12-28T09:52:41Z",
+  "status": "applied",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Owner, 28 Dec 2026: the bottom nav was drawn wrong in dark mode. The Equal button nested in Tab bar (Old UI) stayed the light version until someone set its Theme by hand.",
+  "decision": null,
+  "bump": "patch",
+  "version": "3.3.1",
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-28T09:53:07Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-28T09:49:41.539Z",
+    "previousExport": "2026-12-28T07:19:30.750Z"
+  },
+  "base": "HEAD",
+  "notes": "Figma restore point: version 2437962148022262296. No token changes. A hidden Figma-only variable, _figma/theme (Light or Dark with the Color mode), drives the Theme of the Equal button in both variants; the export leaves it out. Tested with untouched instances in light, in dark, and switched from light to dark.",
+  "summary": {
+    "component describe": 1
+  },
+  "items": [
+    {
+      "kind": "component",
+      "name": "Tab bar (Old UI)",
+      "action": "describe",
+      "page": "Navigation"
+    }
+  ],
+  "appliedAt": "2026-12-28T09:53:07Z"
+}

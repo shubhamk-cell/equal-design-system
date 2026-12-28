@@ -9,12 +9,13 @@ const NAME = 'zz · export channel (temporary, safe to delete)';
 const STAMP = new Date().toISOString();
 const res = [];
 const cols = await figma.variables.getLocalVariableCollectionsAsync();
-const vars = await figma.variables.getLocalVariablesAsync();
+const vars = (await figma.variables.getLocalVariablesAsync()).filter(v => !v.name.startsWith('_figma/')); // _figma/… are Figma-only helpers, not tokens
 const hx = n => Math.round(n * 255).toString(16).padStart(2, '0');
 const r6 = n => Math.round(n * 1e6) / 1e6;
 let maxDev = 0;
 const isCol = v => v && typeof v === 'object' && 'r' in v;
 const val = v => (v && v.type === 'VARIABLE_ALIAS') ? '@' + v.id.replace('VariableID:', '') : isCol(v) ? '#' + hx(v.r) + hx(v.g) + hx(v.b) + hx(v.a === undefined ? 1 : v.a) : v;
+const helper = new Set((await figma.variables.getLocalVariablesAsync('STRING')).filter(v => v.name.startsWith('_figma/')).map(v => v.id.replace('VariableID:', '')));
 const ci = Object.fromEntries(cols.map((c, i) => [c.id, i]));
 const vid = b => b && b.id ? b.id.replace('VariableID:', '') : undefined;
 // ---- variables and styles
@@ -63,7 +64,7 @@ function usage(root) {
     if (n.type === 'TEXT' && typeof n.textStyleId === 'string' && n.textStyleId) ts.add(tsName[n.textStyleId] || n.textStyleId);
     if ('effectStyleId' in n && typeof n.effectStyleId === 'string' && n.effectStyleId) es.add(esName[n.effectStyleId] || n.effectStyleId);
   }
-  return { vars: [...vs], textStyles: [...ts], effects: [...es] };
+  return { vars: [...vs].filter(x => !helper.has(x)), textStyles: [...ts], effects: [...es] };
 }
 const R = n => Math.round(n);
 const pages = [];

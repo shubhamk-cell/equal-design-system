@@ -2,6 +2,16 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 3.3.1 (2026-12-28)
+
+From the Figma export of 2026-12-28T09:49:41.539Z. A patch release: one Figma fix. No token changes: 792 tokens, 62 text styles, 318 icons, 145 components.
+
+- **The Equal button in the tab bar follows light and dark by itself.** In Tab bar (Old UI) the button used to stay the light version, green with white dots, on a dark screen until someone set its Theme by hand. Now it takes the version that matches the Color mode: lime with dark dots in dark.
+- **Screens already made:** a button someone set by hand keeps that setting, so it stays right. To let it follow again, reset the Theme on that instance.
+- **On its own,** outside the tab bar, the Equal button still has a Theme option to set.
+- **In code:** nothing changes. SwiftUI, Compose and React already follow the theme.
+- **How:** a hidden helper in the Figma file, `_figma/theme`, which is not a token and is left out of the export (`figma/README.md`).
+
 ## 3.3.0 (2026-12-28)
 
 From the Figma export of 2026-12-28T07:19:30.750Z. A minor release: the pieces of the First hello flow, what a new user meets after onboarding, join the system (D37). Old UI, light and dark. Nothing existing changes value: 792 tokens (42 new), 62 text styles, 318 icons, 145 components (15 new).

@@ -6,7 +6,7 @@
 const PREFIX = { 'Product': 'brand', 'Color': 'color', 'Spacing': 'spacing', 'Radius': 'radius', 'Size': 'size', 'Motion': 'motion', 'Typography': 'typography', 'Platform': 'platform', 'Stroke & Opacity': null };
 const cols = await figma.variables.getLocalVariableCollectionsAsync();
 const colName = Object.fromEntries(cols.map(c => [c.id, c.name]));
-const vars = await figma.variables.getLocalVariablesAsync();
+const vars = (await figma.variables.getLocalVariablesAsync()).filter(v => !v.name.startsWith('_figma/')); // _figma/… are Figma-only helpers, not tokens
 let set = 0, same = 0, skipped = 0; const samples = [];
 for (const v of vars) {
   const col = colName[v.variableCollectionId];

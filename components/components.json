@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-28T07:19:30.750Z"
+  "exportedAt": "2026-12-28T09:49:41.539Z"
  },
  "pages": [
   {
@@ -15563,7 +15563,7 @@
      "id": "63:49",
      "name": "Tab bar (Old UI)",
      "type": "component-set",
-     "description": "Tab bar · Old UI · MainTabView. The native TabView (iOS 26 Liquid Glass bar; the classic 49 row before iOS 26) with two tabs: Chats (chat ↔ chat.fill when selected) and You (your avatar). Selected tint text/action, unselected text/primary, micro labels. The 70 Equal button floats beside it. Android follows iOS: same two tabs and floating Equal button (Android today: a custom 75 floating pill on bg/raised with a 67 EqualOrb, selected chip fill/brand-subtle → change).",
+     "description": "Tab bar · Old UI · MainTabView. The native TabView (iOS 26 Liquid Glass bar; the classic 49 row before iOS 26) with two tabs: Chats (chat ↔ chat.fill when selected) and You (your avatar). Selected tint text/action, unselected text/primary, micro labels. The 70 Equal button floats beside it. It takes its light or dark version from the Color mode by itself. Android follows iOS: same two tabs and floating Equal button (Android today: a custom 75 floating pill on bg/raised with a 67 EqualOrb, selected chip fill/brand-subtle → change).",
      "size": {
       "width": 443,
       "height": 214
@@ -21360,7 +21360,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 9704
+    "height": 9789
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -21398,12 +21398,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 3102
+      "height": 3187
      },
      "image": {
       "file": "assets/figma/old-ui-to-messages-revamp-changelog/157-88.png",
       "width": 1440,
-      "height": 3102
+      "height": 3187
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -21417,7 +21417,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 3686,
+      "y": 3771,
       "width": 1440,
       "height": 716
      },
@@ -21438,7 +21438,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4458,
+      "y": 4543,
       "width": 1440,
       "height": 752
      },
@@ -21459,7 +21459,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5266,
+      "y": 5351,
       "width": 1440,
       "height": 916
      },
@@ -21480,7 +21480,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6238,
+      "y": 6323,
       "width": 1440,
       "height": 1816
      },
@@ -21501,7 +21501,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 8110,
+      "y": 8195,
       "width": 1440,
       "height": 756
      },
@@ -21522,7 +21522,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 8922,
+      "y": 9007,
       "width": 1440,
       "height": 686
      },
