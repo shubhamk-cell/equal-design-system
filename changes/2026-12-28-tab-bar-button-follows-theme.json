@@ -12,7 +12,7 @@
   "version": "3.3.1",
   "approvedBy": "Shubham",
   "approvedAt": "2026-12-28T09:53:07Z",
-  "commit": null,
+  "commit": "e65b427",
   "figma": {
     "file": "dgdJ6OjhdqxKsrFwo4qgby",
     "exportedAt": "2026-12-28T09:49:41.539Z",
@@ -31,5 +31,5 @@
       "page": "Navigation"
     }
   ],
-  "appliedAt": "2026-12-28T09:53:07Z"
+  "appliedAt": "2026-12-28T09:53:12Z"
 }

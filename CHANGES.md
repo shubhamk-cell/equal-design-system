@@ -36,7 +36,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 - **Why:** Owner, 28 Dec 2026: the bottom nav was drawn wrong in dark mode. The Equal button nested in Tab bar (Old UI) stayed the light version until someone set its Theme by hand.
 - **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-28T09:52:41Z
 - **Approved by:** Shubham, 2026-12-28T09:53:07Z
-- **Landed:** Figma export 2026-12-28T09:49:41.539Z
+- **Landed:** commit `e65b427`, Figma export 2026-12-28T09:49:41.539Z
 - **Notes:** Figma restore point: version 2437962148022262296. No token changes. A hidden Figma-only variable, _figma/theme (Light or Dark with the Color mode), drives the Theme of the Equal button in both variants; the export leaves it out. Tested with untouched instances in light, in dark, and switched from light to dark.
 - **Summary:** 1 component describe
 
