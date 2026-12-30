@@ -41,7 +41,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 - **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-30T10:36:00Z
 - **Approved by:** Shubham, 2026-12-30T10:37:22Z
 - **Decision:** D42
-- **Landed:** Figma export 2026-12-30T10:33:11.823Z
+- **Landed:** commit `7c125e6`, Figma export 2026-12-30T10:33:11.823Z
 - **Notes:** Figma restore point before the change: version 2438027225365453154. Source: EQAI Android 4154:138. Green Card · Android (307:86) keeps its key; its option Actions is replaced by Content and Tone, so a card already placed needs them picked again (only the documentation used it in this file). New sets: Green Card reply · Android 756:288, Green Card button · Android 756:305. Bottom padding 24 and edge 1 follow the scale; the source has 22 and 1.25. The Figma library has to be published again for other files to get it. No component code yet.
 - **Summary:** 2 component add, 1 component change, 28 token add
 
