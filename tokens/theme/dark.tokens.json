@@ -4833,6 +4833,433 @@
       }
      }
     }
+   },
+   "green-card": {
+    "ground-top": {
+     "$type": "color",
+     "$value": "{palette.direct.green-card-ground-top}",
+     "$description": "Use for: the top of the card’s ground (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:18",
+       "figmaName": "component/green-card/ground-top",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "ground-middle": {
+     "$type": "color",
+     "$value": "{palette.direct.green-card-ground-middle}",
+     "$description": "Use for: the card’s ground, 60% of the way down (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:19",
+       "figmaName": "component/green-card/ground-middle",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "ground-bottom": {
+     "$type": "color",
+     "$value": "{palette.direct.green-card-ground-bottom}",
+     "$description": "Use for: the bottom of the card’s ground (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:20",
+       "figmaName": "component/green-card/ground-bottom",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "sheen-start": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.13}",
+     "$description": "Use for: the light that falls across the card, at its corner (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:21",
+       "figmaName": "component/green-card/sheen-start",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "sheen-end": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.05}",
+     "$description": "Use for: the light that falls across the card, where it stops (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:22",
+       "figmaName": "component/green-card/sheen-end",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "edge-bright": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.60}",
+     "$description": "Use for: the lit corner of the card’s edge, and the top edge of the main key (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:23",
+       "figmaName": "component/green-card/edge-bright",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "edge": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.08}",
+     "$description": "Use for: the card’s edge, a third of the way round (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:24",
+       "figmaName": "component/green-card/edge",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "edge-soft": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.05}",
+     "$description": "Use for: the dimmest part of the card’s edge, and the edge of a dark key (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:25",
+       "figmaName": "component/green-card/edge-soft",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "edge-end": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.30}",
+     "$description": "Use for: the far corner of the card’s edge (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:26",
+       "figmaName": "component/green-card/edge-end",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "key-top": {
+     "$type": "color",
+     "$value": "{palette.direct.green-card-key-top}",
+     "$description": "Use for: the top of a reply or a dark key (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:27",
+       "figmaName": "component/green-card/key-top",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "key-bottom": {
+     "$type": "color",
+     "$value": "{palette.direct.green-card-key-bottom}",
+     "$description": "Use for: the bottom of a reply or a dark key (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:28",
+       "figmaName": "component/green-card/key-bottom",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "key-edge-top": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.20}",
+     "$description": "Use for: the lit top edge of a reply or a dark key (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:29",
+       "figmaName": "component/green-card/key-edge-top",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "send-top": {
+     "$type": "color",
+     "$value": "{palette.direct.green-card-send-top}",
+     "$description": "Use for: the top of the send button in a reply (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:30",
+       "figmaName": "component/green-card/send-top",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "send-bottom": {
+     "$type": "color",
+     "$value": "{palette.direct.green-card-send-bottom}",
+     "$description": "Use for: the bottom of the send button in a reply (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:31",
+       "figmaName": "component/green-card/send-bottom",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "shine": {
+     "$type": "color",
+     "$value": "{palette.alpha.white.32}",
+     "$description": "Use for: the light on the main key, over button/primary (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:32",
+       "figmaName": "component/green-card/shine",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "listening": {
+     "$type": "color",
+     "$value": "{palette.brand.lime-a22}",
+     "$description": "Use for: the bar that shows Equal is listening (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:33",
+       "figmaName": "component/green-card/listening",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    },
+    "listening-edge": {
+     "$type": "color",
+     "$value": "{palette.brand.lime-a60}",
+     "$description": "Use for: the edge of the listening bar (Green Card · Android). Never for: other cards, sheets or controls. The card is dark in both themes. Added 30 Dec 2026 (D42).",
+     "$extensions": {
+      "in.equal.ds": {
+       "figmaId": "755:34",
+       "figmaName": "component/green-card/listening-edge",
+       "collection": "Color",
+       "origin": "equal-ai",
+       "tags": [
+        "Old UI",
+        "NEW"
+       ],
+       "appCode": {
+        "ios": null,
+        "android": null
+       },
+       "appCodeNote": {
+        "ios": "not used",
+        "android": "not built yet"
+       }
+      }
+     }
+    }
    }
   }
  }

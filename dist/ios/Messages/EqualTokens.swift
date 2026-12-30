@@ -1,5 +1,5 @@
 // Equal design tokens for Equal AI with Messages+revamp on iOS.
-// Generated from the Figma export of 2026-12-28T12:34:49.247Z by scripts/ingest.py. Do not edit.
+// Generated from the Figma export of 2026-12-30T10:33:11.823Z by scripts/ingest.py. Do not edit.
 // Lengths are points. Durations are seconds. Colours follow the light or dark appearance.
 // swiftlint:disable all
 
@@ -527,6 +527,40 @@ public enum EqualTokens {
         public static let componentCallStagePanel = EqualTokens.color(0xFFFFFF, 0.6, dark: 0xFFFFFF, 0.08)
         /// color.component.call-stage.panel-edge
         public static let componentCallStagePanelEdge = EqualTokens.color(0xFFFFFF, 0.8, dark: 0xFFFFFF, 0.16)
+        /// color.component.green-card.ground-top
+        public static let componentGreenCardGroundTop = EqualTokens.color(0x17181B, 1, dark: 0x17181B, 1)
+        /// color.component.green-card.ground-middle
+        public static let componentGreenCardGroundMiddle = EqualTokens.color(0x08090A, 1, dark: 0x08090A, 1)
+        /// color.component.green-card.ground-bottom
+        public static let componentGreenCardGroundBottom = EqualTokens.color(0x020203, 1, dark: 0x020203, 1)
+        /// color.component.green-card.sheen-start
+        public static let componentGreenCardSheenStart = EqualTokens.color(0xFFFFFF, 0.129412, dark: 0xFFFFFF, 0.129412)
+        /// color.component.green-card.sheen-end
+        public static let componentGreenCardSheenEnd = EqualTokens.color(0xFFFFFF, 0.05098, dark: 0xFFFFFF, 0.05098)
+        /// color.component.green-card.edge-bright
+        public static let componentGreenCardEdgeBright = EqualTokens.color(0xFFFFFF, 0.6, dark: 0xFFFFFF, 0.6)
+        /// color.component.green-card.edge
+        public static let componentGreenCardEdge = EqualTokens.color(0xFFFFFF, 0.08, dark: 0xFFFFFF, 0.08)
+        /// color.component.green-card.edge-soft
+        public static let componentGreenCardEdgeSoft = EqualTokens.color(0xFFFFFF, 0.05098, dark: 0xFFFFFF, 0.05098)
+        /// color.component.green-card.edge-end
+        public static let componentGreenCardEdgeEnd = EqualTokens.color(0xFFFFFF, 0.3, dark: 0xFFFFFF, 0.3)
+        /// color.component.green-card.key-top
+        public static let componentGreenCardKeyTop = EqualTokens.color(0x2B2D32, 1, dark: 0x2B2D32, 1)
+        /// color.component.green-card.key-bottom
+        public static let componentGreenCardKeyBottom = EqualTokens.color(0x1B1C20, 1, dark: 0x1B1C20, 1)
+        /// color.component.green-card.key-edge-top
+        public static let componentGreenCardKeyEdgeTop = EqualTokens.color(0xFFFFFF, 0.2, dark: 0xFFFFFF, 0.2)
+        /// color.component.green-card.send-top
+        public static let componentGreenCardSendTop = EqualTokens.color(0x484B52, 1, dark: 0x484B52, 1)
+        /// color.component.green-card.send-bottom
+        public static let componentGreenCardSendBottom = EqualTokens.color(0x303237, 1, dark: 0x303237, 1)
+        /// color.component.green-card.shine
+        public static let componentGreenCardShine = EqualTokens.color(0xFFFFFF, 0.32, dark: 0xFFFFFF, 0.32)
+        /// color.component.green-card.listening
+        public static let componentGreenCardListening = EqualTokens.color(0xBAFF29, 0.219608, dark: 0xBAFF29, 0.219608)
+        /// color.component.green-card.listening-edge
+        public static let componentGreenCardListeningEdge = EqualTokens.color(0xBAFF29, 0.6, dark: 0xBAFF29, 0.6)
     }
 
     public enum Elevation {

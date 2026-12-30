@@ -8,7 +8,7 @@
    "avatars": "2026-12-28",
    "bottom-sheets": "2026-12-28",
    "buttons": "2026-12-28",
-   "call-surfaces": "2026-12-28",
+   "call-surfaces": "2026-12-30",
    "cards-and-banners": "2026-12-28",
    "chat-timeline-old-ui": "2026-12-28",
    "chips-badges-and-tags": "2026-12-28",
@@ -19,11 +19,11 @@
    "lists-rows-and-cards": "2026-12-28",
    "message-types": "2026-12-28",
    "messaging": "2026-12-28",
-   "old-ui-to-messages-revamp-changelog": "2026-12-28",
+   "old-ui-to-messages-revamp-changelog": "2026-12-30",
    "selection-controls": "2026-12-28",
    "sheets-dialogs-and-toasts": "2026-12-28",
    "surfaces-and-layering": "2026-12-28",
-   "token-usage-map": "2026-12-28"
+   "token-usage-map": "2026-12-30"
   }
  }
 }

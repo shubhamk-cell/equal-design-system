@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Equal design tokens for Equal AI with Old UI on Android. -->
-<!-- Generated from the Figma export of 2026-12-28T12:34:49.247Z by scripts/ingest.py. Do not edit. -->
+<!-- Generated from the Figma export of 2026-12-30T10:33:11.823Z by scripts/ingest.py. Do not edit. -->
 <!-- Lengths are dp, text sizes sp, durations milliseconds, opacity 0 to 1. A colour's alpha is rounded to 1/255, as Android resources require. -->
 <resources>
     <color name="eq_brand_action_light">#FF00B140</color>
@@ -514,4 +514,21 @@
     <color name="eq_color_component_call_stage_bloom_c">#66BFE1FF</color>
     <color name="eq_color_component_call_stage_panel">#99FFFFFF</color>
     <color name="eq_color_component_call_stage_panel_edge">#CCFFFFFF</color>
+    <color name="eq_color_component_green_card_ground_top">#FF17181B</color>
+    <color name="eq_color_component_green_card_ground_middle">#FF08090A</color>
+    <color name="eq_color_component_green_card_ground_bottom">#FF020203</color>
+    <color name="eq_color_component_green_card_sheen_start">#21FFFFFF</color>
+    <color name="eq_color_component_green_card_sheen_end">#0DFFFFFF</color>
+    <color name="eq_color_component_green_card_edge_bright">#99FFFFFF</color>
+    <color name="eq_color_component_green_card_edge">#14FFFFFF</color>
+    <color name="eq_color_component_green_card_edge_soft">#0DFFFFFF</color>
+    <color name="eq_color_component_green_card_edge_end">#4DFFFFFF</color>
+    <color name="eq_color_component_green_card_key_top">#FF2B2D32</color>
+    <color name="eq_color_component_green_card_key_bottom">#FF1B1C20</color>
+    <color name="eq_color_component_green_card_key_edge_top">#33FFFFFF</color>
+    <color name="eq_color_component_green_card_send_top">#FF484B52</color>
+    <color name="eq_color_component_green_card_send_bottom">#FF303237</color>
+    <color name="eq_color_component_green_card_shine">#52FFFFFF</color>
+    <color name="eq_color_component_green_card_listening">#38BAFF29</color>
+    <color name="eq_color_component_green_card_listening_edge">#99BAFF29</color>
 </resources>

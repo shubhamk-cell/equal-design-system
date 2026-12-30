@@ -6,6 +6,7 @@ Every change to the Equal design system, from Figma, this repository or an app b
 
 | Date | Change | Version | Status | From | Asked by | Approved by |
 |---|---|---|---|---|---|---|
+| 2026-12-30 | [Green Card follows the final design](#2026-12-30-green-card-follows-the-final-design) | 3.5.0 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [Face and pointer only on the first message of a run](#2026-12-28-face-and-pointer-first-only) | 3.4.0 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [Components live with their kind, not with a feature](#2026-12-28-components-live-with-their-kind) | 3.3.3 | applied | figma | Shubham | Shubham |
 | 2026-12-28 | [No toast has a red background](#2026-12-28-no-toast-has-a-red-background) | 3.3.2 | applied | figma | Shubham | Shubham |
@@ -31,6 +32,52 @@ Every change to the Equal design system, from Figma, this repository or an app b
 | 2026-12-14 | [Call surfaces look like the product cards](#2026-12-14-call-surfaces-look-2-1-1) | 2.1.1 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Call surfaces: Live Activity (iOS) and Green Card (Android) components (2.1.0)](#2026-12-14-call-surfaces-2-1-0) | 2.1.0 | applied | figma | Shubham | Shubham |
 | 2026-12-14 | [Contrast fixes, card label type, red avatar tone removed (2.0.0)](#2026-12-14-contrast-fixes-2-0-0) | 2.0.0 | applied | figma | Shubham | Shubham |
+
+## Green Card follows the final design
+<a id="2026-12-30-green-card-follows-the-final-design"></a>
+
+- **Id:** `2026-12-30-green-card-follows-the-final-design` · **Status:** applied · **Version:** 3.5.0 (minor)
+- **Why:** Owner, 30 Dec 2026: "Update Green Card". The component was the first version of the card; the EQAI Android file has the final one, and new designs would have started from the old look.
+- **From:** figma, figma → repo · **Asked by:** Shubham · **Date:** 2026-12-30T10:36:00Z
+- **Approved by:** Shubham, 2026-12-30T10:37:22Z
+- **Decision:** D42
+- **Landed:** Figma export 2026-12-30T10:33:11.823Z
+- **Notes:** Figma restore point before the change: version 2438027225365453154. Source: EQAI Android 4154:138. Green Card · Android (307:86) keeps its key; its option Actions is replaced by Content and Tone, so a card already placed needs them picked again (only the documentation used it in this file). New sets: Green Card reply · Android 756:288, Green Card button · Android 756:305. Bottom padding 24 and edge 1 follow the scale; the source has 22 and 1.25. The Figma library has to be published again for other files to get it. No component code yet.
+- **Summary:** 2 component add, 1 component change, 28 token add
+
+| What | Name | Before | After |
+|---|---|---|---|
+| add token | `color.component.green-card.edge` |  | *: #FFFFFF @0.08 |
+| add token | `color.component.green-card.edge-bright` |  | *: #FFFFFF @0.6 |
+| add token | `color.component.green-card.edge-end` |  | *: #FFFFFF @0.3 |
+| add token | `color.component.green-card.edge-soft` |  | *: #FFFFFF @0.051 |
+| add token | `color.component.green-card.ground-bottom` |  | *: #020203 |
+| add token | `color.component.green-card.ground-middle` |  | *: #08090A |
+| add token | `color.component.green-card.ground-top` |  | *: #17181B |
+| add token | `color.component.green-card.key-bottom` |  | *: #1B1C20 |
+| add token | `color.component.green-card.key-edge-top` |  | *: #FFFFFF @0.2 |
+| add token | `color.component.green-card.key-top` |  | *: #2B2D32 |
+| add token | `color.component.green-card.listening` |  | *: #BAFF29 @0.2196 |
+| add token | `color.component.green-card.listening-edge` |  | *: #BAFF29 @0.6 |
+| add token | `color.component.green-card.send-bottom` |  | *: #303237 |
+| add token | `color.component.green-card.send-top` |  | *: #484B52 |
+| add token | `color.component.green-card.sheen-end` |  | *: #FFFFFF @0.051 |
+| add token | `color.component.green-card.sheen-start` |  | *: #FFFFFF @0.1294 |
+| add token | `color.component.green-card.shine` |  | *: #FFFFFF @0.32 |
+| add token | `palette.alpha.white.05` |  | *: #FFFFFF @0.051 |
+| add token | `palette.alpha.white.13` |  | *: #FFFFFF @0.1294 |
+| add token | `palette.brand.lime-a22` |  | *: #BAFF29 @0.2196 |
+| add token | `palette.brand.lime-a60` |  | *: #BAFF29 @0.6 |
+| add token | `palette.direct.green-card-ground-bottom` |  | *: #020203 |
+| add token | `palette.direct.green-card-ground-middle` |  | *: #08090A |
+| add token | `palette.direct.green-card-ground-top` |  | *: #17181B |
+| add token | `palette.direct.green-card-key-bottom` |  | *: #1B1C20 |
+| add token | `palette.direct.green-card-key-top` |  | *: #2B2D32 |
+| add token | `palette.direct.green-card-send-bottom` |  | *: #303237 |
+| add token | `palette.direct.green-card-send-top` |  | *: #484B52 |
+| add component | `Green Card button · Android` |  |  |
+| add component | `Green Card reply · Android` |  |  |
+| change component | `Green Card · Android` | variants: 2; options removed: Actions | variants: 12; options added: Content, Kind of call, Notice, Pick up, Refresh, Second reply, Tone |
 
 ## Face and pointer only on the first message of a run
 <a id="2026-12-28-face-and-pointer-first-only"></a>

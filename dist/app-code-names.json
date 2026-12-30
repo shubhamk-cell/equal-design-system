@@ -2553,5 +2553,90 @@
   "token": "color.component.call-stage.panel-edge",
   "ios": "DSColors.component.callStage.panelEdge",
   "android": null
+ },
+ {
+  "token": "color.component.green-card.ground-top",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.ground-middle",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.ground-bottom",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.sheen-start",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.sheen-end",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.edge-bright",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.edge",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.edge-soft",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.edge-end",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.key-top",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.key-bottom",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.key-edge-top",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.send-top",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.send-bottom",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.shine",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.listening",
+  "ios": null,
+  "android": null
+ },
+ {
+  "token": "color.component.green-card.listening-edge",
+  "ios": null,
+  "android": null
  }
 ]

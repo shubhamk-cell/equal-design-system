@@ -1,7 +1,7 @@
 {
  "figma": {
   "file": "dgdJ6OjhdqxKsrFwo4qgby",
-  "exportedAt": "2026-12-28T12:34:49.247Z"
+  "exportedAt": "2026-12-30T10:33:11.823Z"
  },
  "pages": [
   {
@@ -21189,12 +21189,12 @@
    "documentationFrame": {
     "id": "308:38",
     "width": 1600,
-    "height": 3155
+    "height": 4587
    },
    "intro": [
     "COMPONENTS · CALLS",
     "Call surfaces",
-    "What Equal shows while it handles a call: outside the app, and on the call page inside it. iOS uses Apple’s Live Activity in its four presentations; Android uses the Green Card, with or without actions. Both are drawn from the notification design pages of the EQAI iOS and EQAI Android files (December 2026) and bound to DS tokens. Decision D15, 14 Dec 2026."
+    "What Equal shows while it handles a call: outside the app, and on the call page inside it. iOS uses Apple’s Live Activity in its four presentations; Android uses the Green Card. Both are drawn from the EQAI iOS and EQAI Android files (December 2026) and bound to DS tokens. Decisions D15 and D42."
    ],
    "sections": [
     {
@@ -21227,26 +21227,28 @@
     {
      "id": "308:143",
      "title": "Green Card · Android",
-     "tag": "ANDROID · NEW",
+     "tag": "ANDROID · UPDATED",
      "lead": [
-      "Android’s counterpart to the Live Activity, drawn like the Green Card frames in the EQAI Android file (Notification flow · v3, 2987:3994). It shows over the call screen only when the user has something to decide or do. It has no states: it comes with actions or without. A black card with a soft lime glow holds the caller (avatar, name), the Equal logo and one line from Equal that fades into lime; a black footer below says View in app.",
-      "• Actions come from what was said on the call: one primary (tinted lime pill with a lime key line) and one secondary (grey pill). They never replace the system Answer and Decline.",
-      "• Action pills are 36 dp tall and get a 48 dp touch target; the footer is 40 dp tall with a 48 dp touch target.",
-      "• The card uses the dark values of the colour tokens in both themes: black ground, light text, lime accents."
+      "What Equal shows over a call and on the lock screen on Android: calls coming in, calls Equal makes for you, and calls it leaves ringing. A black card with light falling across it. At the top: the Equal mark, the caller, a status or the time, and close. Then one line that says what is going on, and what you can do about it. The light at the bottom says how it’s going: lime when Equal has it, amber when it needs you, red when something is urgent or didn’t work.",
+      "• Use Live when Equal has just picked up, Replies once there’s something to answer, and Buttons after the call. Reply and button words come from the call: two replies at most, one line each. If updates stop, turn on Refresh; while Equal is connecting you, turn off Pick up. The card never replaces the system Answer and Decline.",
+      "• One lime key on a card. The other action is a dark key, not a Text button: this card is the only place for it. Replies and the keys during a call are 44 tall; the two buttons after a call are 56. Close is drawn at 28 and takes a 44 touch target.",
+      "• The card uses the dark values of the colour tokens in both themes. Its own colours are component/green-card/*. Tone uses feedback/warning and feedback/error, never a new colour, and the words always say it too."
      ],
      "frame": {
       "x": 80,
       "y": 1151,
       "width": 1440,
-      "height": 567
+      "height": 1999
      },
      "image": {
       "file": "assets/figma/call-surfaces/308-143.png",
       "width": 1440,
-      "height": 567
+      "height": 1999
      },
      "usesComponents": [
-      "307:86"
+      "307:86",
+      "756:288",
+      "756:305"
      ],
      "usesRemovedComponents": []
     },
@@ -21262,7 +21264,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 1774,
+      "y": 3206,
       "width": 1440,
       "height": 698
      },
@@ -21288,7 +21290,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 2528,
+      "y": 3960,
       "width": 1440,
       "height": 547
      },
@@ -21418,72 +21420,213 @@
      "id": "307:86",
      "name": "Green Card · Android",
      "type": "component-set",
-     "description": "Green Card (Android) for an Equal call. Actions: With (one primary, one secondary, suggested from the call) or Without. Black card with a soft lime glow: caller avatar and name, the Equal logo, one line from Equal fading into lime, then a black View in app footer. Shows over the call screen only when the user has something to decide; never replaces the system Answer and Decline. Decision D15, 14 Dec 2026. Source: EQAI Android file, Notification flow · v3, Green Card frames 2987:3994.",
+     "description": "Green Card (Android): what Equal shows over a call and on the lock screen, for calls coming in, calls Equal makes for you, and calls it leaves ringing. Content: Live (one line and the two keys), Replies (a line and one or two suggested replies), Listening, On the call, Buttons (after the call, or when something has to be turned on) and Message (the phone is ringing you, and why). Tone: Equal (lime), Needs you (amber) or Problem (red); it colours the status, the time and the light at the bottom, nothing else. Two heights: 194 for Live and Message, 290 for the rest; the width is the screen less 8 each side. Options: Refresh (on Live, when updates stop), Pick up (off while Equal is connecting you), Second reply, Kind of call (a tag after the name) and Notice (a small line above the message). Dark in both themes. Never replaces the system Answer and Decline. Decisions D15 and D42 (30 Dec 2026). Source: EQAI Android file, Green card page, 4154:138.",
      "size": {
-      "width": 808,
-      "height": 300
+      "width": 1348,
+      "height": 1264
      },
      "properties": {
-      "Actions": {
+      "Kind of call": {
+       "type": "boolean",
+       "default": false,
+       "options": null
+      },
+      "Notice": {
+       "type": "boolean",
+       "default": false,
+       "options": null
+      },
+      "Second reply": {
+       "type": "boolean",
+       "default": true,
+       "options": null
+      },
+      "Refresh": {
+       "type": "boolean",
+       "default": false,
+       "options": null
+      },
+      "Pick up": {
+       "type": "boolean",
+       "default": true,
+       "options": null
+      },
+      "Content": {
        "type": "variant",
-       "default": "With",
+       "default": "Replies",
        "options": [
-        "With",
-        "Without"
+        "Replies",
+        "Buttons",
+        "Message",
+        "Live",
+        "Listening",
+        "On the call"
+       ]
+      },
+      "Tone": {
+       "type": "variant",
+       "default": "Equal",
+       "options": [
+        "Equal",
+        "Needs you",
+        "Problem"
        ]
       }
      },
      "variants": [
       {
        "id": "307:19",
-       "name": "Actions=With",
-       "width": 344,
-       "height": 220
+       "name": "Content=Replies, Tone=Equal",
+       "width": 396,
+       "height": 290
       },
       {
        "id": "307:62",
-       "name": "Actions=Without",
-       "width": 344,
-       "height": 144
+       "name": "Content=Message, Tone=Equal",
+       "width": 396,
+       "height": 194
+      },
+      {
+       "id": "757:321",
+       "name": "Content=Replies, Tone=Needs you",
+       "width": 396,
+       "height": 290
+      },
+      {
+       "id": "757:360",
+       "name": "Content=Replies, Tone=Problem",
+       "width": 396,
+       "height": 290
+      },
+      {
+       "id": "757:399",
+       "name": "Content=Buttons, Tone=Equal",
+       "width": 396,
+       "height": 290
+      },
+      {
+       "id": "757:426",
+       "name": "Content=Buttons, Tone=Needs you",
+       "width": 396,
+       "height": 290
+      },
+      {
+       "id": "757:453",
+       "name": "Content=Buttons, Tone=Problem",
+       "width": 396,
+       "height": 290
+      },
+      {
+       "id": "757:498",
+       "name": "Content=Message, Tone=Needs you",
+       "width": 396,
+       "height": 194
+      },
+      {
+       "id": "757:516",
+       "name": "Content=Message, Tone=Problem",
+       "width": 396,
+       "height": 194
+      },
+      {
+       "id": "757:534",
+       "name": "Content=Live, Tone=Equal",
+       "width": 396,
+       "height": 194
+      },
+      {
+       "id": "757:561",
+       "name": "Content=Listening, Tone=Equal",
+       "width": 396,
+       "height": 290
+      },
+      {
+       "id": "757:596",
+       "name": "Content=On the call, Tone=Equal",
+       "width": 396,
+       "height": 290
       }
      ],
      "tokens": [
-      "brand.action.dark-36",
-      "color.bg.surface",
-      "color.brand.black",
-      "color.brand.lime",
-      "color.fill.brand-medium",
-      "color.fill.medium",
-      "color.fill.strong",
+      "color.button.primary",
+      "color.component.green-card.edge",
+      "color.component.green-card.edge-bright",
+      "color.component.green-card.edge-end",
+      "color.component.green-card.edge-soft",
+      "color.component.green-card.ground-bottom",
+      "color.component.green-card.ground-middle",
+      "color.component.green-card.ground-top",
+      "color.component.green-card.key-bottom",
+      "color.component.green-card.key-edge-top",
+      "color.component.green-card.key-top",
+      "color.component.green-card.listening",
+      "color.component.green-card.listening-edge",
+      "color.component.green-card.send-bottom",
+      "color.component.green-card.send-top",
+      "color.component.green-card.sheen-end",
+      "color.component.green-card.sheen-start",
+      "color.component.green-card.shine",
+      "color.feedback.error",
+      "color.feedback.warning",
+      "color.fill.subtle",
       "color.stroke.strong",
+      "color.stroke.subtle",
       "color.text.action",
+      "color.text.on-action",
       "color.text.primary",
+      "color.text.secondary",
+      "platform.type.body.line-height",
+      "platform.type.body.size",
+      "platform.type.body.weight",
+      "platform.type.button.line-height",
+      "platform.type.button.size",
+      "platform.type.button.weight",
+      "platform.type.cardTitle.line-height",
+      "platform.type.cardTitle.size",
+      "platform.type.cardTitle.weight",
+      "platform.type.chip.line-height",
+      "platform.type.chip.size",
+      "platform.type.chip.weight",
+      "platform.type.helper.line-height",
+      "platform.type.helper.size",
+      "platform.type.helper.weight",
+      "platform.type.label.line-height",
+      "platform.type.label.size",
+      "platform.type.label.weight",
+      "platform.type.rowDetail.line-height",
+      "platform.type.rowDetail.size",
+      "platform.type.rowDetail.weight",
+      "platform.type.rowTitle.line-height",
+      "platform.type.rowTitle.size",
+      "platform.type.rowTitle.weight",
+      "platform.type.status.line-height",
+      "platform.type.status.size",
+      "platform.type.status.weight",
+      "radius.layout.tag",
       "radius.scale.full",
-      "radius.scale.m",
+      "radius.scale.xl",
+      "size.layout.tag-height",
+      "spacing.optical.6",
       "spacing.scale.compact",
+      "spacing.scale.large",
       "spacing.scale.medium",
       "spacing.scale.small",
-      "spacing.scale.xs",
-      "typography.android.line-height.body-medium",
-      "typography.android.line-height.body-small",
-      "typography.android.line-height.label-large",
-      "typography.android.line-height.label-medium",
-      "typography.android.line-height.title-medium",
-      "typography.android.size.body-medium",
-      "typography.android.size.body-small",
-      "typography.android.size.label-large",
-      "typography.android.size.label-medium",
-      "typography.android.size.title-medium",
       "typography.family.base"
      ],
      "textStyles": [
-      "text.scale-android.bodyMedium",
-      "text.scale-android.bodySmall",
-      "text.scale-android.labelLarge",
-      "text.scale-android.labelMedium",
-      "text.scale-android.titleMedium"
+      "text.role.body",
+      "text.role.button",
+      "text.role.cardTitle",
+      "text.role.chip",
+      "text.role.helper",
+      "text.role.label",
+      "text.role.rowDetail",
+      "text.role.rowTitle",
+      "text.role.status"
      ],
-     "elevation": [],
+     "elevation": [
+      "elevation.level3"
+     ],
      "brands": []
     },
     {
@@ -21636,6 +21779,167 @@
      "brands": [
       "equal-ai"
      ]
+    },
+    {
+     "id": "756:288",
+     "name": "Green Card reply · Android",
+     "type": "component-set",
+     "description": "One suggested reply on the Green Card (Android). Sent: No (a send button) or Yes (a lime tick, for the moment after the tap). Each reply is a whole line from the call, at most two on a card, one line of text each. The whole row is the target, 44 tall. Dark in both themes. Decision D42, 30 Dec 2026.",
+     "size": {
+      "width": 442,
+      "height": 208
+     },
+     "properties": {
+      "Reply": {
+       "type": "text",
+       "default": "Okay to pay the ₹300 fee",
+       "options": null
+      },
+      "Sent": {
+       "type": "variant",
+       "default": "No",
+       "options": [
+        "No",
+        "Yes"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "756:278",
+       "name": "Sent=No",
+       "width": 362,
+       "height": 44
+      },
+      {
+       "id": "756:283",
+       "name": "Sent=Yes",
+       "width": 362,
+       "height": 44
+      }
+     ],
+     "tokens": [
+      "color.button.primary",
+      "color.component.green-card.edge-soft",
+      "color.component.green-card.key-bottom",
+      "color.component.green-card.key-edge-top",
+      "color.component.green-card.key-top",
+      "color.component.green-card.send-bottom",
+      "color.component.green-card.send-top",
+      "color.text.on-action",
+      "color.text.primary",
+      "platform.type.chip.line-height",
+      "platform.type.chip.size",
+      "platform.type.chip.weight",
+      "radius.scale.full",
+      "spacing.optical.6",
+      "spacing.scale.medium",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.chip"
+     ],
+     "elevation": [],
+     "brands": []
+    },
+    {
+     "id": "756:305",
+     "name": "Green Card button · Android",
+     "type": "component-set",
+     "description": "A button on the Green Card (Android). Kind: Primary (the one lime key) or Dark (the other action). Size: 44 for the row while a call is on, 56 for the two stacked after a call or when something has to be turned on. Turn off Show label for an icon alone (Refresh, or Pick up while listening). Used only on the Green Card, where the second action is a dark key and not a Text button. Dark in both themes. Decision D42, 30 Dec 2026.",
+     "size": {
+      "width": 442,
+      "height": 400
+     },
+     "properties": {
+      "Show icon": {
+       "type": "boolean",
+       "default": true,
+       "options": null
+      },
+      "Show label": {
+       "type": "boolean",
+       "default": true,
+       "options": null
+      },
+      "Kind": {
+       "type": "variant",
+       "default": "Primary",
+       "options": [
+        "Primary",
+        "Dark"
+       ]
+      },
+      "Size": {
+       "type": "variant",
+       "default": "44",
+       "options": [
+        "44",
+        "56"
+       ]
+      }
+     },
+     "variants": [
+      {
+       "id": "756:289",
+       "name": "Kind=Primary, Size=44",
+       "width": 180,
+       "height": 44
+      },
+      {
+       "id": "756:293",
+       "name": "Kind=Primary, Size=56",
+       "width": 362,
+       "height": 56
+      },
+      {
+       "id": "756:297",
+       "name": "Kind=Dark, Size=44",
+       "width": 180,
+       "height": 44
+      },
+      {
+       "id": "756:301",
+       "name": "Kind=Dark, Size=56",
+       "width": 362,
+       "height": 56
+      }
+     ],
+     "tokens": [
+      "color.button.primary",
+      "color.component.green-card.edge-bright",
+      "color.component.green-card.edge-soft",
+      "color.component.green-card.key-bottom",
+      "color.component.green-card.key-edge-top",
+      "color.component.green-card.key-top",
+      "color.component.green-card.shine",
+      "color.text.on-action",
+      "color.text.primary",
+      "platform.type.body.line-height",
+      "platform.type.body.size",
+      "platform.type.body.weight",
+      "platform.type.button.line-height",
+      "platform.type.button.size",
+      "platform.type.button.weight",
+      "platform.type.chip.line-height",
+      "platform.type.chip.size",
+      "platform.type.chip.weight",
+      "platform.type.rowTitle.line-height",
+      "platform.type.rowTitle.size",
+      "platform.type.rowTitle.weight",
+      "radius.scale.full",
+      "spacing.scale.medium",
+      "spacing.scale.small",
+      "typography.family.base"
+     ],
+     "textStyles": [
+      "text.role.body",
+      "text.role.button",
+      "text.role.chip",
+      "text.role.rowTitle"
+     ],
+     "elevation": [],
+     "brands": []
     }
    ]
   },
@@ -21825,7 +22129,7 @@
    "documentationFrame": {
     "id": "78:2",
     "width": 1600,
-    "height": 10064
+    "height": 10209
    },
    "intro": [
     "GUIDE · WHAT THE EXTENSION ADDS, CHANGES AND DROPS",
@@ -21863,12 +22167,12 @@
       "x": 80,
       "y": 528,
       "width": 1440,
-      "height": 3462
+      "height": 3607
      },
      "image": {
       "file": "assets/figma/old-ui-to-messages-revamp-changelog/157-88.png",
       "width": 1440,
-      "height": 3462
+      "height": 3607
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -21882,7 +22186,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4046,
+      "y": 4191,
       "width": 1440,
       "height": 716
      },
@@ -21903,7 +22207,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 4818,
+      "y": 4963,
       "width": 1440,
       "height": 752
      },
@@ -21924,7 +22228,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 5626,
+      "y": 5771,
       "width": 1440,
       "height": 916
      },
@@ -21945,7 +22249,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 6598,
+      "y": 6743,
       "width": 1440,
       "height": 1816
      },
@@ -21966,7 +22270,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 8470,
+      "y": 8615,
       "width": 1440,
       "height": 756
      },
@@ -21987,7 +22291,7 @@
      ],
      "frame": {
       "x": 80,
-      "y": 9282,
+      "y": 9427,
       "width": 1440,
       "height": 686
      },
@@ -22010,7 +22314,7 @@
    "documentationFrame": {
     "id": "79:417",
     "width": 1600,
-    "height": 14448
+    "height": 14501
    },
    "intro": [
     "GUIDE · WHERE EACH TOKEN IS USED",
@@ -22084,12 +22388,12 @@
       "x": 80,
       "y": 1675,
       "width": 1440,
-      "height": 412
+      "height": 432
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-506.png",
       "width": 1440,
-      "height": 412
+      "height": 432
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -22101,7 +22405,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 2143,
+      "y": 2163,
       "width": 1440,
       "height": 4023
      },
@@ -22120,14 +22424,14 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 6222,
+      "y": 6242,
       "width": 1440,
-      "height": 186
+      "height": 229
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-736.png",
       "width": 1440,
-      "height": 186
+      "height": 229
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -22139,14 +22443,14 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 6464,
+      "y": 6527,
       "width": 1440,
-      "height": 580
+      "height": 562
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-760.png",
       "width": 1440,
-      "height": 580
+      "height": 562
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -22158,14 +22462,14 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 7100,
+      "y": 7145,
       "width": 1440,
-      "height": 670
+      "height": 690
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-826.png",
       "width": 1440,
-      "height": 670
+      "height": 690
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -22177,14 +22481,14 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 7826,
+      "y": 7891,
       "width": 1440,
-      "height": 1274
+      "height": 1294
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-857.png",
       "width": 1440,
-      "height": 1274
+      "height": 1294
      },
      "usesComponents": [],
      "usesRemovedComponents": []
@@ -22196,7 +22500,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 9156,
+      "y": 9241,
       "width": 1440,
       "height": 211
      },
@@ -22215,7 +22519,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 9423,
+      "y": 9508,
       "width": 1440,
       "height": 168
      },
@@ -22234,7 +22538,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 9647,
+      "y": 9732,
       "width": 1440,
       "height": 469
      },
@@ -22253,7 +22557,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 10172,
+      "y": 10257,
       "width": 1440,
       "height": 684
      },
@@ -22272,7 +22576,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 10912,
+      "y": 10997,
       "width": 1440,
       "height": 1530
      },
@@ -22291,7 +22595,7 @@
      "lead": [],
      "frame": {
       "x": 80,
-      "y": 12498,
+      "y": 12583,
       "width": 1440,
       "height": 297
      },
@@ -22312,14 +22616,14 @@
      ],
      "frame": {
       "x": 80,
-      "y": 12851,
+      "y": 12936,
       "width": 1440,
-      "height": 1501
+      "height": 1469
      },
      "image": {
       "file": "assets/figma/token-usage-map/79-1396.png",
       "width": 1440,
-      "height": 1501
+      "height": 1469
      },
      "usesComponents": [],
      "usesRemovedComponents": []

@@ -1,6 +1,6 @@
 {
   "name": "equal-design-system",
-  "version": "3.4.0",
+  "version": "3.5.0",
   "description": "Equal design system: design tokens, component specifications, component code and assets for Equal AI in its two styles, Old UI and Messages+revamp, on iOS, Android and the web.",
   "private": true,
   "files": ["tokens", "dist", "components", "code", "assets/icons", "assets/illustrations", "TOKENS.md", "STATUS.md", "CHANGELOG.md"],

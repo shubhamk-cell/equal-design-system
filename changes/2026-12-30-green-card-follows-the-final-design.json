@@ -1,0 +1,281 @@
+{
+  "id": "2026-12-30-green-card-follows-the-final-design",
+  "title": "Green Card follows the final design",
+  "date": "2026-12-30T10:36:00Z",
+  "status": "applied",
+  "source": "figma",
+  "direction": "figma → repo",
+  "author": "Shubham",
+  "reason": "Owner, 30 Dec 2026: \"Update Green Card\". The component was the first version of the card; the EQAI Android file has the final one, and new designs would have started from the old look.",
+  "decision": "D42",
+  "bump": "minor",
+  "version": "3.5.0",
+  "approvedBy": "Shubham",
+  "approvedAt": "2026-12-30T10:37:22Z",
+  "commit": null,
+  "figma": {
+    "file": "dgdJ6OjhdqxKsrFwo4qgby",
+    "exportedAt": "2026-12-30T10:33:11.823Z",
+    "previousExport": "2026-12-28T12:34:49.247Z"
+  },
+  "base": "HEAD",
+  "notes": "Figma restore point before the change: version 2438027225365453154. Source: EQAI Android 4154:138. Green Card · Android (307:86) keeps its key; its option Actions is replaced by Content and Tone, so a card already placed needs them picked again (only the documentation used it in this file). New sets: Green Card reply · Android 756:288, Green Card button · Android 756:305. Bottom padding 24 and edge 1 follow the scale; the source has 22 and 1.25. The Figma library has to be published again for other files to get it. No component code yet.",
+  "summary": {
+    "component add": 2,
+    "component change": 1,
+    "token add": 28
+  },
+  "items": [
+    {
+      "kind": "token",
+      "name": "color.component.green-card.edge",
+      "action": "add",
+      "after": {
+        "*": "#FFFFFF @0.08"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.edge-bright",
+      "action": "add",
+      "after": {
+        "*": "#FFFFFF @0.6"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.edge-end",
+      "action": "add",
+      "after": {
+        "*": "#FFFFFF @0.3"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.edge-soft",
+      "action": "add",
+      "after": {
+        "*": "#FFFFFF @0.051"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.ground-bottom",
+      "action": "add",
+      "after": {
+        "*": "#020203"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.ground-middle",
+      "action": "add",
+      "after": {
+        "*": "#08090A"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.ground-top",
+      "action": "add",
+      "after": {
+        "*": "#17181B"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.key-bottom",
+      "action": "add",
+      "after": {
+        "*": "#1B1C20"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.key-edge-top",
+      "action": "add",
+      "after": {
+        "*": "#FFFFFF @0.2"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.key-top",
+      "action": "add",
+      "after": {
+        "*": "#2B2D32"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.listening",
+      "action": "add",
+      "after": {
+        "*": "#BAFF29 @0.2196"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.listening-edge",
+      "action": "add",
+      "after": {
+        "*": "#BAFF29 @0.6"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.send-bottom",
+      "action": "add",
+      "after": {
+        "*": "#303237"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.send-top",
+      "action": "add",
+      "after": {
+        "*": "#484B52"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.sheen-end",
+      "action": "add",
+      "after": {
+        "*": "#FFFFFF @0.051"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.sheen-start",
+      "action": "add",
+      "after": {
+        "*": "#FFFFFF @0.1294"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "color.component.green-card.shine",
+      "action": "add",
+      "after": {
+        "*": "#FFFFFF @0.32"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.alpha.white.05",
+      "action": "add",
+      "after": {
+        "*": "#FFFFFF @0.051"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.alpha.white.13",
+      "action": "add",
+      "after": {
+        "*": "#FFFFFF @0.1294"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.brand.lime-a22",
+      "action": "add",
+      "after": {
+        "*": "#BAFF29 @0.2196"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.brand.lime-a60",
+      "action": "add",
+      "after": {
+        "*": "#BAFF29 @0.6"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.green-card-ground-bottom",
+      "action": "add",
+      "after": {
+        "*": "#020203"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.green-card-ground-middle",
+      "action": "add",
+      "after": {
+        "*": "#08090A"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.green-card-ground-top",
+      "action": "add",
+      "after": {
+        "*": "#17181B"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.green-card-key-bottom",
+      "action": "add",
+      "after": {
+        "*": "#1B1C20"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.green-card-key-top",
+      "action": "add",
+      "after": {
+        "*": "#2B2D32"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.green-card-send-bottom",
+      "action": "add",
+      "after": {
+        "*": "#303237"
+      }
+    },
+    {
+      "kind": "token",
+      "name": "palette.direct.green-card-send-top",
+      "action": "add",
+      "after": {
+        "*": "#484B52"
+      }
+    },
+    {
+      "kind": "component",
+      "name": "Green Card button · Android",
+      "action": "add",
+      "page": "Call surfaces"
+    },
+    {
+      "kind": "component",
+      "name": "Green Card reply · Android",
+      "action": "add",
+      "page": "Call surfaces"
+    },
+    {
+      "kind": "component",
+      "name": "Green Card · Android",
+      "action": "change",
+      "page": "Call surfaces",
+      "before": {
+        "variants": 2,
+        "options removed": "Actions"
+      },
+      "after": {
+        "variants": 12,
+        "options added": "Content, Kind of call, Notice, Pick up, Refresh, Second reply, Tone"
+      }
+    }
+  ],
+  "appliedAt": "2026-12-30T10:37:22Z"
+}

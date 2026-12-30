@@ -1,4 +1,4 @@
-/* Equal design tokens. Generated from the Figma export of 2026-12-28T12:34:49.247Z by scripts/ingest.py. Do not edit. */
+/* Equal design tokens. Generated from the Figma export of 2026-12-30T10:33:11.823Z by scripts/ingest.py. Do not edit. */
 /* Set data-brand="equal-ai|messages", data-theme="light|dark" and data-platform="ios|android" on any ancestor. */
 /* The default is Equal AI with Old UI (equal-ai), light, iOS. Lengths are px: 1 px is 1 pt on iOS and 1 dp (or sp for text) on Android. */
 
@@ -514,6 +514,23 @@
   --eq-color-component-call-stage-bloom-c: rgba(191, 225, 255, 0.4);
   --eq-color-component-call-stage-panel: rgba(255, 255, 255, 0.6);
   --eq-color-component-call-stage-panel-edge: rgba(255, 255, 255, 0.8);
+  --eq-color-component-green-card-ground-top: #17181B;
+  --eq-color-component-green-card-ground-middle: #08090A;
+  --eq-color-component-green-card-ground-bottom: #020203;
+  --eq-color-component-green-card-sheen-start: rgba(255, 255, 255, 0.129412);
+  --eq-color-component-green-card-sheen-end: rgba(255, 255, 255, 0.05098);
+  --eq-color-component-green-card-edge-bright: rgba(255, 255, 255, 0.6);
+  --eq-color-component-green-card-edge: rgba(255, 255, 255, 0.08);
+  --eq-color-component-green-card-edge-soft: rgba(255, 255, 255, 0.05098);
+  --eq-color-component-green-card-edge-end: rgba(255, 255, 255, 0.3);
+  --eq-color-component-green-card-key-top: #2B2D32;
+  --eq-color-component-green-card-key-bottom: #1B1C20;
+  --eq-color-component-green-card-key-edge-top: rgba(255, 255, 255, 0.2);
+  --eq-color-component-green-card-send-top: #484B52;
+  --eq-color-component-green-card-send-bottom: #303237;
+  --eq-color-component-green-card-shine: rgba(255, 255, 255, 0.32);
+  --eq-color-component-green-card-listening: rgba(186, 255, 41, 0.219608);
+  --eq-color-component-green-card-listening-edge: rgba(186, 255, 41, 0.6);
 }
 
 [data-theme="dark"] {

@@ -2,6 +2,21 @@
 
 Versions follow [semantic versioning](https://semver.org): major when a token or component is removed or renamed, minor when one is added, patch when a value changes.
 
+## 3.5.0 (2026-12-30)
+
+From the Figma export of 2026-12-30T10:33:11.823Z. A minor release: the Android Green Card follows the final design (D42). Nothing else changes value: 820 tokens (28 new), 62 text styles, 318 icons, 147 components (2 new).
+
+- **Green Card is redrawn** from the Green card page of the EQAI Android file (4154:138): a black card with light falling across it, 396 wide on a 412 screen, 28 corners, and a light at the bottom that says how it's going. One card for calls coming in, calls Equal makes for you, and calls it leaves ringing. Dark in both themes.
+- **Content** says what the card is doing: Live, Replies, Listening, On the call, Buttons, Message. **Tone** says how it's going: Equal (lime), Needs you (amber), Problem (red). It colours the status, the time and the light, nothing else. 12 variants.
+- **Options:** Second reply, Kind of call (a tag after the name), Notice (a small line above the message), Refresh (when updates stop) and Pick up (off while Equal is connecting you).
+- **Two new components:** Green Card reply (Sent: No, Yes) and Green Card button (Primary, Dark; 44 during a call, 56 after it).
+- **One lime key on a card, and the other is a dark key,** not a Text button. This card is the only place for it; two actions everywhere else are still Primary + Text (D22).
+- **17 new colours:** `color.component.green-card.*`, on 11 new palette colours. The tones are `color.feedback.warning` and `color.feedback.error`.
+- **Gone:** the option Actions (With, Without), the avatar, the logo and the View in app footer. The component keeps its name and its key; a card already placed in a design needs its Content and Tone picked again.
+- **Unchanged:** it never replaces the system Answer and Decline, spam gets no card, and a phone without Live Updates gets a normal notification.
+- **Not yet:** there is no component code for the card or its two parts. Build them from the specs.
+- **In the checks:** `scripts/colour_roles_map.json` says where the new colour group may be used.
+
 ## 3.4.0 (2026-12-28)
 
 From the Figma export of 2026-12-28T12:34:49.247Z. A minor release: one rule from the owner, and a new option on the 13 components that broke it. No values change: 792 tokens, 62 text styles, 318 icons, 145 components.
