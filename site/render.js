@@ -33,13 +33,23 @@
     var col = color(p);
     return 'linear-gradient(' + col + ', ' + col + ')';
   }
+  /* An edge that is a gradient (CSS has no gradient outline): a layer over the box, masked down to the edge. */
+  function edge(n) {
+    var p = n.st && n.st.c[n.st.c.length - 1];
+    if (!p || !p.g || Array.isArray(n.st.w)) return null;
+    var e = document.createElement('div'), out = n.st.a === 'O' ? n.st.w : n.st.a === 'C' ? n.st.w / 2 : 0, m = 'linear-gradient(#000 0 0)';
+    e.style.cssText = 'position:absolute;pointer-events:none;box-sizing:border-box;inset:' + px(-out) + ';padding:' + px(n.st.w) + ';border-radius:' + (n.k === 'E' ? '50%' : 'inherit') +
+      ';-webkit-mask:' + m + ' content-box,' + m + ';-webkit-mask-composite:xor;mask-composite:exclude';
+    e.style.background = layer(p, n);
+    return e;
+  }
   function box(n, s) {
     if (n.f) {
       if (n.f.length === 1 && n.f[0].h) s.backgroundColor = color(n.f[0]);
       else s.background = n.f.slice().reverse().map(function (p) { return layer(p, n); }).join(', ');
     }
     var shadows = [];
-    if (n.st) {
+    if (n.st && !edge(n)) {
       var c = color(n.st.c[n.st.c.length - 1]), w = n.st.w;
       if (Array.isArray(w)) {
         if (w[0]) shadows.push('inset 0 ' + w[0] + 'px 0 0 ' + c);
@@ -113,15 +123,16 @@
       return el;
     }
     box(n, s);
-    if (n.k === 'E') { s.borderRadius = '50%'; return el; }
-    if (n.k === 'R') return el;
+    var line = edge(n);
+    if (n.k === 'E') s.borderRadius = '50%';
+    if (n.k === 'E' || n.k === 'R') { if (line) el.appendChild(line); return el; }
     if (n.l) {
       s.display = 'flex'; s.flexDirection = n.l === 'H' ? 'row' : 'column';
       if (n.g) s.gap = px(n.g);
       if (n.p) s.padding = n.p.map(px).join(' ');
       if (n.ja) s.justifyContent = n.ja === 'C' ? 'center' : n.ja === 'E' ? 'flex-end' : 'space-between';
       s.alignItems = n.aa === 'C' ? 'center' : n.aa === 'E' ? 'flex-end' : n.aa === 'BL' ? 'baseline' : 'flex-start';
-      if (n.wr) { s.flexWrap = 'wrap'; if (n.cg != null) s.rowGap = px(n.cg); s.alignContent = 'flex-start'; }
+      if (n.wr) { s.flexWrap = 'wrap'; if (n.cg != null) s.rowGap = px(n.cg); s.alignContent = 'flex-start'; if (W === 'L') s.maxWidth = px(n.w); }   // it fills a holder as wide as its content: wrap where Figma wraps
     }
     if (n.cl) s.overflow = 'hidden';
     if (n.m) {
@@ -129,6 +140,7 @@
       el.className = 'fx'; el.setAttribute('data-ctx', ctx.b + '.' + ctx.t + '.' + ctx.p);
     }
     (n.c || []).forEach(function (c) { el.appendChild(build(c, n, ctx, data)); });
+    if (line) el.appendChild(line);
     return el;
   }
   /* One layer tree as a self-contained block. Everything not pinned to a mode in Figma follows `brand`. */
